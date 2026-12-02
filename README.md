@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon/png/cyberdog-256.png" alt="Cyberdog logo: a cybernetic dog's head with glowing cyan eyes" width="128" height="128">
+</p>
+
 # Cyberdog — dual-pane file transfer client
 
 [![CI](https://github.com/ChenezDigital/cyberdog/actions/workflows/ci.yml/badge.svg)](https://github.com/ChenezDigital/cyberdog/actions/workflows/ci.yml)
