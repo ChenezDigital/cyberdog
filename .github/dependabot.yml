@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directories: [/, /fuzz]
+    schedule:
+      interval: weekly
+    groups:
+      cargo:
+        patterns: ["*"]
+    cooldown:
+      default-days: 7
+
+  # The app skeleton submodule (skeleton/): a pull request when it has a newer commit.
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
+    cooldown:
+      default-days: 7

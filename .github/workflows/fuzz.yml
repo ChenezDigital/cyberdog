@@ -1,0 +1,27 @@
+# The cargo-fuzz targets in fuzz/ (see [fuzz] in build-tools.toml): a minute each on every change, ten minutes
+# weekly. The shared workflow in github.com/ChenezDigital/build-tools.
+#
+# Disabled until the repository variable CYBERDOG_WORKFLOWS is set to "enabled"
+# (Settings › Secrets and variables › Actions › Variables).
+name: Fuzz
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "29 4 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fuzz:
+    if: vars.CYBERDOG_WORKFLOWS == 'enabled'
+    uses: ChenezDigital/build-tools/.github/workflows/fuzz.yml@v1
+    permissions:
+      contents: read

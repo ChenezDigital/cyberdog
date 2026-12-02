@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Tiếng Việt, for the New Connection dialog. Embedded after vi.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Remote
+	Description	Mô tả
+	Namenode	NameNode
+	Service principal name	Tên chủ thể dịch vụ
+	Data transfer protection	Bảo vệ truyền dữ liệu
+	Encoding	Mã hóa ký tự
+	Nounc	Không UNC
+	Copy links	Sao chép liên kết
+	Links	Liên kết
+	Skip links	Bỏ qua liên kết
+	Skip specials	Bỏ qua tệp đặc biệt
+	Zero size links	Liên kết kích thước không
+	Unicode normalization	Chuẩn hóa Unicode
+	No check updated	Không kiểm tra thay đổi
+	One file system	Một hệ thống tệp
+	Case sensitive	Phân biệt hoa thường
+	Case insensitive	Không phân biệt hoa thường
+	No clone	Không nhân bản
+	No preallocate	Không cấp phát trước
+	No sparse	Không dùng tệp thưa
+	No set modtime	Không đặt thời gian sửa đổi
+	Metadata restore special bits	Khôi phục bit đặc biệt từ siêu dữ liệu
+	Fatal if no space	Lỗi khi hết dung lượng
+	Time type	Loại thời gian
+	Hashes	Mã băm
+	Access grant	Cấp quyền truy cập
+	Satellite address	Địa chỉ vệ tinh
+	Api key	Khóa API
+	Passphrase	Cụm mật khẩu
+	Cloud name	Tên đám mây
+	Api secret	Bí mật API
+	Upload prefix	Tiền tố tải lên
+	Upload preset	Cấu hình sẵn tải lên
+	Eventually consistent delay	Độ trễ nhất quán
+	Adjust media files extensions	Điều chỉnh phần mở rộng tệp phương tiện
+	Media extensions	Phần mở rộng phương tiện
+	Doi	DOI
+	Doi resolver api url	URL API trình phân giải DOI
+	Workspace id	ID không gian làm việc
+	Api url	URL API
+	Upload concurrency	Tải lên đồng thời
+	Shared folder	Thư mục chia sẻ
+	File password	Mật khẩu tệp
+	Folder password	Mật khẩu thư mục
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID thư mục gốc
+	Permanent token	Mã thông báo vĩnh viễn
+	Token	Mã thông báo
+	Token expiry	Hạn mã thông báo
+	Version	Phiên bản
+	Site	Trang web
+	Host	Máy chủ
+	User	Người dùng
+	Pass	Mật khẩu
+	Tls	TLS
+	Explicit tls	TLS tường minh
+	Concurrency	Đồng thời
+	No check certificate	Không kiểm tra chứng chỉ
+	Disable epsv	Tắt EPSV
+	Disable mlsd	Tắt MLSD
+	Disable utf8	Tắt UTF-8
+	Writing mdtm	Ghi MDTM
+	Force list hidden	Liệt kê mục ẩn
+	Idle timeout	Thời gian chờ khi rảnh
+	Close timeout	Thời gian chờ khi đóng
+	Tls cache size	Kích thước bộ đệm TLS
+	Disable tls13	Tắt TLS 1.3
+	Allow insecure tls ciphers	Cho phép mã hóa TLS không an toàn
+	Shut timeout	Thời gian chờ khi tắt
+	Ask password	Hỏi mật khẩu
+	Socks proxy	Proxy SOCKS
+	Http proxy	Proxy HTTP
+	No check upload	Không kiểm tra tải lên
+	Headers	Tiêu đề
+	No slash	Không có dấu gạch chéo
+	No head	Không HEAD
+	No head size	Kích thước khi không HEAD
+	No head time	Thời gian khi không HEAD
+	No escape	Không thoát ký tự
+	Public key	Khóa công khai
+	Private key	Khóa riêng
+	Only signed	Chỉ đã ký
+	Versions	Phiên bản
+	Upload tags	Thẻ tải lên
+	Access key id	ID khóa truy cập
+	Front endpoint	Điểm cuối giao diện
+	Item metadata	Siêu dữ liệu mục
+	Item derive	Tạo dẫn xuất mục
+	Disable checksum	Tắt tổng kiểm
+	Wait archive	Chờ lưu trữ
+	Mountid	ID điểm gắn
+	Setmtime	Đặt thời gian sửa đổi
+	2fa	2FA
+	Session id	ID phiên
+	Master key	Khóa chính
+	Debug	Gỡ lỗi
+	Hard delete	Xóa vĩnh viễn
+	Use https	Dùng HTTPS
+	Mailbox password	Mật khẩu hộp thư
+	Otp secret key	Khóa bí mật OTP
+	Client uid	UID máy khách
+	Client access token	Mã truy cập máy khách
+	Client refresh token	Mã làm mới máy khách
+	Client salted key pass	Mật khẩu khóa có muối của máy khách
+	Original file size	Kích thước tệp gốc
+	App version	Phiên bản ứng dụng
+	Replace existing draft	Thay bản nháp hiện có
+	Enable caching	Bật bộ đệm
+	Library	Thư viện
+	Library key	Khóa thư viện
+	Create library	Tạo thư viện
+	Auth token	Mã xác thực
+	Key pem	Khóa PEM
+	Key file	Tệp khóa
+	Key file pass	Mật khẩu tệp khóa
+	Pubkey	Khóa công khai
+	Pubkey file	Tệp khóa công khai
+	Known hosts file	Tệp known_hosts
+	Pin host key	Ghim khóa máy chủ
+	Host keys	Khóa máy chủ
+	Key use agent	Khóa qua tác tử
+	Use insecure cipher	Dùng mã hóa không an toàn
+	Disable hashcheck	Tắt kiểm tra băm
+	Path override	Ghi đè đường dẫn
+	Set modtime	Đặt thời gian sửa đổi
+	Shell type	Loại shell
+	Md5sum command	Lệnh MD5
+	Sha1sum command	Lệnh SHA-1
+	Crc32sum command	Lệnh CRC-32
+	Sha256sum command	Lệnh SHA-256
+	Blake3sum command	Lệnh BLAKE3
+	Xxh3sum command	Lệnh XXH3
+	Xxh128sum command	Lệnh XXH128
+	Subsystem	Hệ thống con
+	Server command	Lệnh máy chủ
+	Use fstat	Dùng fstat
+	Disable concurrent reads	Tắt đọc đồng thời
+	Disable concurrent writes	Tắt ghi đồng thời
+	Multithread upload	Tải lên đa luồng
+	Chunk size	Kích thước khối
+	Connections	Kết nối
+	Set env	Biến môi trường
+	Ciphers	Thuật toán mã hóa
+	Key exchange	Trao đổi khóa
+	Macs	MAC
+	Host key algorithms	Thuật toán khóa máy chủ
+	Ssh	SSH
+	Copy is hardlink	Sao chép bằng liên kết cứng
+	Api password	Mật khẩu API
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	Máy trạm
+	Use kerberos	Dùng Kerberos
+	Hide special share	Ẩn chia sẻ đặc biệt
+	Kerberos ccache	Bộ đệm Kerberos
+	App token	Mã thông báo ứng dụng
+	Root folder slug	Slug thư mục gốc
+	List page size	Kích thước trang danh sách
+	Account	Tài khoản
+	Env auth	Xác thực từ môi trường
+	Key	Khóa
+	Sas url	URL SAS
+	Connection string	Chuỗi kết nối
+	Client id	ID máy khách
+	Client secret	Bí mật máy khách
+	Client certificate path	Đường dẫn chứng chỉ máy khách
+	Client certificate password	Mật khẩu chứng chỉ máy khách
+	Client send certificate chain	Gửi chuỗi chứng chỉ
+	Service principal file	Tệp chủ thể dịch vụ
+	Disable instance discovery	Tắt phát hiện phiên bản
+	Use msi	Dùng MSI
+	Msi object id	ID đối tượng MSI
+	Msi client id	ID máy khách MSI
+	Msi mi res id	ID tài nguyên MSI
+	Use emulator	Dùng trình giả lập
+	Use az	Dùng az
+	Share name	Tên chia sẻ
+	Max stream size	Kích thước luồng tối đa
+	Filename encryption	Mã hóa tên tệp
+	Directory name encryption	Mã hóa tên thư mục
+	Password2	Mật khẩu 2
+	Server side across configs	Phía máy chủ giữa các cấu hình
+	Show mapping	Hiện ánh xạ
+	No data encryption	Không mã hóa dữ liệu
+	Pass bad blocks	Cho qua khối hỏng
+	Strict names	Tên nghiêm ngặt
+	Filename encoding	Mã hóa tên tệp
+	Suffix	Hậu tố
+	Email	Email
+	Master keys	Khóa chính
+	Auth version	Phiên bản xác thực
+	Base folder uuid	UUID thư mục cơ sở
+	Access token	Mã truy cập
+	Account id	ID tài khoản
+	List chunk	Khối danh sách
+	Apple id	Apple ID
+	Trust token	Mã tin cậy
+	Cookies	Cookie
+	Discard	Loại bỏ
+	Protocol	Giao thức
+	Secret	Bí mật
+	Zone	Vùng
+	Connection retries	Số lần thử lại kết nối
+	Upload cutoff	Ngưỡng tải lên
+	Bearer token	Mã bearer
+	Bearer token command	Lệnh lấy mã bearer
+	Pacer min sleep	Khoảng nghỉ tối thiểu giữa các lệnh gọi
+	Nextcloud chunk size	Kích thước khối Nextcloud
+	Owncloud exclude shares	Loại trừ chia sẻ ownCloud
+	Owncloud exclude mounts	Loại trừ điểm gắn ownCloud
+	Unix socket	Socket Unix
+	Auth redirect	Xác thực khi chuyển hướng
+	Copy cutoff	Ngưỡng sao chép
+	Copy concurrency	Sao chép đồng thời
+	Copy total concurrency	Tổng sao chép đồng thời
+	Use copy blob	Dùng Copy Blob
+	Use arrow list	Dùng danh sách Arrow
+	List parallelism	Liệt kê song song
+	Access tier	Tầng truy cập
+	Archive tier delete	Xóa tầng lưu trữ
+	Memory pool flush time	Chu kỳ xả bể bộ nhớ
+	Memory pool use mmap	mmap trong bể bộ nhớ
+	Public access	Truy cập công khai
+	Directory markers	Dấu thư mục
+	Hns	HNS
+	No check container	Không kiểm tra vùng chứa
+	No head object	Không HEAD đối tượng
+	Delete snapshots	Xóa ảnh chụp nhanh
+	Decompress	Giải nén
+	Web token	Mã web
+	Access	Truy cập
+	Effective upload time	Thời gian tải lên hiệu dụng
+	Minimal chunk size	Kích thước khối tối thiểu
+	Maximal summary chunk size	Tổng kích thước khối tối đa
+	Skip project folders	Bỏ qua thư mục dự án
+	Drive id	ID ổ đĩa
+	Max upload parts	Số phần tải lên tối đa
+	Test mode	Chế độ thử
+	Version at	Phiên bản tại thời điểm
+	Download url	URL tải xuống
+	Download auth duration	Thời hạn ủy quyền tải xuống
+	Lifecycle	Vòng đời
+	Sse customer algorithm	Thuật toán khóa khách hàng SSE
+	Sse customer key	Khóa khách hàng SSE
+	Sse customer key base64	Khóa khách hàng SSE (Base64)
+	Sse customer key md5	MD5 khóa khách hàng SSE
+	Plex url	URL Plex
+	Plex username	Tên người dùng Plex
+	Plex password	Mật khẩu Plex
+	Plex token	Mã thông báo Plex
+	Plex insecure	Plex không an toàn
+	Info age	Tuổi thông tin
+	Chunk total size	Tổng kích thước khối
+	Db path	Đường dẫn cơ sở dữ liệu
+	Chunk path	Đường dẫn khối
+	Db purge	Xóa cơ sở dữ liệu
+	Chunk clean interval	Chu kỳ dọn khối
+	Read retries	Số lần thử lại đọc
+	Workers	Tiến trình làm việc
+	Chunk no memory	Khối không dùng bộ nhớ
+	Rps	Yêu cầu mỗi giây
+	Writes	Ghi
+	Tmp upload path	Đường dẫn tải lên tạm
+	Tmp wait time	Thời gian chờ tạm
+	Db wait time	Thời gian chờ cơ sở dữ liệu
+	Name format	Định dạng tên
+	Start from	Bắt đầu từ
+	Meta format	Định dạng siêu dữ liệu
+	Hash type	Loại băm
+	Fail hard	Dừng khi lỗi
+	Transactions	Giao dịch
+	Upstreams	Nguồn upstream
+	Max age	Tuổi tối đa
+	Auto size	Kích thước tự động
+	Namespace	Không gian tên
+	Compartment	Compartment
+	Config file	Tệp cấu hình
+	Config profile	Hồ sơ cấu hình
+	Storage tier	Tầng lưu trữ
+	Copy timeout	Thời gian chờ sao chép
+	Leave parts on error	Giữ phần khi lỗi
+	Attempt resume upload	Thử tiếp tục tải lên
+	No check bucket	Không kiểm tra bucket
+	Sse customer key file	Tệp khóa khách hàng SSE
+	Sse customer key sha256	SHA256 khóa khách hàng SSE
+	Sse kms key id	ID khóa SSE KMS
+	Location constraint	Ràng buộc vị trí
+	Acl	ACL
+	Bucket acl	ACL bucket
+	Requester pays	Người yêu cầu trả phí
+	Server side encryption	Mã hóa phía máy chủ
+	Storage class	Lớp lưu trữ
+	Shared credentials file	Tệp thông tin xác thực dùng chung
+	Profile	Hồ sơ
+	Session token	Mã phiên
+	Role arn	ARN vai trò
+	Role session name	Tên phiên vai trò
+	Role session duration	Thời lượng phiên vai trò
+	Role external id	ID ngoài của vai trò
+	Force path style	Ép kiểu đường dẫn
+	V2 auth	Xác thực V2
+	Use dual stack	Dùng ngăn xếp kép
+	Use accelerate endpoint	Dùng điểm cuối tăng tốc
+	Use arn region	Dùng vùng từ ARN
+	List version	Phiên bản danh sách
+	List url encode	Mã hóa URL cho danh sách
+	Disable http2	Tắt HTTP/2
+	Use multipart etag	Dùng ETag nhiều phần
+	Use unsigned payload	Dùng dữ liệu không ký
+	Use presigned request	Dùng yêu cầu ký trước
+	Use data integrity protections	Dùng bảo vệ toàn vẹn dữ liệu
+	Version deleted	Phiên bản đã xóa
+	Might gzip	Có thể gzip
+	Use accept encoding gzip	Dùng Accept-Encoding gzip
+	No system metadata	Không siêu dữ liệu hệ thống
+	Sts endpoint	Điểm cuối STS
+	Use already exists	Dùng “đã tồn tại”
+	Use multipart uploads	Dùng tải lên nhiều phần
+	List versions oldest first	Phiên bản cũ nhất trước
+	Use x id	Dùng x-id
+	Sign accept encoding	Ký Accept-Encoding
+	Directory bucket	Bucket thư mục
+	Sdk log mode	Chế độ nhật ký SDK
+	Ibm api key	Khóa API IBM
+	Ibm resource instance id	ID phiên bản tài nguyên IBM
+	Ibm iam endpoint	Điểm cuối IBM IAM
+	Object lock mode	Chế độ Object Lock
+	Object lock retain until date	Object Lock: giữ đến
+	Object lock legal hold status	Trạng thái giữ pháp lý Object Lock
+	Bypass governance retention	Bỏ qua lưu giữ governance
+	Bucket object lock enabled	Object Lock của bucket đã bật
+	Object lock set after upload	Đặt Object Lock sau khi tải lên
+	Object lock supported	Hỗ trợ Object Lock
+	App id	ID ứng dụng
+	Private access key	Khóa truy cập riêng
+	Refresh token	Mã làm mới
+	Authorization	Ủy quyền
+	Authorization expiry	Hạn ủy quyền
+	Root id	ID gốc
+	Deleted id	ID mục đã xóa
+	Auth	Xác thực
+	User id	ID người dùng
+	Tenant id	ID tenant
+	Tenant domain	Miền tenant
+	Storage url	URL lưu trữ
+	Application credential id	ID thông tin xác thực ứng dụng
+	Application credential name	Tên thông tin xác thực ứng dụng
+	Application credential secret	Bí mật thông tin xác thực ứng dụng
+	Endpoint type	Loại điểm cuối
+	Storage policy	Chính sách lưu trữ
+	Fetch until empty page	Lấy đến trang trống
+	Partial page fetch threshold	Ngưỡng trang một phần
+	No chunk	Không chia khối
+	No large objects	Không đối tượng lớn
+	Use segments container	Dùng vùng chứa phân đoạn
+	Action policy	Chính sách hành động
+	Create policy	Chính sách tạo
+	Search policy	Chính sách tìm kiếm
+	Cache time	Thời gian bộ đệm
+	Min free space	Dung lượng trống tối thiểu
+	Mode	Chế độ
+	Level	Mức
+	Ram cache limit	Giới hạn bộ đệm RAM
+	Auth url	URL xác thực
+	Token url	URL mã thông báo
+	Client credentials	Thông tin xác thực máy khách
+	Impersonate	Đóng vai
+	Impersonate admin	Đóng vai quản trị viên
+	Shared files	Tệp được chia sẻ
+	Shared folders	Thư mục được chia sẻ
+	Skip shared folders	Bỏ qua thư mục được chia sẻ
+	Skip unowned folders	Bỏ qua thư mục của người khác
+	Root namespace	Không gian tên gốc
+	Export formats	Định dạng xuất
+	Skip exports	Bỏ qua tệp xuất
+	Show all exports	Hiện mọi tệp xuất
+	Batch mode	Chế độ lô
+	Batch size	Kích thước lô
+	Batch timeout	Thời gian chờ lô
+	Batch commit timeout	Thời gian chờ cam kết lô
+	Read only	Chỉ đọc
+	Read size	Đọc kích thước
+	Start year	Năm bắt đầu
+	Include archived	Gồm mục đã lưu trữ
+	Proxy	Proxy
+	Scope access	Phạm vi truy cập
+	Scope role	Phạm vi vai trò
+	Root prefix	Tiền tố gốc
+	Disable fetching member count	Không lấy số thành viên
+	Mnemonic	Cụm ghi nhớ
+	Skip hash validation	Bỏ qua xác thực băm
+	Md5 memory limit	Giới hạn bộ nhớ cho MD5
+	Trashed only	Chỉ thùng rác
+	Upload resume limit	Giới hạn tiếp tục tải lên
+	No versions	Không phiên bản
+	Speedup enable	Bật tăng tốc
+	Speedup file patterns	Mẫu tệp để tăng tốc
+	Speedup max disk	Đĩa tối đa để tăng tốc
+	Speedup max memory	Bộ nhớ tối đa để tăng tốc
+	Check hash	Kiểm tra băm
+	Quirks	Điểm đặc thù
+	Tenant url	URL tenant
+	Tenant api version	Phiên bản API tenant
+	Drive type	Loại ổ đĩa
+	Access scopes	Phạm vi truy cập
+	Disable site permission	Tắt quyền trang
+	Expose onenote files	Hiện tệp OneNote
+	Link scope	Phạm vi liên kết
+	Link type	Loại liên kết
+	Link password	Mật khẩu liên kết
+	Av override	Bỏ qua cảnh báo virus
+	Delta	Delta
+	Metadata permissions	Quyền trong siêu dữ liệu
+	Hostname	Tên máy chủ
+	Device id	ID thiết bị
+	Use trash	Dùng thùng rác
+	No media link	Không liên kết phương tiện
+	Hash memory limit	Giới hạn bộ nhớ cho băm
+	Spoof ua	Giả mạo User-Agent
+	Upload wait	Chờ sau khi tải lên
+	App folder	Thư mục ứng dụng
+	Tpslimit	Yêu cầu mỗi giây
+	Tpslimit burst	Yêu cầu liên tiếp
+	List folder limit	Giới hạn liệt kê thư mục
+	List folder window	Cửa sổ liệt kê thư mục
+	List folder burst	Liệt kê thư mục liên tiếp
+	Box config file	Tệp cấu hình Box
+	Config credentials	Thông tin xác thực cấu hình
+	Box sub type	Kiểu con Box
+	Commit retries	Số lần thử lại cam kết
+	Owned by	Thuộc sở hữu của
+	Scope	Phạm vi
+	Service account file	Tệp tài khoản dịch vụ
+	Service account credentials	Thông tin xác thực tài khoản dịch vụ
+	Team drive	Ổ đĩa nhóm
+	Auth owner only	Chỉ tệp của mình
+	Copy shortcut content	Sao chép nội dung lối tắt
+	Skip gdocs	Bỏ qua Google Docs
+	Show all gdocs	Hiện mọi Google Docs
+	Skip checksum gphotos	Bỏ qua tổng kiểm Google Ảnh
+	Shared with me	Được chia sẻ với tôi
+	Starred only	Chỉ mục gắn sao
+	Formats	Định dạng
+	Import formats	Định dạng nhập
+	Allow import name change	Cho phép đổi tên khi nhập
+	Use created date	Dùng ngày tạo
+	Use shared date	Dùng ngày chia sẻ
+	Alternate export	Xuất thay thế
+	Acknowledge abuse	Xác nhận cảnh báo lạm dụng
+	Keep revision forever	Giữ bản sửa đổi mãi mãi
+	Size as quota	Kích thước theo hạn mức
+	V2 download min size	Kích thước tối thiểu để tải xuống V2
+	Pacer burst	Yêu cầu liên tiếp
+	Stop on upload limit	Dừng khi chạm giới hạn tải lên
+	Stop on download limit	Dừng khi chạm giới hạn tải xuống
+	Skip shortcuts	Bỏ qua lối tắt
+	Skip dangling shortcuts	Bỏ qua lối tắt mồ côi
+	Resource key	Khóa tài nguyên
+	Fast list bug fix	Sửa lỗi liệt kê nhanh
+	Metadata owner	Chủ sở hữu trong siêu dữ liệu
+	Metadata labels	Nhãn trong siêu dữ liệu
+	Metadata enforce expansive access	Áp dụng quy tắc truy cập mở rộng
+	Project number	Số dự án
+	User project	Dự án người dùng
+	Anonymous	Ẩn danh
+	Object acl	ACL đối tượng
+	Bucket policy only	Chỉ chính sách bucket
+	Remote or path to alias.	Remote hoặc đường dẫn mà bí danh trỏ tới.
+	Description of the remote.	Mô tả của remote.
+	Hadoop name nodes and ports.	Các NameNode và cổng của Hadoop.
+	Hadoop user name.	Tên người dùng Hadoop.
+	Kerberos service principal name for the namenode.	Tên chủ thể dịch vụ Kerberos cho NameNode.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Bảo vệ truyền dữ liệu Kerberos: authentication|integrity|privacy.
+	The encoding for the backend.	Mã hóa ký tự cho backend.
+	Disable UNC (long path names) conversion on Windows.	Tắt chuyển đổi UNC (tên đường dẫn dài) trên Windows.
+	Follow symlinks and copy the pointed to item.	Đi theo liên kết tượng trưng và sao chép mục được trỏ tới.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Chuyển liên kết tượng trưng thành tệp thường có phần mở rộng “.rclonelink” và ngược lại (backend cục bộ).
+	Don't warn about skipped symlinks.	Không cảnh báo về liên kết tượng trưng bị bỏ qua.
+	Don't warn about skipped pipes, sockets and device objects.	Không cảnh báo về pipe, socket và thiết bị bị bỏ qua.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Coi kích thước Stat của liên kết là không (và đọc chúng thay thế) (không còn dùng).
+	Apply unicode NFC normalization to paths and filenames.	Áp dụng chuẩn hóa Unicode NFC cho đường dẫn và tên tệp.
+	Don't check to see if the files change during upload.	Không kiểm tra xem tệp có thay đổi trong khi tải lên không.
+	Don't cross filesystem boundaries (unix/macOS only).	Không vượt ranh giới hệ thống tệp (chỉ Unix/macOS).
+	Force the filesystem to report itself as case sensitive.	Buộc hệ thống tệp báo là phân biệt hoa thường.
+	Force the filesystem to report itself as case insensitive.	Buộc hệ thống tệp báo là không phân biệt hoa thường.
+	Disable reflink cloning for server-side copies.	Tắt nhân bản reflink cho bản sao phía máy chủ.
+	Disable preallocation of disk space for transferred files.	Tắt cấp phát trước dung lượng đĩa cho tệp được truyền.
+	Disable sparse files for multi-thread downloads.	Tắt tệp thưa khi tải xuống đa luồng.
+	Disable setting modtime.	Tắt đặt thời gian sửa đổi.
+	Restore the setuid, setgid and sticky bits from metadata.	Khôi phục các bit setuid, setgid và sticky từ siêu dữ liệu.
+	Make out-of-space errors fatal during transfers.	Coi lỗi hết dung lượng khi truyền là lỗi nghiêm trọng.
+	Set what kind of time is returned.	Đặt loại thời gian được trả về.
+	Comma separated list of supported checksum types.	Danh sách loại tổng kiểm được hỗ trợ, phân tách bằng dấu phẩy.
+	Choose an authentication method.	Chọn phương thức xác thực.
+	Access grant.	Cấp quyền truy cập.
+	Satellite address.	Địa chỉ vệ tinh.
+	API key.	Khóa API.
+	Encryption passphrase.	Cụm mật khẩu mã hóa.
+	Cloudinary Environment Name	Tên môi trường Cloudinary
+	Cloudinary API Key	Khóa API Cloudinary
+	Cloudinary API Secret	Bí mật API Cloudinary
+	Specify the API endpoint for environments out of the US	Chỉ định điểm cuối API cho môi trường ngoài Hoa Kỳ
+	Upload Preset to select asset manipulation on upload	Cấu hình sẵn tải lên để chọn cách xử lý tệp khi tải lên
+	Wait N seconds for eventual consistency of the databases that support the backend operation	Chờ N giây để các cơ sở dữ liệu hỗ trợ thao tác backend nhất quán
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary coi định dạng phương tiện là thuộc tính tệp và bỏ nó khỏi tên, khác với hầu hết hệ thống tệp
+	Cloudinary supported media extensions	Phần mở rộng phương tiện Cloudinary hỗ trợ
+	The DOI or the doi.org URL.	DOI hoặc URL doi.org.
+	DOI provider.	Nhà cung cấp DOI.
+	The URL of the DOI resolver API to use.	URL của API trình phân giải DOI cần dùng.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	Khóa API của bạn, lấy tại https://dosya.dev/profile ở mục “API keys”.
+	Your workspace ID.	ID không gian làm việc của bạn.
+	API base URL.	URL gốc của API.
+	Concurrency for multipart uploads.	Mức đồng thời khi tải lên nhiều phần.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	Khóa API của bạn, lấy tại https://1fichier.com/console/params.pl.
+	If you want to download a shared folder, add this parameter.	Thêm tham số này nếu muốn tải xuống thư mục được chia sẻ.
+	If you want to download a shared file that is password protected, add this parameter.	Thêm tham số này nếu muốn tải xuống tệp được chia sẻ có mật khẩu.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Thêm tham số này nếu muốn liệt kê tệp trong thư mục được chia sẻ có mật khẩu.
+	Set if you wish to use CDN download links.	Bật nếu muốn dùng liên kết tải xuống qua CDN.
+	URL of the Enterprise File Fabric to connect to.	URL của Enterprise File Fabric cần kết nối.
+	ID of the root folder.	ID thư mục gốc.
+	Permanent Authentication Token.	Mã xác thực vĩnh viễn.
+	Session Token.	Mã phiên.
+	Token expiry time.	Thời gian hết hạn mã thông báo.
+	Version read from the file fabric.	Phiên bản đọc từ File Fabric.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Tên miền phụ của bạn (vd. mysite) hoặc tên miền riêng (vd. myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	Tên người dùng để xác thực với Files.com.
+	The password used to authenticate with Files.com.	Mật khẩu để xác thực với Files.com.
+	The API key used to authenticate with Files.com.	Khóa API để xác thực với Files.com.
+	FTP host to connect to.	Máy chủ FTP cần kết nối.
+	FTP username.	Tên người dùng FTP.
+	FTP port number.	Số cổng FTP.
+	FTP password.	Mật khẩu FTP.
+	Use Implicit FTPS (FTP over TLS).	Dùng FTPS ngầm định (FTP qua TLS).
+	Use Explicit FTPS (FTP over TLS).	Dùng FTPS tường minh (FTP qua TLS).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	Số kết nối FTP đồng thời tối đa, 0 là không giới hạn.
+	Do not verify the TLS certificate of the server.	Không xác minh chứng chỉ TLS của máy chủ.
+	Disable using EPSV even if server advertises support.	Không dùng EPSV dù máy chủ có hỗ trợ.
+	Disable using MLSD even if server advertises support.	Không dùng MLSD dù máy chủ có hỗ trợ.
+	Disable using UTF-8 even if server advertises support.	Không dùng UTF-8 dù máy chủ có hỗ trợ.
+	Use MDTM to set modification time (VsFtpd quirk)	Dùng MDTM để đặt thời gian sửa đổi (điểm đặc thù của VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	Dùng LIST -a để liệt kê tệp và thư mục ẩn. Khi đó MLSD không được dùng.
+	Max time before closing idle connections.	Thời gian tối đa trước khi đóng kết nối rảnh.
+	Maximum time to wait for a response to close.	Thời gian tối đa chờ phản hồi khi đóng.
+	Size of TLS session cache for all control and data connections.	Kích thước bộ đệm phiên TLS cho mọi kết nối điều khiển và dữ liệu.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	Tắt TLS 1.3 (cách khắc phục cho máy chủ FTP có TLS lỗi)
+	Allow insecure TLS ciphers	Cho phép mã hóa TLS không an toàn
+	Maximum time to wait for data connection closing status.	Thời gian tối đa chờ trạng thái đóng kết nối dữ liệu.
+	Allow asking for FTP password when needed.	Hỏi mật khẩu FTP khi cần.
+	Socks 5 proxy host.	Máy chủ proxy SOCKS5.
+	URL for HTTP CONNECT proxy	URL proxy HTTP CONNECT
+	Don't check the upload is OK	Không kiểm tra tải lên có thành công không
+	URL of HTTP host to connect to.	URL máy chủ HTTP cần kết nối.
+	Set HTTP headers for all transactions.	Đặt tiêu đề HTTP cho mọi yêu cầu.
+	Set this if the site doesn't end directories with /.	Bật nếu trang không kết thúc thư mục bằng /.
+	Don't use HEAD requests.	Không dùng yêu cầu HEAD.
+	Set the reported file size for --http-no-head.	Đặt kích thước tệp được báo cho --http-no-head.
+	Set a default modification time for --http-no-head.	Đặt thời gian sửa đổi mặc định cho --http-no-head.
+	Do not escape URL metacharacters in path names.	Không thoát ký tự đặc biệt của URL trong tên đường dẫn.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Bạn có thể tìm điểm cuối URL ImageKit.io trong [bảng điều khiển](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Bạn có thể tìm khóa công khai ImageKit.io trong [bảng điều khiển](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Bạn có thể tìm khóa riêng ImageKit.io trong [bảng điều khiển](https://imagekit.io/dashboard/developer/api-keys)
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Nếu bạn đã bật `Restrict unsigned image URLs` trong cài đặt bảng điều khiển, hãy đặt thành true.
+	Include old versions in directory listings.	Gồm các phiên bản cũ trong danh sách thư mục.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Thẻ thêm vào tệp được tải lên, vd. “tag1,tag2”.
+	IAS3 Access Key.	Khóa truy cập IAS3.
+	IAS3 Secret Key (password).	Khóa bí mật IAS3 (mật khẩu).
+	IAS3 Endpoint.	Điểm cuối IAS3.
+	Host of InternetArchive Frontend.	Máy chủ giao diện InternetArchive.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	Siêu dữ liệu đặt cho mục IA, khác với siêu dữ liệu cấp tệp đặt bằng --metadata-set.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	Có kích hoạt tạo dẫn xuất cho mục IA hay không. Nếu false, IA sẽ không tạo dẫn xuất sau khi tải lên.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	Không yêu cầu máy chủ đối chiếu tổng kiểm MD5 do rclone tính.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Thời gian chờ các tác vụ xử lý của máy chủ (cụ thể là archive và book_op) hoàn tất.
+	Choose your storage provider.	Chọn nhà cung cấp lưu trữ.
+	The Koofr API endpoint to use.	Điểm cuối API Koofr cần dùng.
+	Mount ID of the mount to use.	ID của điểm gắn cần dùng.
+	Does the backend support setting modification time.	Backend có hỗ trợ đặt thời gian sửa đổi không.
+	Your user name.	Tên người dùng của bạn.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	Mật khẩu của bạn cho rclone, tạo tại https://app.koofr.net/app/admin/preferences/password.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	Mật khẩu của bạn cho rclone, tạo tại https://storage.rcs-rds.ro/app/admin/preferences/password.
+	Your password for rclone (generate one at your service's settings page).	Mật khẩu của bạn cho rclone (tạo trên trang cài đặt của dịch vụ).
+	User name.	Tên người dùng.
+	Password.	Mật khẩu.
+	The 2FA code of your MEGA account if the account is set up with one	Mã 2FA của tài khoản MEGA nếu tài khoản có dùng
+	Session (internal use only)	Phiên (chỉ dùng nội bộ)
+	Master key (internal use only)	Khóa chính (chỉ dùng nội bộ)
+	Output more debug from Mega.	Xuất thêm thông tin gỡ lỗi từ Mega.
+	Delete files permanently rather than putting them into the trash.	Xóa tệp vĩnh viễn thay vì chuyển vào thùng rác.
+	Use HTTPS for transfers.	Dùng HTTPS khi truyền.
+	API key for your pixeldrain account.	Khóa API cho tài khoản pixeldrain của bạn.
+	Root of the filesystem to use.	Thư mục gốc của hệ thống tệp cần dùng.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Điểm cuối API cần kết nối. Trong hầu hết trường hợp có thể để trống
+	The username of your proton account	Tên người dùng tài khoản Proton của bạn
+	The password of your proton account.	Mật khẩu tài khoản Proton của bạn.
+	The mailbox password of your two-password proton account.	Mật khẩu hộp thư của tài khoản Proton hai mật khẩu.
+	The 2FA code	Mã 2FA
+	The OTP secret key	Khóa bí mật OTP
+	Client uid key (internal use only)	Khóa UID máy khách (chỉ dùng nội bộ)
+	Client access token key (internal use only)	Khóa mã truy cập máy khách (chỉ dùng nội bộ)
+	Client refresh token key (internal use only)	Khóa mã làm mới máy khách (chỉ dùng nội bộ)
+	Client salted key pass key (internal use only)	Mật khẩu khóa có muối của máy khách (chỉ dùng nội bộ)
+	Return the file size before encryption	Trả về kích thước tệp trước khi mã hóa
+	The app version string 	Chuỗi phiên bản ứng dụng
+	Create a new revision when filename conflict is detected	Tạo bản sửa đổi mới khi trùng tên tệp
+	Caches the files and folders metadata to reduce API calls	Lưu đệm siêu dữ liệu tệp và thư mục để giảm lệnh gọi API
+	URL of seafile host to connect to.	URL máy chủ Seafile cần kết nối.
+	User name (usually email address).	Tên người dùng (thường là địa chỉ email).
+	Two-factor authentication ('true' if the account has 2FA enabled).	Xác thực hai yếu tố (“true” nếu tài khoản bật 2FA).
+	Name of the library.	Tên thư viện.
+	Library password (for encrypted libraries only).	Mật khẩu thư viện (chỉ cho thư viện mã hóa).
+	Should rclone create a library if it doesn't exist.	rclone có tạo thư viện nếu chưa có không.
+	Authentication token.	Mã xác thực.
+	SSH host to connect to.	Máy chủ SSH cần kết nối.
+	SSH username.	Tên người dùng SSH.
+	SSH port number.	Số cổng SSH.
+	SSH password, leave blank to use ssh-agent.	Mật khẩu SSH, để trống để dùng ssh-agent.
+	Raw PEM-encoded private key.	Khóa riêng mã hóa PEM nguyên dạng.
+	Path to PEM-encoded private key file.	Đường dẫn tới tệp khóa riêng mã hóa PEM.
+	The passphrase to decrypt the PEM-encoded private key file.	Cụm mật khẩu để giải mã tệp khóa riêng PEM.
+	SSH public certificate for public certificate based authentication.	Chứng chỉ công khai SSH để xác thực bằng chứng chỉ.
+	Optional path to public key file.	Đường dẫn tùy chọn tới tệp khóa công khai.
+	Optional path to known_hosts file.	Đường dẫn tùy chọn tới tệp known_hosts.
+	Pin the server host key on first connection (Trust On First Use).	Ghim khóa máy chủ ở lần kết nối đầu tiên (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Các khóa máy chủ đã ghim của remote này, dùng để xác minh máy chủ.
+	When set forces the usage of the ssh-agent.	Khi bật, buộc dùng ssh-agent.
+	Enable the use of insecure ciphers and key exchange methods.	Cho phép thuật toán mã hóa và trao đổi khóa không an toàn.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Không chạy lệnh SSH để xác định máy chủ có hỗ trợ băm tệp không.
+	Allow asking for SFTP password when needed.	Hỏi mật khẩu SFTP khi cần.
+	Override path used by SSH shell commands.	Ghi đè đường dẫn dùng bởi lệnh shell SSH.
+	Set the modified time on the remote if set.	Khi bật, đặt thời gian sửa đổi trên remote.
+	The type of SSH shell on remote server, if any.	Loại shell SSH trên máy chủ, nếu có.
+	The command used to read MD5 hashes.	Lệnh dùng để đọc mã băm MD5.
+	The command used to read SHA-1 hashes.	Lệnh dùng để đọc mã băm SHA-1.
+	The command used to read CRC-32 hashes.	Lệnh dùng để đọc mã băm CRC-32.
+	The command used to read SHA-256 hashes.	Lệnh dùng để đọc mã băm SHA-256.
+	The command used to read BLAKE3 hashes.	Lệnh dùng để đọc mã băm BLAKE3.
+	The command used to read XXH3 hashes.	Lệnh dùng để đọc mã băm XXH3.
+	The command used to read XXH128 hashes.	Lệnh dùng để đọc mã băm XXH128.
+	Set to skip any symlinks and any other non regular files.	Bật để bỏ qua liên kết tượng trưng và các tệp không thông thường khác.
+	Specifies the SSH2 subsystem on the remote host.	Chỉ định hệ thống con SSH2 trên máy chủ từ xa.
+	Specifies the path or command to run a sftp server on the remote host.	Chỉ định đường dẫn hoặc lệnh chạy máy chủ SFTP trên máy chủ từ xa.
+	If set use fstat instead of stat.	Khi bật, dùng fstat thay cho stat.
+	If set don't use concurrent reads.	Khi bật, không đọc đồng thời.
+	If set don't use concurrent writes.	Khi bật, không ghi đồng thời.
+	Set this to use multi-thread (multi-connection) uploads.	Bật để tải lên đa luồng (nhiều kết nối).
+	Upload and download chunk size.	Kích thước khối tải lên và tải xuống.
+	The maximum number of outstanding requests for one file	Số yêu cầu chưa hoàn tất tối đa cho một tệp
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	Số kết nối SFTP đồng thời tối đa, 0 là không giới hạn.
+	Environment variables to pass to sftp and commands	Biến môi trường truyền cho sftp và các lệnh
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Danh sách thuật toán mã hóa phiên, phân tách bằng dấu cách, theo thứ tự ưu tiên.
+	Space separated list of key exchange algorithms, ordered by preference.	Danh sách thuật toán trao đổi khóa, phân tách bằng dấu cách, theo thứ tự ưu tiên.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	Danh sách thuật toán MAC (mã xác thực thông điệp), phân tách bằng dấu cách, theo thứ tự ưu tiên.
+	Space separated list of host key algorithms, ordered by preference.	Danh sách thuật toán khóa máy chủ, phân tách bằng dấu cách, theo thứ tự ưu tiên.
+	Path and arguments to external ssh binary.	Đường dẫn và đối số của chương trình ssh bên ngoài.
+	Set to enable server side copies using hardlinks.	Bật để sao chép phía máy chủ bằng liên kết cứng.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL API daemon Sia, như http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Mật khẩu API daemon Sia.
+	Siad User Agent	User-Agent của Siad
+	SMB server hostname to connect to.	Tên máy chủ SMB cần kết nối.
+	SMB username.	Tên người dùng SMB.
+	SMB port number.	Số cổng SMB.
+	SMB password.	Mật khẩu SMB.
+	Domain name for NTLM authentication.	Tên miền cho xác thực NTLM.
+	Service principal name.	Tên chủ thể dịch vụ.
+	Workstation name sent in NTLM authentication.	Tên máy trạm gửi khi xác thực NTLM.
+	Use Kerberos authentication.	Dùng xác thực Kerberos.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Ẩn các chia sẻ đặc biệt (vd. print$) mà người dùng không nên truy cập.
+	Whether the server is configured to be case-insensitive.	Máy chủ có được cấu hình không phân biệt hoa thường không.
+	Path to the Kerberos credential cache (krb5cc).	Đường dẫn tới bộ đệm thông tin xác thực Kerberos (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Mã thông báo ứng dụng dùng để nhận diện ứng dụng. Khóa API của ứng dụng có trong API
+	The username of the principal to operate as.	Tên người dùng của chủ thể dùng để thao tác.
+	The password for the user.	Mật khẩu của người dùng.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Khi đặt, rclone dùng thư mục này làm gốc cho mọi thao tác. Ví dụ,
+	The size of a single page for list commands. 1-500	Kích thước một trang cho lệnh liệt kê. 1-500
+	Azure Storage Account Name.	Tên tài khoản lưu trữ Azure.
+	Read credentials from runtime (environment variables, CLI or MSI).	Đọc thông tin xác thực khi chạy (biến môi trường, CLI hoặc MSI).
+	Storage Account Shared Key.	Khóa dùng chung của tài khoản lưu trữ.
+	SAS URL for container level access only.	URL SAS chỉ cho truy cập cấp vùng chứa.
+	Storage Connection String.	Chuỗi kết nối lưu trữ.
+	ID of the service principal's tenant. Also called its directory ID.	ID tenant của chủ thể dịch vụ, còn gọi là ID thư mục.
+	The ID of the client in use.	ID của máy khách đang dùng.
+	One of the service principal's client secrets	Một trong các bí mật máy khách của chủ thể dịch vụ
+	Path to a PEM or PKCS12 certificate file including the private key.	Đường dẫn tới tệp chứng chỉ PEM hoặc PKCS12 có khóa riêng.
+	Password for the certificate file (optional).	Mật khẩu của tệp chứng chỉ (tùy chọn).
+	Send the certificate chain when using certificate auth.	Gửi chuỗi chứng chỉ khi xác thực bằng chứng chỉ.
+	User name (usually an email address)	Tên người dùng (thường là địa chỉ email)
+	The user's password	Mật khẩu của người dùng
+	Path to file containing credentials for use with a service principal.	Đường dẫn tới tệp chứa thông tin xác thực dùng với chủ thể dịch vụ.
+	Skip requesting Microsoft Entra instance metadata	Bỏ qua việc yêu cầu siêu dữ liệu phiên bản Microsoft Entra
+	Use a managed service identity to authenticate (only works in Azure).	Xác thực bằng danh tính dịch vụ được quản lý (chỉ hoạt động trong Azure).
+	Object ID of the user-assigned MSI to use, if any.	ID đối tượng của MSI do người dùng gán, nếu có.
+	Azure resource ID of the user-assigned MSI to use, if any.	ID tài nguyên Azure của MSI do người dùng gán, nếu có.
+	Uses local storage emulator if provided as 'true'.	Dùng trình giả lập lưu trữ cục bộ nếu đặt là “true”.
+	Use Azure CLI tool az for authentication	Dùng công cụ az của Azure CLI để xác thực
+	Endpoint for the service.	Điểm cuối của dịch vụ.
+	Azure Files Share Name.	Tên chia sẻ Azure Files.
+	Upload chunk size.	Kích thước khối tải lên.
+	Max size for streamed files.	Kích thước tối đa của tệp truyền luồng.
+	Remote to encrypt/decrypt.	Remote để mã hóa/giải mã.
+	How to encrypt the filenames.	Cách mã hóa tên tệp.
+	Option to either encrypt directory names or leave them intact.	Mã hóa tên thư mục hay để nguyên.
+	Password or pass phrase for encryption.	Mật khẩu hoặc cụm mật khẩu để mã hóa.
+	Password or pass phrase for salt.	Mật khẩu hoặc cụm mật khẩu cho muối.
+	Deprecated: use --server-side-across-configs instead.	Không còn dùng: hãy dùng --server-side-across-configs.
+	For all files listed show how the names encrypt.	Với mọi tệp được liệt kê, hiện cách tên được mã hóa.
+	Option to either encrypt file data or leave it unencrypted.	Mã hóa dữ liệu tệp hay để không mã hóa.
+	If set this will pass bad blocks through as all 0.	Khi bật, các khối hỏng được cho qua dưới dạng toàn số 0.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Khi bật, crypt báo lỗi khi gặp tên tệp không giải mã được.
+	How to encode the encrypted filename to text string.	Cách mã hóa tên tệp đã mã hóa thành chuỗi văn bản.
+	If this is set it will override the default suffix of ".bin".	Khi đặt, thay hậu tố mặc định “.bin”.
+	Email of your Filen account	Email tài khoản Filen của bạn
+	Password of your Filen account	Mật khẩu tài khoản Filen của bạn
+	API Key for your Filen account	Khóa API tài khoản Filen của bạn
+	Concurrency for chunked uploads.	Mức đồng thời khi tải lên theo khối.
+	Master Keys (internal use only)	Khóa chính (chỉ dùng nội bộ)
+	Private RSA Key (internal use only)	Khóa RSA riêng (chỉ dùng nội bộ)
+	Public RSA Key (internal use only)	Khóa RSA công khai (chỉ dùng nội bộ)
+	Authentication Version (internal use only)	Phiên bản xác thực (chỉ dùng nội bộ)
+	UUID of Account Root Directory (internal use only)	UUID thư mục gốc của tài khoản (chỉ dùng nội bộ)
+	API Access token	Mã truy cập API
+	ID of the root folder	ID thư mục gốc
+	Account ID	ID tài khoản
+	Number of items to list in each call	Số mục liệt kê mỗi lần gọi
+	iCloud service to use.	Dịch vụ iCloud cần dùng.
+	Apple ID.	Apple ID.
+	Trust token for session authentication.	Mã tin cậy để xác thực phiên.
+	Session cookies.	Cookie phiên.
+	Client ID for iCloud API access.	ID máy khách để truy cập API iCloud.
+	If set all writes will be discarded and reads will return an error	Khi bật, mọi thao tác ghi bị loại bỏ và thao tác đọc trả về lỗi
+	Select between HTTP or HTTPS protocol.	Chọn HTTP hoặc HTTPS.
+	Domain+path of NetStorage host to connect to.	Tên miền và đường dẫn của máy chủ NetStorage cần kết nối.
+	Set the NetStorage account name	Đặt tên tài khoản NetStorage
+	Set the NetStorage account secret/G2O key for authentication.	Đặt bí mật/khóa G2O của tài khoản NetStorage để xác thực.
+	Get QingStor credentials from runtime.	Lấy thông tin xác thực QingStor khi chạy.
+	QingStor Access Key ID.	ID khóa truy cập QingStor.
+	QingStor Secret Access Key (password).	Khóa truy cập bí mật QingStor (mật khẩu).
+	Enter an endpoint URL to connection QingStor API.	Nhập URL điểm cuối để kết nối API QingStor.
+	Zone to connect to.	Vùng cần kết nối.
+	Number of connection retries.	Số lần thử lại kết nối.
+	Cutoff for switching to chunked upload.	Ngưỡng chuyển sang tải lên theo khối.
+	Chunk size to use for uploading.	Kích thước khối dùng khi tải lên.
+	URL of http host to connect to.	URL máy chủ HTTP cần kết nối.
+	Name of the WebDAV site/service/software you are using.	Tên trang/dịch vụ/phần mềm WebDAV bạn đang dùng.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Mã bearer thay cho người dùng/mật khẩu (vd. Macaroon).
+	Command to run to get a bearer token.	Lệnh chạy để lấy mã bearer.
+	Minimum time to sleep between API calls.	Khoảng nghỉ tối thiểu giữa các lệnh gọi API.
+	Nextcloud upload chunk size.	Kích thước khối tải lên Nextcloud.
+	Exclude ownCloud shares	Loại trừ chia sẻ ownCloud
+	Exclude ownCloud mounted storages	Loại trừ bộ lưu trữ được gắn của ownCloud
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Đường dẫn tới socket miền Unix để kết nối, thay vì mở kết nối TCP trực tiếp
+	Preserve authentication on redirect.	Giữ xác thực khi chuyển hướng.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Ngưỡng chuyển sang tải lên theo khối (<= 256 MiB) (không còn dùng).
+	Cutoff for switching to multipart copy.	Ngưỡng chuyển sang sao chép nhiều phần.
+	Concurrency for multipart copy.	Mức đồng thời khi sao chép nhiều phần.
+	Global concurrency limit for multipart copy chunks.	Giới hạn đồng thời chung cho các khối sao chép nhiều phần.
+	Whether to use the Copy Blob API when copying to the same storage account.	Có dùng API Copy Blob khi sao chép vào cùng tài khoản lưu trữ không.
+	Size of blob list.	Kích thước danh sách blob.
+	Use the Apache Arrow listing format.	Dùng định dạng danh sách Apache Arrow.
+	Number of parallel shards to list a directory with.	Số phân đoạn song song dùng để liệt kê một thư mục.
+	Access tier of blob: hot, cool, cold or archive.	Tầng truy cập của blob: hot, cool, cold hoặc archive.
+	Delete archive tier blobs before overwriting.	Xóa blob ở tầng lưu trữ trước khi ghi đè.
+	Don't store MD5 checksum with object metadata.	Không lưu tổng kiểm MD5 trong siêu dữ liệu đối tượng.
+	How often internal memory buffer pools will be flushed. (no longer used)	Tần suất xả các bể bộ đệm bộ nhớ nội bộ. (không còn dùng)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	Có dùng bộ đệm mmap trong bể bộ nhớ nội bộ không. (không còn dùng)
+	Public access level of a container: blob or container.	Mức truy cập công khai của vùng chứa: blob hoặc container.
+	Upload an empty object with a trailing slash when a new directory is created	Tải lên đối tượng rỗng có dấu gạch chéo cuối khi tạo thư mục mới
+	Set if the storage account has a hierarchical namespace.	Bật nếu tài khoản lưu trữ có không gian tên phân cấp.
+	If set, don't attempt to check the container exists or create it.	Khi bật, không kiểm tra vùng chứa có tồn tại hay tạo nó.
+	If set, do not do HEAD before GET when getting objects.	Khi bật, không gửi HEAD trước GET khi lấy đối tượng.
+	Set to specify how to deal with snapshots on blob deletion.	Đặt để chỉ định cách xử lý ảnh chụp nhanh khi xóa blob.
+	If set this will decompress gzip encoded objects.	Khi bật, giải nén các đối tượng mã hóa gzip.
+	Concurrency for multipart uploads and copies.	Mức đồng thời khi tải lên và sao chép nhiều phần.
+	Your FileLu Rclone key from My Account	Khóa Rclone FileLu của bạn trong “My Account”
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Ngưỡng chuyển sang tải lên theo khối. Tệp lớn hơn sẽ được tải lên theo khối chunk_size.
+	Chunk size to use for uploading. Used for multipart uploads.	Kích thước khối dùng khi tải lên. Dùng cho tải lên nhiều phần.
+	Token from https://www.linkbox.to/admin/account	Mã thông báo từ https://www.linkbox.to/admin/account
+	Email for login	Email để đăng nhập
+	Password for login	Mật khẩu để đăng nhập
+	Web API login token - set automatically.	Mã đăng nhập API web, được đặt tự động.
+	Username.	Tên người dùng.
+	Files will be uploaded in chunks this size.	Tệp sẽ được tải lên theo khối kích thước này.
+	Files and folders will be uploaded with this access permission (default private)	Tệp và thư mục được tải lên với quyền truy cập này (mặc định riêng tư)
+	API key for accessing Quatrix account	Khóa API để truy cập tài khoản Quatrix
+	Host name of Quatrix account	Tên máy chủ của tài khoản Quatrix
+	Wanted upload time for one chunk	Thời gian tải lên mong muốn cho một khối
+	The minimal size for one chunk	Kích thước tối thiểu của một khối
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	Tổng kích thước tối đa của mọi khối. Không nên nhỏ hơn 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	Xóa tệp vĩnh viễn thay vì chuyển vào thùng rác
+	Skip project folders in operations	Bỏ qua thư mục dự án khi thao tác
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	ID ổ đĩa của bạn, xem trong cài đặt ổ đĩa. Mỗi ổ đĩa cần một cấu hình rclone riêng.
+	An API key for your account.	Khóa API cho tài khoản của bạn.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Mức đồng thời khi tải lên và sao chép nhiều phần: số khối của cùng một tệp được truyền đồng thời.
+	Maximum amount of parts in a multipart upload.	Số phần tối đa trong một lần tải lên nhiều phần.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Mã JWT để thực hiện thao tác Shade FS. Đừng đặt giá trị này – rclone sẽ tự đặt
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	Thời gian hết hạn mã JWT. Đừng đặt giá trị này – rclone sẽ tự đặt
+	Account ID or Application Key ID.	ID tài khoản hoặc ID khóa ứng dụng.
+	Application Key.	Khóa ứng dụng.
+	A flag string for X-Bz-Test-Mode header for debugging.	Chuỗi cờ cho tiêu đề X-Bz-Test-Mode để gỡ lỗi.
+	Show file versions as they were at the specified time.	Hiện phiên bản tệp như tại thời điểm chỉ định.
+	Permanently delete files on remote removal, otherwise hide files.	Xóa vĩnh viễn tệp khi gỡ khỏi remote, nếu không thì ẩn tệp.
+	Disable checksums for large (> upload cutoff) files.	Tắt tổng kiểm cho tệp lớn (> ngưỡng tải lên).
+	Custom endpoint for downloads.	Điểm cuối tùy chỉnh để tải xuống.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Thời gian trước khi mã ủy quyền liên kết công khai hết hạn, tính bằng s hoặc hậu tố ms|s|m|h|d.
+	Set the number of days deleted files should be kept when creating a bucket.	Đặt số ngày giữ tệp đã xóa khi tạo bucket.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	Nếu dùng SSE-C, thuật toán mã hóa phía máy chủ dùng khi lưu đối tượng này trong B2.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	Để dùng SSE-C, bạn có thể cung cấp khóa bí mật dạng chuỗi tương thích UTF-8 để mã hóa/giải mã dữ liệu
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	Để dùng SSE-C, bạn có thể cung cấp khóa bí mật dạng Base64 để mã hóa/giải mã dữ liệu
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	Nếu dùng SSE-C, bạn có thể cung cấp tổng kiểm MD5 của khóa bí mật (tùy chọn).
+	Remote to cache.	Remote cần lưu đệm.
+	The URL of the Plex server.	URL của máy chủ Plex.
+	The username of the Plex user.	Tên người dùng Plex.
+	The password of the Plex user.	Mật khẩu người dùng Plex.
+	The plex token for authentication - auto set normally.	Mã thông báo Plex để xác thực – thường được đặt tự động.
+	Skip all certificate verification when connecting to the Plex server.	Bỏ qua mọi xác minh chứng chỉ khi kết nối tới máy chủ Plex.
+	The size of a chunk (partial file data).	Kích thước một khối (phần dữ liệu tệp).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Thời gian lưu đệm thông tin cấu trúc tệp (danh sách thư mục, kích thước, thời gian, v.v.).
+	The total size that the chunks can take up on the local disk.	Tổng kích thước các khối được phép chiếm trên đĩa cục bộ.
+	Directory to store file structure metadata DB.	Thư mục lưu cơ sở dữ liệu siêu dữ liệu cấu trúc tệp.
+	Directory to cache chunk files.	Thư mục lưu đệm các tệp khối.
+	Clear all the cached data for this remote on start.	Xóa mọi dữ liệu đệm của remote này khi khởi động.
+	How often should the cache perform cleanups of the chunk storage.	Tần suất bộ đệm dọn dẹp kho khối.
+	How many times to retry a read from a cache storage.	Số lần thử lại đọc từ kho đệm.
+	How many workers should run in parallel to download chunks.	Số tiến trình chạy song song để tải các khối.
+	Disable the in-memory cache for storing chunks during streaming.	Tắt bộ đệm trong bộ nhớ cho khối khi phát luồng.
+	Limits the number of requests per second to the source FS (-1 to disable).	Giới hạn số yêu cầu mỗi giây tới hệ thống tệp nguồn (-1 để tắt).
+	Cache file data on writes through the FS.	Lưu đệm dữ liệu tệp khi ghi qua hệ thống tệp.
+	Directory to keep temporary files until they are uploaded.	Thư mục giữ tệp tạm cho đến khi được tải lên.
+	How long should files be stored in local cache before being uploaded.	Thời gian lưu tệp trong bộ đệm cục bộ trước khi tải lên.
+	How long to wait for the DB to be available - 0 is unlimited.	Thời gian chờ cơ sở dữ liệu sẵn sàng – 0 là không giới hạn.
+	Remote to chunk/unchunk.	Remote cần chia/ghép khối.
+	Files larger than chunk size will be split in chunks.	Tệp lớn hơn kích thước khối sẽ được chia thành các khối.
+	String format of chunk file names.	Định dạng chuỗi của tên tệp khối.
+	Minimum valid chunk number. Usually 0 or 1.	Số khối hợp lệ nhỏ nhất, thường là 0 hoặc 1.
+	Format of the metadata object or "none".	Định dạng đối tượng siêu dữ liệu hoặc “none”.
+	Choose how chunker handles hash sums.	Chọn cách chunker xử lý tổng băm.
+	Choose how chunker should handle files with missing or invalid chunks.	Chọn cách chunker xử lý tệp thiếu khối hoặc khối không hợp lệ.
+	Choose how chunker should handle temporary files during transactions.	Chọn cách chunker xử lý tệp tạm trong giao dịch.
+	Upstreams for combining	Các upstream cần kết hợp
+	Remote to cache checksums for (e.g. myRemote:path).	Remote cần lưu đệm tổng kiểm (vd. myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Thời gian tối đa giữ tổng kiểm trong bộ đệm (0 = không đệm, off = đệm mãi).
+	Auto-update checksum for files smaller than this size (disabled by default).	Tự cập nhật tổng kiểm cho tệp nhỏ hơn kích thước này (mặc định tắt).
+	Choose your Auth Provider	Chọn nhà cung cấp xác thực
+	Object storage namespace	Không gian tên lưu trữ đối tượng
+	Specify compartment OCID, if you need to list buckets.	Chỉ định OCID của compartment nếu cần liệt kê bucket.
+	Object storage Region	Vùng lưu trữ đối tượng
+	Endpoint for Object storage API.	Điểm cuối cho API lưu trữ đối tượng.
+	Path to OCI config file	Đường dẫn tới tệp cấu hình OCI
+	Profile name inside the oci config file	Tên hồ sơ trong tệp cấu hình OCI
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	Lớp lưu trữ dùng khi lưu đối tượng mới. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Số phần tối đa trong một lần tải lên nhiều phần.
+	Timeout for copy.	Thời gian chờ khi sao chép.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	Nếu true, không hủy tải lên khi lỗi, giữ lại mọi phần đã tải lên để khôi phục thủ công.
+	If true attempt to resume previously started multipart upload for the object.	Nếu true, thử tiếp tục lần tải lên nhiều phần đã bắt đầu của đối tượng.
+	If set, don't attempt to check the bucket exists or create it.	Khi bật, không kiểm tra bucket có tồn tại hay tạo nó.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	Để dùng SSE-C, tệp chứa chuỗi mã hóa base64 của khóa mã hóa AES-256 liên kết
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	Để dùng SSE-C, tiêu đề tùy chọn chỉ định khóa mã hóa 256 bit mã hóa base64 dùng để
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	Nếu dùng SSE-C, tiêu đề tùy chọn chỉ định mã băm SHA256 mã hóa base64 của khóa
+	if using your own master key in vault, this header specifies the	nếu dùng khóa chính riêng trong vault, tiêu đề này chỉ định
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	Nếu dùng SSE-C, tiêu đề tùy chọn chỉ định “AES256” làm thuật toán mã hóa.
+	Choose your S3 provider.	Chọn nhà cung cấp S3.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	Lấy thông tin xác thực AWS khi chạy (biến môi trường hoặc siêu dữ liệu EC2/ECS nếu không có biến).
+	AWS Access Key ID.	ID khóa truy cập AWS.
+	AWS Secret Access Key (password).	Khóa truy cập bí mật AWS (mật khẩu).
+	Region to connect to.	Vùng cần kết nối.
+	Endpoint for S3 API.	Điểm cuối cho API S3.
+	Location constraint - must be set to match the Region.	Ràng buộc vị trí – phải khớp với vùng.
+	Canned ACL used when creating buckets and storing or copying objects.	ACL dựng sẵn dùng khi tạo bucket và lưu hoặc sao chép đối tượng.
+	Canned ACL used when creating buckets.	ACL dựng sẵn dùng khi tạo bucket.
+	Enables requester pays option when interacting with S3 bucket.	Bật tùy chọn người yêu cầu trả phí khi làm việc với bucket S3.
+	The server-side encryption algorithm used when storing this object in S3.	Thuật toán mã hóa phía máy chủ dùng khi lưu đối tượng này trong S3.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	Nếu dùng SSE-C, thuật toán mã hóa phía máy chủ dùng khi lưu đối tượng này trong S3.
+	If using KMS ID you must provide the ARN of Key.	Nếu dùng ID KMS, bạn phải cung cấp ARN của khóa.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	Để dùng SSE-C, bạn có thể cung cấp khóa bí mật dùng để mã hóa/giải mã dữ liệu.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	Nếu dùng SSE-C, bạn phải cung cấp khóa bí mật dạng base64 để mã hóa/giải mã dữ liệu.
+	The storage class to use when storing new objects in S3.	Lớp lưu trữ dùng khi lưu đối tượng mới trong S3.
+	Path to the shared credentials file.	Đường dẫn tới tệp thông tin xác thực dùng chung.
+	Profile to use in the shared credentials file.	Hồ sơ dùng trong tệp thông tin xác thực dùng chung.
+	An AWS session token.	Mã phiên AWS.
+	ARN of the IAM role to assume.	ARN của vai trò IAM cần đảm nhận.
+	Session name for assumed role.	Tên phiên cho vai trò được đảm nhận.
+	Session duration for assumed role.	Thời lượng phiên cho vai trò được đảm nhận.
+	External ID for assumed role.	ID ngoài cho vai trò được đảm nhận.
+	If true use path style access if false use virtual hosted style.	Nếu true dùng truy cập kiểu đường dẫn, nếu false dùng kiểu máy chủ ảo.
+	If true use v2 authentication.	Nếu true dùng xác thực v2.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	Nếu true dùng điểm cuối ngăn xếp kép AWS S3 (hỗ trợ IPv6).
+	If true use the AWS S3 accelerated endpoint.	Nếu true dùng điểm cuối tăng tốc AWS S3.
+	If true, enables arn region support for the service.	Nếu true, bật hỗ trợ vùng ARN cho dịch vụ.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	Nếu true, không hủy tải lên khi lỗi, giữ lại mọi phần đã tải lên trên S3 để khôi phục thủ công.
+	Size of listing chunk (response list for each ListObject S3 request).	Kích thước khối danh sách (danh sách phản hồi cho mỗi yêu cầu ListObject S3).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Phiên bản ListObjects cần dùng: 1, 2 hoặc 0 để tự động.
+	Whether to url encode listings: true/false/unset	Có mã hóa URL cho danh sách không: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Khi bật, không gửi HEAD tới đối tượng đã tải lên để kiểm tra toàn vẹn.
+	Disable usage of http2 for S3 backends.	Tắt dùng http2 cho backend S3.
+	Whether to use ETag in multipart uploads for verification	Có dùng ETag trong tải lên nhiều phần để xác minh không
+	Whether to use an unsigned payload in PutObject	Có dùng dữ liệu không ký trong PutObject không
+	Whether to use a presigned request or PutObject for single part uploads	Dùng yêu cầu ký trước hay PutObject cho tải lên một phần
+	If true use AWS S3 data integrity protections.	Nếu true dùng bảo vệ toàn vẹn dữ liệu AWS S3.
+	Show deleted file markers when using versions.	Hiện dấu tệp đã xóa khi dùng phiên bản.
+	Set this if the backend might gzip objects.	Bật nếu backend có thể nén gzip đối tượng.
+	Whether to send `Accept-Encoding: gzip` header.	Có gửi tiêu đề `Accept-Encoding: gzip` không.
+	Suppress setting and reading of system metadata	Không đặt và đọc siêu dữ liệu hệ thống
+	Endpoint for STS (deprecated).	Điểm cuối cho STS (không còn dùng).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	Bật nếu rclone cần báo lỗi BucketAlreadyExists khi tạo bucket.
+	Set if rclone should use multipart uploads.	Bật nếu rclone cần dùng tải lên nhiều phần.
+	Set if the backend returns object versions oldest first.	Bật nếu backend trả về phiên bản đối tượng cũ nhất trước.
+	Set if rclone should add x-id URL parameters.	Bật nếu rclone cần thêm tham số URL x-id.
+	Set if rclone should include Accept-Encoding as part of the signature.	Bật nếu rclone cần đưa Accept-Encoding vào chữ ký.
+	Set to use AWS Directory Buckets	Bật để dùng AWS Directory Buckets
+	Set to debug the SDK	Bật để gỡ lỗi SDK
+	IBM API Key to be used to obtain IAM token	Khóa API IBM dùng để lấy mã IAM
+	IBM service instance id	ID phiên bản dịch vụ IBM
+	IBM IAM Endpoint to use for authentication.	Điểm cuối IBM IAM dùng để xác thực.
+	Object Lock mode to apply when uploading or copying objects.	Chế độ Object Lock áp dụng khi tải lên hoặc sao chép đối tượng.
+	Object Lock retention until date to apply when uploading or copying objects.	Ngày giữ Object Lock áp dụng khi tải lên hoặc sao chép đối tượng.
+	Object Lock legal hold status to apply when uploading or copying objects.	Trạng thái giữ pháp lý Object Lock áp dụng khi tải lên hoặc sao chép đối tượng.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	Cho phép xóa hoặc sửa đối tượng bị khóa ở chế độ GOVERNANCE.
+	Enable Object Lock when creating new buckets.	Bật Object Lock khi tạo bucket mới.
+	Set Object Lock via separate API calls after upload.	Đặt Object Lock bằng các lệnh gọi API riêng sau khi tải lên.
+	Whether the provider supports S3 Object Lock.	Nhà cung cấp có hỗ trợ S3 Object Lock không.
+	Sugarsync App ID.	ID ứng dụng Sugarsync.
+	Sugarsync Access Key ID.	ID khóa truy cập Sugarsync.
+	Sugarsync Private Access Key.	Khóa truy cập riêng Sugarsync.
+	Permanently delete files if true	Xóa tệp vĩnh viễn nếu true
+	Sugarsync refresh token.	Mã làm mới Sugarsync.
+	Sugarsync authorization.	Ủy quyền Sugarsync.
+	Sugarsync authorization expiry.	Hạn ủy quyền Sugarsync.
+	Sugarsync user.	Người dùng Sugarsync.
+	Sugarsync root id.	ID gốc Sugarsync.
+	Sugarsync deleted folder id.	ID thư mục đã xóa Sugarsync.
+	Get swift credentials from environment variables in standard OpenStack form.	Lấy thông tin xác thực swift từ biến môi trường theo dạng OpenStack chuẩn.
+	User name to log in (OS_USERNAME).	Tên người dùng để đăng nhập (OS_USERNAME).
+	API key or password (OS_PASSWORD).	Khóa API hoặc mật khẩu (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	URL xác thực của máy chủ (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ID người dùng để đăng nhập – tùy chọn – hầu hết hệ thống swift dùng tên người dùng và để trống mục này (xác thực v3) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Miền người dùng – tùy chọn (xác thực v3) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Tên tenant – tùy chọn cho xác thực v1, ngược lại cần mục này hoặc tenant_id (OS_TENANT_NAME hoặc OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	ID tenant – tùy chọn cho xác thực v1, ngược lại cần mục này hoặc tenant (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Miền tenant – tùy chọn (xác thực v3) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Tên vùng – tùy chọn (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	URL lưu trữ – tùy chọn (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Mã xác thực từ phương thức xác thực khác – tùy chọn (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID thông tin xác thực ứng dụng (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Tên thông tin xác thực ứng dụng (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Bí mật thông tin xác thực ứng dụng (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion – tùy chọn – đặt thành 1, 2 hoặc 3 nếu URL xác thực không có phiên bản (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Loại điểm cuối chọn từ danh mục dịch vụ (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	Nếu true, không hủy tải lên khi lỗi.
+	The storage policy to use when creating a new container.	Chính sách lưu trữ dùng khi tạo vùng chứa mới.
+	When paginating, always fetch unless we received an empty page.	Khi phân trang, luôn lấy tiếp trừ khi nhận trang trống.
+	When paginating, fetch if the current page is within this percentage of the limit.	Khi phân trang, lấy tiếp nếu trang hiện tại nằm trong phần trăm này của giới hạn.
+	Above this size files will be chunked.	Tệp lớn hơn kích thước này sẽ được chia khối.
+	Don't chunk files during streaming upload.	Không chia khối tệp khi tải lên theo luồng.
+	Disable support for static and dynamic large objects	Tắt hỗ trợ đối tượng lớn tĩnh và động
+	Choose destination for large object segments	Chọn đích cho các phân đoạn của đối tượng lớn
+	List of space separated upstreams.	Danh sách upstream phân tách bằng dấu cách.
+	Policy to choose upstream on ACTION category.	Chính sách chọn upstream cho nhóm ACTION.
+	Policy to choose upstream on CREATE category.	Chính sách chọn upstream cho nhóm CREATE.
+	Policy to choose upstream on SEARCH category.	Chính sách chọn upstream cho nhóm SEARCH.
+	Cache time of usage and free space (in seconds).	Thời gian đệm dung lượng đã dùng và còn trống (giây).
+	Minimum viable free space for lfs/eplfs policies.	Dung lượng trống tối thiểu cho chính sách lfs/eplfs.
+	Remote to compress.	Remote cần nén.
+	Compression mode.	Chế độ nén.
+	GZIP (levels -2 to 9):	GZIP (mức -2 đến 9):
+	Some remotes don't allow the upload of files with unknown size.	Một số remote không cho tải lên tệp chưa rõ kích thước.
+	OAuth Client Id.	ID máy khách OAuth.
+	OAuth Client Secret.	Bí mật máy khách OAuth.
+	OAuth Access Token as a JSON blob.	Mã truy cập OAuth dạng khối JSON.
+	Auth server URL.	URL máy chủ xác thực.
+	Token server url.	URL máy chủ mã thông báo.
+	Use client credentials OAuth flow.	Dùng luồng OAuth thông tin xác thực máy khách.
+	Upload chunk size (< 150Mi).	Kích thước khối tải lên (< 150Mi).
+	Impersonate this user when using a business account.	Đóng vai người dùng này khi dùng tài khoản doanh nghiệp.
+	Team admin ID to use when performing actions as a team administrator.	ID quản trị nhóm dùng khi thao tác với tư cách quản trị viên nhóm.
+	Instructs rclone to work on individual shared files.	Yêu cầu rclone làm việc với từng tệp được chia sẻ.
+	Instructs rclone to work on shared folders.	Yêu cầu rclone làm việc với thư mục được chia sẻ.
+	Instructs rclone to skip all shared folders.	Yêu cầu rclone bỏ qua mọi thư mục được chia sẻ.
+	Instructs rclone to skip shared folders not owned by the current user.	Yêu cầu rclone bỏ qua thư mục được chia sẻ không thuộc người dùng hiện tại.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Chỉ định một ID không gian tên Dropbox khác làm gốc cho mọi đường dẫn.
+	Comma separated list of preferred formats for exporting files	Danh sách định dạng ưu tiên khi xuất tệp, phân tách bằng dấu phẩy
+	Skip exportable files in all listings.	Bỏ qua tệp có thể xuất trong mọi danh sách.
+	Show all exportable files in listings.	Hiện mọi tệp có thể xuất trong danh sách.
+	Upload file batching sync|async|off.	Tải lên theo lô: sync|async|off.
+	Max number of files in upload batch.	Số tệp tối đa trong một lô tải lên.
+	Max time to allow an idle upload batch before uploading.	Thời gian tối đa cho phép lô tải lên rảnh trước khi tải lên.
+	Max time to wait for a batch to finish committing. (no longer used)	Thời gian tối đa chờ lô hoàn tất cam kết. (không còn dùng)
+	Set to make the Google Photos backend read only.	Bật để backend Google Ảnh ở chế độ chỉ đọc.
+	Set to read the size of media items.	Bật để đọc kích thước mục phương tiện.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Chỉ tải xuống ảnh được tải lên sau năm chỉ định.
+	Also view and download archived media.	Xem và tải xuống cả phương tiện đã lưu trữ.
+	Use the gphotosdl proxy for downloading the full resolution images	Dùng proxy gphotosdl để tải ảnh độ phân giải đầy đủ
+	Access permissions that rclone should use when requesting access from HiDrive.	Quyền truy cập rclone dùng khi yêu cầu truy cập từ HiDrive.
+	User-level that rclone should use when requesting access from HiDrive.	Cấp người dùng rclone dùng khi yêu cầu truy cập từ HiDrive.
+	The root/parent folder for all paths.	Thư mục gốc/cha cho mọi đường dẫn.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Không lấy số đối tượng trong thư mục trừ khi thực sự cần.
+	Chunksize for chunked uploads.	Kích thước khối cho tải lên theo khối.
+	Cutoff/Threshold for chunked uploads.	Ngưỡng cho tải lên theo khối.
+	Size of listing chunk 1-1000.	Kích thước khối danh sách 1-1000.
+	Cutoff for switching to resumable upload.	Ngưỡng chuyển sang tải lên có thể tiếp tục.
+	Email of your Internxt account.	Email tài khoản Internxt của bạn.
+	Mnemonic (internal use only)	Cụm ghi nhớ (chỉ dùng nội bộ)
+	Skip hash validation when downloading files.	Bỏ qua xác thực băm khi tải tệp xuống.
+	Cutoff for switching to multipart upload.	Ngưỡng chuyển sang tải lên nhiều phần.
+	Chunk size for multipart uploads.	Kích thước khối cho tải lên nhiều phần.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Tệp lớn hơn sẽ được lưu đệm trên đĩa để tính MD5 khi cần.
+	Only show files that are in the trash.	Chỉ hiện tệp trong thùng rác.
+	Files bigger than this can be resumed if the upload fail's.	Tệp lớn hơn có thể tiếp tục nếu tải lên thất bại.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Tránh lập phiên bản phía máy chủ bằng cách xóa và tạo lại tệp thay vì ghi đè.
+	The folder to use as root.	Thư mục dùng làm gốc.
+	ID of the kDrive to use.	ID của kDrive cần dùng.
+	Files above this size are uploaded in chunks of this size.	Tệp lớn hơn kích thước này được tải lên theo khối kích thước này.
+	The API endpoint to use.	Điểm cuối API cần dùng.
+	User name (usually email).	Tên người dùng (thường là email).
+	Skip full upload if there is another file with same data hash.	Bỏ qua tải lên toàn bộ nếu đã có tệp khác cùng mã băm dữ liệu.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Danh sách mẫu tên tệp đủ điều kiện tăng tốc (đặt theo băm), phân tách bằng dấu phẩy.
+	This option allows you to disable speedup (put by hash) for large files.	Tùy chọn này cho phép tắt tăng tốc (đặt theo băm) với tệp lớn.
+	Files larger than the size given below will always be hashed on disk.	Tệp lớn hơn kích thước dưới đây luôn được băm trên đĩa.
+	What should copy do if file checksum is mismatched or invalid.	Thao tác sao chép làm gì nếu tổng kiểm tệp không khớp hoặc không hợp lệ.
+	HTTP user agent used internally by client.	User-Agent HTTP máy khách dùng nội bộ.
+	Comma separated list of internal maintenance flags.	Danh sách cờ bảo trì nội bộ, phân tách bằng dấu phẩy.
+	Choose national cloud region for OneDrive.	Chọn vùng đám mây quốc gia cho OneDrive.
+	The tenant URL for non-admin OneDrive access.	URL tenant để truy cập OneDrive không cần quyền quản trị.
+	The SharePoint API version to use with tenant_url.	Phiên bản API SharePoint dùng với tenant_url.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Kích thước khối tải tệp lên – phải là bội số của 320k (327.680 byte).
+	The ID of the drive to use.	ID ổ đĩa cần dùng.
+	The type of the drive (personal | business | documentLibrary).	Loại ổ đĩa (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	Đặt các phạm vi rclone yêu cầu.
+	Disable the request for Sites.Read.All permission.	Tắt yêu cầu quyền Sites.Read.All.
+	Set to make OneNote files show up in directory listings.	Bật để tệp OneNote hiện trong danh sách thư mục.
+	Size of listing chunk.	Kích thước khối danh sách.
+	Remove all versions on modifying operations.	Gỡ mọi phiên bản khi có thao tác sửa đổi.
+	Permanently delete files on removal.	Xóa tệp vĩnh viễn khi gỡ.
+	Set the scope of the links created by the link command.	Đặt phạm vi của liên kết do lệnh link tạo.
+	Set the type of the links created by the link command.	Đặt loại của liên kết do lệnh link tạo.
+	Set the password for links created by the link command.	Đặt mật khẩu cho liên kết do lệnh link tạo.
+	Specify the hash in use for the backend.	Chỉ định mã băm backend đang dùng.
+	Allows download of files the server thinks has a virus.	Cho phép tải xuống tệp mà máy chủ cho là có virus.
+	If set rclone will use delta listing to implement recursive listings.	Khi bật, rclone dùng liệt kê delta để liệt kê đệ quy.
+	Control whether permissions should be read or written in metadata.	Kiểm soát việc đọc hay ghi quyền trong siêu dữ liệu.
+	Fill in for rclone to use a non root folder as its starting point.	Điền vào để rclone dùng thư mục khác gốc làm điểm bắt đầu.
+	Hostname to connect to.	Tên máy chủ cần kết nối.
+	Your pcloud username.	Tên người dùng pCloud của bạn.
+	Your pcloud password.	Mật khẩu pCloud của bạn.
+	Pikpak username.	Tên người dùng Pikpak.
+	Pikpak password.	Mật khẩu Pikpak.
+	Device ID used for authorization.	ID thiết bị dùng để ủy quyền.
+	HTTP user agent for pikpak.	User-Agent HTTP cho pikpak.
+	Send files to the trash instead of deleting permanently.	Chuyển tệp vào thùng rác thay vì xóa vĩnh viễn.
+	Use original file links instead of media links.	Dùng liên kết tệp gốc thay cho liên kết phương tiện.
+	Files bigger than this will be cached on disk to calculate hash if required.	Tệp lớn hơn sẽ được lưu đệm trên đĩa để tính mã băm khi cần.
+	API Key.	Khóa API.
+	Endpoint for API calls.	Điểm cuối cho lệnh gọi API.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	Đặt User-Agent giống phiên bản chính thức của ứng dụng yandex disk. Có thể giúp tăng hiệu năng tải lên.
+	Wait this long after an upload before setting the modification time.	Chờ khoảng này sau khi tải lên rồi mới đặt thời gian sửa đổi.
+	Use the application folder as the root.	Dùng thư mục ứng dụng làm gốc.
+	Zoho region to connect to.	Vùng Zoho cần kết nối.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Ngưỡng chuyển sang API tải lên tệp lớn (>= 10 MiB).
+	Max number of API transactions per second.	Số giao dịch API tối đa mỗi giây.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	Số lệnh gọi API cho phép liên tiếp không nghỉ, cho --zoho-tpslimit.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	Số lần liệt kê tối đa của CÙNG một thư mục trong mỗi --zoho-list-folder-window.
+	The window for --zoho-list-folder-limit.	Cửa sổ cho --zoho-list-folder-limit.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	Số lần liệt kê cùng thư mục cho phép liên tiếp trước khi --zoho-list-folder-limit điều tiết.
+	Box App config.json location	Vị trí config.json của ứng dụng Box
+	Box App config.json contents.	Nội dung config.json của ứng dụng Box.
+	Box App Primary Access Token	Mã truy cập chính của ứng dụng Box
+	Cutoff for switching to multipart upload (>= 50 MiB).	Ngưỡng chuyển sang tải lên nhiều phần (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Số lần tối đa thử cam kết tệp nhiều phần.
+	Only show items owned by the login (email address) passed in.	Chỉ hiện mục thuộc sở hữu của tài khoản đăng nhập (địa chỉ email) đã cho.
+	Impersonate this user ID when using a service account.	Đóng vai ID người dùng này khi dùng tài khoản dịch vụ.
+	Remote to wrap to read archives from.	Remote được bọc để đọc tệp lưu trữ.
+	Google Application Client Id	ID máy khách ứng dụng Google
+	Google Application Client Secret	Bí mật máy khách ứng dụng Google
+	Comma separated list of scopes that rclone should use when requesting access from drive.	Danh sách phạm vi rclone dùng khi yêu cầu truy cập Drive, phân tách bằng dấu phẩy.
+	Service Account Credentials JSON file path.	Đường dẫn tệp JSON thông tin xác thực tài khoản dịch vụ.
+	Service Account Credentials JSON blob.	Thông tin xác thực tài khoản dịch vụ dạng khối JSON.
+	ID of the Shared Drive (Team Drive).	ID của Bộ nhớ dùng chung (Team Drive).
+	Only consider files owned by the authenticated user.	Chỉ xét tệp thuộc người dùng đã xác thực.
+	Server side copy contents of shortcuts instead of the shortcut.	Sao chép phía máy chủ nội dung của lối tắt thay cho lối tắt.
+	Skip google documents in all listings.	Bỏ qua tài liệu google trong mọi danh sách.
+	Show all Google Docs including non-exportable ones in listings.	Hiện mọi Google Docs, kể cả loại không xuất được, trong danh sách.
+	Skip checksums on Google photos and videos only.	Chỉ bỏ qua tổng kiểm trên ảnh và video Google.
+	Only show files that are shared with me.	Chỉ hiện tệp được chia sẻ với tôi.
+	Only show files that are starred.	Chỉ hiện tệp được gắn sao.
+	Deprecated: See export_formats.	Không còn dùng: xem export_formats.
+	Comma separated list of preferred formats for downloading Google docs.	Danh sách định dạng ưu tiên khi tải xuống tài liệu Google, phân tách bằng dấu phẩy.
+	Comma separated list of preferred formats for uploading Google docs.	Danh sách định dạng ưu tiên khi tải lên tài liệu Google, phân tách bằng dấu phẩy.
+	Allow the filetype to change when uploading Google docs.	Cho phép đổi loại tệp khi tải lên tài liệu Google.
+	Use file created date instead of modified date.	Dùng ngày tạo tệp thay cho ngày sửa đổi.
+	Use date file was shared instead of modified date.	Dùng ngày chia sẻ tệp thay cho ngày sửa đổi.
+	Size of listing chunk 100-1000, 0 to disable.	Kích thước khối danh sách 100-1000, 0 để tắt.
+	Impersonate this user when using a service account.	Đóng vai người dùng này khi dùng tài khoản dịch vụ.
+	Deprecated: No longer needed.	Không còn dùng: không còn cần thiết.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	Bật để cho phép tải xuống tệp trả về cannotDownloadAbusiveFile.
+	Keep new head revision of each file forever.	Giữ mãi bản sửa đổi đầu mới của mỗi tệp.
+	Show sizes as storage quota usage, not actual size.	Hiện kích thước theo mức dùng hạn mức lưu trữ, không phải kích thước thật.
+	If Object's are greater, use drive v2 API to download.	Nếu đối tượng lớn hơn, dùng API drive v2 để tải xuống.
+	Number of API calls to allow without sleeping.	Số lệnh gọi API cho phép không cần nghỉ.
+	Disable drive using http2.	Tắt dùng http2 cho drive.
+	Make upload limit errors be fatal.	Coi lỗi giới hạn tải lên là lỗi nghiêm trọng.
+	Make download limit errors be fatal.	Coi lỗi giới hạn tải xuống là lỗi nghiêm trọng.
+	If set skip shortcut files.	Khi bật, bỏ qua tệp lối tắt.
+	If set skip dangling shortcut files.	Khi bật, bỏ qua tệp lối tắt mồ côi.
+	Resource key for accessing a link-shared file.	Khóa tài nguyên để truy cập tệp chia sẻ qua liên kết.
+	Work around a bug in Google Drive listing.	Khắc phục lỗi trong liệt kê Google Drive.
+	Control whether owner should be read or written in metadata.	Kiểm soát việc đọc hay ghi chủ sở hữu trong siêu dữ liệu.
+	Control whether labels should be read or written in metadata.	Kiểm soát việc đọc hay ghi nhãn trong siêu dữ liệu.
+	Whether the request should enforce expansive access rules.	Yêu cầu có áp dụng quy tắc truy cập mở rộng không.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	Lấy thông tin xác thực IAM khi chạy (biến môi trường hoặc siêu dữ liệu phiên bản nếu không có biến).
+	Project number.	Số dự án.
+	User project.	Dự án người dùng.
+	Short-lived access token.	Mã truy cập ngắn hạn.
+	Access public buckets and objects without credentials.	Truy cập bucket và đối tượng công khai không cần thông tin xác thực.
+	Access Control List for new objects.	Danh sách kiểm soát truy cập cho đối tượng mới.
+	Access Control List for new buckets.	Danh sách kiểm soát truy cập cho bucket mới.
+	Access checks should use bucket-level IAM policies.	Kiểm tra truy cập nên dùng chính sách IAM cấp bucket.
+	Location for the newly created buckets.	Vị trí cho bucket mới tạo.
+	The storage class to use when storing objects in Google Cloud Storage.	Lớp lưu trữ dùng khi lưu đối tượng trong Google Cloud Storage.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Điểm cuối tùy chỉnh cho API lưu trữ. Để trống để dùng mặc định của nhà cung cấp.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	Lấy thông tin xác thực GCP IAM khi chạy (biến môi trường hoặc siêu dữ liệu phiên bản nếu không có biến).

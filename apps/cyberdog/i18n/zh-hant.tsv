@@ -1,0 +1,516 @@
+# Cyberdog's 繁體中文 catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	繁體中文
+@msg	File	檔案
+@msg	Edit	編輯
+@msg	View	檢視
+@msg	Go	前往
+@msg	Transfer	傳輸
+@msg	Help	說明
+@msg	Window	視窗
+@msg	Appearance	外觀
+@msg	New Connection…	新增連線…
+@msg	Change Password…	更改密碼…
+@msg	Delete Connection…	刪除連線…
+@msg	Close Tab	關閉分頁
+@msg	Copy to Other Pane	拷貝到另一側窗格
+@msg	Move to Other Pane	搬移到另一側窗格
+@msg	Rename…	重新命名…
+@msg	New Folder…	新增資料夾…
+@msg	Delete…	刪除…
+@msg	Select All	全選
+@msg	Preferences…	偏好設定…
+@msg	Refresh	重新整理
+@msg	Show Hidden Files	顯示隱藏檔案
+@msg	Show Transfers	顯示傳輸
+@msg	Parent Folder	上層資料夾
+@msg	Home Folder	個人資料夾
+@msg	Switch Pane	切換窗格
+@msg	Swap Panes	交換窗格
+@msg	Same Folder in Other Pane	在另一側窗格開啟相同資料夾
+@msg	Stop All Transfers	停止所有傳輸
+@msg	Clear Finished	清除已完成
+@msg	Toolbar	工具列
+@msg	Status Bar	狀態列
+@msg	Match System	跟隨系統
+@msg	Light	淺色
+@msg	Dark	深色
+@msg	About	關於
+@msg	About {app}	關於 {app}
+@msg	Quit {app}	結束 {app}
+@msg	Quit	結束
+@msg	Exit	結束
+@msg	Hide {app}	隱藏 {app}
+@msg	Hide Others	隱藏其他
+@msg	Minimize	最小化
+@msg	Settings…	設定…
+@msg	Settings	設定
+@msg	Language	語言
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	適用於本機磁碟與雲端儲存空間的雙窗格檔案傳輸工具，由 rclone 驅動
+@msg	Connect	連線
+@msg	Copy	拷貝
+@msg	Move	搬移
+@msg	Rename	重新命名
+@msg	New Folder	新增資料夾
+@msg	Delete	刪除
+@msg	Transfers	傳輸
+@msgplural	{n} folder|{n} folders	{n} 個資料夾
+@msgplural	{n} file|{n} files	{n} 個檔案
+@msgplural	{n} item|{n} items	{n} 個項目
+@msgplural	{n} connection|{n} connections	{n} 個連線
+@msg	{folders}, {files} · {size}	{folders}，{files} · {size}
+@msg	{picked} of {total} selected · {size}	已選取 {picked}/{total} 項 · {size}
+@msg	Local ({drive})	本機（{drive}）
+@msg	Local	本機
+@msg	Home	個人資料夾
+@msg	Drive	磁碟機
+@msg	Path	路徑
+@msg	Loading…	正在載入…
+@msg	Cannot list this folder: {error}	無法列出此資料夾：{error}
+@msg	Name	名稱
+@msg	Type	類型
+@msg	Size	大小
+@msg	Modified	修改日期
+@msg	This folder is empty	此資料夾是空的
+@msg	Files	檔案
+@msg	Folder	資料夾
+@msg	+ Connection	+ 連線
+@msg	New connection…	新增連線…
+@msg	Open connection	開啟連線
+@msg	Location	位置
+@msg	Waiting	等待中
+@msg	{done} of {total}	{done}/{total}
+@msg	{time} left	剩餘 {time}
+@msg	Done · {size}	已完成 · {size}
+@msg	Failed: {error}	失敗：{error}
+@msg	Stopped	已停止
+@msg	Transfers · {n} running	傳輸 · {n} 個進行中
+@msg	Stop	停止
+@msg	This connection needs rclone: {error}	此連線需要 rclone：{error}
+@msg	Password needed: File › Change Password… to enter it.	需要密碼：請透過「檔案 › 更改密碼…」輸入。
+@msg	rclone is still starting. Try again in a moment.	rclone 仍在啟動中。請稍後再試。
+@msg	rclone is being installed. Try again once it is ready.	正在安裝 rclone。就緒後請再試一次。
+@msg	This needs rclone, which is not installed.	此操作需要 rclone，但尚未安裝。
+@msg	Getting rclone…	正在取得 rclone…
+@msg	Installing rclone with winget…	正在使用 winget 安裝 rclone…
+@msg	Select files to copy first.	請先選取要拷貝的檔案。
+@msg	Both panes show the same folder.	兩個窗格顯示的是同一個資料夾。
+@msg	Password not saved ({error}); it will be asked next time.	密碼未儲存（{error}）；下次會再次詢問。
+@msg	Password not saved: {error}	密碼未儲存：{error}
+@msg	Installing rclone failed: {error}.	安裝 rclone 失敗：{error}。
+@msg	rclone is not installed.	尚未安裝 rclone。
+@msg	Cannot read the rclone configuration: {error}	無法讀取 rclone 設定：{error}
+@msg	Cannot read the rclone services: {error}	無法讀取 rclone 服務列表：{error}
+@msg	Connection “{name}” created	已建立連線「{name}」
+@msg	Connection deleted	已刪除連線
+@msg	“{name}” failed: {error}	「{name}」失敗：{error}
+@msg	Moved “{name}”	已搬移「{name}」
+@msg	Copied “{name}”	已拷貝「{name}」
+@msg	Stop transfer	停止傳輸
+@msg	{what}: done	{what}：已完成
+@msg	{what} failed: {error}	{what}失敗：{error}
+@msg	Create folder “{path}”	建立資料夾「{path}」
+@msg	Delete “{path}”	刪除「{path}」
+@msg	Delete {items}	刪除 {items}
+@msg	Rename “{from}” to “{to}”	將「{from}」重新命名為「{to}」
+@msg	Starting…	正在啟動…
+@msg	Working…	正在處理…
+@msg	Restarting rclone…	正在重新啟動 rclone…
+@msg	Updating rclone with winget…	正在使用 winget 更新 rclone…
+@msg	Updating rclone…	正在更新 rclone…
+@msg	Update this rclone where it was installed.	請在安裝此 rclone 的地方更新它。
+@msg	Uninstalling rclone with winget…	正在使用 winget 解除安裝 rclone…
+@msg	Uninstalling rclone…	正在解除安裝 rclone…
+@msg	Remove this rclone where it was installed.	請在安裝此 rclone 的地方移除它。
+@msg	Starting rclone…	正在啟動 rclone…
+@msg	Cannot open {path}: {error}	無法開啟 {path}：{error}
+@msg	Finding the current rclone release…	正在尋找最新的 rclone 版本…
+@msg	Downloading rclone: {done} of {total}	正在下載 rclone：{done}/{total}
+@msg	Downloading rclone: {done}	正在下載 rclone：{done}
+@msg	Checking the rclone download…	正在驗證 rclone 下載…
+@msg	Waiting for rclone to start…	正在等待 rclone 啟動…
+@msg	Open a connection in the active pane first.	請先在目前窗格中開啟連線。
+@msg	Select one item to rename.	請選取一個要重新命名的項目。
+@msg	rclone unavailable: {error}	rclone 無法使用：{error}
+@msg	rclone uninstalled; another copy of it is in use	已解除安裝 rclone；正在使用另一個副本
+@msg	rclone {version} ready	rclone {version} 已就緒
+@msg	the rclone program set in Preferences does not exist: {path}	偏好設定中指定的 rclone 程式不存在：{path}
+@msg	rclone is not running	rclone 未執行
+@msg	cannot remove {path}: {error}	無法移除 {path}：{error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	尚未安裝 rclone（請從 https://rclone.org/downloads/ 或透過套件管理工具安裝）
+@msg	rclone daemon: {error}	rclone 服務：{error}
+@msg	cannot reach rclone: {error}	無法連線到 rclone：{error}
+@msg	unexpected answer from rclone: {error}	rclone 傳回非預期的回應：{error}
+@msg	“{name}” keeps its password in the rclone configuration.	「{name}」的密碼儲存在 rclone 設定中。
+@msg	General	一般
+@msg	Modules	模組
+@msg	The interface language and how the file panes behave.	介面語言以及檔案窗格的行為。
+@msg	How Cyberdog looks.	Cyberdog 的外觀。
+@msg	The programs Cyberdog works with.	Cyberdog 搭配使用的程式。
+@msg	Discard Changes	放棄變更
+@msg	Keep Editing	繼續編輯
+@msg	Apply and Close	套用並關閉
+@msg	Close	關閉
+@msg	Apply	套用
+@msg	Preferences	偏好設定
+@msg	Your changes are not applied.	您的變更尚未套用。
+@msg	Search settings	搜尋設定
+@msg	No setting matches.	沒有符合的設定。
+@msg	Interface	介面
+@msg	Automatic ({language})	自動（{language}）
+@msg	Automatic follows the language of the operating system.	「自動」會跟隨作業系統的語言。
+@msg	File panes	檔案窗格
+@msg	Hidden files	隱藏檔案
+@msg	Show hidden files	顯示隱藏檔案
+@msg	Files whose names start with a dot, and files the system marks hidden.	名稱以點開頭的檔案，以及系統標示為隱藏的檔案。
+@msg	Show the transfer queue	顯示傳輸佇列
+@msg	Copies and moves with their progress, under the panes.	在窗格下方顯示拷貝與搬移作業及其進度。
+@msg	Theme	主題
+@msg	Match System follows the light or dark setting of the operating system.	「跟隨系統」會跟隨作業系統的淺色或深色設定。
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	用於連線至雲端儲存空間與遠端伺服器。沒有它，Cyberdog 只會顯示本機檔案。
+@msg	Status	狀態
+@msg	Program	程式
+@msg	Configuration file	設定檔
+@msg	Empty: found automatically.	留空：自動尋找。
+@msg	Empty: rclone's own default.	留空：使用 rclone 的預設值。
+@msg	In use: “{path}”	使用中：「{path}」
+@msg	Running · {version} · {connections}	執行中 · {version} · {connections}
+@msg	Not installed	未安裝
+@msg	Not running	未執行
+@msg	Uninstall rclone? Connections stay in the configuration file.	要解除安裝 rclone 嗎？連線會保留在設定檔中。
+@msg	Uninstall	解除安裝
+@msg	Cancel	取消
+@msg	Install with winget	使用 winget 安裝
+@msg	Download from rclone.org	從 rclone.org 下載
+@msg	Start	啟動
+@msg	Update	更新
+@msg	Uninstall…	解除安裝…
+@msg	Automatic	自動
+@msg	Graphics	圖形
+@msg	Takes effect when Cyberdog starts again.	會在 Cyberdog 下次啟動時生效。
+@msg	Open	開啟
+@msg	Create	建立
+@msg	Create a folder in {path}	在 {path} 中建立資料夾
+@msg	Folder name	資料夾名稱
+@msg	New name for “{name}”	「{name}」的新名稱
+@msg	Delete the folder “{name}” and everything in it?	要刪除資料夾「{name}」及其中所有內容嗎？
+@msg	Delete “{name}”?	要刪除「{name}」嗎？
+@msg	Delete {items}? Folders are deleted with everything in them.	要刪除 {items} 嗎？資料夾會連同其中所有內容一併刪除。
+@msg	This cannot be undone.	此操作無法復原。
+@msg	Delete Connection	刪除連線
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	要從 rclone 設定中移除連線「{name}」嗎？其上的檔案不受影響。
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog 會使用 winget（Windows 套件管理員）安裝，並接受 rclone 套件與 winget 來源的協議。若失敗，則改從 rclone.org 下載最新版本，並以該版本的 SHA256 總和檢查碼驗證。
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog 會從 rclone.org 下載最新版本，並以該版本的 SHA256 總和檢查碼驗證。
+@msg	Install rclone	安裝 rclone
+@msg	OK	確定
+@msg	Install it now?	現在安裝嗎？
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog 的所有連線（SFTP、S3、Google Drive 等）都使用 rclone。本機資料夾不需要它也能使用。
+@msg	New Connection	新增連線
+@msg	Loading the list of services from rclone…	正在從 rclone 載入服務列表…
+@msg	Service	服務
+@msg	Simple	基本
+@msg	Advanced	進階
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	此服務透過網頁瀏覽器登入：請按「連線」。若失敗，請在終端機中執行一次「rclone config」，之後連線就會出現在這裡。
+@msg	Nothing to set up: press Connect.	不需設定：請按「連線」。
+@msg	URL	URL
+@msg	This service has no other settings.	此服務沒有其他設定。
+@msg	Save password in the system keyring	將密碼儲存在系統鑰匙圈
+@msg	Passwords and keys are stored in the system keyring.	密碼與金鑰會儲存在系統鑰匙圈中。
+@msg	Passwords and keys are kept for this session only and asked again next time.	密碼與金鑰只會保留於本次工作階段，下次會再次詢問。
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	連線名稱只能包含字母、數字、「-」、「_」或「.」。
+@msg	A connection named “{name}” already exists.	名為「{name}」的連線已存在。
+@msg	Pick a service.	請選擇服務。
+@msg	“{label}” is required.	「{label}」為必填。
+@msg	Password Needed	需要密碼
+@msg	Enter the credentials for “{name}”.	請輸入「{name}」的認證資訊。
+@msg	Save in the system keyring	儲存在系統鑰匙圈
+@msg	Server	伺服器
+@msg	Port	連接埠
+@msg	Username	使用者名稱
+@msg	Password	密碼
+@msg	SSH key file	SSH 金鑰檔案
+@msg	Explicit TLS (FTPES)	明確 TLS（FTPES）
+@msg	Domain	網域
+@msg	Vendor	廠商
+@msg	Provider	供應商
+@msg	Access key ID	存取金鑰 ID
+@msg	Secret access key	秘密存取金鑰
+@msg	Region	區域
+@msg	Endpoint	端點
+@msg	Key ID	金鑰 ID
+@msg	Application key	應用程式金鑰
+@msg	Storage account	儲存體帳戶
+@msg	Access key	存取金鑰
+@msg	Auth URL	驗證 URL
+@msg	API key / password	API 金鑰/密碼
+@msg	Tenant	租用戶
+	Cancel	取消
+	OK	確定
+	Close	關閉
+	Columns	欄
+	Search	搜尋
+	Clear	清除
+	Apply	套用
+	Delete	刪除
+	Yes	是
+	No	否
+@msg	Update Available	有可用的更新
+@msg	Update Installed	更新已安裝
+@msg	Update Failed	更新失敗
+@msg	Release Notes	版本說明
+@msg	Skip This Version	略過此版本
+@msg	Later	稍後
+@msg	Download and Install	下載並安裝
+@msg	Hide	隱藏
+@msg	Restart Now	立即重新啟動
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} 已推出。您目前的版本是 {current}。
+@msg	This copy is updated by another tool. Update it with “{how}”.	此副本由其他工具更新。請使用「{how}」更新。
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog 會從 GitHub 下載並驗證，在您準備好時重新啟動。
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} 已安裝。重新啟動 Cyberdog 即可開始使用。
+@msg	The update could not be installed: {error}	無法安裝更新：{error}
+@msg	Downloading Cyberdog…	正在下載 Cyberdog…
+@msg	Downloading Cyberdog: {done} of {total}	正在下載 Cyberdog：{done}/{total}
+@msg	Downloading Cyberdog: {done}	正在下載 Cyberdog：{done}
+@msg	Checking the download…	正在驗證下載…
+@msg	Checking for updates…	正在檢查更新…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} 已是最新版本。
+@msg	Cannot check for updates: {error}	無法檢查更新：{error}
+@msg	no release of {repo} has been published yet	{repo} 尚未發布任何版本
+@msg	GitHub API rate limit reached; try again later	已達 GitHub API 速率限制；請稍後再試
+@msg	cannot reach GitHub: {error}	無法連線到 GitHub：{error}
+@msg	checksum mismatch for {archive}; nothing was changed	{archive} 的總和檢查碼不符；未做任何變更
+@msg	there is no prebuilt Cyberdog for this platform	沒有適用於此平台的預先編譯 Cyberdog
+@msg	Updates	更新
+@msg	Check for updates when Cyberdog starts	Cyberdog 啟動時檢查更新
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	版本 {version}。Cyberdog 會在 GitHub 上尋找較新的版本。
+@msg	Check Now	立即檢查
+@msg	Preview	預覽
+@msg	Show in File Manager	在檔案管理員中顯示
+@msg	Open Folder in File Manager	在檔案管理員中開啟資料夾
+@msg	Copy Path	複製路徑
+@msg	Properties…	內容…
+@msg	Folder Properties…	資料夾內容…
+@msg	Properties	內容
+@msg	Save	儲存
+@msg	Open in App	在應用程式中開啟
+@msg	Text	文字
+@msg	This file is not text. Open it in its app to see it.	此檔案不是文字。請在對應的應用程式中開啟檢視。
+@msg	Cannot read this file: {error}	無法讀取此檔案：{error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	僅顯示此大型檔案的開頭部分；無法在此編輯。
+@msg	Files on a connection are shown read-only.	連線上的檔案以唯讀方式顯示。
+@msg	Changed — Save writes it to the file.	已變更 — 儲存會將其寫入檔案。
+@msg	Created	建立時間
+@msg	Accessed	存取時間
+@msg	Link to	連結至
+@msg	Permissions	權限
+@msg	Owner	擁有者
+@msg	Read-only	唯讀
+@msg	Items	項目
+@msg	Counting…	正在計算…
+@msg	Unknown	未知
+@msg	Cannot count: {error}	無法計算：{error}
+@msg	{size} ({bytes} bytes)	{size}（{bytes} 位元組）
+@msg	{size} ({bytes} bytes) in {files}	{size}（{bytes} 位元組），{files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	沒有傳輸。將檔案拖到另一側窗格，或選取後按 F6 複製。
+@msg	Remove from List	從清單中移除
+@msg	Show in Folder	在資料夾中顯示
+@msg	Copy · {from} → {to}	複製 · {from} → {to}
+@msg	Move · {from} → {to}	移動 · {from} → {to}
+@msg	Started {time}	開始於 {time}
+@msg	{start} · took {duration}	{start} · 費時 {duration}
+@msg	Select a file to open.	請選擇要開啟的檔案。
+@msg	Downloading “{name}” to open it…	正在下載「{name}」以開啟…
+@msg	Cannot open the file: {error}	無法開啟檔案：{error}
+@msg	Select one file to preview.	請只選擇一個檔案進行預覽。
+@msg	Select a file to preview.	請選擇要預覽的檔案。
+@msg	Only files on this computer can be shown in the file manager.	只有本機上的檔案才能在檔案管理員中顯示。
+@msg	Path copied	已複製路徑
+@msg	Save “{name}”	儲存「{name}」
+@msg	Parent folder	上層資料夾
+@msg	Home or root folder	家目錄或根資料夾
+@msg	Tabs	分頁
+@msg	Categories	類別
+@msg	Category	類別
+@msg	Check for Updates…	檢查更新…
+@msg	Show Preview	顯示預覽
+@msg	Cannot preview this file: {error}	無法預覽：{error}
+@msg	This file is larger than {size}.	此檔案大於 {size}。
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	影像為 {width} × {height}；預覽只顯示不超過 {max_width} × {max_height} 的影像。
+@msg	Unknown image format	未知的影像格式
+@msg	Grayscale	灰階
+@msg	Grayscale with alpha	含 Alpha 的灰階
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	索引色
+@msg	{n} bits per channel	每通道 {n} 位元
+@msg	Vector image	向量影像
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	伺服器未提供此檔案的大小，因此不會下載以進行預覽。
+@msg	Files on a connection are previewed up to {size}.	連線上的檔案可預覽的上限為 {size}。
+@msg	Open With	開啟方式
+@msg	Open With…	開啟方式…
+@msg	No apps for this kind of file	沒有可開啟此類檔案的應用程式
+@msg	{name} (default)	{name}（預設）
+@msg	{app} is no longer installed	{app} 已不再安裝
+@msg	Extract Here	解壓縮至此處
+@msg	Extract to Folder	解壓縮至資料夾
+@msg	Select an archive to extract.	請選擇要解壓縮的壓縮檔。
+@msg	RAR archives can be read but not changed.	RAR 壓縮檔只能讀取，不能變更。
+@msg	Encrypted archives are not supported.	不支援加密的壓縮檔。
+@msg	Archives	壓縮檔
+@msg	Open archives like folders	像資料夾一樣開啟壓縮檔
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ZIP、TAR、7z 和 RAR 檔案會在窗格中開啟，可像資料夾一樣瀏覽和變更。關閉時，以系統的應用程式開啟。
+@msg	Synchronize Folders…	同步資料夾…
+@msg	Synchronize Folders	同步資料夾
+@msg	Synchronize	同步
+@msg	Swap Direction	交換方向
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	使目標與來源相同：複製新的或已變更的內容，刪除來源中沒有的內容。
+@msg	Comparing the folders…	正在比較資料夾…
+@msg	Cannot compare the folders: {error}	無法比較資料夾：{error}
+@msg	The folders are already the same.	資料夾已經相同。
+@msgplural	{n} file to copy|{n} files to copy	{n} 個檔案待複製
+@msgplural	{n} file to replace|{n} files to replace	{n} 個檔案待取代
+@msgplural	{n} file to delete|{n} files to delete	{n} 個檔案待刪除
+@msg	{n} unchanged	{n} 個未變
+@msg	…and {n} more	……以及另外 {n} 個
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} 個檔案無法比較。
+@msg	Files only in the destination are deleted. This cannot be undone.	僅在目標中存在的檔案將被刪除。此操作無法復原。
+@msg	Sync · {from} → {to}	同步 · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	無法同步壓縮檔內的資料夾。
+@msg	The two folders are the same folder.	兩個資料夾是同一個資料夾。
+@msg	One folder is inside the other; they cannot be synchronized.	一個資料夾位於另一個之內，無法同步。
+@msg	Dimensions	尺寸
+@msg	Colors	色彩
+@msg	{bits}-bit	{bits} 位元
+@msg	From	從
+@msg	To	到
+@msg	New folder	新增資料夾
+@msg	New name	新名稱
+@msg	In {path}	位於 {path}
+@msg	Enter a name.	請輸入名稱。
+@msg	“.” and “..” cannot be used as names.	「.」和「..」不能用作名稱。
+@msg	A name cannot contain “/”.	名稱不能包含「/」。
+@msg	The name is too long: most disks allow at most 255 bytes.	名稱太長：多數磁碟最多允許 255 位元組。
+@msg	“{name}” already exists here.	「{name}」已存在。
+@msg	Windows does not allow these characters in names: {chars}	Windows 不允許名稱中包含這些字元：{chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	名稱包含不可見的控制字元，許多應用程式和 Windows 會拒絕。
+@msg	Windows does not allow a name to end with a dot or a space.	Windows 不允許名稱以句點或空格結尾。
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	「{name}」是 Windows 的保留名稱，這類檔案在那裡無法開啟。
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	此處另有一項僅大小寫不同；Windows 和 macOS 會把兩個名稱視為相同。
+@msg	Names starting with a dot are hidden on Linux and macOS.	以句點開頭的名稱在 Linux 和 macOS 上會被隱藏。
+@msg	New Archive	新增壓縮檔
+@msg	New archive	新壓縮檔
+@msg	Add to Archive	加入壓縮檔
+@msg	Archive	壓縮檔
+@msg	Archive name	壓縮檔名稱
+@msg	With “{name}”	包含「{name}」
+@msg	With {items}	包含 {items}
+@msg	End the name with an archive extension: {exts}	請以壓縮檔副檔名結尾：{exts}
+@msg	Create archive “{name}”	建立壓縮檔「{name}」
+@msg	Creating “{name}”…	正在建立「{name}」…
+@msg	Select the files to add to an archive.	請選擇要加入壓縮檔的檔案。
+@msg	New File…	新增檔案…
+@msg	New File	新增檔案
+@msg	New file	新檔案
+@msg	File name	檔案名稱
+@msg	Create file “{name}”	建立檔案「{name}」
+@msg	{format} archive	{format} 壓縮檔
+@msg	Undo	復原
+@msg	Redo	重做
+@msg	Cut	剪下
+@msg	Paste	貼上
+@msg	Find	尋找
+@msg	Replace	取代
+@msg	Replace with	取代為
+@msg	Replace All	全部取代
+@msg	Match case	區分大小寫
+@msg	Next	下一個
+@msg	Go to Line	跳至行
+@msg	Line	行
+@msg	No such line	沒有這一行
+@msg	Not found	找不到
+@msg	{n} replaced	已取代 {n} 處
+@msg	{n} selected	已選 {n}
+@msg	{n} selected ({lines} lines)	已選 {n}（{lines} 行）
+@msg	Toggle Comment	切換註解
+@msg	This file has no line comments	此檔案沒有行註解
+@msg	Indent	縮排
+@msg	Outdent	減少縮排
+@msg	Format Document	格式化文件
+@msg	Nothing to format	無需格式化
+@msg	Wrap Lines	自動換行
+@msg	Line Numbers	行號
+@msg	Ln	行
+@msg	Col	欄
+@msg	lines	行
+@msg	Spaces	空格
+@msg	with BOM	含 BOM
+@msg	Unix, Linux and macOS	Unix、Linux 和 macOS
+@msg	Classic Mac	經典 Mac
+@msg	Western Europe	西歐
+@msg	Central Europe	中歐
+@msg	Romania	羅馬尼亞
+@msg	South-Eastern Europe	東南歐
+@msg	Turkey	土耳其
+@msg	Greece	希臘
+@msg	Russia	俄羅斯
+@msg	Ukraine	烏克蘭
+@msg	Baltic	波羅的海
+@msg	Nordic	北歐
+@msg	Celtic	凱爾特
+@msg	Arabic	阿拉伯文
+@msg	Hebrew	希伯來文
+@msg	Thailand	泰國
+@msg	Vietnam	越南
+@msg	China	中國
+@msg	Taiwan and Hong Kong	台灣和香港
+@msg	Japan	日本
+@msg	Korea	韓國
+@msg	Unsaved changes	未儲存的變更
+@msg	Synchronized “{name}”	已同步「{name}」
+@msg	The folder is deleted with everything in it. This cannot be undone.	資料夾將連同其中所有內容一起刪除。此操作無法復原。
+@msg	Folders are deleted with everything in them. This cannot be undone.	資料夾將連同其中所有內容一起刪除。此操作無法復原。
+@msg	Error	錯誤
+@msg	Information	資訊
+@msg	Version {version}	版本 {version}
+@msg	Authors	作者
+@msg	License	授權
+@msg	Website	網站
+@msg	Date and time	日期和時間
+@msg	Custom…	自訂…
+@msg	Day.Month.Year	日.月.年
+@msg	Day/Month/Year	日/月/年
+@msg	Month/Day/Year, 12-hour	月/日/年，12 小時制
+@msg	Day, month name, year	日，月份名稱，年
+@msg	Pattern	格式
+@msg	This pattern cannot be read.	無法讀取此格式。
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	顯示為「{sample}」。%d 日，%m 月，%Y 年，%H:%M 時間，12 小時制用 %I 和 %p。
+@msg	Automatic follows the region settings of the operating system.	「自動」會依照作業系統的地區設定。
+@msg	Edit the path	編輯路徑
+@msg	Edit the search	編輯搜尋
+@msg	Common places	常用位置
+@msg	Folders above	上層資料夾
+@msg	Folders in it	其中的資料夾
+@msg	Folders	資料夾
+@msg	No folders	沒有資料夾
+@msg	Recent places	最近的位置
+@msg	No recent places	沒有最近的位置
+@msg	Edit Path	編輯路徑
+@msg	Desktop	桌面
+@msg	Documents	文件
+@msg	Downloads	下載
+@msg	Pictures	圖片
+@msg	Music	音樂
+@msg	Videos	影片
+@msg	Search {place}	搜尋 {place}
+@msg	Searching…	正在搜尋…
+@msg	Nothing found	找不到任何內容
+@msg	In folder	所在資料夾
+@msg	Search does not look inside archives.	搜尋不會查看壓縮檔內部。
+@msg	Showing the first {count} items found.	顯示找到的前 {count} 項。
+@msgplural	{n} item found|{n} items found	找到 {n} 項
+@msg	All buckets	所有儲存貯體
+@msg	Bucket	儲存貯體
+@msg	Open Cyberdog	開啟 Cyberdog
+@msg	Check for updates	檢查更新
+@msg	Keep running in the tray when the window is closed	關閉視窗後在系統匣中繼續執行
+@msg	Closing the window hides it; the tray icon opens it again.	關閉視窗會將其隱藏；系統匣圖示可再次開啟它。
+@msg	Done	完成

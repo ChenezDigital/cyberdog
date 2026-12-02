@@ -1,0 +1,57 @@
+[package]
+name = "cyberdog"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "A dual-pane file transfer client for local disks and cloud storage, driven by rclone"
+
+[lints]
+workspace = true
+
+[dependencies]
+cyberdog-rclone = { workspace = true }
+gui = { workspace = true, features = ["ui-app"] }
+skeleton-ui = { workspace = true }
+egui = { workspace = true }
+log = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+keyring = { workspace = true }
+# Updates from GitHub releases: the release API and archive over HTTPS, and the archive's SHA-256.
+ureq = { workspace = true }
+sha2 = { workspace = true }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "ico"] }
+
+# SVG for the preview panel: the toolkit's bounded parser and renderer (usvg/resvg behind size, depth and memory limits).
+gui-svg = { path = "../../skeleton/libs/gui/crates/svg", features = ["draw"] }
+tar = "0.4"
+sevenz-rust2 = "0.27"
+unrar = "0.5"
+bzip2 = "0.6"
+ruzstd = "0.9"
+lzma-rust2 = "0.26"
+zip = { version = "9", default-features = false, features = ["deflate", "deflate64", "bzip2", "lzma", "xz", "ppmd", "chrono"] }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+encoding_rs = "0.8"
+
+# Owner and group names for the panes' Owner column: a safe wrapper of getpwuid_r and getgrgid_r.
+[target.'cfg(unix)'.dependencies]
+uzers = { version = "0.12", default-features = false }
+
+# The system's icon for each file type (Explorer's, Finder's). Linux would need GTK, so it keeps the toolkit's icons.
+[target.'cfg(any(windows, target_os = "macos"))'.dependencies]
+file_icon_provider = "1"
+# The tray icon the window can close to (Preferences › General › Window).
+tray-icon = { version = "0.27", default-features = false }
+
+# The same tray icon on Linux, through the desktop's StatusNotifierItem service over D-Bus (KDE has it, GNOME with the
+# AppIndicator extension), with no GTK.
+[target.'cfg(target_os = "linux")'.dependencies]
+tray-icon = { version = "0.27", default-features = false, features = ["ksni"] }
+
+[build-dependencies]
+winresource = "0.1.34"
+image = { version = "0.25.10", default-features = false, features = ["png"] }

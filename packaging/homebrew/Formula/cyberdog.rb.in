@@ -1,0 +1,42 @@
+# The formula of the ChenezDigital/homebrew-cyberdog tap (`brew install chenezdigital/cyberdog/cyberdog`): the release's
+# prebuilt program. Rendered by build-tools' render-packages.py from the published release.
+class Cyberdog < Formula
+  desc "Dual-pane file transfer for the local disk and cloud storage, driven by rclone"
+  homepage "https://github.com/ChenezDigital/cyberdog"
+  version "@VERSION@"
+  license any_of: ["MIT", "Apache-2.0"]
+
+  on_macos do
+    on_arm do
+      url "https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-aarch64-apple-darwin.tar.gz"
+      sha256 "@SHA256_aarch64-apple-darwin.tar.gz@"
+    end
+    on_intel do
+      url "https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-x86_64-apple-darwin.tar.gz"
+      sha256 "@SHA256_x86_64-apple-darwin.tar.gz@"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "@SHA256_aarch64-unknown-linux-gnu.tar.gz@"
+    end
+    on_intel do
+      url "https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "@SHA256_x86_64-unknown-linux-gnu.tar.gz@"
+    end
+  end
+
+  depends_on "rclone"
+
+  def install
+    bin.install "cyberdog"
+    prefix.install "LICENSE-MIT", "LICENSE-APACHE", "THIRD_PARTY_LICENSES.md"
+    doc.install "README.md"
+  end
+
+  test do
+    assert_match "cyberdog #{version}", shell_output("#{bin}/cyberdog --version")
+  end
+end

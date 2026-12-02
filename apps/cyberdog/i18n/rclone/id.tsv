@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Bahasa Indonesia, for the New Connection dialog. Embedded after id.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Remote
+	Description	Deskripsi
+	Namenode	NameNode
+	Service principal name	Nama prinsipal layanan
+	Data transfer protection	Perlindungan transfer data
+	Encoding	Pengodean
+	Nounc	Tanpa UNC
+	Copy links	Salin tautan
+	Links	Tautan
+	Skip links	Lewati tautan
+	Skip specials	Lewati berkas khusus
+	Zero size links	Tautan berukuran nol
+	Unicode normalization	Normalisasi Unicode
+	No check updated	Jangan periksa perubahan
+	One file system	Satu sistem berkas
+	Case sensitive	Peka huruf besar/kecil
+	Case insensitive	Tidak peka huruf besar/kecil
+	No clone	Jangan kloning
+	No preallocate	Jangan praalokasi
+	No sparse	Tanpa berkas jarang
+	No set modtime	Jangan atur waktu ubah
+	Metadata restore special bits	Pulihkan bit khusus dari metadata
+	Fatal if no space	Gagal jika ruang habis
+	Time type	Jenis waktu
+	Hashes	Hash
+	Access grant	Izin akses
+	Satellite address	Alamat satelit
+	Api key	Kunci API
+	Passphrase	Frasa sandi
+	Cloud name	Nama cloud
+	Api secret	Rahasia API
+	Upload prefix	Awalan unggah
+	Upload preset	Prasetel unggah
+	Eventually consistent delay	Jeda konsistensi
+	Adjust media files extensions	Sesuaikan ekstensi berkas media
+	Media extensions	Ekstensi media
+	Doi	DOI
+	Doi resolver api url	URL API resolver DOI
+	Workspace id	ID ruang kerja
+	Api url	URL API
+	Upload concurrency	Unggahan bersamaan
+	Shared folder	Folder bersama
+	File password	Kata sandi berkas
+	Folder password	Kata sandi folder
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID folder akar
+	Permanent token	Token permanen
+	Token	Token
+	Token expiry	Kedaluwarsa token
+	Version	Versi
+	Site	Situs
+	Host	Host
+	User	Pengguna
+	Pass	Kata sandi
+	Tls	TLS
+	Explicit tls	TLS eksplisit
+	Concurrency	Konkurensi
+	No check certificate	Jangan periksa sertifikat
+	Disable epsv	Nonaktifkan EPSV
+	Disable mlsd	Nonaktifkan MLSD
+	Disable utf8	Nonaktifkan UTF-8
+	Writing mdtm	Tulis MDTM
+	Force list hidden	Paksa daftar item tersembunyi
+	Idle timeout	Batas waktu diam
+	Close timeout	Batas waktu menutup
+	Tls cache size	Ukuran cache TLS
+	Disable tls13	Nonaktifkan TLS 1.3
+	Allow insecure tls ciphers	Izinkan cipher TLS tidak aman
+	Shut timeout	Batas waktu mematikan
+	Ask password	Minta kata sandi
+	Socks proxy	Proksi SOCKS
+	Http proxy	Proksi HTTP
+	No check upload	Jangan periksa unggahan
+	Headers	Header
+	No slash	Tanpa garis miring
+	No head	Tanpa HEAD
+	No head size	Ukuran tanpa HEAD
+	No head time	Waktu tanpa HEAD
+	No escape	Tanpa escape
+	Public key	Kunci publik
+	Private key	Kunci privat
+	Only signed	Hanya yang ditandatangani
+	Versions	Versi
+	Upload tags	Tag unggahan
+	Access key id	ID kunci akses
+	Front endpoint	Endpoint frontend
+	Item metadata	Metadata item
+	Item derive	Turunkan item
+	Disable checksum	Nonaktifkan checksum
+	Wait archive	Tunggu pengarsipan
+	Mountid	ID mount
+	Setmtime	Atur waktu ubah
+	2fa	2FA
+	Session id	ID sesi
+	Master key	Kunci utama
+	Debug	Debug
+	Hard delete	Hapus permanen
+	Use https	Gunakan HTTPS
+	Mailbox password	Kata sandi kotak surat
+	Otp secret key	Kunci rahasia OTP
+	Client uid	UID klien
+	Client access token	Token akses klien
+	Client refresh token	Token penyegaran klien
+	Client salted key pass	Kata sandi kunci bergaram klien
+	Original file size	Ukuran berkas asli
+	App version	Versi aplikasi
+	Replace existing draft	Ganti draf yang ada
+	Enable caching	Aktifkan cache
+	Library	Pustaka
+	Library key	Kunci pustaka
+	Create library	Buat pustaka
+	Auth token	Token autentikasi
+	Key pem	Kunci PEM
+	Key file	Berkas kunci
+	Key file pass	Kata sandi berkas kunci
+	Pubkey	Kunci publik
+	Pubkey file	Berkas kunci publik
+	Known hosts file	Berkas known_hosts
+	Pin host key	Sematkan kunci host
+	Host keys	Kunci host
+	Key use agent	Kunci lewat agen
+	Use insecure cipher	Gunakan cipher tidak aman
+	Disable hashcheck	Nonaktifkan pemeriksaan hash
+	Path override	Timpa jalur
+	Set modtime	Atur waktu ubah
+	Shell type	Jenis shell
+	Md5sum command	Perintah MD5
+	Sha1sum command	Perintah SHA-1
+	Crc32sum command	Perintah CRC-32
+	Sha256sum command	Perintah SHA-256
+	Blake3sum command	Perintah BLAKE3
+	Xxh3sum command	Perintah XXH3
+	Xxh128sum command	Perintah XXH128
+	Subsystem	Subsistem
+	Server command	Perintah server
+	Use fstat	Gunakan fstat
+	Disable concurrent reads	Nonaktifkan baca bersamaan
+	Disable concurrent writes	Nonaktifkan tulis bersamaan
+	Multithread upload	Unggahan multi-utas
+	Chunk size	Ukuran potongan
+	Connections	Koneksi
+	Set env	Variabel lingkungan
+	Ciphers	Cipher
+	Key exchange	Pertukaran kunci
+	Macs	MAC
+	Host key algorithms	Algoritma kunci host
+	Ssh	SSH
+	Copy is hardlink	Salin sebagai tautan keras
+	Api password	Kata sandi API
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	Workstation
+	Use kerberos	Gunakan Kerberos
+	Hide special share	Sembunyikan share khusus
+	Kerberos ccache	Cache Kerberos
+	App token	Token aplikasi
+	Root folder slug	Slug folder akar
+	List page size	Ukuran halaman daftar
+	Account	Akun
+	Env auth	Autentikasi dari lingkungan
+	Key	Kunci
+	Sas url	URL SAS
+	Connection string	String koneksi
+	Client id	ID klien
+	Client secret	Rahasia klien
+	Client certificate path	Jalur sertifikat klien
+	Client certificate password	Kata sandi sertifikat klien
+	Client send certificate chain	Kirim rantai sertifikat
+	Service principal file	Berkas prinsipal layanan
+	Disable instance discovery	Nonaktifkan penemuan instans
+	Use msi	Gunakan MSI
+	Msi object id	ID objek MSI
+	Msi client id	ID klien MSI
+	Msi mi res id	ID sumber daya MSI
+	Use emulator	Gunakan emulator
+	Use az	Gunakan az
+	Share name	Nama share
+	Max stream size	Ukuran stream maksimum
+	Filename encryption	Enkripsi nama berkas
+	Directory name encryption	Enkripsi nama direktori
+	Password2	Kata sandi 2
+	Server side across configs	Sisi server antarkonfigurasi
+	Show mapping	Tampilkan pemetaan
+	No data encryption	Tanpa enkripsi data
+	Pass bad blocks	Teruskan blok rusak
+	Strict names	Nama ketat
+	Filename encoding	Pengodean nama berkas
+	Suffix	Akhiran
+	Email	Email
+	Master keys	Kunci utama
+	Auth version	Versi autentikasi
+	Base folder uuid	UUID folder dasar
+	Access token	Token akses
+	Account id	ID akun
+	List chunk	Potongan daftar
+	Apple id	Apple ID
+	Trust token	Token kepercayaan
+	Cookies	Cookie
+	Discard	Buang
+	Protocol	Protokol
+	Secret	Rahasia
+	Zone	Zona
+	Connection retries	Percobaan ulang koneksi
+	Upload cutoff	Ambang unggah
+	Bearer token	Token bearer
+	Bearer token command	Perintah token bearer
+	Pacer min sleep	Jeda minimum antarpanggilan
+	Nextcloud chunk size	Ukuran potongan Nextcloud
+	Owncloud exclude shares	Kecualikan share ownCloud
+	Owncloud exclude mounts	Kecualikan mount ownCloud
+	Unix socket	Soket Unix
+	Auth redirect	Autentikasi saat pengalihan
+	Copy cutoff	Ambang salin
+	Copy concurrency	Konkurensi salin
+	Copy total concurrency	Total konkurensi salin
+	Use copy blob	Gunakan Copy Blob
+	Use arrow list	Gunakan daftar Arrow
+	List parallelism	Paralelisme daftar
+	Access tier	Tingkat akses
+	Archive tier delete	Hapus tingkat arsip
+	Memory pool flush time	Interval pengosongan pool memori
+	Memory pool use mmap	mmap di pool memori
+	Public access	Akses publik
+	Directory markers	Penanda direktori
+	Hns	HNS
+	No check container	Jangan periksa kontainer
+	No head object	Tanpa HEAD pada objek
+	Delete snapshots	Hapus snapshot
+	Decompress	Dekompresi
+	Web token	Token web
+	Access	Akses
+	Effective upload time	Waktu unggah efektif
+	Minimal chunk size	Ukuran potongan minimum
+	Maximal summary chunk size	Ukuran total potongan maksimum
+	Skip project folders	Lewati folder proyek
+	Drive id	ID drive
+	Max upload parts	Bagian unggahan maksimum
+	Test mode	Mode uji
+	Version at	Versi pada waktu
+	Download url	URL unduhan
+	Download auth duration	Durasi otorisasi unduhan
+	Lifecycle	Siklus hidup
+	Sse customer algorithm	Algoritma kunci pelanggan SSE
+	Sse customer key	Kunci pelanggan SSE
+	Sse customer key base64	Kunci pelanggan SSE (Base64)
+	Sse customer key md5	MD5 kunci pelanggan SSE
+	Plex url	URL Plex
+	Plex username	Nama pengguna Plex
+	Plex password	Kata sandi Plex
+	Plex token	Token Plex
+	Plex insecure	Plex tidak aman
+	Info age	Umur informasi
+	Chunk total size	Ukuran total potongan
+	Db path	Jalur basis data
+	Chunk path	Jalur potongan
+	Db purge	Kosongkan basis data
+	Chunk clean interval	Interval pembersihan potongan
+	Read retries	Percobaan ulang baca
+	Workers	Pekerja
+	Chunk no memory	Potongan tanpa memori
+	Rps	Permintaan per detik
+	Writes	Penulisan
+	Tmp upload path	Jalur unggah sementara
+	Tmp wait time	Waktu tunggu sementara
+	Db wait time	Waktu tunggu basis data
+	Name format	Format nama
+	Start from	Mulai dari
+	Meta format	Format metadata
+	Hash type	Jenis hash
+	Fail hard	Gagal langsung
+	Transactions	Transaksi
+	Upstreams	Upstream
+	Max age	Umur maksimum
+	Auto size	Ukuran otomatis
+	Namespace	Namespace
+	Compartment	Compartment
+	Config file	Berkas konfigurasi
+	Config profile	Profil konfigurasi
+	Storage tier	Tingkat penyimpanan
+	Copy timeout	Batas waktu salin
+	Leave parts on error	Simpan bagian saat galat
+	Attempt resume upload	Coba lanjutkan unggahan
+	No check bucket	Jangan periksa bucket
+	Sse customer key file	Berkas kunci pelanggan SSE
+	Sse customer key sha256	SHA256 kunci pelanggan SSE
+	Sse kms key id	ID kunci SSE KMS
+	Location constraint	Batasan lokasi
+	Acl	ACL
+	Bucket acl	ACL bucket
+	Requester pays	Peminta membayar
+	Server side encryption	Enkripsi sisi server
+	Storage class	Kelas penyimpanan
+	Shared credentials file	Berkas kredensial bersama
+	Profile	Profil
+	Session token	Token sesi
+	Role arn	ARN peran
+	Role session name	Nama sesi peran
+	Role session duration	Durasi sesi peran
+	Role external id	ID eksternal peran
+	Force path style	Paksa gaya jalur
+	V2 auth	Autentikasi V2
+	Use dual stack	Gunakan dual-stack
+	Use accelerate endpoint	Gunakan endpoint dipercepat
+	Use arn region	Gunakan region dari ARN
+	List version	Versi daftar
+	List url encode	Kodekan daftar untuk URL
+	Disable http2	Nonaktifkan HTTP/2
+	Use multipart etag	Gunakan ETag multipart
+	Use unsigned payload	Gunakan payload tanpa tanda tangan
+	Use presigned request	Gunakan permintaan pratandatangan
+	Use data integrity protections	Gunakan perlindungan integritas data
+	Version deleted	Versi terhapus
+	Might gzip	Mungkin gzip
+	Use accept encoding gzip	Gunakan Accept-Encoding gzip
+	No system metadata	Tanpa metadata sistem
+	Sts endpoint	Endpoint STS
+	Use already exists	Gunakan “sudah ada”
+	Use multipart uploads	Gunakan unggahan multipart
+	List versions oldest first	Versi tertua dulu
+	Use x id	Gunakan x-id
+	Sign accept encoding	Tandatangani Accept-Encoding
+	Directory bucket	Bucket direktori
+	Sdk log mode	Mode log SDK
+	Ibm api key	Kunci API IBM
+	Ibm resource instance id	ID instans sumber daya IBM
+	Ibm iam endpoint	Endpoint IAM IBM
+	Object lock mode	Mode Object Lock
+	Object lock retain until date	Object Lock: simpan hingga
+	Object lock legal hold status	Status penahanan hukum Object Lock
+	Bypass governance retention	Lewati retensi governance
+	Bucket object lock enabled	Object Lock bucket aktif
+	Object lock set after upload	Atur Object Lock setelah unggah
+	Object lock supported	Object Lock didukung
+	App id	ID aplikasi
+	Private access key	Kunci akses privat
+	Refresh token	Token penyegaran
+	Authorization	Otorisasi
+	Authorization expiry	Kedaluwarsa otorisasi
+	Root id	ID akar
+	Deleted id	ID terhapus
+	Auth	Autentikasi
+	User id	ID pengguna
+	Tenant id	ID tenant
+	Tenant domain	Domain tenant
+	Storage url	URL penyimpanan
+	Application credential id	ID kredensial aplikasi
+	Application credential name	Nama kredensial aplikasi
+	Application credential secret	Rahasia kredensial aplikasi
+	Endpoint type	Jenis endpoint
+	Storage policy	Kebijakan penyimpanan
+	Fetch until empty page	Ambil hingga halaman kosong
+	Partial page fetch threshold	Ambang halaman parsial
+	No chunk	Jangan potong
+	No large objects	Tanpa objek besar
+	Use segments container	Gunakan kontainer segmen
+	Action policy	Kebijakan aksi
+	Create policy	Kebijakan pembuatan
+	Search policy	Kebijakan pencarian
+	Cache time	Waktu cache
+	Min free space	Ruang kosong minimum
+	Mode	Mode
+	Level	Tingkat
+	Ram cache limit	Batas cache RAM
+	Auth url	URL autentikasi
+	Token url	URL token
+	Client credentials	Kredensial klien
+	Impersonate	Bertindak sebagai
+	Impersonate admin	Bertindak sebagai admin
+	Shared files	Berkas bersama
+	Shared folders	Folder bersama
+	Skip shared folders	Lewati folder bersama
+	Skip unowned folders	Lewati folder milik orang lain
+	Root namespace	Namespace akar
+	Export formats	Format ekspor
+	Skip exports	Lewati ekspor
+	Show all exports	Tampilkan semua ekspor
+	Batch mode	Mode batch
+	Batch size	Ukuran batch
+	Batch timeout	Batas waktu batch
+	Batch commit timeout	Batas waktu commit batch
+	Read only	Hanya baca
+	Read size	Baca ukuran
+	Start year	Tahun mulai
+	Include archived	Sertakan yang diarsipkan
+	Proxy	Proksi
+	Scope access	Cakupan akses
+	Scope role	Cakupan peran
+	Root prefix	Awalan akar
+	Disable fetching member count	Jangan ambil jumlah anggota
+	Mnemonic	Frasa mnemonik
+	Skip hash validation	Lewati validasi hash
+	Md5 memory limit	Batas memori untuk MD5
+	Trashed only	Hanya tempat sampah
+	Upload resume limit	Batas lanjutkan unggahan
+	No versions	Tanpa versi
+	Speedup enable	Aktifkan percepatan
+	Speedup file patterns	Pola berkas untuk percepatan
+	Speedup max disk	Disk maks. untuk percepatan
+	Speedup max memory	Memori maks. untuk percepatan
+	Check hash	Periksa hash
+	Quirks	Kekhasan
+	Tenant url	URL tenant
+	Tenant api version	Versi API tenant
+	Drive type	Jenis drive
+	Access scopes	Cakupan akses
+	Disable site permission	Nonaktifkan izin situs
+	Expose onenote files	Tampilkan berkas OneNote
+	Link scope	Cakupan tautan
+	Link type	Jenis tautan
+	Link password	Kata sandi tautan
+	Av override	Abaikan peringatan virus
+	Delta	Delta
+	Metadata permissions	Izin dalam metadata
+	Hostname	Nama host
+	Device id	ID perangkat
+	Use trash	Gunakan tempat sampah
+	No media link	Tanpa tautan media
+	Hash memory limit	Batas memori untuk hash
+	Spoof ua	Palsukan User-Agent
+	Upload wait	Tunggu setelah unggah
+	App folder	Folder aplikasi
+	Tpslimit	Permintaan per detik
+	Tpslimit burst	Permintaan beruntun
+	List folder limit	Batas daftar folder
+	List folder window	Jendela daftar folder
+	List folder burst	Daftar folder beruntun
+	Box config file	Berkas konfigurasi Box
+	Config credentials	Kredensial konfigurasi
+	Box sub type	Subjenis Box
+	Commit retries	Percobaan ulang commit
+	Owned by	Dimiliki oleh
+	Scope	Cakupan
+	Service account file	Berkas akun layanan
+	Service account credentials	Kredensial akun layanan
+	Team drive	Drive tim
+	Auth owner only	Hanya berkas milik sendiri
+	Copy shortcut content	Salin isi pintasan
+	Skip gdocs	Lewati Google Docs
+	Show all gdocs	Tampilkan semua Google Docs
+	Skip checksum gphotos	Lewati checksum Google Foto
+	Shared with me	Dibagikan dengan saya
+	Starred only	Hanya berbintang
+	Formats	Format
+	Import formats	Format impor
+	Allow import name change	Izinkan perubahan nama saat impor
+	Use created date	Gunakan tanggal dibuat
+	Use shared date	Gunakan tanggal dibagikan
+	Alternate export	Ekspor alternatif
+	Acknowledge abuse	Akui peringatan penyalahgunaan
+	Keep revision forever	Simpan revisi selamanya
+	Size as quota	Ukuran sebagai kuota
+	V2 download min size	Ukuran min. untuk unduhan V2
+	Pacer burst	Permintaan beruntun
+	Stop on upload limit	Berhenti pada batas unggah
+	Stop on download limit	Berhenti pada batas unduh
+	Skip shortcuts	Lewati pintasan
+	Skip dangling shortcuts	Lewati pintasan yatim
+	Resource key	Kunci sumber daya
+	Fast list bug fix	Perbaikan daftar cepat
+	Metadata owner	Pemilik dalam metadata
+	Metadata labels	Label dalam metadata
+	Metadata enforce expansive access	Terapkan aturan akses yang diperluas
+	Project number	Nomor proyek
+	User project	Proyek pengguna
+	Anonymous	Anonim
+	Object acl	ACL objek
+	Bucket policy only	Hanya kebijakan bucket
+	Remote or path to alias.	Remote atau jalur yang menjadi tujuan alias.
+	Description of the remote.	Deskripsi remote.
+	Hadoop name nodes and ports.	NameNode dan port Hadoop.
+	Hadoop user name.	Nama pengguna Hadoop.
+	Kerberos service principal name for the namenode.	Nama prinsipal layanan Kerberos untuk NameNode.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Perlindungan transfer data Kerberos: authentication|integrity|privacy.
+	The encoding for the backend.	Pengodean untuk backend.
+	Disable UNC (long path names) conversion on Windows.	Nonaktifkan konversi UNC (nama jalur panjang) di Windows.
+	Follow symlinks and copy the pointed to item.	Ikuti symlink dan salin item yang dituju.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Ubah symlink menjadi berkas biasa berekstensi “.rclonelink” dan sebaliknya (backend lokal).
+	Don't warn about skipped symlinks.	Jangan peringatkan symlink yang dilewati.
+	Don't warn about skipped pipes, sockets and device objects.	Jangan peringatkan pipe, soket, dan perangkat yang dilewati.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Anggap ukuran Stat tautan nol (dan baca tautannya) (usang).
+	Apply unicode NFC normalization to paths and filenames.	Terapkan normalisasi Unicode NFC pada jalur dan nama berkas.
+	Don't check to see if the files change during upload.	Jangan periksa apakah berkas berubah selama unggah.
+	Don't cross filesystem boundaries (unix/macOS only).	Jangan melintasi batas sistem berkas (hanya Unix/macOS).
+	Force the filesystem to report itself as case sensitive.	Paksa sistem berkas melaporkan dirinya peka huruf besar/kecil.
+	Force the filesystem to report itself as case insensitive.	Paksa sistem berkas melaporkan dirinya tidak peka huruf besar/kecil.
+	Disable reflink cloning for server-side copies.	Nonaktifkan kloning reflink untuk salinan sisi server.
+	Disable preallocation of disk space for transferred files.	Nonaktifkan praalokasi ruang disk untuk berkas yang ditransfer.
+	Disable sparse files for multi-thread downloads.	Nonaktifkan berkas jarang untuk unduhan multi-utas.
+	Disable setting modtime.	Nonaktifkan pengaturan waktu ubah.
+	Restore the setuid, setgid and sticky bits from metadata.	Pulihkan bit setuid, setgid, dan sticky dari metadata.
+	Make out-of-space errors fatal during transfers.	Jadikan galat kehabisan ruang fatal selama transfer.
+	Set what kind of time is returned.	Atur jenis waktu yang dikembalikan.
+	Comma separated list of supported checksum types.	Daftar jenis checksum yang didukung, dipisahkan koma.
+	Choose an authentication method.	Pilih metode autentikasi.
+	Access grant.	Izin akses.
+	Satellite address.	Alamat satelit.
+	API key.	Kunci API.
+	Encryption passphrase.	Frasa sandi enkripsi.
+	Cloudinary Environment Name	Nama lingkungan Cloudinary
+	Cloudinary API Key	Kunci API Cloudinary
+	Cloudinary API Secret	Rahasia API Cloudinary
+	Specify the API endpoint for environments out of the US	Tentukan endpoint API untuk lingkungan di luar AS
+	Upload Preset to select asset manipulation on upload	Prasetel unggah yang menentukan pengolahan berkas saat diunggah
+	Wait N seconds for eventual consistency of the databases that support the backend operation	Tunggu N detik hingga basis data pendukung operasi backend akhirnya konsisten
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary memperlakukan format media sebagai atribut berkas dan menghapusnya dari nama, tidak seperti kebanyakan sistem berkas
+	Cloudinary supported media extensions	Ekstensi media yang didukung Cloudinary
+	The DOI or the doi.org URL.	DOI atau URL doi.org.
+	DOI provider.	Penyedia DOI.
+	The URL of the DOI resolver API to use.	URL API resolver DOI yang digunakan.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	Kunci API Anda; dapatkan di https://dosya.dev/profile pada “API keys”.
+	Your workspace ID.	ID ruang kerja Anda.
+	API base URL.	URL dasar API.
+	Concurrency for multipart uploads.	Konkurensi untuk unggahan multipart.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	Kunci API Anda; dapatkan di https://1fichier.com/console/params.pl.
+	If you want to download a shared folder, add this parameter.	Tambahkan parameter ini untuk mengunduh folder bersama.
+	If you want to download a shared file that is password protected, add this parameter.	Tambahkan parameter ini untuk mengunduh berkas bersama yang dilindungi kata sandi.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Tambahkan parameter ini untuk mendaftar berkas di folder bersama yang dilindungi kata sandi.
+	Set if you wish to use CDN download links.	Aktifkan untuk memakai tautan unduhan CDN.
+	URL of the Enterprise File Fabric to connect to.	URL Enterprise File Fabric yang dituju.
+	ID of the root folder.	ID folder akar.
+	Permanent Authentication Token.	Token autentikasi permanen.
+	Session Token.	Token sesi.
+	Token expiry time.	Waktu kedaluwarsa token.
+	Version read from the file fabric.	Versi yang dibaca dari File Fabric.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Subdomain Anda (mis. mysite) atau domain khusus (mis. myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	Nama pengguna untuk masuk ke Files.com.
+	The password used to authenticate with Files.com.	Kata sandi untuk masuk ke Files.com.
+	The API key used to authenticate with Files.com.	Kunci API untuk masuk ke Files.com.
+	FTP host to connect to.	Host FTP yang dituju.
+	FTP username.	Nama pengguna FTP.
+	FTP port number.	Nomor port FTP.
+	FTP password.	Kata sandi FTP.
+	Use Implicit FTPS (FTP over TLS).	Gunakan FTPS implisit (FTP lewat TLS).
+	Use Explicit FTPS (FTP over TLS).	Gunakan FTPS eksplisit (FTP lewat TLS).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	Jumlah maksimum koneksi FTP bersamaan, 0 untuk tanpa batas.
+	Do not verify the TLS certificate of the server.	Jangan verifikasi sertifikat TLS server.
+	Disable using EPSV even if server advertises support.	Jangan gunakan EPSV meski server mendukungnya.
+	Disable using MLSD even if server advertises support.	Jangan gunakan MLSD meski server mendukungnya.
+	Disable using UTF-8 even if server advertises support.	Jangan gunakan UTF-8 meski server mendukungnya.
+	Use MDTM to set modification time (VsFtpd quirk)	Gunakan MDTM untuk mengatur waktu ubah (kekhasan VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	Gunakan LIST -a untuk mendaftar berkas dan folder tersembunyi. Dengan ini MLSD tidak dipakai.
+	Max time before closing idle connections.	Waktu maksimum sebelum menutup koneksi yang diam.
+	Maximum time to wait for a response to close.	Waktu maksimum menunggu tanggapan saat menutup.
+	Size of TLS session cache for all control and data connections.	Ukuran cache sesi TLS untuk semua koneksi kontrol dan data.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	Nonaktifkan TLS 1.3 (solusi untuk server FTP dengan TLS bermasalah)
+	Allow insecure TLS ciphers	Izinkan cipher TLS tidak aman
+	Maximum time to wait for data connection closing status.	Waktu maksimum menunggu status penutupan koneksi data.
+	Allow asking for FTP password when needed.	Minta kata sandi FTP bila diperlukan.
+	Socks 5 proxy host.	Host proksi SOCKS5.
+	URL for HTTP CONNECT proxy	URL proksi HTTP CONNECT
+	Don't check the upload is OK	Jangan periksa apakah unggahan berhasil
+	URL of HTTP host to connect to.	URL host HTTP yang dituju.
+	Set HTTP headers for all transactions.	Atur header HTTP untuk semua permintaan.
+	Set this if the site doesn't end directories with /.	Aktifkan jika situs tidak mengakhiri direktori dengan /.
+	Don't use HEAD requests.	Jangan gunakan permintaan HEAD.
+	Set the reported file size for --http-no-head.	Atur ukuran berkas yang dilaporkan untuk --http-no-head.
+	Set a default modification time for --http-no-head.	Atur waktu ubah bawaan untuk --http-no-head.
+	Do not escape URL metacharacters in path names.	Jangan escape metakarakter URL dalam nama jalur.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Endpoint URL ImageKit.io Anda ada di [dasbor](https://imagekit.io/dashboard/developer/api-keys) Anda
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Kunci publik ImageKit.io Anda ada di [dasbor](https://imagekit.io/dashboard/developer/api-keys) Anda
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Kunci privat ImageKit.io Anda ada di [dasbor](https://imagekit.io/dashboard/developer/api-keys) Anda
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Jika Anda mengatur `Restrict unsigned image URLs` di pengaturan dasbor, setel ke true.
+	Include old versions in directory listings.	Sertakan versi lama dalam daftar direktori.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Tag untuk berkas yang diunggah, mis. “tag1,tag2”.
+	IAS3 Access Key.	Kunci akses IAS3.
+	IAS3 Secret Key (password).	Kunci rahasia IAS3 (kata sandi).
+	IAS3 Endpoint.	Endpoint IAS3.
+	Host of InternetArchive Frontend.	Host frontend InternetArchive.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	Metadata yang diatur pada item IA; berbeda dari metadata per berkas yang diatur dengan --metadata-set.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	Apakah memicu derive pada item IA. Jika false, IA tidak men-derive item setelah unggah.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	Jangan minta server memeriksa checksum MD5 yang dihitung rclone.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Batas waktu menunggu tugas pemrosesan server (khususnya archive dan book_op) selesai.
+	Choose your storage provider.	Pilih penyedia penyimpanan Anda.
+	The Koofr API endpoint to use.	Endpoint API Koofr yang digunakan.
+	Mount ID of the mount to use.	ID mount yang digunakan.
+	Does the backend support setting modification time.	Apakah backend mendukung pengaturan waktu ubah.
+	Your user name.	Nama pengguna Anda.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	Kata sandi Anda untuk rclone; buat di https://app.koofr.net/app/admin/preferences/password.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	Kata sandi Anda untuk rclone; buat di https://storage.rcs-rds.ro/app/admin/preferences/password.
+	Your password for rclone (generate one at your service's settings page).	Kata sandi Anda untuk rclone (buat di halaman pengaturan layanan Anda).
+	User name.	Nama pengguna.
+	Password.	Kata sandi.
+	The 2FA code of your MEGA account if the account is set up with one	Kode 2FA akun MEGA Anda jika akun memakainya
+	Session (internal use only)	Sesi (hanya untuk penggunaan internal)
+	Master key (internal use only)	Kunci utama (hanya untuk penggunaan internal)
+	Output more debug from Mega.	Lebih banyak keluaran debug dari Mega.
+	Delete files permanently rather than putting them into the trash.	Hapus berkas secara permanen alih-alih memindahkannya ke tempat sampah.
+	Use HTTPS for transfers.	Gunakan HTTPS untuk transfer.
+	API key for your pixeldrain account.	Kunci API akun pixeldrain Anda.
+	Root of the filesystem to use.	Akar sistem berkas yang digunakan.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Endpoint API yang dituju. Dalam sebagian besar kasus, boleh dibiarkan
+	The username of your proton account	Nama pengguna akun Proton Anda
+	The password of your proton account.	Kata sandi akun Proton Anda.
+	The mailbox password of your two-password proton account.	Kata sandi kotak surat akun Proton dua-kata-sandi Anda.
+	The 2FA code	Kode 2FA
+	The OTP secret key	Kunci rahasia OTP
+	Client uid key (internal use only)	Kunci UID klien (hanya untuk penggunaan internal)
+	Client access token key (internal use only)	Kunci token akses klien (hanya untuk penggunaan internal)
+	Client refresh token key (internal use only)	Kunci token penyegaran klien (hanya untuk penggunaan internal)
+	Client salted key pass key (internal use only)	Kata sandi kunci bergaram klien (hanya untuk penggunaan internal)
+	Return the file size before encryption	Kembalikan ukuran berkas sebelum enkripsi
+	The app version string 	String versi aplikasi
+	Create a new revision when filename conflict is detected	Buat revisi baru saat terjadi konflik nama berkas
+	Caches the files and folders metadata to reduce API calls	Cache metadata berkas dan folder untuk mengurangi panggilan API
+	URL of seafile host to connect to.	URL host Seafile yang dituju.
+	User name (usually email address).	Nama pengguna (biasanya alamat email).
+	Two-factor authentication ('true' if the account has 2FA enabled).	Autentikasi dua faktor (“true” jika akun memakai 2FA).
+	Name of the library.	Nama pustaka.
+	Library password (for encrypted libraries only).	Kata sandi pustaka (hanya untuk pustaka terenkripsi).
+	Should rclone create a library if it doesn't exist.	Apakah rclone membuat pustaka jika belum ada.
+	Authentication token.	Token autentikasi.
+	SSH host to connect to.	Host SSH yang dituju.
+	SSH username.	Nama pengguna SSH.
+	SSH port number.	Nomor port SSH.
+	SSH password, leave blank to use ssh-agent.	Kata sandi SSH; kosongkan untuk memakai ssh-agent.
+	Raw PEM-encoded private key.	Kunci privat berformat PEM, apa adanya.
+	Path to PEM-encoded private key file.	Jalur ke berkas kunci privat berformat PEM.
+	The passphrase to decrypt the PEM-encoded private key file.	Frasa sandi untuk mendekripsi berkas kunci privat PEM.
+	SSH public certificate for public certificate based authentication.	Sertifikat publik SSH untuk autentikasi berbasis sertifikat.
+	Optional path to public key file.	Jalur opsional ke berkas kunci publik.
+	Optional path to known_hosts file.	Jalur opsional ke berkas known_hosts.
+	Pin the server host key on first connection (Trust On First Use).	Sematkan kunci host server pada koneksi pertama (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Kunci host tersemat untuk remote ini, dipakai untuk memverifikasi server.
+	When set forces the usage of the ssh-agent.	Jika diatur, paksa penggunaan ssh-agent.
+	Enable the use of insecure ciphers and key exchange methods.	Izinkan cipher dan metode pertukaran kunci yang tidak aman.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Jangan jalankan perintah SSH untuk mengetahui apakah hash berkas di server tersedia.
+	Allow asking for SFTP password when needed.	Minta kata sandi SFTP bila diperlukan.
+	Override path used by SSH shell commands.	Timpa jalur yang dipakai perintah shell SSH.
+	Set the modified time on the remote if set.	Jika diatur, atur waktu ubah di remote.
+	The type of SSH shell on remote server, if any.	Jenis shell SSH di server, jika ada.
+	The command used to read MD5 hashes.	Perintah untuk membaca hash MD5.
+	The command used to read SHA-1 hashes.	Perintah untuk membaca hash SHA-1.
+	The command used to read CRC-32 hashes.	Perintah untuk membaca hash CRC-32.
+	The command used to read SHA-256 hashes.	Perintah untuk membaca hash SHA-256.
+	The command used to read BLAKE3 hashes.	Perintah untuk membaca hash BLAKE3.
+	The command used to read XXH3 hashes.	Perintah untuk membaca hash XXH3.
+	The command used to read XXH128 hashes.	Perintah untuk membaca hash XXH128.
+	Set to skip any symlinks and any other non regular files.	Aktifkan untuk melewati symlink dan berkas tak biasa lainnya.
+	Specifies the SSH2 subsystem on the remote host.	Menentukan subsistem SSH2 di host jarak jauh.
+	Specifies the path or command to run a sftp server on the remote host.	Menentukan jalur atau perintah untuk menjalankan server SFTP di host jarak jauh.
+	If set use fstat instead of stat.	Jika diatur, gunakan fstat alih-alih stat.
+	If set don't use concurrent reads.	Jika diatur, jangan gunakan baca bersamaan.
+	If set don't use concurrent writes.	Jika diatur, jangan gunakan tulis bersamaan.
+	Set this to use multi-thread (multi-connection) uploads.	Aktifkan untuk unggahan multi-utas (multi-koneksi).
+	Upload and download chunk size.	Ukuran potongan unggah dan unduh.
+	The maximum number of outstanding requests for one file	Jumlah maksimum permintaan tertunda untuk satu berkas
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	Jumlah maksimum koneksi SFTP bersamaan, 0 untuk tanpa batas.
+	Environment variables to pass to sftp and commands	Variabel lingkungan yang diteruskan ke sftp dan perintah
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Daftar cipher untuk enkripsi sesi, dipisahkan spasi, menurut urutan preferensi.
+	Space separated list of key exchange algorithms, ordered by preference.	Daftar algoritma pertukaran kunci, dipisahkan spasi, menurut urutan preferensi.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	Daftar algoritma MAC (kode autentikasi pesan), dipisahkan spasi, menurut urutan preferensi.
+	Space separated list of host key algorithms, ordered by preference.	Daftar algoritma kunci host, dipisahkan spasi, menurut urutan preferensi.
+	Path and arguments to external ssh binary.	Jalur dan argumen program ssh eksternal.
+	Set to enable server side copies using hardlinks.	Aktifkan untuk salinan sisi server menggunakan tautan keras.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL API daemon Sia, seperti http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Kata sandi API daemon Sia.
+	Siad User Agent	User-Agent Siad
+	SMB server hostname to connect to.	Nama host server SMB yang dituju.
+	SMB username.	Nama pengguna SMB.
+	SMB port number.	Nomor port SMB.
+	SMB password.	Kata sandi SMB.
+	Domain name for NTLM authentication.	Nama domain untuk autentikasi NTLM.
+	Service principal name.	Nama prinsipal layanan.
+	Workstation name sent in NTLM authentication.	Nama workstation yang dikirim dalam autentikasi NTLM.
+	Use Kerberos authentication.	Gunakan autentikasi Kerberos.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Sembunyikan share khusus (mis. print$) yang tidak seharusnya diakses pengguna.
+	Whether the server is configured to be case-insensitive.	Apakah server dikonfigurasi tidak peka huruf besar/kecil.
+	Path to the Kerberos credential cache (krb5cc).	Jalur ke cache kredensial Kerberos (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Token aplikasi yang mengidentifikasi aplikasi. Kunci API aplikasi ada di API
+	The username of the principal to operate as.	Nama pengguna prinsipal yang menjadi identitas tindakan.
+	The password for the user.	Kata sandi pengguna.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Jika diatur, rclone memakai folder ini sebagai akar untuk semua operasi. Misalnya,
+	The size of a single page for list commands. 1-500	Ukuran satu halaman untuk perintah daftar. 1-500
+	Azure Storage Account Name.	Nama akun penyimpanan Azure.
+	Read credentials from runtime (environment variables, CLI or MSI).	Baca kredensial saat berjalan (variabel lingkungan, CLI, atau MSI).
+	Storage Account Shared Key.	Kunci bersama akun penyimpanan.
+	SAS URL for container level access only.	URL SAS hanya untuk akses tingkat kontainer.
+	Storage Connection String.	String koneksi penyimpanan.
+	ID of the service principal's tenant. Also called its directory ID.	ID tenant prinsipal layanan, disebut juga ID direktori.
+	The ID of the client in use.	ID klien yang digunakan.
+	One of the service principal's client secrets	Salah satu rahasia klien prinsipal layanan
+	Path to a PEM or PKCS12 certificate file including the private key.	Jalur ke berkas sertifikat PEM atau PKCS12 yang berisi kunci privat.
+	Password for the certificate file (optional).	Kata sandi berkas sertifikat (opsional).
+	Send the certificate chain when using certificate auth.	Kirim rantai sertifikat saat autentikasi sertifikat.
+	User name (usually an email address)	Nama pengguna (biasanya alamat email)
+	The user's password	Kata sandi pengguna
+	Path to file containing credentials for use with a service principal.	Jalur ke berkas berisi kredensial prinsipal layanan.
+	Skip requesting Microsoft Entra instance metadata	Lewati permintaan metadata instans Microsoft Entra
+	Use a managed service identity to authenticate (only works in Azure).	Autentikasi dengan identitas layanan terkelola (hanya berfungsi di Azure).
+	Object ID of the user-assigned MSI to use, if any.	ID objek MSI yang ditetapkan pengguna, jika ada.
+	Azure resource ID of the user-assigned MSI to use, if any.	ID sumber daya Azure MSI yang ditetapkan pengguna, jika ada.
+	Uses local storage emulator if provided as 'true'.	Memakai emulator penyimpanan lokal jika diisi “true”.
+	Use Azure CLI tool az for authentication	Gunakan alat Azure CLI az untuk autentikasi
+	Endpoint for the service.	Endpoint layanan.
+	Azure Files Share Name.	Nama share Azure Files.
+	Upload chunk size.	Ukuran potongan unggah.
+	Max size for streamed files.	Ukuran maksimum berkas yang di-stream.
+	Remote to encrypt/decrypt.	Remote yang dienkripsi/didekripsi.
+	How to encrypt the filenames.	Cara mengenkripsi nama berkas.
+	Option to either encrypt directory names or leave them intact.	Apakah nama direktori dienkripsi atau dibiarkan utuh.
+	Password or pass phrase for encryption.	Kata sandi atau frasa sandi untuk enkripsi.
+	Password or pass phrase for salt.	Kata sandi atau frasa sandi untuk salt.
+	Deprecated: use --server-side-across-configs instead.	Usang: gunakan --server-side-across-configs sebagai gantinya.
+	For all files listed show how the names encrypt.	Untuk semua berkas yang didaftar, tampilkan cara nama dienkripsi.
+	Option to either encrypt file data or leave it unencrypted.	Apakah data berkas dienkripsi atau dibiarkan tidak terenkripsi.
+	If set this will pass bad blocks through as all 0.	Jika diatur, blok rusak diteruskan sebagai nol semua.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Jika diatur, crypt memunculkan galat saat menemukan nama berkas yang tidak bisa didekripsi.
+	How to encode the encrypted filename to text string.	Cara mengodekan nama berkas terenkripsi menjadi teks.
+	If this is set it will override the default suffix of ".bin".	Jika diatur, ini menggantikan akhiran bawaan “.bin”.
+	Email of your Filen account	Email akun Filen Anda
+	Password of your Filen account	Kata sandi akun Filen Anda
+	API Key for your Filen account	Kunci API akun Filen Anda
+	Concurrency for chunked uploads.	Konkurensi untuk unggahan berpotongan.
+	Master Keys (internal use only)	Kunci utama (hanya untuk penggunaan internal)
+	Private RSA Key (internal use only)	Kunci RSA privat (hanya untuk penggunaan internal)
+	Public RSA Key (internal use only)	Kunci RSA publik (hanya untuk penggunaan internal)
+	Authentication Version (internal use only)	Versi autentikasi (hanya untuk penggunaan internal)
+	UUID of Account Root Directory (internal use only)	UUID direktori akar akun (hanya untuk penggunaan internal)
+	API Access token	Token akses API
+	ID of the root folder	ID folder akar
+	Account ID	ID akun
+	Number of items to list in each call	Jumlah item per panggilan daftar
+	iCloud service to use.	Layanan iCloud yang digunakan.
+	Apple ID.	Apple ID.
+	Trust token for session authentication.	Token kepercayaan untuk autentikasi sesi.
+	Session cookies.	Cookie sesi.
+	Client ID for iCloud API access.	ID klien untuk akses API iCloud.
+	If set all writes will be discarded and reads will return an error	Jika diatur, semua penulisan dibuang dan pembacaan mengembalikan galat
+	Select between HTTP or HTTPS protocol.	Pilih antara HTTP atau HTTPS.
+	Domain+path of NetStorage host to connect to.	Domain dan jalur host NetStorage yang dituju.
+	Set the NetStorage account name	Atur nama akun NetStorage
+	Set the NetStorage account secret/G2O key for authentication.	Atur rahasia/kunci G2O akun NetStorage untuk autentikasi.
+	Get QingStor credentials from runtime.	Ambil kredensial QingStor saat berjalan.
+	QingStor Access Key ID.	ID kunci akses QingStor.
+	QingStor Secret Access Key (password).	Kunci akses rahasia QingStor (kata sandi).
+	Enter an endpoint URL to connection QingStor API.	Masukkan URL endpoint untuk menghubungi API QingStor.
+	Zone to connect to.	Zona yang dituju.
+	Number of connection retries.	Jumlah percobaan ulang koneksi.
+	Cutoff for switching to chunked upload.	Ambang untuk beralih ke unggahan berpotongan.
+	Chunk size to use for uploading.	Ukuran potongan untuk mengunggah.
+	URL of http host to connect to.	URL host HTTP yang dituju.
+	Name of the WebDAV site/service/software you are using.	Nama situs/layanan/perangkat lunak WebDAV yang Anda pakai.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Token bearer alih-alih pengguna/kata sandi (mis. Macaroon).
+	Command to run to get a bearer token.	Perintah yang dijalankan untuk mendapatkan token bearer.
+	Minimum time to sleep between API calls.	Jeda minimum antarpanggilan API.
+	Nextcloud upload chunk size.	Ukuran potongan unggah Nextcloud.
+	Exclude ownCloud shares	Kecualikan share ownCloud
+	Exclude ownCloud mounted storages	Kecualikan penyimpanan ter-mount ownCloud
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Jalur ke soket domain Unix untuk tersambung, alih-alih membuka koneksi TCP langsung
+	Preserve authentication on redirect.	Pertahankan autentikasi saat pengalihan.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Ambang untuk beralih ke unggahan berpotongan (<= 256 MiB) (usang).
+	Cutoff for switching to multipart copy.	Ambang untuk beralih ke salinan multipart.
+	Concurrency for multipart copy.	Konkurensi salinan multipart.
+	Global concurrency limit for multipart copy chunks.	Batas konkurensi global untuk potongan salinan multipart.
+	Whether to use the Copy Blob API when copying to the same storage account.	Apakah memakai API Copy Blob saat menyalin ke akun penyimpanan yang sama.
+	Size of blob list.	Ukuran daftar blob.
+	Use the Apache Arrow listing format.	Gunakan format daftar Apache Arrow.
+	Number of parallel shards to list a directory with.	Jumlah shard paralel untuk mendaftar direktori.
+	Access tier of blob: hot, cool, cold or archive.	Tingkat akses blob: hot, cool, cold, atau archive.
+	Delete archive tier blobs before overwriting.	Hapus blob tingkat arsip sebelum ditimpa.
+	Don't store MD5 checksum with object metadata.	Jangan simpan checksum MD5 dalam metadata objek.
+	How often internal memory buffer pools will be flushed. (no longer used)	Seberapa sering pool buffer memori internal dikosongkan. (tidak dipakai lagi)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	Apakah memakai buffer mmap di pool memori internal. (tidak dipakai lagi)
+	Public access level of a container: blob or container.	Tingkat akses publik kontainer: blob atau container.
+	Upload an empty object with a trailing slash when a new directory is created	Unggah objek kosong dengan garis miring di akhir saat direktori baru dibuat
+	Set if the storage account has a hierarchical namespace.	Aktifkan jika akun penyimpanan memiliki namespace hierarkis.
+	If set, don't attempt to check the container exists or create it.	Jika diatur, jangan periksa apakah kontainer ada atau membuatnya.
+	If set, do not do HEAD before GET when getting objects.	Jika diatur, jangan lakukan HEAD sebelum GET saat mengambil objek.
+	Set to specify how to deal with snapshots on blob deletion.	Atur cara menangani snapshot saat menghapus blob.
+	If set this will decompress gzip encoded objects.	Jika diatur, objek berkode gzip akan didekompresi.
+	Concurrency for multipart uploads and copies.	Konkurensi untuk unggahan dan salinan multipart.
+	Your FileLu Rclone key from My Account	Kunci Rclone FileLu Anda dari “My Account”
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Ambang untuk beralih ke unggahan berpotongan. Berkas yang lebih besar diunggah dalam potongan chunk_size.
+	Chunk size to use for uploading. Used for multipart uploads.	Ukuran potongan untuk mengunggah. Dipakai untuk unggahan multipart.
+	Token from https://www.linkbox.to/admin/account	Token dari https://www.linkbox.to/admin/account
+	Email for login	Email untuk masuk
+	Password for login	Kata sandi untuk masuk
+	Web API login token - set automatically.	Token login API web, diatur otomatis.
+	Username.	Nama pengguna.
+	Files will be uploaded in chunks this size.	Berkas akan diunggah dalam potongan sebesar ini.
+	Files and folders will be uploaded with this access permission (default private)	Berkas dan folder akan diunggah dengan izin akses ini (bawaan privat)
+	API key for accessing Quatrix account	Kunci API untuk mengakses akun Quatrix
+	Host name of Quatrix account	Nama host akun Quatrix
+	Wanted upload time for one chunk	Waktu unggah yang diinginkan untuk satu potongan
+	The minimal size for one chunk	Ukuran minimum satu potongan
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	Ukuran total maksimum semua potongan. Tidak boleh kurang dari 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	Hapus berkas secara permanen alih-alih memindahkannya ke tempat sampah
+	Skip project folders in operations	Lewati folder proyek dalam operasi
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	ID drive Anda, terlihat di pengaturan drive. Setiap drive memerlukan konfigurasi rclone tersendiri.
+	An API key for your account.	Kunci API untuk akun Anda.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Konkurensi untuk unggahan dan salinan multipart: jumlah potongan dari berkas yang sama yang ditransfer bersamaan.
+	Maximum amount of parts in a multipart upload.	Jumlah maksimum bagian dalam unggahan multipart.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Token JWT untuk operasi Shade FS. Jangan atur – rclone mengaturnya otomatis
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	Waktu kedaluwarsa token JWT. Jangan atur – rclone mengaturnya otomatis
+	Account ID or Application Key ID.	ID akun atau ID kunci aplikasi.
+	Application Key.	Kunci aplikasi.
+	A flag string for X-Bz-Test-Mode header for debugging.	String flag untuk header X-Bz-Test-Mode untuk debug.
+	Show file versions as they were at the specified time.	Tampilkan versi berkas seperti pada waktu yang ditentukan.
+	Permanently delete files on remote removal, otherwise hide files.	Hapus permanen berkas saat dihapus dari remote, jika tidak sembunyikan.
+	Disable checksums for large (> upload cutoff) files.	Nonaktifkan checksum untuk berkas besar (> ambang unggah).
+	Custom endpoint for downloads.	Endpoint khusus untuk unduhan.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Waktu hingga token otorisasi tautan publik kedaluwarsa, dalam s atau akhiran ms|s|m|h|d.
+	Set the number of days deleted files should be kept when creating a bucket.	Atur jumlah hari berkas terhapus disimpan saat membuat bucket.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	Jika memakai SSE-C, algoritma enkripsi sisi server untuk menyimpan objek ini di B2.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	Untuk SSE-C, Anda dapat memberi kunci rahasia dalam string yang kompatibel UTF-8 untuk mengenkripsi/mendekripsi data
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	Untuk SSE-C, Anda dapat memberi kunci rahasia dalam format Base64 untuk mengenkripsi/mendekripsi data
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	Jika memakai SSE-C, Anda dapat memberi checksum MD5 kunci rahasia (opsional).
+	Remote to cache.	Remote yang di-cache.
+	The URL of the Plex server.	URL server Plex.
+	The username of the Plex user.	Nama pengguna Plex.
+	The password of the Plex user.	Kata sandi pengguna Plex.
+	The plex token for authentication - auto set normally.	Token Plex untuk autentikasi; biasanya diatur otomatis.
+	Skip all certificate verification when connecting to the Plex server.	Lewati semua verifikasi sertifikat saat tersambung ke server Plex.
+	The size of a chunk (partial file data).	Ukuran satu potongan (bagian data berkas).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Berapa lama informasi struktur berkas (daftar direktori, ukuran, waktu, dll.) di-cache.
+	The total size that the chunks can take up on the local disk.	Ukuran total yang boleh dipakai potongan di disk lokal.
+	Directory to store file structure metadata DB.	Direktori untuk basis data metadata struktur berkas.
+	Directory to cache chunk files.	Direktori untuk berkas potongan yang di-cache.
+	Clear all the cached data for this remote on start.	Hapus semua data cache remote ini saat mulai.
+	How often should the cache perform cleanups of the chunk storage.	Seberapa sering cache membersihkan penyimpanan potongan.
+	How many times to retry a read from a cache storage.	Berapa kali mencoba ulang pembacaan dari cache.
+	How many workers should run in parallel to download chunks.	Berapa banyak pekerja yang mengunduh potongan secara paralel.
+	Disable the in-memory cache for storing chunks during streaming.	Nonaktifkan cache dalam memori untuk potongan selama streaming.
+	Limits the number of requests per second to the source FS (-1 to disable).	Membatasi permintaan per detik ke sistem berkas sumber (-1 untuk menonaktifkan).
+	Cache file data on writes through the FS.	Cache data berkas saat menulis lewat sistem berkas.
+	Directory to keep temporary files until they are uploaded.	Direktori untuk berkas sementara hingga diunggah.
+	How long should files be stored in local cache before being uploaded.	Berapa lama berkas disimpan di cache lokal sebelum diunggah.
+	How long to wait for the DB to be available - 0 is unlimited.	Berapa lama menunggu basis data tersedia – 0 berarti tanpa batas.
+	Remote to chunk/unchunk.	Remote yang berkasnya dipotong/disatukan.
+	Files larger than chunk size will be split in chunks.	Berkas yang lebih besar dari ukuran potongan akan dibagi menjadi potongan.
+	String format of chunk file names.	Format string nama berkas potongan.
+	Minimum valid chunk number. Usually 0 or 1.	Nomor potongan valid minimum, biasanya 0 atau 1.
+	Format of the metadata object or "none".	Format objek metadata atau “none”.
+	Choose how chunker handles hash sums.	Pilih cara chunker menangani jumlah hash.
+	Choose how chunker should handle files with missing or invalid chunks.	Pilih cara chunker menangani berkas dengan potongan hilang atau tidak valid.
+	Choose how chunker should handle temporary files during transactions.	Pilih cara chunker menangani berkas sementara selama transaksi.
+	Upstreams for combining	Upstream yang digabungkan
+	Remote to cache checksums for (e.g. myRemote:path).	Remote yang checksum-nya di-cache (mis. myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Waktu maksimum checksum disimpan di cache (0 = tanpa cache, off = selamanya).
+	Auto-update checksum for files smaller than this size (disabled by default).	Perbarui otomatis checksum berkas yang lebih kecil dari ukuran ini (bawaan nonaktif).
+	Choose your Auth Provider	Pilih penyedia autentikasi Anda
+	Object storage namespace	Namespace penyimpanan objek
+	Specify compartment OCID, if you need to list buckets.	Tentukan OCID compartment jika perlu mendaftar bucket.
+	Object storage Region	Region penyimpanan objek
+	Endpoint for Object storage API.	Endpoint API penyimpanan objek.
+	Path to OCI config file	Jalur ke berkas konfigurasi OCI
+	Profile name inside the oci config file	Nama profil di dalam berkas konfigurasi OCI
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	Kelas penyimpanan untuk objek baru. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Jumlah maksimum bagian dalam unggahan multipart.
+	Timeout for copy.	Batas waktu salin.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	Jika true, jangan batalkan unggahan saat gagal dan simpan semua bagian yang berhasil untuk pemulihan manual.
+	If true attempt to resume previously started multipart upload for the object.	Jika true, coba lanjutkan unggahan multipart objek yang sudah dimulai.
+	If set, don't attempt to check the bucket exists or create it.	Jika diatur, jangan periksa apakah bucket ada atau membuatnya.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	Untuk SSE-C, berkas berisi string Base64 dari kunci enkripsi AES-256 terkait
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	Untuk SSE-C, header opsional berisi kunci enkripsi 256-bit berkode Base64 yang dipakai untuk
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	Jika memakai SSE-C, header opsional berisi hash SHA256 kunci enkripsi berkode Base64
+	if using your own master key in vault, this header specifies the	jika memakai kunci utama sendiri di vault, header ini menentukan
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	Jika memakai SSE-C, header opsional yang menetapkan “AES256” sebagai algoritma enkripsi.
+	Choose your S3 provider.	Pilih penyedia S3 Anda.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	Ambil kredensial AWS saat berjalan (variabel lingkungan atau metadata EC2/ECS jika tidak ada).
+	AWS Access Key ID.	ID kunci akses AWS.
+	AWS Secret Access Key (password).	Kunci akses rahasia AWS (kata sandi).
+	Region to connect to.	Region yang dituju.
+	Endpoint for S3 API.	Endpoint API S3.
+	Location constraint - must be set to match the Region.	Batasan lokasi – harus cocok dengan region.
+	Canned ACL used when creating buckets and storing or copying objects.	ACL siap pakai saat membuat bucket dan menyimpan atau menyalin objek.
+	Canned ACL used when creating buckets.	ACL siap pakai saat membuat bucket.
+	Enables requester pays option when interacting with S3 bucket.	Mengaktifkan opsi peminta membayar saat berinteraksi dengan bucket S3.
+	The server-side encryption algorithm used when storing this object in S3.	Algoritma enkripsi sisi server untuk menyimpan objek ini di S3.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	Jika memakai SSE-C, algoritma enkripsi sisi server untuk menyimpan objek ini di S3.
+	If using KMS ID you must provide the ARN of Key.	Jika memakai ID KMS, Anda harus memberi ARN kunci.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	Untuk SSE-C, Anda dapat memberi kunci rahasia yang dipakai untuk mengenkripsi/mendekripsi data.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	Jika memakai SSE-C, Anda harus memberi kunci rahasia dalam format Base64 untuk mengenkripsi/mendekripsi data.
+	The storage class to use when storing new objects in S3.	Kelas penyimpanan untuk objek baru di S3.
+	Path to the shared credentials file.	Jalur ke berkas kredensial bersama.
+	Profile to use in the shared credentials file.	Profil yang dipakai dalam berkas kredensial bersama.
+	An AWS session token.	Token sesi AWS.
+	ARN of the IAM role to assume.	ARN peran IAM yang diambil.
+	Session name for assumed role.	Nama sesi untuk peran yang diambil.
+	Session duration for assumed role.	Durasi sesi untuk peran yang diambil.
+	External ID for assumed role.	ID eksternal untuk peran yang diambil.
+	If true use path style access if false use virtual hosted style.	Jika true pakai akses gaya jalur, jika false pakai gaya host virtual.
+	If true use v2 authentication.	Jika true gunakan autentikasi v2.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	Jika true gunakan endpoint dual-stack AWS S3 (dukungan IPv6).
+	If true use the AWS S3 accelerated endpoint.	Jika true gunakan endpoint dipercepat AWS S3.
+	If true, enables arn region support for the service.	Jika true, aktifkan dukungan region ARN untuk layanan.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	Jika true, jangan batalkan unggahan saat gagal dan simpan di S3 semua bagian yang berhasil untuk pemulihan manual.
+	Size of listing chunk (response list for each ListObject S3 request).	Ukuran potongan daftar (daftar tanggapan tiap permintaan ListObject S3).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Versi ListObjects yang dipakai: 1, 2, atau 0 untuk otomatis.
+	Whether to url encode listings: true/false/unset	Apakah daftar dikodekan untuk URL: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Jika diatur, jangan lakukan HEAD pada objek yang diunggah untuk memeriksa integritas.
+	Disable usage of http2 for S3 backends.	Nonaktifkan penggunaan http2 untuk backend S3.
+	Whether to use ETag in multipart uploads for verification	Apakah memakai ETag dalam unggahan multipart untuk verifikasi
+	Whether to use an unsigned payload in PutObject	Apakah memakai payload tanpa tanda tangan di PutObject
+	Whether to use a presigned request or PutObject for single part uploads	Apakah memakai permintaan pratandatangan atau PutObject untuk unggahan satu bagian
+	If true use AWS S3 data integrity protections.	Jika true gunakan perlindungan integritas data AWS S3.
+	Show deleted file markers when using versions.	Tampilkan penanda berkas terhapus saat memakai versi.
+	Set this if the backend might gzip objects.	Aktifkan jika backend mungkin mengompres objek dengan gzip.
+	Whether to send `Accept-Encoding: gzip` header.	Apakah mengirim header `Accept-Encoding: gzip`.
+	Suppress setting and reading of system metadata	Tahan pengaturan dan pembacaan metadata sistem
+	Endpoint for STS (deprecated).	Endpoint untuk STS (usang).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	Aktifkan jika rclone harus melaporkan galat BucketAlreadyExists saat membuat bucket.
+	Set if rclone should use multipart uploads.	Aktifkan jika rclone harus memakai unggahan multipart.
+	Set if the backend returns object versions oldest first.	Aktifkan jika backend mengembalikan versi objek dari yang tertua.
+	Set if rclone should add x-id URL parameters.	Aktifkan jika rclone harus menambahkan parameter URL x-id.
+	Set if rclone should include Accept-Encoding as part of the signature.	Aktifkan jika rclone harus menyertakan Accept-Encoding dalam tanda tangan.
+	Set to use AWS Directory Buckets	Aktifkan untuk memakai AWS Directory Buckets
+	Set to debug the SDK	Aktifkan untuk men-debug SDK
+	IBM API Key to be used to obtain IAM token	Kunci API IBM untuk memperoleh token IAM
+	IBM service instance id	ID instans layanan IBM
+	IBM IAM Endpoint to use for authentication.	Endpoint IAM IBM untuk autentikasi.
+	Object Lock mode to apply when uploading or copying objects.	Mode Object Lock yang diterapkan saat mengunggah atau menyalin objek.
+	Object Lock retention until date to apply when uploading or copying objects.	Tanggal retensi Object Lock yang diterapkan saat mengunggah atau menyalin objek.
+	Object Lock legal hold status to apply when uploading or copying objects.	Status penahanan hukum Object Lock yang diterapkan saat mengunggah atau menyalin objek.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	Izinkan menghapus atau mengubah objek yang dikunci dengan mode GOVERNANCE.
+	Enable Object Lock when creating new buckets.	Aktifkan Object Lock saat membuat bucket baru.
+	Set Object Lock via separate API calls after upload.	Atur Object Lock lewat panggilan API terpisah setelah unggah.
+	Whether the provider supports S3 Object Lock.	Apakah penyedia mendukung S3 Object Lock.
+	Sugarsync App ID.	ID aplikasi Sugarsync.
+	Sugarsync Access Key ID.	ID kunci akses Sugarsync.
+	Sugarsync Private Access Key.	Kunci akses privat Sugarsync.
+	Permanently delete files if true	Hapus berkas secara permanen jika true
+	Sugarsync refresh token.	Token penyegaran Sugarsync.
+	Sugarsync authorization.	Otorisasi Sugarsync.
+	Sugarsync authorization expiry.	Kedaluwarsa otorisasi Sugarsync.
+	Sugarsync user.	Pengguna Sugarsync.
+	Sugarsync root id.	ID akar Sugarsync.
+	Sugarsync deleted folder id.	ID folder terhapus Sugarsync.
+	Get swift credentials from environment variables in standard OpenStack form.	Ambil kredensial Swift dari variabel lingkungan dalam bentuk standar OpenStack.
+	User name to log in (OS_USERNAME).	Nama pengguna untuk masuk (OS_USERNAME).
+	API key or password (OS_PASSWORD).	Kunci API atau kata sandi (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	URL autentikasi server (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ID pengguna untuk masuk – opsional – kebanyakan sistem swift memakai nama pengguna dan membiarkan ini kosong (auth v3) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Domain pengguna – opsional (auth v3) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Nama tenant – opsional untuk auth v1, selain itu ini atau tenant_id wajib (OS_TENANT_NAME atau OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	ID tenant – opsional untuk auth v1, selain itu ini atau tenant wajib (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Domain tenant – opsional (auth v3) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Nama region – opsional (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	URL penyimpanan – opsional (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Token autentikasi dari autentikasi lain – opsional (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID kredensial aplikasi (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Nama kredensial aplikasi (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Rahasia kredensial aplikasi (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion – opsional – atur ke 1, 2, atau 3 jika URL autentikasi tidak memiliki versi (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Jenis endpoint yang dipilih dari katalog layanan (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	Jika true, jangan batalkan unggahan saat gagal.
+	The storage policy to use when creating a new container.	Kebijakan penyimpanan saat membuat kontainer baru.
+	When paginating, always fetch unless we received an empty page.	Saat paginasi, selalu ambil kecuali menerima halaman kosong.
+	When paginating, fetch if the current page is within this percentage of the limit.	Saat paginasi, ambil jika halaman saat ini berada dalam persentase batas ini.
+	Above this size files will be chunked.	Berkas di atas ukuran ini akan dipotong.
+	Don't chunk files during streaming upload.	Jangan potong berkas selama unggahan streaming.
+	Disable support for static and dynamic large objects	Nonaktifkan dukungan objek besar statis dan dinamis
+	Choose destination for large object segments	Pilih tujuan untuk segmen objek besar
+	List of space separated upstreams.	Daftar upstream dipisahkan spasi.
+	Policy to choose upstream on ACTION category.	Kebijakan memilih upstream untuk kategori ACTION.
+	Policy to choose upstream on CREATE category.	Kebijakan memilih upstream untuk kategori CREATE.
+	Policy to choose upstream on SEARCH category.	Kebijakan memilih upstream untuk kategori SEARCH.
+	Cache time of usage and free space (in seconds).	Waktu cache penggunaan dan ruang kosong (dalam detik).
+	Minimum viable free space for lfs/eplfs policies.	Ruang kosong minimum yang layak untuk kebijakan lfs/eplfs.
+	Remote to compress.	Remote yang dikompresi.
+	Compression mode.	Mode kompresi.
+	GZIP (levels -2 to 9):	GZIP (tingkat -2 hingga 9):
+	Some remotes don't allow the upload of files with unknown size.	Beberapa remote tidak mengizinkan unggahan berkas berukuran tidak diketahui.
+	OAuth Client Id.	ID klien OAuth.
+	OAuth Client Secret.	Rahasia klien OAuth.
+	OAuth Access Token as a JSON blob.	Token akses OAuth sebagai blob JSON.
+	Auth server URL.	URL server autentikasi.
+	Token server url.	URL server token.
+	Use client credentials OAuth flow.	Gunakan alur OAuth kredensial klien.
+	Upload chunk size (< 150Mi).	Ukuran potongan unggah (< 150Mi).
+	Impersonate this user when using a business account.	Bertindak sebagai pengguna ini saat memakai akun bisnis.
+	Team admin ID to use when performing actions as a team administrator.	ID admin tim yang dipakai saat bertindak sebagai administrator tim.
+	Instructs rclone to work on individual shared files.	Menyuruh rclone bekerja pada berkas bersama satu per satu.
+	Instructs rclone to work on shared folders.	Menyuruh rclone bekerja pada folder bersama.
+	Instructs rclone to skip all shared folders.	Menyuruh rclone melewati semua folder bersama.
+	Instructs rclone to skip shared folders not owned by the current user.	Menyuruh rclone melewati folder bersama yang bukan milik pengguna saat ini.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Tentukan ID namespace Dropbox lain sebagai akar semua jalur.
+	Comma separated list of preferred formats for exporting files	Daftar format pilihan untuk mengekspor berkas, dipisahkan koma
+	Skip exportable files in all listings.	Lewati berkas yang dapat diekspor di semua daftar.
+	Show all exportable files in listings.	Tampilkan semua berkas yang dapat diekspor dalam daftar.
+	Upload file batching sync|async|off.	Pengelompokan unggahan berkas: sync|async|off.
+	Max number of files in upload batch.	Jumlah maksimum berkas dalam batch unggahan.
+	Max time to allow an idle upload batch before uploading.	Waktu maksimum batch unggahan menganggur sebelum diunggah.
+	Max time to wait for a batch to finish committing. (no longer used)	Waktu maksimum menunggu batch selesai di-commit. (tidak dipakai lagi)
+	Set to make the Google Photos backend read only.	Aktifkan agar backend Google Foto hanya baca.
+	Set to read the size of media items.	Aktifkan untuk membaca ukuran item media.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Hanya unduh foto yang diunggah setelah tahun yang ditentukan.
+	Also view and download archived media.	Tampilkan dan unduh juga media yang diarsipkan.
+	Use the gphotosdl proxy for downloading the full resolution images	Gunakan proksi gphotosdl untuk mengunduh gambar resolusi penuh
+	Access permissions that rclone should use when requesting access from HiDrive.	Izin akses yang dipakai rclone saat meminta akses dari HiDrive.
+	User-level that rclone should use when requesting access from HiDrive.	Tingkat pengguna yang dipakai rclone saat meminta akses dari HiDrive.
+	The root/parent folder for all paths.	Folder akar/induk untuk semua jalur.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Jangan ambil jumlah objek dalam direktori kecuali benar-benar perlu.
+	Chunksize for chunked uploads.	Ukuran potongan untuk unggahan berpotongan.
+	Cutoff/Threshold for chunked uploads.	Ambang untuk unggahan berpotongan.
+	Size of listing chunk 1-1000.	Ukuran potongan daftar 1-1000.
+	Cutoff for switching to resumable upload.	Ambang untuk beralih ke unggahan yang dapat dilanjutkan.
+	Email of your Internxt account.	Email akun Internxt Anda.
+	Mnemonic (internal use only)	Mnemonik (hanya untuk penggunaan internal)
+	Skip hash validation when downloading files.	Lewati validasi hash saat mengunduh berkas.
+	Cutoff for switching to multipart upload.	Ambang untuk beralih ke unggahan multipart.
+	Chunk size for multipart uploads.	Ukuran potongan untuk unggahan multipart.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Berkas yang lebih besar di-cache di disk untuk menghitung MD5 bila perlu.
+	Only show files that are in the trash.	Hanya tampilkan berkas di tempat sampah.
+	Files bigger than this can be resumed if the upload fail's.	Berkas yang lebih besar dapat dilanjutkan jika unggahan gagal.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Hindari pemversian sisi server dengan menghapus dan membuat ulang berkas alih-alih menimpanya.
+	The folder to use as root.	Folder yang dipakai sebagai akar.
+	ID of the kDrive to use.	ID kDrive yang digunakan.
+	Files above this size are uploaded in chunks of this size.	Berkas di atas ukuran ini diunggah dalam potongan sebesar ini.
+	The API endpoint to use.	Endpoint API yang digunakan.
+	User name (usually email).	Nama pengguna (biasanya email).
+	Skip full upload if there is another file with same data hash.	Lewati unggahan penuh jika ada berkas lain dengan hash data yang sama.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Daftar pola nama berkas yang layak dipercepat (unggah lewat hash), dipisahkan koma.
+	This option allows you to disable speedup (put by hash) for large files.	Opsi ini memungkinkan menonaktifkan percepatan (unggah lewat hash) untuk berkas besar.
+	Files larger than the size given below will always be hashed on disk.	Berkas yang lebih besar dari ukuran di bawah selalu di-hash di disk.
+	What should copy do if file checksum is mismatched or invalid.	Apa yang dilakukan salin jika checksum berkas tidak cocok atau tidak valid.
+	HTTP user agent used internally by client.	User-Agent HTTP yang dipakai klien secara internal.
+	Comma separated list of internal maintenance flags.	Daftar flag pemeliharaan internal, dipisahkan koma.
+	Choose national cloud region for OneDrive.	Pilih region cloud nasional untuk OneDrive.
+	The tenant URL for non-admin OneDrive access.	URL tenant untuk akses OneDrive non-admin.
+	The SharePoint API version to use with tenant_url.	Versi API SharePoint yang dipakai dengan tenant_url.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Ukuran potongan unggah – harus kelipatan 320k (327.680 byte).
+	The ID of the drive to use.	ID drive yang digunakan.
+	The type of the drive (personal | business | documentLibrary).	Jenis drive (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	Atur cakupan yang diminta rclone.
+	Disable the request for Sites.Read.All permission.	Nonaktifkan permintaan izin Sites.Read.All.
+	Set to make OneNote files show up in directory listings.	Aktifkan agar berkas OneNote muncul dalam daftar direktori.
+	Size of listing chunk.	Ukuran potongan daftar.
+	Remove all versions on modifying operations.	Hapus semua versi pada operasi yang mengubah.
+	Permanently delete files on removal.	Hapus berkas secara permanen saat dihapus.
+	Set the scope of the links created by the link command.	Atur cakupan tautan yang dibuat perintah link.
+	Set the type of the links created by the link command.	Atur jenis tautan yang dibuat perintah link.
+	Set the password for links created by the link command.	Atur kata sandi untuk tautan yang dibuat perintah link.
+	Specify the hash in use for the backend.	Tentukan hash yang dipakai backend.
+	Allows download of files the server thinks has a virus.	Mengizinkan unduhan berkas yang dianggap server mengandung virus.
+	If set rclone will use delta listing to implement recursive listings.	Jika diatur, rclone memakai daftar delta untuk daftar rekursif.
+	Control whether permissions should be read or written in metadata.	Mengatur apakah izin dibaca atau ditulis dalam metadata.
+	Fill in for rclone to use a non root folder as its starting point.	Isi agar rclone memakai folder selain akar sebagai titik awal.
+	Hostname to connect to.	Nama host yang dituju.
+	Your pcloud username.	Nama pengguna pCloud Anda.
+	Your pcloud password.	Kata sandi pCloud Anda.
+	Pikpak username.	Nama pengguna PikPak.
+	Pikpak password.	Kata sandi PikPak.
+	Device ID used for authorization.	ID perangkat untuk otorisasi.
+	HTTP user agent for pikpak.	User-Agent HTTP untuk PikPak.
+	Send files to the trash instead of deleting permanently.	Pindahkan berkas ke tempat sampah alih-alih menghapus permanen.
+	Use original file links instead of media links.	Gunakan tautan berkas asli alih-alih tautan media.
+	Files bigger than this will be cached on disk to calculate hash if required.	Berkas yang lebih besar di-cache di disk untuk menghitung hash bila perlu.
+	API Key.	Kunci API.
+	Endpoint for API calls.	Endpoint untuk panggilan API.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	Atur User-Agent sesuai versi resmi klien Yandex Disk. Dapat membantu kinerja unggah.
+	Wait this long after an upload before setting the modification time.	Tunggu selama ini setelah unggah sebelum mengatur waktu ubah.
+	Use the application folder as the root.	Gunakan folder aplikasi sebagai akar.
+	Zoho region to connect to.	Region Zoho yang dituju.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Ambang untuk beralih ke API unggah berkas besar (>= 10 MiB).
+	Max number of API transactions per second.	Jumlah maksimum transaksi API per detik.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	Jumlah panggilan API yang boleh beruntun tanpa jeda, untuk --zoho-tpslimit.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	Maksimum daftar folder YANG SAMA per --zoho-list-folder-window.
+	The window for --zoho-list-folder-limit.	Jendela untuk --zoho-list-folder-limit.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	Daftar folder yang sama yang boleh beruntun sebelum --zoho-list-folder-limit memperlambatnya.
+	Box App config.json location	Lokasi config.json aplikasi Box
+	Box App config.json contents.	Isi config.json aplikasi Box.
+	Box App Primary Access Token	Token akses utama aplikasi Box
+	Cutoff for switching to multipart upload (>= 50 MiB).	Ambang untuk beralih ke unggahan multipart (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Jumlah maksimum percobaan commit berkas multipart.
+	Only show items owned by the login (email address) passed in.	Hanya tampilkan item milik login (alamat email) yang diberikan.
+	Impersonate this user ID when using a service account.	Bertindak sebagai ID pengguna ini saat memakai akun layanan.
+	Remote to wrap to read archives from.	Remote yang dibungkus untuk membaca arsip.
+	Google Application Client Id	ID klien aplikasi Google
+	Google Application Client Secret	Rahasia klien aplikasi Google
+	Comma separated list of scopes that rclone should use when requesting access from drive.	Daftar cakupan yang dipakai rclone saat meminta akses dari Drive, dipisahkan koma.
+	Service Account Credentials JSON file path.	Jalur berkas JSON kredensial akun layanan.
+	Service Account Credentials JSON blob.	Kredensial akun layanan sebagai blob JSON.
+	ID of the Shared Drive (Team Drive).	ID Drive Bersama (Team Drive).
+	Only consider files owned by the authenticated user.	Hanya pertimbangkan berkas milik pengguna terautentikasi.
+	Server side copy contents of shortcuts instead of the shortcut.	Salin di sisi server isi pintasan alih-alih pintasannya.
+	Skip google documents in all listings.	Lewati dokumen Google di semua daftar.
+	Show all Google Docs including non-exportable ones in listings.	Tampilkan semua Google Docs termasuk yang tidak dapat diekspor dalam daftar.
+	Skip checksums on Google photos and videos only.	Lewati checksum hanya pada foto dan video Google.
+	Only show files that are shared with me.	Hanya tampilkan berkas yang dibagikan dengan saya.
+	Only show files that are starred.	Hanya tampilkan berkas berbintang.
+	Deprecated: See export_formats.	Usang: lihat export_formats.
+	Comma separated list of preferred formats for downloading Google docs.	Daftar format pilihan untuk mengunduh dokumen Google, dipisahkan koma.
+	Comma separated list of preferred formats for uploading Google docs.	Daftar format pilihan untuk mengunggah dokumen Google, dipisahkan koma.
+	Allow the filetype to change when uploading Google docs.	Izinkan jenis berkas berubah saat mengunggah dokumen Google.
+	Use file created date instead of modified date.	Gunakan tanggal berkas dibuat alih-alih tanggal ubah.
+	Use date file was shared instead of modified date.	Gunakan tanggal berkas dibagikan alih-alih tanggal ubah.
+	Size of listing chunk 100-1000, 0 to disable.	Ukuran potongan daftar 100-1000, 0 untuk menonaktifkan.
+	Impersonate this user when using a service account.	Bertindak sebagai pengguna ini saat memakai akun layanan.
+	Deprecated: No longer needed.	Usang: tidak diperlukan lagi.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	Aktifkan agar berkas yang mengembalikan cannotDownloadAbusiveFile bisa diunduh.
+	Keep new head revision of each file forever.	Simpan revisi head baru setiap berkas selamanya.
+	Show sizes as storage quota usage, not actual size.	Tampilkan ukuran sebagai pemakaian kuota, bukan ukuran sebenarnya.
+	If Object's are greater, use drive v2 API to download.	Jika objek lebih besar, gunakan API drive v2 untuk mengunduh.
+	Number of API calls to allow without sleeping.	Jumlah panggilan API yang diizinkan tanpa jeda.
+	Disable drive using http2.	Nonaktifkan http2 untuk drive.
+	Make upload limit errors be fatal.	Jadikan galat batas unggah fatal.
+	Make download limit errors be fatal.	Jadikan galat batas unduh fatal.
+	If set skip shortcut files.	Jika diatur, lewati berkas pintasan.
+	If set skip dangling shortcut files.	Jika diatur, lewati berkas pintasan yatim.
+	Resource key for accessing a link-shared file.	Kunci sumber daya untuk mengakses berkas yang dibagikan lewat tautan.
+	Work around a bug in Google Drive listing.	Atasi bug dalam daftar Google Drive.
+	Control whether owner should be read or written in metadata.	Mengatur apakah pemilik dibaca atau ditulis dalam metadata.
+	Control whether labels should be read or written in metadata.	Mengatur apakah label dibaca atau ditulis dalam metadata.
+	Whether the request should enforce expansive access rules.	Apakah permintaan harus menerapkan aturan akses yang diperluas.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	Ambil kredensial IAM saat berjalan (variabel lingkungan atau metadata instans jika tidak ada).
+	Project number.	Nomor proyek.
+	User project.	Proyek pengguna.
+	Short-lived access token.	Token akses berumur pendek.
+	Access public buckets and objects without credentials.	Akses bucket dan objek publik tanpa kredensial.
+	Access Control List for new objects.	Daftar kontrol akses untuk objek baru.
+	Access Control List for new buckets.	Daftar kontrol akses untuk bucket baru.
+	Access checks should use bucket-level IAM policies.	Pemeriksaan akses harus memakai kebijakan IAM tingkat bucket.
+	Location for the newly created buckets.	Lokasi untuk bucket yang baru dibuat.
+	The storage class to use when storing objects in Google Cloud Storage.	Kelas penyimpanan untuk objek di Google Cloud Storage.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Endpoint khusus untuk API penyimpanan. Kosongkan untuk memakai bawaan penyedia.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	Ambil kredensial IAM GCP saat berjalan (variabel lingkungan atau metadata instans jika tidak ada).

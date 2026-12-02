@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Français, for the New Connection dialog. Embedded after fr.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Distant
+	Description	Description
+	Namenode	NameNode
+	Service principal name	Nom principal de service
+	Data transfer protection	Protection du transfert de données
+	Encoding	Encodage
+	Nounc	Sans UNC
+	Copy links	Copier les liens
+	Links	Liens
+	Skip links	Ignorer les liens
+	Skip specials	Ignorer les fichiers spéciaux
+	Zero size links	Liens de taille nulle
+	Unicode normalization	Normalisation Unicode
+	No check updated	Ne pas vérifier les modifications
+	One file system	Un seul système de fichiers
+	Case sensitive	Sensible à la casse
+	Case insensitive	Insensible à la casse
+	No clone	Ne pas cloner
+	No preallocate	Ne pas préallouer
+	No sparse	Pas de fichiers creux
+	No set modtime	Ne pas définir la date de modification
+	Metadata restore special bits	Restaurer les bits spéciaux depuis les métadonnées
+	Fatal if no space	Échec si l’espace manque
+	Time type	Type d’heure
+	Hashes	Hachages
+	Access grant	Autorisation d’accès
+	Satellite address	Adresse du satellite
+	Api key	Clé d’API
+	Passphrase	Phrase secrète
+	Cloud name	Nom du cloud
+	Api secret	Secret d’API
+	Upload prefix	Préfixe d’envoi
+	Upload preset	Préréglage d’envoi
+	Eventually consistent delay	Délai de cohérence
+	Adjust media files extensions	Ajuster les extensions des médias
+	Media extensions	Extensions des médias
+	Doi	DOI
+	Doi resolver api url	URL de l’API du résolveur DOI
+	Workspace id	ID de l’espace de travail
+	Api url	URL de l’API
+	Upload concurrency	Envois simultanés
+	Shared folder	Dossier partagé
+	File password	Mot de passe du fichier
+	Folder password	Mot de passe du dossier
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID du dossier racine
+	Permanent token	Jeton permanent
+	Token	Jeton
+	Token expiry	Expiration du jeton
+	Version	Version
+	Site	Site
+	Host	Hôte
+	User	Utilisateur
+	Pass	Mot de passe
+	Tls	TLS
+	Explicit tls	TLS explicite
+	Concurrency	Simultanéité
+	No check certificate	Ne pas vérifier le certificat
+	Disable epsv	Désactiver EPSV
+	Disable mlsd	Désactiver MLSD
+	Disable utf8	Désactiver UTF-8
+	Writing mdtm	Écrire MDTM
+	Force list hidden	Lister les éléments cachés
+	Idle timeout	Délai d’inactivité
+	Close timeout	Délai de fermeture
+	Tls cache size	Taille du cache TLS
+	Disable tls13	Désactiver TLS 1.3
+	Allow insecure tls ciphers	Autoriser les chiffrements TLS non sûrs
+	Shut timeout	Délai d’arrêt
+	Ask password	Demander le mot de passe
+	Socks proxy	Proxy SOCKS
+	Http proxy	Proxy HTTP
+	No check upload	Ne pas vérifier l’envoi
+	Headers	En-têtes
+	No slash	Sans barre oblique
+	No head	Sans HEAD
+	No head size	Taille sans HEAD
+	No head time	Date sans HEAD
+	No escape	Sans échappement
+	Public key	Clé publique
+	Private key	Clé privée
+	Only signed	Signées uniquement
+	Versions	Versions
+	Upload tags	Étiquettes d’envoi
+	Access key id	ID de clé d’accès
+	Front endpoint	Point de terminaison frontal
+	Item metadata	Métadonnées de l’élément
+	Item derive	Dériver l’élément
+	Disable checksum	Désactiver la somme de contrôle
+	Wait archive	Attendre l’archivage
+	Mountid	ID du montage
+	Setmtime	Définir la date de modification
+	2fa	2FA
+	Session id	ID de session
+	Master key	Clé maîtresse
+	Debug	Débogage
+	Hard delete	Suppression définitive
+	Use https	Utiliser HTTPS
+	Mailbox password	Mot de passe de la boîte aux lettres
+	Otp secret key	Clé secrète OTP
+	Client uid	UID du client
+	Client access token	Jeton d’accès du client
+	Client refresh token	Jeton d’actualisation du client
+	Client salted key pass	Mot de passe salé de la clé du client
+	Original file size	Taille d’origine du fichier
+	App version	Version de l’app
+	Replace existing draft	Remplacer le brouillon existant
+	Enable caching	Activer le cache
+	Library	Bibliothèque
+	Library key	Clé de la bibliothèque
+	Create library	Créer la bibliothèque
+	Auth token	Jeton d’authentification
+	Key pem	Clé PEM
+	Key file	Fichier de clé
+	Key file pass	Mot de passe du fichier de clé
+	Pubkey	Clé publique
+	Pubkey file	Fichier de clé publique
+	Known hosts file	Fichier known_hosts
+	Pin host key	Épingler la clé d’hôte
+	Host keys	Clés d’hôte
+	Key use agent	Clé via l’agent
+	Use insecure cipher	Utiliser un chiffrement non sûr
+	Disable hashcheck	Désactiver la vérification du hachage
+	Path override	Remplacer le chemin
+	Set modtime	Définir la date de modification
+	Shell type	Type de shell
+	Md5sum command	Commande MD5
+	Sha1sum command	Commande SHA-1
+	Crc32sum command	Commande CRC-32
+	Sha256sum command	Commande SHA-256
+	Blake3sum command	Commande BLAKE3
+	Xxh3sum command	Commande XXH3
+	Xxh128sum command	Commande XXH128
+	Subsystem	Sous-système
+	Server command	Commande du serveur
+	Use fstat	Utiliser fstat
+	Disable concurrent reads	Désactiver les lectures simultanées
+	Disable concurrent writes	Désactiver les écritures simultanées
+	Multithread upload	Envoi multithread
+	Chunk size	Taille des blocs
+	Connections	Connexions
+	Set env	Variables d’environnement
+	Ciphers	Chiffrements
+	Key exchange	Échange de clés
+	Macs	MAC
+	Host key algorithms	Algorithmes de clé d’hôte
+	Ssh	SSH
+	Copy is hardlink	Copier par lien physique
+	Api password	Mot de passe d’API
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	Poste de travail
+	Use kerberos	Utiliser Kerberos
+	Hide special share	Masquer les partages spéciaux
+	Kerberos ccache	Cache Kerberos
+	App token	Jeton de l’app
+	Root folder slug	Slug du dossier racine
+	List page size	Taille des pages de liste
+	Account	Compte
+	Env auth	Authentification par l’environnement
+	Key	Clé
+	Sas url	URL SAS
+	Connection string	Chaîne de connexion
+	Client id	ID client
+	Client secret	Secret client
+	Client certificate path	Chemin du certificat client
+	Client certificate password	Mot de passe du certificat client
+	Client send certificate chain	Envoyer la chaîne de certificats
+	Service principal file	Fichier du principal de service
+	Disable instance discovery	Désactiver la découverte d’instance
+	Use msi	Utiliser MSI
+	Msi object id	ID d’objet MSI
+	Msi client id	ID client MSI
+	Msi mi res id	ID de ressource MSI
+	Use emulator	Utiliser l’émulateur
+	Use az	Utiliser az
+	Share name	Nom du partage
+	Max stream size	Taille maximale de flux
+	Filename encryption	Chiffrement des noms de fichiers
+	Directory name encryption	Chiffrement des noms de dossiers
+	Password2	Mot de passe 2
+	Server side across configs	Côté serveur entre configurations
+	Show mapping	Afficher la correspondance
+	No data encryption	Sans chiffrement des données
+	Pass bad blocks	Laisser passer les blocs défectueux
+	Strict names	Noms stricts
+	Filename encoding	Encodage des noms de fichiers
+	Suffix	Suffixe
+	Email	E-mail
+	Master keys	Clés maîtresses
+	Auth version	Version d’authentification
+	Base folder uuid	UUID du dossier de base
+	Access token	Jeton d’accès
+	Account id	ID du compte
+	List chunk	Bloc de liste
+	Apple id	Identifiant Apple
+	Trust token	Jeton de confiance
+	Cookies	Cookies
+	Discard	Ignorer
+	Protocol	Protocole
+	Secret	Secret
+	Zone	Zone
+	Connection retries	Nouvelles tentatives de connexion
+	Upload cutoff	Seuil d’envoi
+	Bearer token	Jeton bearer
+	Bearer token command	Commande du jeton bearer
+	Pacer min sleep	Pause minimale entre appels
+	Nextcloud chunk size	Taille des blocs Nextcloud
+	Owncloud exclude shares	Exclure les partages ownCloud
+	Owncloud exclude mounts	Exclure les montages ownCloud
+	Unix socket	Socket Unix
+	Auth redirect	Authentification lors des redirections
+	Copy cutoff	Seuil de copie
+	Copy concurrency	Simultanéité de copie
+	Copy total concurrency	Simultanéité totale de copie
+	Use copy blob	Utiliser Copy Blob
+	Use arrow list	Utiliser les listes Arrow
+	List parallelism	Parallélisme des listes
+	Access tier	Niveau d’accès
+	Archive tier delete	Supprimer le niveau archive
+	Memory pool flush time	Intervalle de vidage du pool mémoire
+	Memory pool use mmap	mmap dans le pool mémoire
+	Public access	Accès public
+	Directory markers	Marqueurs de dossier
+	Hns	HNS
+	No check container	Ne pas vérifier le conteneur
+	No head object	Pas de HEAD sur les objets
+	Delete snapshots	Supprimer les instantanés
+	Decompress	Décompresser
+	Web token	Jeton web
+	Access	Accès
+	Effective upload time	Durée d’envoi effective
+	Minimal chunk size	Taille minimale des blocs
+	Maximal summary chunk size	Taille totale maximale des blocs
+	Skip project folders	Ignorer les dossiers de projet
+	Drive id	ID du lecteur
+	Max upload parts	Nombre maximal de parties
+	Test mode	Mode test
+	Version at	Version à la date
+	Download url	URL de téléchargement
+	Download auth duration	Durée de l’autorisation de téléchargement
+	Lifecycle	Cycle de vie
+	Sse customer algorithm	Algorithme de clé client SSE
+	Sse customer key	Clé client SSE
+	Sse customer key base64	Clé client SSE (Base64)
+	Sse customer key md5	MD5 de la clé client SSE
+	Plex url	URL Plex
+	Plex username	Nom d’utilisateur Plex
+	Plex password	Mot de passe Plex
+	Plex token	Jeton Plex
+	Plex insecure	Plex non sécurisé
+	Info age	Âge des informations
+	Chunk total size	Taille totale des blocs
+	Db path	Chemin de la base de données
+	Chunk path	Chemin des blocs
+	Db purge	Purger la base de données
+	Chunk clean interval	Intervalle de nettoyage des blocs
+	Read retries	Nouvelles tentatives de lecture
+	Workers	Travailleurs
+	Chunk no memory	Blocs sans mémoire
+	Rps	Requêtes par seconde
+	Writes	Écritures
+	Tmp upload path	Chemin d’envoi temporaire
+	Tmp wait time	Attente temporaire
+	Db wait time	Attente de la base de données
+	Name format	Format des noms
+	Start from	Commencer à
+	Meta format	Format des métadonnées
+	Hash type	Type de hachage
+	Fail hard	Échouer franchement
+	Transactions	Transactions
+	Upstreams	Amonts
+	Max age	Âge maximal
+	Auto size	Taille automatique
+	Namespace	Espace de noms
+	Compartment	Compartiment
+	Config file	Fichier de configuration
+	Config profile	Profil de configuration
+	Storage tier	Niveau de stockage
+	Copy timeout	Délai de copie
+	Leave parts on error	Garder les parties en cas d’erreur
+	Attempt resume upload	Tenter de reprendre l’envoi
+	No check bucket	Ne pas vérifier le bucket
+	Sse customer key file	Fichier de clé client SSE
+	Sse customer key sha256	SHA256 de la clé client SSE
+	Sse kms key id	ID de clé SSE KMS
+	Location constraint	Contrainte d’emplacement
+	Acl	ACL
+	Bucket acl	ACL du bucket
+	Requester pays	Paiement par le demandeur
+	Server side encryption	Chiffrement côté serveur
+	Storage class	Classe de stockage
+	Shared credentials file	Fichier d’identifiants partagés
+	Profile	Profil
+	Session token	Jeton de session
+	Role arn	ARN du rôle
+	Role session name	Nom de session du rôle
+	Role session duration	Durée de session du rôle
+	Role external id	ID externe du rôle
+	Force path style	Forcer le style chemin
+	V2 auth	Authentification V2
+	Use dual stack	Utiliser la double pile
+	Use accelerate endpoint	Utiliser le point de terminaison accéléré
+	Use arn region	Utiliser la région de l’ARN
+	List version	Version de liste
+	List url encode	Encoder les listes pour URL
+	Disable http2	Désactiver HTTP/2
+	Use multipart etag	Utiliser l’ETag multipartie
+	Use unsigned payload	Utiliser une charge non signée
+	Use presigned request	Utiliser une requête présignée
+	Use data integrity protections	Utiliser la protection de l’intégrité des données
+	Version deleted	Versions supprimées
+	Might gzip	Peut-être gzip
+	Use accept encoding gzip	Utiliser Accept-Encoding gzip
+	No system metadata	Sans métadonnées système
+	Sts endpoint	Point de terminaison STS
+	Use already exists	Utiliser « existe déjà »
+	Use multipart uploads	Utiliser les envois multiparties
+	List versions oldest first	Versions les plus anciennes d’abord
+	Use x id	Utiliser x-id
+	Sign accept encoding	Signer Accept-Encoding
+	Directory bucket	Bucket de répertoire
+	Sdk log mode	Mode de journal du SDK
+	Ibm api key	Clé d’API IBM
+	Ibm resource instance id	ID d’instance de ressource IBM
+	Ibm iam endpoint	Point de terminaison IAM IBM
+	Object lock mode	Mode Object Lock
+	Object lock retain until date	Object Lock : conserver jusqu’au
+	Object lock legal hold status	État de conservation légale Object Lock
+	Bypass governance retention	Contourner la rétention governance
+	Bucket object lock enabled	Object Lock du bucket activé
+	Object lock set after upload	Définir Object Lock après l’envoi
+	Object lock supported	Object Lock pris en charge
+	App id	ID de l’app
+	Private access key	Clé d’accès privée
+	Refresh token	Jeton d’actualisation
+	Authorization	Autorisation
+	Authorization expiry	Expiration de l’autorisation
+	Root id	ID racine
+	Deleted id	ID des éléments supprimés
+	Auth	Authentification
+	User id	ID utilisateur
+	Tenant id	ID du locataire
+	Tenant domain	Domaine du locataire
+	Storage url	URL de stockage
+	Application credential id	ID des identifiants d’application
+	Application credential name	Nom des identifiants d’application
+	Application credential secret	Secret des identifiants d’application
+	Endpoint type	Type de point de terminaison
+	Storage policy	Politique de stockage
+	Fetch until empty page	Demander jusqu’à une page vide
+	Partial page fetch threshold	Seuil de page partielle
+	No chunk	Ne pas découper
+	No large objects	Pas de grands objets
+	Use segments container	Utiliser un conteneur de segments
+	Action policy	Politique des actions
+	Create policy	Politique de création
+	Search policy	Politique de recherche
+	Cache time	Durée du cache
+	Min free space	Espace libre minimal
+	Mode	Mode
+	Level	Niveau
+	Ram cache limit	Limite du cache en RAM
+	Auth url	URL d’authentification
+	Token url	URL du jeton
+	Client credentials	Identifiants client
+	Impersonate	Usurper l’identité
+	Impersonate admin	Usurper l’administrateur
+	Shared files	Fichiers partagés
+	Shared folders	Dossiers partagés
+	Skip shared folders	Ignorer les dossiers partagés
+	Skip unowned folders	Ignorer les dossiers d’autrui
+	Root namespace	Espace de noms racine
+	Export formats	Formats d’export
+	Skip exports	Ignorer les exports
+	Show all exports	Afficher tous les exports
+	Batch mode	Mode par lots
+	Batch size	Taille des lots
+	Batch timeout	Délai des lots
+	Batch commit timeout	Délai de validation des lots
+	Read only	Lecture seule
+	Read size	Lire la taille
+	Start year	Année de début
+	Include archived	Inclure les archivés
+	Proxy	Proxy
+	Scope access	Portée d’accès
+	Scope role	Portée du rôle
+	Root prefix	Préfixe racine
+	Disable fetching member count	Ne pas récupérer le nombre de membres
+	Mnemonic	Phrase mnémonique
+	Skip hash validation	Ignorer la validation du hachage
+	Md5 memory limit	Limite mémoire pour MD5
+	Trashed only	Corbeille uniquement
+	Upload resume limit	Limite de reprise d’envoi
+	No versions	Sans versions
+	Speedup enable	Activer l’accélération
+	Speedup file patterns	Motifs de fichiers pour l’accélération
+	Speedup max disk	Disque max. pour l’accélération
+	Speedup max memory	Mémoire max. pour l’accélération
+	Check hash	Vérifier le hachage
+	Quirks	Particularités
+	Tenant url	URL du locataire
+	Tenant api version	Version d’API du locataire
+	Drive type	Type de lecteur
+	Access scopes	Portées d’accès
+	Disable site permission	Désactiver l’autorisation de site
+	Expose onenote files	Afficher les fichiers OneNote
+	Link scope	Portée du lien
+	Link type	Type de lien
+	Link password	Mot de passe du lien
+	Av override	Passer outre l’alerte virus
+	Delta	Delta
+	Metadata permissions	Autorisations dans les métadonnées
+	Hostname	Nom d’hôte
+	Device id	ID de l’appareil
+	Use trash	Utiliser la corbeille
+	No media link	Sans liens média
+	Hash memory limit	Limite mémoire pour les hachages
+	Spoof ua	Usurper le User-Agent
+	Upload wait	Attente après envoi
+	App folder	Dossier de l’app
+	Tpslimit	Requêtes par seconde
+	Tpslimit burst	Requêtes d’affilée
+	List folder limit	Limite de listes de dossier
+	List folder window	Fenêtre de listes de dossier
+	List folder burst	Listes de dossier d’affilée
+	Box config file	Fichier de configuration Box
+	Config credentials	Identifiants de configuration
+	Box sub type	Sous-type Box
+	Commit retries	Nouvelles tentatives de validation
+	Owned by	Appartenant à
+	Scope	Portée
+	Service account file	Fichier du compte de service
+	Service account credentials	Identifiants du compte de service
+	Team drive	Drive d’équipe
+	Auth owner only	Seulement ses propres fichiers
+	Copy shortcut content	Copier le contenu des raccourcis
+	Skip gdocs	Ignorer les Google Docs
+	Show all gdocs	Afficher tous les Google Docs
+	Skip checksum gphotos	Ignorer la somme de Google Photos
+	Shared with me	Partagés avec moi
+	Starred only	Suivis uniquement
+	Formats	Formats
+	Import formats	Formats d’import
+	Allow import name change	Autoriser le changement de nom à l’import
+	Use created date	Utiliser la date de création
+	Use shared date	Utiliser la date de partage
+	Alternate export	Export alternatif
+	Acknowledge abuse	Accepter l’alerte d’abus
+	Keep revision forever	Garder la révision pour toujours
+	Size as quota	Taille comme quota
+	V2 download min size	Taille min. pour le téléchargement V2
+	Pacer burst	Requêtes d’affilée
+	Stop on upload limit	Arrêter à la limite d’envoi
+	Stop on download limit	Arrêter à la limite de téléchargement
+	Skip shortcuts	Ignorer les raccourcis
+	Skip dangling shortcuts	Ignorer les raccourcis orphelins
+	Resource key	Clé de ressource
+	Fast list bug fix	Correctif des listes rapides
+	Metadata owner	Propriétaire dans les métadonnées
+	Metadata labels	Libellés dans les métadonnées
+	Metadata enforce expansive access	Imposer les règles d’accès étendu
+	Project number	Numéro de projet
+	User project	Projet utilisateur
+	Anonymous	Anonyme
+	Object acl	ACL d’objet
+	Bucket policy only	Politique de bucket uniquement
+	Remote or path to alias.	Distant ou chemin que l’alias désigne.
+	Description of the remote.	Description du distant.
+	Hadoop name nodes and ports.	NameNodes et ports Hadoop.
+	Hadoop user name.	Nom d’utilisateur Hadoop.
+	Kerberos service principal name for the namenode.	Nom principal de service Kerberos du NameNode.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Protection du transfert de données Kerberos : authentication|integrity|privacy.
+	The encoding for the backend.	L’encodage du backend.
+	Disable UNC (long path names) conversion on Windows.	Désactiver la conversion UNC (chemins longs) sous Windows.
+	Follow symlinks and copy the pointed to item.	Suivre les liens symboliques et copier l’élément pointé.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Convertir les liens symboliques en fichiers ordinaires d’extension « .rclonelink », et inversement (backend local).
+	Don't warn about skipped symlinks.	Ne pas avertir des liens symboliques ignorés.
+	Don't warn about skipped pipes, sockets and device objects.	Ne pas avertir des tubes, sockets et périphériques ignorés.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Considérer que la taille Stat des liens est nulle (et les lire à la place) (obsolète).
+	Apply unicode NFC normalization to paths and filenames.	Appliquer la normalisation Unicode NFC aux chemins et noms de fichiers.
+	Don't check to see if the files change during upload.	Ne pas vérifier si les fichiers changent pendant l’envoi.
+	Don't cross filesystem boundaries (unix/macOS only).	Ne pas franchir les limites des systèmes de fichiers (Unix/macOS uniquement).
+	Force the filesystem to report itself as case sensitive.	Forcer le système de fichiers à se déclarer sensible à la casse.
+	Force the filesystem to report itself as case insensitive.	Forcer le système de fichiers à se déclarer insensible à la casse.
+	Disable reflink cloning for server-side copies.	Désactiver le clonage reflink pour les copies côté serveur.
+	Disable preallocation of disk space for transferred files.	Désactiver la préallocation d’espace disque pour les fichiers transférés.
+	Disable sparse files for multi-thread downloads.	Désactiver les fichiers creux pour les téléchargements multithreads.
+	Disable setting modtime.	Désactiver la définition de la date de modification.
+	Restore the setuid, setgid and sticky bits from metadata.	Restaurer les bits setuid, setgid et sticky depuis les métadonnées.
+	Make out-of-space errors fatal during transfers.	Rendre fatales les erreurs de manque d’espace pendant les transferts.
+	Set what kind of time is returned.	Choisir le type d’heure renvoyé.
+	Comma separated list of supported checksum types.	Liste, séparée par des virgules, des types de somme de contrôle pris en charge.
+	Choose an authentication method.	Choisissez une méthode d’authentification.
+	Access grant.	Autorisation d’accès.
+	Satellite address.	Adresse du satellite.
+	API key.	Clé d’API.
+	Encryption passphrase.	Phrase secrète de chiffrement.
+	Cloudinary Environment Name	Nom de l’environnement Cloudinary
+	Cloudinary API Key	Clé d’API Cloudinary
+	Cloudinary API Secret	Secret d’API Cloudinary
+	Specify the API endpoint for environments out of the US	Indiquez le point de terminaison de l’API pour les environnements hors des États-Unis
+	Upload Preset to select asset manipulation on upload	Préréglage d’envoi qui choisit le traitement des fichiers à l’envoi
+	Wait N seconds for eventual consistency of the databases that support the backend operation	Attendre N secondes la cohérence à terme des bases de données utilisées par l’opération du backend
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary traite le format des médias comme un attribut du fichier et le retire du nom, contrairement à la plupart des systèmes de fichiers
+	Cloudinary supported media extensions	Extensions des médias prises en charge par Cloudinary
+	The DOI or the doi.org URL.	Le DOI ou l’URL doi.org.
+	DOI provider.	Fournisseur du DOI.
+	The URL of the DOI resolver API to use.	L’URL de l’API du résolveur DOI à utiliser.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	Votre clé d’API, à obtenir sur https://dosya.dev/profile, rubrique « API keys ».
+	Your workspace ID.	L’ID de votre espace de travail.
+	API base URL.	URL de base de l’API.
+	Concurrency for multipart uploads.	Simultanéité des envois multiparties.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	Votre clé d’API, à obtenir sur https://1fichier.com/console/params.pl.
+	If you want to download a shared folder, add this parameter.	Ajoutez ce paramètre pour télécharger un dossier partagé.
+	If you want to download a shared file that is password protected, add this parameter.	Ajoutez ce paramètre pour télécharger un fichier partagé protégé par mot de passe.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Ajoutez ce paramètre pour lister les fichiers d’un dossier partagé protégé par mot de passe.
+	Set if you wish to use CDN download links.	Activez pour utiliser les liens de téléchargement CDN.
+	URL of the Enterprise File Fabric to connect to.	URL de l’Enterprise File Fabric à laquelle se connecter.
+	ID of the root folder.	ID du dossier racine.
+	Permanent Authentication Token.	Jeton d’authentification permanent.
+	Session Token.	Jeton de session.
+	Token expiry time.	Heure d’expiration du jeton.
+	Version read from the file fabric.	Version lue dans le File Fabric.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Votre sous-domaine (p. ex. mysite) ou domaine personnalisé (p. ex. myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	Le nom d’utilisateur pour s’authentifier auprès de Files.com.
+	The password used to authenticate with Files.com.	Le mot de passe pour s’authentifier auprès de Files.com.
+	The API key used to authenticate with Files.com.	La clé d’API pour s’authentifier auprès de Files.com.
+	FTP host to connect to.	Hôte FTP auquel se connecter.
+	FTP username.	Nom d’utilisateur FTP.
+	FTP port number.	Numéro de port FTP.
+	FTP password.	Mot de passe FTP.
+	Use Implicit FTPS (FTP over TLS).	Utiliser le FTPS implicite (FTP sur TLS).
+	Use Explicit FTPS (FTP over TLS).	Utiliser le FTPS explicite (FTP sur TLS).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	Nombre maximal de connexions FTP simultanées, 0 pour illimité.
+	Do not verify the TLS certificate of the server.	Ne pas vérifier le certificat TLS du serveur.
+	Disable using EPSV even if server advertises support.	Ne pas utiliser EPSV même si le serveur le propose.
+	Disable using MLSD even if server advertises support.	Ne pas utiliser MLSD même si le serveur le propose.
+	Disable using UTF-8 even if server advertises support.	Ne pas utiliser UTF-8 même si le serveur le propose.
+	Use MDTM to set modification time (VsFtpd quirk)	Utiliser MDTM pour définir la date de modification (particularité de VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	Utiliser LIST -a pour lister les fichiers et dossiers cachés. MLSD n’est alors plus utilisé.
+	Max time before closing idle connections.	Durée maximale avant la fermeture des connexions inactives.
+	Maximum time to wait for a response to close.	Durée maximale d’attente d’une réponse à la fermeture.
+	Size of TLS session cache for all control and data connections.	Taille du cache de sessions TLS pour toutes les connexions de contrôle et de données.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	Désactiver TLS 1.3 (contournement pour les serveurs FTP au TLS défaillant)
+	Allow insecure TLS ciphers	Autoriser les chiffrements TLS non sûrs
+	Maximum time to wait for data connection closing status.	Durée maximale d’attente de l’état de fermeture de la connexion de données.
+	Allow asking for FTP password when needed.	Demander le mot de passe FTP si nécessaire.
+	Socks 5 proxy host.	Hôte du proxy SOCKS5.
+	URL for HTTP CONNECT proxy	URL du proxy HTTP CONNECT
+	Don't check the upload is OK	Ne pas vérifier que l’envoi s’est bien passé
+	URL of HTTP host to connect to.	URL de l’hôte HTTP auquel se connecter.
+	Set HTTP headers for all transactions.	Définir des en-têtes HTTP pour toutes les requêtes.
+	Set this if the site doesn't end directories with /.	Activez si le site ne termine pas les dossiers par /.
+	Don't use HEAD requests.	Ne pas utiliser de requêtes HEAD.
+	Set the reported file size for --http-no-head.	Définir la taille de fichier annoncée pour --http-no-head.
+	Set a default modification time for --http-no-head.	Définir une date de modification par défaut pour --http-no-head.
+	Do not escape URL metacharacters in path names.	Ne pas échapper les métacaractères d’URL dans les chemins.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Le point de terminaison URL ImageKit.io se trouve dans votre [tableau de bord](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	La clé publique ImageKit.io se trouve dans votre [tableau de bord](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	La clé privée ImageKit.io se trouve dans votre [tableau de bord](https://imagekit.io/dashboard/developer/api-keys)
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Si vous avez configuré `Restrict unsigned image URLs` dans les réglages du tableau de bord, mettez true.
+	Include old versions in directory listings.	Inclure les anciennes versions dans les listes de dossiers.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Étiquettes à ajouter aux fichiers envoyés, p. ex. « tag1,tag2 ».
+	IAS3 Access Key.	Clé d’accès IAS3.
+	IAS3 Secret Key (password).	Clé secrète IAS3 (mot de passe).
+	IAS3 Endpoint.	Point de terminaison IAS3.
+	Host of InternetArchive Frontend.	Hôte du frontal d’InternetArchive.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	Métadonnées à définir sur l’élément IA ; distinctes des métadonnées par fichier définies avec --metadata-set.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	S’il faut déclencher la dérivation de l’élément IA. Avec false, IA ne dérive pas l’élément après l’envoi.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	Ne pas demander au serveur de vérifier la somme MD5 calculée par rclone.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Délai d’attente de la fin des traitements du serveur (notamment archive et book_op).
+	Choose your storage provider.	Choisissez votre fournisseur de stockage.
+	The Koofr API endpoint to use.	Le point de terminaison de l’API Koofr à utiliser.
+	Mount ID of the mount to use.	ID du montage à utiliser.
+	Does the backend support setting modification time.	Si le backend permet de définir la date de modification.
+	Your user name.	Votre nom d’utilisateur.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	Votre mot de passe pour rclone ; générez-en un sur https://app.koofr.net/app/admin/preferences/password.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	Votre mot de passe pour rclone ; générez-en un sur https://storage.rcs-rds.ro/app/admin/preferences/password.
+	Your password for rclone (generate one at your service's settings page).	Votre mot de passe pour rclone (générez-en un dans les réglages de votre service).
+	User name.	Nom d’utilisateur.
+	Password.	Mot de passe.
+	The 2FA code of your MEGA account if the account is set up with one	Le code 2FA de votre compte MEGA, si le compte en utilise un
+	Session (internal use only)	Session (usage interne uniquement)
+	Master key (internal use only)	Clé maîtresse (usage interne uniquement)
+	Output more debug from Mega.	Plus de messages de débogage de Mega.
+	Delete files permanently rather than putting them into the trash.	Supprimer les fichiers définitivement au lieu de les mettre à la corbeille.
+	Use HTTPS for transfers.	Utiliser HTTPS pour les transferts.
+	API key for your pixeldrain account.	Clé d’API de votre compte pixeldrain.
+	Root of the filesystem to use.	Racine du système de fichiers à utiliser.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Le point de terminaison de l’API auquel se connecter. Dans la grande majorité des cas, on peut le laisser
+	The username of your proton account	Le nom d’utilisateur de votre compte Proton
+	The password of your proton account.	Le mot de passe de votre compte Proton.
+	The mailbox password of your two-password proton account.	Le mot de passe de boîte aux lettres de votre compte Proton à deux mots de passe.
+	The 2FA code	Le code 2FA
+	The OTP secret key	La clé secrète OTP
+	Client uid key (internal use only)	Clé UID du client (usage interne uniquement)
+	Client access token key (internal use only)	Clé du jeton d’accès du client (usage interne uniquement)
+	Client refresh token key (internal use only)	Clé du jeton d’actualisation du client (usage interne uniquement)
+	Client salted key pass key (internal use only)	Mot de passe salé de la clé du client (usage interne uniquement)
+	Return the file size before encryption	Renvoyer la taille du fichier avant chiffrement
+	The app version string 	La chaîne de version de l’app
+	Create a new revision when filename conflict is detected	Créer une nouvelle révision en cas de conflit de nom de fichier
+	Caches the files and folders metadata to reduce API calls	Met en cache les métadonnées des fichiers et dossiers pour réduire les appels d’API
+	URL of seafile host to connect to.	URL de l’hôte Seafile auquel se connecter.
+	User name (usually email address).	Nom d’utilisateur (en général l’adresse e-mail).
+	Two-factor authentication ('true' if the account has 2FA enabled).	Authentification à deux facteurs (« true » si le compte a la 2FA).
+	Name of the library.	Nom de la bibliothèque.
+	Library password (for encrypted libraries only).	Mot de passe de la bibliothèque (bibliothèques chiffrées uniquement).
+	Should rclone create a library if it doesn't exist.	Si rclone doit créer la bibliothèque si elle n’existe pas.
+	Authentication token.	Jeton d’authentification.
+	SSH host to connect to.	Hôte SSH auquel se connecter.
+	SSH username.	Nom d’utilisateur SSH.
+	SSH port number.	Numéro de port SSH.
+	SSH password, leave blank to use ssh-agent.	Mot de passe SSH ; laisser vide pour utiliser ssh-agent.
+	Raw PEM-encoded private key.	Clé privée au format PEM, brute.
+	Path to PEM-encoded private key file.	Chemin du fichier de clé privée au format PEM.
+	The passphrase to decrypt the PEM-encoded private key file.	La phrase secrète pour déchiffrer le fichier de clé privée PEM.
+	SSH public certificate for public certificate based authentication.	Certificat public SSH pour l’authentification par certificat.
+	Optional path to public key file.	Chemin facultatif du fichier de clé publique.
+	Optional path to known_hosts file.	Chemin facultatif du fichier known_hosts.
+	Pin the server host key on first connection (Trust On First Use).	Épingler la clé d’hôte du serveur à la première connexion (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Clés d’hôte épinglées de ce distant, servant à vérifier le serveur.
+	When set forces the usage of the ssh-agent.	Si activé, force l’utilisation de ssh-agent.
+	Enable the use of insecure ciphers and key exchange methods.	Autoriser les chiffrements et méthodes d’échange de clés non sûrs.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Ne pas exécuter de commandes SSH pour savoir si le hachage des fichiers distants est disponible.
+	Allow asking for SFTP password when needed.	Demander le mot de passe SFTP si nécessaire.
+	Override path used by SSH shell commands.	Remplacer le chemin utilisé par les commandes du shell SSH.
+	Set the modified time on the remote if set.	Si activé, définir la date de modification sur le distant.
+	The type of SSH shell on remote server, if any.	Le type de shell SSH du serveur, s’il y en a un.
+	The command used to read MD5 hashes.	La commande qui lit les hachages MD5.
+	The command used to read SHA-1 hashes.	La commande qui lit les hachages SHA-1.
+	The command used to read CRC-32 hashes.	La commande qui lit les hachages CRC-32.
+	The command used to read SHA-256 hashes.	La commande qui lit les hachages SHA-256.
+	The command used to read BLAKE3 hashes.	La commande qui lit les hachages BLAKE3.
+	The command used to read XXH3 hashes.	La commande qui lit les hachages XXH3.
+	The command used to read XXH128 hashes.	La commande qui lit les hachages XXH128.
+	Set to skip any symlinks and any other non regular files.	Activez pour ignorer les liens symboliques et autres fichiers non ordinaires.
+	Specifies the SSH2 subsystem on the remote host.	Indique le sous-système SSH2 de l’hôte distant.
+	Specifies the path or command to run a sftp server on the remote host.	Indique le chemin ou la commande qui lance un serveur SFTP sur l’hôte distant.
+	If set use fstat instead of stat.	Si activé, utiliser fstat au lieu de stat.
+	If set don't use concurrent reads.	Si activé, ne pas faire de lectures simultanées.
+	If set don't use concurrent writes.	Si activé, ne pas faire d’écritures simultanées.
+	Set this to use multi-thread (multi-connection) uploads.	Activez pour envoyer en plusieurs threads (plusieurs connexions).
+	Upload and download chunk size.	Taille des blocs d’envoi et de téléchargement.
+	The maximum number of outstanding requests for one file	Le nombre maximal de requêtes en cours pour un fichier
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	Nombre maximal de connexions SFTP simultanées, 0 pour illimité.
+	Environment variables to pass to sftp and commands	Variables d’environnement transmises à sftp et aux commandes
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Liste, séparée par des espaces, des chiffrements de session, par ordre de préférence.
+	Space separated list of key exchange algorithms, ordered by preference.	Liste, séparée par des espaces, des algorithmes d’échange de clés, par ordre de préférence.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	Liste, séparée par des espaces, des algorithmes MAC (code d’authentification de message), par ordre de préférence.
+	Space separated list of host key algorithms, ordered by preference.	Liste, séparée par des espaces, des algorithmes de clé d’hôte, par ordre de préférence.
+	Path and arguments to external ssh binary.	Chemin et arguments du programme ssh externe.
+	Set to enable server side copies using hardlinks.	Activez pour faire les copies côté serveur par liens physiques.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL de l’API du démon Sia, comme http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Mot de passe de l’API du démon Sia.
+	Siad User Agent	User-Agent de Siad
+	SMB server hostname to connect to.	Nom d’hôte du serveur SMB auquel se connecter.
+	SMB username.	Nom d’utilisateur SMB.
+	SMB port number.	Numéro de port SMB.
+	SMB password.	Mot de passe SMB.
+	Domain name for NTLM authentication.	Nom de domaine pour l’authentification NTLM.
+	Service principal name.	Nom principal de service.
+	Workstation name sent in NTLM authentication.	Nom du poste de travail envoyé lors de l’authentification NTLM.
+	Use Kerberos authentication.	Utiliser l’authentification Kerberos.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Masquer les partages spéciaux (p. ex. print$) auxquels les utilisateurs ne doivent pas accéder.
+	Whether the server is configured to be case-insensitive.	Si le serveur est configuré pour être insensible à la casse.
+	Path to the Kerberos credential cache (krb5cc).	Chemin du cache d’identifiants Kerberos (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Le jeton qui identifie l’application. La clé d’API de l’app se trouve dans l’API
+	The username of the principal to operate as.	Le nom d’utilisateur du principal sous lequel agir.
+	The password for the user.	Le mot de passe de l’utilisateur.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Si défini, rclone utilise ce dossier comme racine pour toutes les opérations. Par exemple,
+	The size of a single page for list commands. 1-500	La taille d’une page pour les commandes de liste. 1-500
+	Azure Storage Account Name.	Nom du compte de stockage Azure.
+	Read credentials from runtime (environment variables, CLI or MSI).	Lire les identifiants à l’exécution (variables d’environnement, CLI ou MSI).
+	Storage Account Shared Key.	Clé partagée du compte de stockage.
+	SAS URL for container level access only.	URL SAS pour un accès au niveau du conteneur uniquement.
+	Storage Connection String.	Chaîne de connexion du stockage.
+	ID of the service principal's tenant. Also called its directory ID.	ID du locataire du principal de service, aussi appelé ID d’annuaire.
+	The ID of the client in use.	L’ID du client utilisé.
+	One of the service principal's client secrets	L’un des secrets client du principal de service
+	Path to a PEM or PKCS12 certificate file including the private key.	Chemin d’un fichier de certificat PEM ou PKCS12 contenant la clé privée.
+	Password for the certificate file (optional).	Mot de passe du fichier de certificat (facultatif).
+	Send the certificate chain when using certificate auth.	Envoyer la chaîne de certificats lors de l’authentification par certificat.
+	User name (usually an email address)	Nom d’utilisateur (en général une adresse e-mail)
+	The user's password	Le mot de passe de l’utilisateur
+	Path to file containing credentials for use with a service principal.	Chemin du fichier d’identifiants d’un principal de service.
+	Skip requesting Microsoft Entra instance metadata	Ne pas demander les métadonnées d’instance Microsoft Entra
+	Use a managed service identity to authenticate (only works in Azure).	S’authentifier avec une identité de service managée (dans Azure uniquement).
+	Object ID of the user-assigned MSI to use, if any.	ID d’objet de la MSI attribuée par l’utilisateur, le cas échéant.
+	Azure resource ID of the user-assigned MSI to use, if any.	ID de ressource Azure de la MSI attribuée par l’utilisateur, le cas échéant.
+	Uses local storage emulator if provided as 'true'.	Utilise l’émulateur de stockage local si « true » est indiqué.
+	Use Azure CLI tool az for authentication	Utiliser l’outil az d’Azure CLI pour l’authentification
+	Endpoint for the service.	Point de terminaison du service.
+	Azure Files Share Name.	Nom du partage Azure Files.
+	Upload chunk size.	Taille des blocs d’envoi.
+	Max size for streamed files.	Taille maximale des fichiers en flux.
+	Remote to encrypt/decrypt.	Distant à chiffrer et déchiffrer.
+	How to encrypt the filenames.	Comment chiffrer les noms de fichiers.
+	Option to either encrypt directory names or leave them intact.	Chiffrer les noms de dossiers ou les laisser intacts.
+	Password or pass phrase for encryption.	Mot de passe ou phrase secrète pour le chiffrement.
+	Password or pass phrase for salt.	Mot de passe ou phrase secrète pour le sel.
+	Deprecated: use --server-side-across-configs instead.	Obsolète : utilisez plutôt --server-side-across-configs.
+	For all files listed show how the names encrypt.	Pour tous les fichiers listés, montrer comment les noms sont chiffrés.
+	Option to either encrypt file data or leave it unencrypted.	Chiffrer les données des fichiers ou les laisser en clair.
+	If set this will pass bad blocks through as all 0.	Si activé, les blocs défectueux sont transmis remplis de zéros.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Si activé, crypt renvoie une erreur s’il rencontre un nom de fichier indéchiffrable.
+	How to encode the encrypted filename to text string.	Comment encoder en texte le nom de fichier chiffré.
+	If this is set it will override the default suffix of ".bin".	Si défini, remplace le suffixe par défaut « .bin ».
+	Email of your Filen account	E-mail de votre compte Filen
+	Password of your Filen account	Mot de passe de votre compte Filen
+	API Key for your Filen account	Clé d’API de votre compte Filen
+	Concurrency for chunked uploads.	Simultanéité des envois par blocs.
+	Master Keys (internal use only)	Clés maîtresses (usage interne uniquement)
+	Private RSA Key (internal use only)	Clé RSA privée (usage interne uniquement)
+	Public RSA Key (internal use only)	Clé RSA publique (usage interne uniquement)
+	Authentication Version (internal use only)	Version d’authentification (usage interne uniquement)
+	UUID of Account Root Directory (internal use only)	UUID du dossier racine du compte (usage interne uniquement)
+	API Access token	Jeton d’accès à l’API
+	ID of the root folder	ID du dossier racine
+	Account ID	ID du compte
+	Number of items to list in each call	Nombre d’éléments listés par appel
+	iCloud service to use.	Service iCloud à utiliser.
+	Apple ID.	Identifiant Apple.
+	Trust token for session authentication.	Jeton de confiance pour l’authentification de la session.
+	Session cookies.	Cookies de session.
+	Client ID for iCloud API access.	ID client pour l’accès à l’API iCloud.
+	If set all writes will be discarded and reads will return an error	Si activé, toutes les écritures sont ignorées et les lectures renvoient une erreur
+	Select between HTTP or HTTPS protocol.	Choisir entre HTTP et HTTPS.
+	Domain+path of NetStorage host to connect to.	Domaine et chemin de l’hôte NetStorage auquel se connecter.
+	Set the NetStorage account name	Définir le nom du compte NetStorage
+	Set the NetStorage account secret/G2O key for authentication.	Définir le secret ou la clé G2O du compte NetStorage pour l’authentification.
+	Get QingStor credentials from runtime.	Obtenir les identifiants QingStor à l’exécution.
+	QingStor Access Key ID.	ID de clé d’accès QingStor.
+	QingStor Secret Access Key (password).	Clé d’accès secrète QingStor (mot de passe).
+	Enter an endpoint URL to connection QingStor API.	Saisissez une URL de point de terminaison pour l’API QingStor.
+	Zone to connect to.	Zone à laquelle se connecter.
+	Number of connection retries.	Nombre de nouvelles tentatives de connexion.
+	Cutoff for switching to chunked upload.	Seuil à partir duquel l’envoi se fait par blocs.
+	Chunk size to use for uploading.	Taille des blocs pour l’envoi.
+	URL of http host to connect to.	URL de l’hôte HTTP auquel se connecter.
+	Name of the WebDAV site/service/software you are using.	Nom du site, service ou logiciel WebDAV utilisé.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Jeton bearer au lieu de l’utilisateur et du mot de passe (p. ex. un Macaroon).
+	Command to run to get a bearer token.	Commande qui fournit un jeton bearer.
+	Minimum time to sleep between API calls.	Pause minimale entre les appels d’API.
+	Nextcloud upload chunk size.	Taille des blocs d’envoi vers Nextcloud.
+	Exclude ownCloud shares	Exclure les partages ownCloud
+	Exclude ownCloud mounted storages	Exclure les stockages montés ownCloud
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Chemin d’un socket de domaine Unix par lequel se connecter, au lieu d’ouvrir directement une connexion TCP
+	Preserve authentication on redirect.	Conserver l’authentification lors des redirections.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Seuil à partir duquel l’envoi se fait par blocs (<= 256 MiB) (obsolète).
+	Cutoff for switching to multipart copy.	Seuil à partir duquel la copie se fait en plusieurs parties.
+	Concurrency for multipart copy.	Simultanéité de la copie multipartie.
+	Global concurrency limit for multipart copy chunks.	Limite globale de simultanéité des blocs de copie multipartie.
+	Whether to use the Copy Blob API when copying to the same storage account.	S’il faut utiliser l’API Copy Blob pour copier dans le même compte de stockage.
+	Size of blob list.	Taille de la liste de blobs.
+	Use the Apache Arrow listing format.	Utiliser le format de liste Apache Arrow.
+	Number of parallel shards to list a directory with.	Nombre de partitions parallèles pour lister un dossier.
+	Access tier of blob: hot, cool, cold or archive.	Niveau d’accès du blob : hot, cool, cold ou archive.
+	Delete archive tier blobs before overwriting.	Supprimer les blobs du niveau archive avant de les écraser.
+	Don't store MD5 checksum with object metadata.	Ne pas enregistrer la somme MD5 dans les métadonnées de l’objet.
+	How often internal memory buffer pools will be flushed. (no longer used)	Fréquence de vidage des pools mémoire internes. (n’est plus utilisé)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	S’il faut utiliser des tampons mmap dans le pool mémoire interne. (n’est plus utilisé)
+	Public access level of a container: blob or container.	Niveau d’accès public d’un conteneur : blob ou container.
+	Upload an empty object with a trailing slash when a new directory is created	Envoyer un objet vide terminé par une barre oblique à la création d’un dossier
+	Set if the storage account has a hierarchical namespace.	Activez si le compte de stockage a un espace de noms hiérarchique.
+	If set, don't attempt to check the container exists or create it.	Si activé, ne pas vérifier si le conteneur existe ni le créer.
+	If set, do not do HEAD before GET when getting objects.	Si activé, ne pas faire de HEAD avant GET pour obtenir les objets.
+	Set to specify how to deal with snapshots on blob deletion.	Indique comment traiter les instantanés lors de la suppression d’un blob.
+	If set this will decompress gzip encoded objects.	Si activé, décompresse les objets encodés en gzip.
+	Concurrency for multipart uploads and copies.	Simultanéité des envois et copies multiparties.
+	Your FileLu Rclone key from My Account	Votre clé FileLu pour rclone, dans « My Account »
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Seuil à partir duquel l’envoi se fait par blocs. Les fichiers plus grands sont envoyés par blocs de chunk_size.
+	Chunk size to use for uploading. Used for multipart uploads.	Taille des blocs pour l’envoi. Sert aux envois multiparties.
+	Token from https://www.linkbox.to/admin/account	Jeton issu de https://www.linkbox.to/admin/account
+	Email for login	E-mail de connexion
+	Password for login	Mot de passe de connexion
+	Web API login token - set automatically.	Jeton de connexion de l’API web, défini automatiquement.
+	Username.	Nom d’utilisateur.
+	Files will be uploaded in chunks this size.	Les fichiers sont envoyés par blocs de cette taille.
+	Files and folders will be uploaded with this access permission (default private)	Les fichiers et dossiers sont envoyés avec cette autorisation d’accès (privée par défaut)
+	API key for accessing Quatrix account	Clé d’API pour accéder au compte Quatrix
+	Host name of Quatrix account	Nom d’hôte du compte Quatrix
+	Wanted upload time for one chunk	Durée d’envoi souhaitée pour un bloc
+	The minimal size for one chunk	La taille minimale d’un bloc
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	La taille totale maximale de tous les blocs. Elle ne doit pas être inférieure à 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	Supprimer les fichiers définitivement au lieu de les mettre à la corbeille
+	Skip project folders in operations	Ignorer les dossiers de projet dans les opérations
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	L’ID de votre lecteur, visible dans ses réglages. Il faut une configuration rclone par lecteur.
+	An API key for your account.	Une clé d’API pour votre compte.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Simultanéité des envois et copies multiparties : le nombre de blocs d’un même fichier transférés en même temps.
+	Maximum amount of parts in a multipart upload.	Nombre maximal de parties dans un envoi multipartie.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Jeton JWT pour les opérations Shade FS. Ne pas le définir : rclone le définit automatiquement
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	Expiration du jeton JWT. Ne pas la définir : rclone la définit automatiquement
+	Account ID or Application Key ID.	ID du compte ou ID de la clé d’application.
+	Application Key.	Clé d’application.
+	A flag string for X-Bz-Test-Mode header for debugging.	Une chaîne d’options pour l’en-tête X-Bz-Test-Mode, pour le débogage.
+	Show file versions as they were at the specified time.	Afficher les versions des fichiers telles qu’elles étaient à la date indiquée.
+	Permanently delete files on remote removal, otherwise hide files.	Supprimer définitivement les fichiers retirés du distant, sinon les masquer.
+	Disable checksums for large (> upload cutoff) files.	Désactiver les sommes de contrôle des gros fichiers (> seuil d’envoi).
+	Custom endpoint for downloads.	Point de terminaison personnalisé pour les téléchargements.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Délai avant l’expiration du jeton d’autorisation des liens publics, en s ou avec le suffixe ms|s|m|h|d.
+	Set the number of days deleted files should be kept when creating a bucket.	Définir le nombre de jours de conservation des fichiers supprimés à la création d’un bucket.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	Avec SSE-C, l’algorithme de chiffrement côté serveur utilisé pour stocker cet objet dans B2.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	Pour SSE-C, vous pouvez fournir la clé secrète dans une chaîne compatible UTF-8 pour chiffrer et déchiffrer vos données
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	Pour SSE-C, vous pouvez fournir la clé secrète au format Base64 pour chiffrer et déchiffrer vos données
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	Avec SSE-C, vous pouvez fournir la somme MD5 de la clé secrète (facultatif).
+	Remote to cache.	Distant à mettre en cache.
+	The URL of the Plex server.	L’URL du serveur Plex.
+	The username of the Plex user.	Le nom de l’utilisateur Plex.
+	The password of the Plex user.	Le mot de passe de l’utilisateur Plex.
+	The plex token for authentication - auto set normally.	Le jeton Plex pour l’authentification, normalement défini automatiquement.
+	Skip all certificate verification when connecting to the Plex server.	Ignorer toute vérification de certificat lors de la connexion au serveur Plex.
+	The size of a chunk (partial file data).	La taille d’un bloc (partie des données du fichier).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Durée de mise en cache de la structure des fichiers (listes de dossiers, tailles, dates, etc.).
+	The total size that the chunks can take up on the local disk.	La taille totale que les blocs peuvent occuper sur le disque local.
+	Directory to store file structure metadata DB.	Dossier de la base des métadonnées de structure des fichiers.
+	Directory to cache chunk files.	Dossier des blocs en cache.
+	Clear all the cached data for this remote on start.	Vider au démarrage toutes les données en cache de ce distant.
+	How often should the cache perform cleanups of the chunk storage.	Fréquence à laquelle le cache nettoie le stockage des blocs.
+	How many times to retry a read from a cache storage.	Nombre de nouvelles tentatives d’une lecture dans le cache.
+	How many workers should run in parallel to download chunks.	Nombre de travailleurs qui téléchargent des blocs en parallèle.
+	Disable the in-memory cache for storing chunks during streaming.	Désactiver le cache en mémoire des blocs pendant la lecture en flux.
+	Limits the number of requests per second to the source FS (-1 to disable).	Limite le nombre de requêtes par seconde vers le système de fichiers source (-1 pour désactiver).
+	Cache file data on writes through the FS.	Mettre en cache les données lors des écritures via le système de fichiers.
+	Directory to keep temporary files until they are uploaded.	Dossier des fichiers temporaires en attente d’envoi.
+	How long should files be stored in local cache before being uploaded.	Durée pendant laquelle les fichiers restent dans le cache local avant l’envoi.
+	How long to wait for the DB to be available - 0 is unlimited.	Durée d’attente de la disponibilité de la base de données ; 0 pour illimité.
+	Remote to chunk/unchunk.	Distant dont les fichiers sont découpés et réassemblés.
+	Files larger than chunk size will be split in chunks.	Les fichiers plus grands que la taille de bloc sont découpés en blocs.
+	String format of chunk file names.	Format des noms des fichiers de bloc.
+	Minimum valid chunk number. Usually 0 or 1.	Numéro de bloc valide minimal, en général 0 ou 1.
+	Format of the metadata object or "none".	Format de l’objet de métadonnées, ou « none ».
+	Choose how chunker handles hash sums.	Choisissez comment chunker gère les sommes de hachage.
+	Choose how chunker should handle files with missing or invalid chunks.	Choisissez comment chunker gère les fichiers aux blocs manquants ou invalides.
+	Choose how chunker should handle temporary files during transactions.	Choisissez comment chunker gère les fichiers temporaires pendant les transactions.
+	Upstreams for combining	Amonts à combiner
+	Remote to cache checksums for (e.g. myRemote:path).	Distant dont les sommes de contrôle sont mises en cache (p. ex. myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Durée maximale de cache des sommes (0 = sans cache, off = pour toujours).
+	Auto-update checksum for files smaller than this size (disabled by default).	Mettre à jour automatiquement la somme des fichiers plus petits que cette taille (désactivé par défaut).
+	Choose your Auth Provider	Choisissez votre fournisseur d’authentification
+	Object storage namespace	Espace de noms du stockage d’objets
+	Specify compartment OCID, if you need to list buckets.	Indiquez l’OCID du compartiment si vous devez lister des buckets.
+	Object storage Region	Région du stockage d’objets
+	Endpoint for Object storage API.	Point de terminaison de l’API de stockage d’objets.
+	Path to OCI config file	Chemin du fichier de configuration OCI
+	Profile name inside the oci config file	Nom du profil dans le fichier de configuration OCI
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	La classe de stockage des nouveaux objets. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Nombre maximal de parties dans un envoi multipartie.
+	Timeout for copy.	Délai de la copie.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	Avec true, ne pas annuler l’envoi en cas d’échec et garder les parties envoyées pour une récupération manuelle.
+	If true attempt to resume previously started multipart upload for the object.	Avec true, tenter de reprendre un envoi multipartie déjà commencé pour l’objet.
+	If set, don't attempt to check the bucket exists or create it.	Si activé, ne pas vérifier si le bucket existe ni le créer.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	Pour SSE-C, un fichier contenant la chaîne Base64 de la clé de chiffrement AES-256 associée
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	Pour SSE-C, l’en-tête facultatif qui fournit la clé de chiffrement 256 bits en Base64 servant à
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	Avec SSE-C, l’en-tête facultatif qui fournit le hachage SHA256 en Base64 de la clé
+	if using your own master key in vault, this header specifies the	si vous utilisez votre propre clé maîtresse dans le coffre, cet en-tête indique la
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	Avec SSE-C, l’en-tête facultatif qui indique « AES256 » comme algorithme de chiffrement.
+	Choose your S3 provider.	Choisissez votre fournisseur S3.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	Obtenir les identifiants AWS à l’exécution (variables d’environnement, sinon métadonnées EC2/ECS).
+	AWS Access Key ID.	ID de clé d’accès AWS.
+	AWS Secret Access Key (password).	Clé d’accès secrète AWS (mot de passe).
+	Region to connect to.	Région à laquelle se connecter.
+	Endpoint for S3 API.	Point de terminaison de l’API S3.
+	Location constraint - must be set to match the Region.	Contrainte d’emplacement : doit correspondre à la région.
+	Canned ACL used when creating buckets and storing or copying objects.	ACL prédéfinie à la création des buckets et à l’enregistrement ou la copie des objets.
+	Canned ACL used when creating buckets.	ACL prédéfinie à la création des buckets.
+	Enables requester pays option when interacting with S3 bucket.	Active le paiement par le demandeur avec le bucket S3.
+	The server-side encryption algorithm used when storing this object in S3.	L’algorithme de chiffrement côté serveur utilisé pour stocker cet objet dans S3.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	Avec SSE-C, l’algorithme de chiffrement côté serveur utilisé pour stocker cet objet dans S3.
+	If using KMS ID you must provide the ARN of Key.	Avec un ID KMS, vous devez fournir l’ARN de la clé.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	Pour SSE-C, vous pouvez fournir la clé secrète qui chiffre et déchiffre vos données.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	Avec SSE-C, vous devez fournir la clé secrète au format Base64 pour chiffrer et déchiffrer vos données.
+	The storage class to use when storing new objects in S3.	La classe de stockage des nouveaux objets dans S3.
+	Path to the shared credentials file.	Chemin du fichier d’identifiants partagés.
+	Profile to use in the shared credentials file.	Profil à utiliser dans le fichier d’identifiants partagés.
+	An AWS session token.	Un jeton de session AWS.
+	ARN of the IAM role to assume.	ARN du rôle IAM à endosser.
+	Session name for assumed role.	Nom de session du rôle endossé.
+	Session duration for assumed role.	Durée de session du rôle endossé.
+	External ID for assumed role.	ID externe du rôle endossé.
+	If true use path style access if false use virtual hosted style.	Avec true, accès de style chemin ; avec false, de style hôte virtuel.
+	If true use v2 authentication.	Avec true, utiliser l’authentification V2.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	Avec true, utiliser le point de terminaison double pile d’AWS S3 (IPv6).
+	If true use the AWS S3 accelerated endpoint.	Avec true, utiliser le point de terminaison accéléré d’AWS S3.
+	If true, enables arn region support for the service.	Avec true, active la région de l’ARN pour le service.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	Avec true, ne pas annuler l’envoi en cas d’échec et garder dans S3 les parties envoyées pour une récupération manuelle.
+	Size of listing chunk (response list for each ListObject S3 request).	Taille du bloc de liste (liste de réponse de chaque requête ListObject S3).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Version de ListObjects : 1, 2 ou 0 pour automatique.
+	Whether to url encode listings: true/false/unset	Encoder ou non les listes pour URL : true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Si activé, ne pas faire de HEAD sur les objets envoyés pour vérifier leur intégrité.
+	Disable usage of http2 for S3 backends.	Ne pas utiliser HTTP/2 pour les backends S3.
+	Whether to use ETag in multipart uploads for verification	S’il faut utiliser l’ETag des envois multiparties pour vérifier
+	Whether to use an unsigned payload in PutObject	S’il faut utiliser une charge non signée dans PutObject
+	Whether to use a presigned request or PutObject for single part uploads	S’il faut utiliser une requête présignée ou PutObject pour les envois en une partie
+	If true use AWS S3 data integrity protections.	Avec true, utiliser la protection de l’intégrité des données d’AWS S3.
+	Show deleted file markers when using versions.	Afficher les marqueurs de fichiers supprimés avec les versions.
+	Set this if the backend might gzip objects.	Activez si le backend peut compresser les objets en gzip.
+	Whether to send `Accept-Encoding: gzip` header.	S’il faut envoyer l’en-tête `Accept-Encoding: gzip`.
+	Suppress setting and reading of system metadata	Ne pas définir ni lire les métadonnées système
+	Endpoint for STS (deprecated).	Point de terminaison STS (obsolète).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	Activez si rclone doit signaler les erreurs BucketAlreadyExists à la création d’un bucket.
+	Set if rclone should use multipart uploads.	Activez si rclone doit utiliser les envois multiparties.
+	Set if the backend returns object versions oldest first.	Activez si le backend renvoie les versions des objets de la plus ancienne à la plus récente.
+	Set if rclone should add x-id URL parameters.	Activez si rclone doit ajouter le paramètre d’URL x-id.
+	Set if rclone should include Accept-Encoding as part of the signature.	Activez si rclone doit inclure Accept-Encoding dans la signature.
+	Set to use AWS Directory Buckets	Activez pour utiliser les AWS Directory Buckets
+	Set to debug the SDK	Activez pour déboguer le SDK
+	IBM API Key to be used to obtain IAM token	Clé d’API IBM servant à obtenir le jeton IAM
+	IBM service instance id	ID de l’instance de service IBM
+	IBM IAM Endpoint to use for authentication.	Point de terminaison IAM IBM pour l’authentification.
+	Object Lock mode to apply when uploading or copying objects.	Mode Object Lock à appliquer à l’envoi ou la copie des objets.
+	Object Lock retention until date to apply when uploading or copying objects.	Date de conservation Object Lock à appliquer à l’envoi ou la copie des objets.
+	Object Lock legal hold status to apply when uploading or copying objects.	État de conservation légale Object Lock à appliquer à l’envoi ou la copie des objets.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	Autoriser la suppression ou la modification d’objets verrouillés en mode GOVERNANCE.
+	Enable Object Lock when creating new buckets.	Activer Object Lock à la création de nouveaux buckets.
+	Set Object Lock via separate API calls after upload.	Définir Object Lock par des appels d’API séparés après l’envoi.
+	Whether the provider supports S3 Object Lock.	Si le fournisseur prend en charge S3 Object Lock.
+	Sugarsync App ID.	ID d’app SugarSync.
+	Sugarsync Access Key ID.	ID de clé d’accès SugarSync.
+	Sugarsync Private Access Key.	Clé d’accès privée SugarSync.
+	Permanently delete files if true	Avec true, supprimer les fichiers définitivement
+	Sugarsync refresh token.	Jeton d’actualisation SugarSync.
+	Sugarsync authorization.	Autorisation SugarSync.
+	Sugarsync authorization expiry.	Expiration de l’autorisation SugarSync.
+	Sugarsync user.	Utilisateur SugarSync.
+	Sugarsync root id.	ID racine SugarSync.
+	Sugarsync deleted folder id.	ID du dossier des éléments supprimés SugarSync.
+	Get swift credentials from environment variables in standard OpenStack form.	Obtenir les identifiants Swift depuis les variables d’environnement au format OpenStack habituel.
+	User name to log in (OS_USERNAME).	Nom d’utilisateur de connexion (OS_USERNAME).
+	API key or password (OS_PASSWORD).	Clé d’API ou mot de passe (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	URL d’authentification du serveur (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ID utilisateur de connexion, facultatif ; la plupart des systèmes Swift utilisent le nom et laissent ceci vide (auth v3) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Domaine de l’utilisateur, facultatif (auth v3) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Nom du locataire, facultatif en auth v1, sinon ceci ou tenant_id est requis (OS_TENANT_NAME ou OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	ID du locataire, facultatif en auth v1, sinon ceci ou tenant est requis (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Domaine du locataire, facultatif (auth v3) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Nom de la région, facultatif (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	URL de stockage, facultative (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Jeton d’authentification d’une autre connexion, facultatif (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID des identifiants d’application (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Nom des identifiants d’application (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Secret des identifiants d’application (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion, facultatif : mettre 1, 2 ou 3 si l’URL d’authentification ne contient pas de version (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Type de point de terminaison à choisir dans le catalogue de services (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	Avec true, ne pas annuler l’envoi en cas d’échec.
+	The storage policy to use when creating a new container.	La politique de stockage à la création d’un nouveau conteneur.
+	When paginating, always fetch unless we received an empty page.	Pendant la pagination, continuer à demander jusqu’à recevoir une page vide.
+	When paginating, fetch if the current page is within this percentage of the limit.	Pendant la pagination, demander la suite si la page actuelle est à moins de ce pourcentage de la limite.
+	Above this size files will be chunked.	Les fichiers au-delà de cette taille sont découpés.
+	Don't chunk files during streaming upload.	Ne pas découper les fichiers lors des envois en flux.
+	Disable support for static and dynamic large objects	Désactiver la prise en charge des grands objets statiques et dynamiques
+	Choose destination for large object segments	Choisissez la destination des segments des grands objets
+	List of space separated upstreams.	Liste d’amonts séparés par des espaces.
+	Policy to choose upstream on ACTION category.	Politique de choix de l’amont pour la catégorie ACTION.
+	Policy to choose upstream on CREATE category.	Politique de choix de l’amont pour la catégorie CREATE.
+	Policy to choose upstream on SEARCH category.	Politique de choix de l’amont pour la catégorie SEARCH.
+	Cache time of usage and free space (in seconds).	Durée de cache de l’espace utilisé et libre (en secondes).
+	Minimum viable free space for lfs/eplfs policies.	Espace libre minimal viable pour les politiques lfs/eplfs.
+	Remote to compress.	Distant à compresser.
+	Compression mode.	Mode de compression.
+	GZIP (levels -2 to 9):	GZIP (niveaux -2 à 9) :
+	Some remotes don't allow the upload of files with unknown size.	Certains distants n’acceptent pas l’envoi de fichiers de taille inconnue.
+	OAuth Client Id.	ID client OAuth.
+	OAuth Client Secret.	Secret client OAuth.
+	OAuth Access Token as a JSON blob.	Jeton d’accès OAuth sous forme de bloc JSON.
+	Auth server URL.	URL du serveur d’authentification.
+	Token server url.	URL du serveur de jetons.
+	Use client credentials OAuth flow.	Utiliser le flux OAuth avec identifiants client.
+	Upload chunk size (< 150Mi).	Taille des blocs d’envoi (< 150Mi).
+	Impersonate this user when using a business account.	Agir en tant que cet utilisateur avec un compte professionnel.
+	Team admin ID to use when performing actions as a team administrator.	ID de l’administrateur d’équipe pour agir en tant qu’administrateur d’équipe.
+	Instructs rclone to work on individual shared files.	Indique à rclone de travailler sur des fichiers partagés individuels.
+	Instructs rclone to work on shared folders.	Indique à rclone de travailler sur les dossiers partagés.
+	Instructs rclone to skip all shared folders.	Indique à rclone d’ignorer tous les dossiers partagés.
+	Instructs rclone to skip shared folders not owned by the current user.	Indique à rclone d’ignorer les dossiers partagés n’appartenant pas à l’utilisateur actuel.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Indiquez un autre ID d’espace de noms Dropbox comme racine de tous les chemins.
+	Comma separated list of preferred formats for exporting files	Liste, séparée par des virgules, des formats préférés pour l’export des fichiers
+	Skip exportable files in all listings.	Ignorer les fichiers exportables dans toutes les listes.
+	Show all exportable files in listings.	Afficher tous les fichiers exportables dans les listes.
+	Upload file batching sync|async|off.	Envoi par lots : sync|async|off.
+	Max number of files in upload batch.	Nombre maximal de fichiers dans un lot d’envoi.
+	Max time to allow an idle upload batch before uploading.	Durée maximale d’attente d’un lot d’envoi inactif avant l’envoi.
+	Max time to wait for a batch to finish committing. (no longer used)	Durée maximale d’attente de la validation d’un lot. (n’est plus utilisé)
+	Set to make the Google Photos backend read only.	Activez pour mettre le backend Google Photos en lecture seule.
+	Set to read the size of media items.	Activez pour lire la taille des éléments multimédias.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Ne télécharge que les photos envoyées après l’année indiquée.
+	Also view and download archived media.	Afficher et télécharger aussi les médias archivés.
+	Use the gphotosdl proxy for downloading the full resolution images	Utiliser le proxy gphotosdl pour télécharger les images en pleine résolution
+	Access permissions that rclone should use when requesting access from HiDrive.	Autorisations d’accès que rclone demande à HiDrive.
+	User-level that rclone should use when requesting access from HiDrive.	Niveau d’utilisateur que rclone demande à HiDrive.
+	The root/parent folder for all paths.	Le dossier racine ou parent de tous les chemins.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Ne récupérer le nombre d’objets des dossiers qu’en cas de stricte nécessité.
+	Chunksize for chunked uploads.	Taille des blocs pour les envois par blocs.
+	Cutoff/Threshold for chunked uploads.	Seuil des envois par blocs.
+	Size of listing chunk 1-1000.	Taille du bloc de liste, 1-1000.
+	Cutoff for switching to resumable upload.	Seuil à partir duquel l’envoi peut être repris.
+	Email of your Internxt account.	E-mail de votre compte Internxt.
+	Mnemonic (internal use only)	Phrase mnémonique (usage interne uniquement)
+	Skip hash validation when downloading files.	Ignorer la validation du hachage au téléchargement.
+	Cutoff for switching to multipart upload.	Seuil à partir duquel l’envoi se fait en plusieurs parties.
+	Chunk size for multipart uploads.	Taille des blocs pour les envois multiparties.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Les fichiers plus gros sont mis en cache sur disque pour calculer le MD5 si nécessaire.
+	Only show files that are in the trash.	N’afficher que les fichiers de la corbeille.
+	Files bigger than this can be resumed if the upload fail's.	L’envoi des fichiers plus gros peut être repris en cas d’échec.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Éviter le versionnage côté serveur en supprimant et recréant les fichiers au lieu de les écraser.
+	The folder to use as root.	Le dossier à utiliser comme racine.
+	ID of the kDrive to use.	ID du kDrive à utiliser.
+	Files above this size are uploaded in chunks of this size.	Les fichiers au-delà de cette taille sont envoyés par blocs de cette taille.
+	The API endpoint to use.	Le point de terminaison de l’API à utiliser.
+	User name (usually email).	Nom d’utilisateur (en général l’e-mail).
+	Skip full upload if there is another file with same data hash.	Ne pas envoyer le fichier entier s’il en existe un autre avec le même hachage des données.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Liste, séparée par des virgules, des motifs de noms pouvant être accélérés (dépôt par hachage).
+	This option allows you to disable speedup (put by hash) for large files.	Cette option permet de désactiver l’accélération (dépôt par hachage) pour les gros fichiers.
+	Files larger than the size given below will always be hashed on disk.	Les fichiers plus grands que la taille ci-dessous sont toujours hachés sur disque.
+	What should copy do if file checksum is mismatched or invalid.	Ce que la copie doit faire si la somme de contrôle ne correspond pas ou est invalide.
+	HTTP user agent used internally by client.	User-Agent HTTP utilisé en interne par le client.
+	Comma separated list of internal maintenance flags.	Liste, séparée par des virgules, d’options internes de maintenance.
+	Choose national cloud region for OneDrive.	Choisissez la région de cloud national pour OneDrive.
+	The tenant URL for non-admin OneDrive access.	L’URL du locataire pour un accès OneDrive sans droits d’administrateur.
+	The SharePoint API version to use with tenant_url.	La version de l’API SharePoint utilisée avec tenant_url.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Taille des blocs d’envoi, multiple de 320k (327 680 octets).
+	The ID of the drive to use.	L’ID du lecteur à utiliser.
+	The type of the drive (personal | business | documentLibrary).	Le type de lecteur (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	Définir les portées que rclone demande.
+	Disable the request for Sites.Read.All permission.	Désactiver la demande de l’autorisation Sites.Read.All.
+	Set to make OneNote files show up in directory listings.	Activez pour faire apparaître les fichiers OneNote dans les listes.
+	Size of listing chunk.	Taille du bloc de liste.
+	Remove all versions on modifying operations.	Supprimer toutes les versions lors des opérations de modification.
+	Permanently delete files on removal.	Supprimer les fichiers définitivement lors du retrait.
+	Set the scope of the links created by the link command.	Définir la portée des liens créés par la commande link.
+	Set the type of the links created by the link command.	Définir le type des liens créés par la commande link.
+	Set the password for links created by the link command.	Définir le mot de passe des liens créés par la commande link.
+	Specify the hash in use for the backend.	Indiquer le hachage utilisé par le backend.
+	Allows download of files the server thinks has a virus.	Permet de télécharger les fichiers que le serveur croit infectés.
+	If set rclone will use delta listing to implement recursive listings.	Si activé, rclone utilise les listes delta pour les listes récursives.
+	Control whether permissions should be read or written in metadata.	Indique si les autorisations sont lues ou écrites dans les métadonnées.
+	Fill in for rclone to use a non root folder as its starting point.	À remplir pour que rclone parte d’un autre dossier que la racine.
+	Hostname to connect to.	Nom d’hôte auquel se connecter.
+	Your pcloud username.	Votre nom d’utilisateur pCloud.
+	Your pcloud password.	Votre mot de passe pCloud.
+	Pikpak username.	Nom d’utilisateur PikPak.
+	Pikpak password.	Mot de passe PikPak.
+	Device ID used for authorization.	ID d’appareil utilisé pour l’autorisation.
+	HTTP user agent for pikpak.	User-Agent HTTP pour PikPak.
+	Send files to the trash instead of deleting permanently.	Mettre les fichiers à la corbeille au lieu de les supprimer définitivement.
+	Use original file links instead of media links.	Utiliser les liens des fichiers d’origine au lieu des liens média.
+	Files bigger than this will be cached on disk to calculate hash if required.	Les fichiers plus gros sont mis en cache sur disque pour calculer le hachage si nécessaire.
+	API Key.	Clé d’API.
+	Endpoint for API calls.	Point de terminaison des appels d’API.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	Prendre le User-Agent d’une version officielle du client Yandex Disk. Peut améliorer les envois.
+	Wait this long after an upload before setting the modification time.	Attendre ce délai après un envoi avant de définir la date de modification.
+	Use the application folder as the root.	Utiliser le dossier de l’application comme racine.
+	Zoho region to connect to.	Région Zoho à laquelle se connecter.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Seuil à partir duquel l’API d’envoi des gros fichiers est utilisée (>= 10 MiB).
+	Max number of API transactions per second.	Nombre maximal de transactions d’API par seconde.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	Nombre d’appels d’API autorisés d’affilée sans pause, pour --zoho-tpslimit.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	Nombre maximal de listes du MÊME dossier par --zoho-list-folder-window.
+	The window for --zoho-list-folder-limit.	La fenêtre de --zoho-list-folder-limit.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	Listes du même dossier autorisées d’affilée avant que --zoho-list-folder-limit ne les ralentisse.
+	Box App config.json location	Emplacement du config.json de l’app Box
+	Box App config.json contents.	Contenu du config.json de l’app Box.
+	Box App Primary Access Token	Jeton d’accès principal de l’app Box
+	Cutoff for switching to multipart upload (>= 50 MiB).	Seuil à partir duquel l’envoi se fait en plusieurs parties (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Nombre maximal de tentatives de validation d’un fichier multipartie.
+	Only show items owned by the login (email address) passed in.	N’afficher que les éléments appartenant à l’identifiant (adresse e-mail) indiqué.
+	Impersonate this user ID when using a service account.	Agir en tant que cet ID utilisateur avec un compte de service.
+	Remote to wrap to read archives from.	Distant depuis lequel lire les archives.
+	Google Application Client Id	ID client de l’application Google
+	Google Application Client Secret	Secret client de l’application Google
+	Comma separated list of scopes that rclone should use when requesting access from drive.	Liste, séparée par des virgules, des portées que rclone demande pour accéder à Drive.
+	Service Account Credentials JSON file path.	Chemin du fichier JSON des identifiants du compte de service.
+	Service Account Credentials JSON blob.	Identifiants du compte de service sous forme de bloc JSON.
+	ID of the Shared Drive (Team Drive).	ID du Drive partagé (Team Drive).
+	Only consider files owned by the authenticated user.	Ne prendre en compte que les fichiers de l’utilisateur authentifié.
+	Server side copy contents of shortcuts instead of the shortcut.	Copier côté serveur le contenu des raccourcis plutôt que le raccourci.
+	Skip google documents in all listings.	Ignorer les documents Google dans toutes les listes.
+	Show all Google Docs including non-exportable ones in listings.	Afficher tous les documents Google dans les listes, y compris ceux non exportables.
+	Skip checksums on Google photos and videos only.	Ignorer les sommes de contrôle pour les photos et vidéos Google uniquement.
+	Only show files that are shared with me.	N’afficher que les fichiers partagés avec moi.
+	Only show files that are starred.	N’afficher que les fichiers suivis.
+	Deprecated: See export_formats.	Obsolète : voir export_formats.
+	Comma separated list of preferred formats for downloading Google docs.	Liste, séparée par des virgules, des formats préférés pour télécharger les documents Google.
+	Comma separated list of preferred formats for uploading Google docs.	Liste, séparée par des virgules, des formats préférés pour envoyer les documents Google.
+	Allow the filetype to change when uploading Google docs.	Autoriser le changement de type de fichier à l’envoi des documents Google.
+	Use file created date instead of modified date.	Utiliser la date de création du fichier au lieu de la date de modification.
+	Use date file was shared instead of modified date.	Utiliser la date de partage du fichier au lieu de la date de modification.
+	Size of listing chunk 100-1000, 0 to disable.	Taille du bloc de liste, 100-1000, 0 pour désactiver.
+	Impersonate this user when using a service account.	Agir en tant que cet utilisateur avec un compte de service.
+	Deprecated: No longer needed.	Obsolète : n’est plus nécessaire.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	Activez pour télécharger les fichiers qui renvoient cannotDownloadAbusiveFile.
+	Keep new head revision of each file forever.	Garder pour toujours la nouvelle révision principale de chaque fichier.
+	Show sizes as storage quota usage, not actual size.	Afficher les tailles en usage de quota, et non la taille réelle.
+	If Object's are greater, use drive v2 API to download.	Télécharger les objets plus gros avec l’API Drive v2.
+	Number of API calls to allow without sleeping.	Nombre d’appels d’API autorisés sans pause.
+	Disable drive using http2.	Désactiver HTTP/2 pour Drive.
+	Make upload limit errors be fatal.	Rendre fatales les erreurs de limite d’envoi.
+	Make download limit errors be fatal.	Rendre fatales les erreurs de limite de téléchargement.
+	If set skip shortcut files.	Si activé, ignorer les fichiers raccourcis.
+	If set skip dangling shortcut files.	Si activé, ignorer les raccourcis orphelins.
+	Resource key for accessing a link-shared file.	Clé de ressource pour accéder à un fichier partagé par lien.
+	Work around a bug in Google Drive listing.	Contourner un bogue des listes Google Drive.
+	Control whether owner should be read or written in metadata.	Indique si le propriétaire est lu ou écrit dans les métadonnées.
+	Control whether labels should be read or written in metadata.	Indique si les libellés sont lus ou écrits dans les métadonnées.
+	Whether the request should enforce expansive access rules.	Si la requête doit imposer les règles d’accès étendu.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	Obtenir les identifiants IAM à l’exécution (variables d’environnement, sinon métadonnées de l’instance).
+	Project number.	Numéro de projet.
+	User project.	Projet utilisateur.
+	Short-lived access token.	Jeton d’accès de courte durée.
+	Access public buckets and objects without credentials.	Accéder aux buckets et objets publics sans identifiants.
+	Access Control List for new objects.	Liste de contrôle d’accès des nouveaux objets.
+	Access Control List for new buckets.	Liste de contrôle d’accès des nouveaux buckets.
+	Access checks should use bucket-level IAM policies.	Les contrôles d’accès doivent utiliser les politiques IAM au niveau du bucket.
+	Location for the newly created buckets.	Emplacement des buckets nouvellement créés.
+	The storage class to use when storing objects in Google Cloud Storage.	La classe de stockage des objets dans Google Cloud Storage.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Point de terminaison personnalisé de l’API de stockage. Laisser vide pour celui du fournisseur.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	Obtenir les identifiants IAM GCP à l’exécution (variables d’environnement, sinon métadonnées de l’instance).

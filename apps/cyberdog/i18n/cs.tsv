@@ -1,0 +1,516 @@
+# Cyberdog's Čeština catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Čeština
+@msg	File	Soubor
+@msg	Edit	Úpravy
+@msg	View	Zobrazení
+@msg	Go	Přejít
+@msg	Transfer	Přenos
+@msg	Help	Nápověda
+@msg	Window	Okno
+@msg	Appearance	Vzhled
+@msg	New Connection…	Nové připojení…
+@msg	Change Password…	Změnit heslo…
+@msg	Delete Connection…	Smazat připojení…
+@msg	Close Tab	Zavřít kartu
+@msg	Copy to Other Pane	Kopírovat do druhého panelu
+@msg	Move to Other Pane	Přesunout do druhého panelu
+@msg	Rename…	Přejmenovat…
+@msg	New Folder…	Nová složka…
+@msg	Delete…	Smazat…
+@msg	Select All	Vybrat vše
+@msg	Preferences…	Předvolby…
+@msg	Refresh	Obnovit
+@msg	Show Hidden Files	Zobrazit skryté soubory
+@msg	Show Transfers	Zobrazit přenosy
+@msg	Parent Folder	Nadřazená složka
+@msg	Home Folder	Domovská složka
+@msg	Switch Pane	Přepnout panel
+@msg	Swap Panes	Prohodit panely
+@msg	Same Folder in Other Pane	Stejná složka v druhém panelu
+@msg	Stop All Transfers	Zastavit všechny přenosy
+@msg	Clear Finished	Vymazat dokončené
+@msg	Toolbar	Panel nástrojů
+@msg	Status Bar	Stavový řádek
+@msg	Match System	Podle systému
+@msg	Light	Světlý
+@msg	Dark	Tmavý
+@msg	About	O aplikaci
+@msg	About {app}	O aplikaci {app}
+@msg	Quit {app}	Ukončit {app}
+@msg	Quit	Ukončit
+@msg	Exit	Ukončit
+@msg	Hide {app}	Skrýt {app}
+@msg	Hide Others	Skrýt ostatní
+@msg	Minimize	Minimalizovat
+@msg	Settings…	Nastavení…
+@msg	Settings	Nastavení
+@msg	Language	Jazyk
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Dvoupanelový přenos souborů pro místní disk a cloudové úložiště, poháněný nástrojem rclone
+@msg	Connect	Připojit
+@msg	Copy	Kopírovat
+@msg	Move	Přesunout
+@msg	Rename	Přejmenovat
+@msg	New Folder	Nová složka
+@msg	Delete	Smazat
+@msg	Transfers	Přenosy
+@msgplural	{n} folder|{n} folders	{n} složka|{n} složky|{n} složek
+@msgplural	{n} file|{n} files	{n} soubor|{n} soubory|{n} souborů
+@msgplural	{n} item|{n} items	{n} položka|{n} položky|{n} položek
+@msgplural	{n} connection|{n} connections	{n} připojení|{n} připojení|{n} připojení
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	Vybráno {picked} z {total} · {size}
+@msg	Local ({drive})	Místní ({drive})
+@msg	Local	Místní
+@msg	Home	Domů
+@msg	Drive	Jednotka
+@msg	Path	Cesta
+@msg	Loading…	Načítání…
+@msg	Cannot list this folder: {error}	Tuto složku nelze zobrazit: {error}
+@msg	Name	Název
+@msg	Type	Typ
+@msg	Size	Velikost
+@msg	Modified	Změněno
+@msg	This folder is empty	Tato složka je prázdná
+@msg	Files	Soubory
+@msg	Folder	Složka
+@msg	+ Connection	+ Připojení
+@msg	New connection…	Nové připojení…
+@msg	Open connection	Otevřít připojení
+@msg	Location	Umístění
+@msg	Waiting	Čeká
+@msg	{done} of {total}	{done} z {total}
+@msg	{time} left	zbývá {time}
+@msg	Done · {size}	Hotovo · {size}
+@msg	Failed: {error}	Selhalo: {error}
+@msg	Stopped	Zastaveno
+@msg	Transfers · {n} running	Přenosy · probíhá {n}
+@msg	Stop	Zastavit
+@msg	This connection needs rclone: {error}	Toto připojení potřebuje rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	Je potřeba heslo: zadejte ho přes Soubor › Změnit heslo….
+@msg	rclone is still starting. Try again in a moment.	rclone se ještě spouští. Zkuste to za chvíli znovu.
+@msg	rclone is being installed. Try again once it is ready.	rclone se instaluje. Zkuste to znovu, až bude připraven.
+@msg	This needs rclone, which is not installed.	K tomu je potřeba rclone, který není nainstalován.
+@msg	Getting rclone…	Získávání rclone…
+@msg	Installing rclone with winget…	Instalace rclone pomocí winget…
+@msg	Select files to copy first.	Nejprve vyberte soubory ke kopírování.
+@msg	Both panes show the same folder.	Oba panely zobrazují stejnou složku.
+@msg	Password not saved ({error}); it will be asked next time.	Heslo nebylo uloženo ({error}); příště bude vyžádáno znovu.
+@msg	Password not saved: {error}	Heslo nebylo uloženo: {error}
+@msg	Installing rclone failed: {error}.	Instalace rclone selhala: {error}.
+@msg	rclone is not installed.	rclone není nainstalován.
+@msg	Cannot read the rclone configuration: {error}	Nelze přečíst konfiguraci rclone: {error}
+@msg	Cannot read the rclone services: {error}	Nelze přečíst služby rclone: {error}
+@msg	Connection “{name}” created	Připojení „{name}“ vytvořeno
+@msg	Connection deleted	Připojení smazáno
+@msg	“{name}” failed: {error}	„{name}“ selhalo: {error}
+@msg	Moved “{name}”	„{name}“ přesunuto
+@msg	Copied “{name}”	„{name}“ zkopírováno
+@msg	Stop transfer	Zastavení přenosu
+@msg	{what}: done	{what}: hotovo
+@msg	{what} failed: {error}	{what} selhalo: {error}
+@msg	Create folder “{path}”	Vytvoření složky „{path}“
+@msg	Delete “{path}”	Smazání „{path}“
+@msg	Delete {items}	Smazání: {items}
+@msg	Rename “{from}” to “{to}”	Přejmenování „{from}“ na „{to}“
+@msg	Starting…	Spouštění…
+@msg	Working…	Probíhá…
+@msg	Restarting rclone…	Restartování rclone…
+@msg	Updating rclone with winget…	Aktualizace rclone pomocí winget…
+@msg	Updating rclone…	Aktualizace rclone…
+@msg	Update this rclone where it was installed.	Aktualizujte tento rclone tam, kde byl nainstalován.
+@msg	Uninstalling rclone with winget…	Odinstalace rclone pomocí winget…
+@msg	Uninstalling rclone…	Odinstalace rclone…
+@msg	Remove this rclone where it was installed.	Odeberte tento rclone tam, kde byl nainstalován.
+@msg	Starting rclone…	Spouštění rclone…
+@msg	Cannot open {path}: {error}	Nelze otevřít {path}: {error}
+@msg	Finding the current rclone release…	Hledání aktuální verze rclone…
+@msg	Downloading rclone: {done} of {total}	Stahování rclone: {done} z {total}
+@msg	Downloading rclone: {done}	Stahování rclone: {done}
+@msg	Checking the rclone download…	Kontrola staženého rclone…
+@msg	Waiting for rclone to start…	Čekání na spuštění rclone…
+@msg	Open a connection in the active pane first.	Nejprve otevřete připojení v aktivním panelu.
+@msg	Select one item to rename.	Vyberte jednu položku k přejmenování.
+@msg	rclone unavailable: {error}	rclone není k dispozici: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone odinstalován; používá se jiná kopie
+@msg	rclone {version} ready	rclone {version} připraven
+@msg	the rclone program set in Preferences does not exist: {path}	program rclone nastavený v Předvolbách neexistuje: {path}
+@msg	rclone is not running	rclone neběží
+@msg	cannot remove {path}: {error}	nelze odstranit {path}: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone není nainstalován (nainstalujte ho z https://rclone.org/downloads/ nebo správcem balíčků)
+@msg	rclone daemon: {error}	služba rclone: {error}
+@msg	cannot reach rclone: {error}	rclone není dostupný: {error}
+@msg	unexpected answer from rclone: {error}	neočekávaná odpověď od rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	„{name}“ má heslo uložené v konfiguraci rclone.
+@msg	General	Obecné
+@msg	Modules	Moduly
+@msg	The interface language and how the file panes behave.	Jazyk rozhraní a chování panelů se soubory.
+@msg	How Cyberdog looks.	Vzhled Cyberdogu.
+@msg	The programs Cyberdog works with.	Programy, se kterými Cyberdog pracuje.
+@msg	Discard Changes	Zahodit změny
+@msg	Keep Editing	Pokračovat v úpravách
+@msg	Apply and Close	Použít a zavřít
+@msg	Close	Zavřít
+@msg	Apply	Použít
+@msg	Preferences	Předvolby
+@msg	Your changes are not applied.	Vaše změny nejsou použity.
+@msg	Search settings	Hledat nastavení
+@msg	No setting matches.	Žádné nastavení neodpovídá.
+@msg	Interface	Rozhraní
+@msg	Automatic ({language})	Automaticky ({language})
+@msg	Automatic follows the language of the operating system.	Automaticky se řídí jazykem operačního systému.
+@msg	File panes	Panely se soubory
+@msg	Hidden files	Skryté soubory
+@msg	Show hidden files	Zobrazit skryté soubory
+@msg	Files whose names start with a dot, and files the system marks hidden.	Soubory, jejichž název začíná tečkou, a soubory, které systém označí jako skryté.
+@msg	Show the transfer queue	Zobrazit frontu přenosů
+@msg	Copies and moves with their progress, under the panes.	Kopírování a přesuny s průběhem, pod panely.
+@msg	Theme	Motiv
+@msg	Match System follows the light or dark setting of the operating system.	„Podle systému“ se řídí světlým nebo tmavým nastavením operačního systému.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Připojuje se ke cloudovým úložištím a vzdáleným serverům. Bez něj Cyberdog zobrazuje jen místní soubory.
+@msg	Status	Stav
+@msg	Program	Program
+@msg	Configuration file	Konfigurační soubor
+@msg	Empty: found automatically.	Prázdné: najde se automaticky.
+@msg	Empty: rclone's own default.	Prázdné: výchozí hodnota rclone.
+@msg	In use: “{path}”	Používá se: „{path}“
+@msg	Running · {version} · {connections}	Běží · {version} · {connections}
+@msg	Not installed	Nenainstalováno
+@msg	Not running	Neběží
+@msg	Uninstall rclone? Connections stay in the configuration file.	Odinstalovat rclone? Připojení zůstanou v konfiguračním souboru.
+@msg	Uninstall	Odinstalovat
+@msg	Cancel	Zrušit
+@msg	Install with winget	Instalovat pomocí winget
+@msg	Download from rclone.org	Stáhnout z rclone.org
+@msg	Start	Spustit
+@msg	Update	Aktualizovat
+@msg	Uninstall…	Odinstalovat…
+@msg	Automatic	Automaticky
+@msg	Graphics	Grafika
+@msg	Takes effect when Cyberdog starts again.	Projeví se při dalším spuštění Cyberdogu.
+@msg	Open	Otevřít
+@msg	Create	Vytvořit
+@msg	Create a folder in {path}	Vytvořit složku v {path}
+@msg	Folder name	Název složky
+@msg	New name for “{name}”	Nový název pro „{name}“
+@msg	Delete the folder “{name}” and everything in it?	Smazat složku „{name}“ a celý její obsah?
+@msg	Delete “{name}”?	Smazat „{name}“?
+@msg	Delete {items}? Folders are deleted with everything in them.	Smazat: {items}? Složky se smažou i s celým obsahem.
+@msg	This cannot be undone.	Tuto akci nelze vrátit.
+@msg	Delete Connection	Smazat připojení
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	Odebrat připojení „{name}“ z konfigurace rclone? Soubory na něm zůstanou beze změny.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog ho nainstaluje pomocí winget (Správce balíčků Windows), který přijme smlouvy balíčku rclone a zdroje winget. Pokud to selže, stáhne místo toho aktuální verzi z rclone.org a ověří ji kontrolními součty SHA256 dané verze.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog stáhne aktuální verzi z rclone.org a ověří ji kontrolními součty SHA256 dané verze.
+@msg	Install rclone	Instalovat rclone
+@msg	OK	OK
+@msg	Install it now?	Nainstalovat nyní?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog používá rclone pro každé připojení (SFTP, S3, Google Drive a ostatní). Místní složky fungují i bez něj.
+@msg	New Connection	Nové připojení
+@msg	Loading the list of services from rclone…	Načítání seznamu služeb z rclone…
+@msg	Service	Služba
+@msg	Simple	Základní
+@msg	Advanced	Pokročilé
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Tato služba se přihlašuje přes webový prohlížeč: klikněte na Připojit. Pokud to selže, spusťte jednou v terminálu „rclone config“; připojení se pak zobrazí zde.
+@msg	Nothing to set up: press Connect.	Není co nastavovat: klikněte na Připojit.
+@msg	URL	URL
+@msg	This service has no other settings.	Tato služba nemá další nastavení.
+@msg	Save password in the system keyring	Uložit heslo do systémové klíčenky
+@msg	Passwords and keys are stored in the system keyring.	Hesla a klíče se ukládají do systémové klíčenky.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Hesla a klíče se uchovají jen pro tuto relaci a příště budou vyžádány znovu.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Pojmenujte připojení písmeny, číslicemi, „-“, „_“ nebo „.“.
+@msg	A connection named “{name}” already exists.	Připojení s názvem „{name}“ už existuje.
+@msg	Pick a service.	Vyberte službu.
+@msg	“{label}” is required.	Pole „{label}“ je povinné.
+@msg	Password Needed	Je potřeba heslo
+@msg	Enter the credentials for “{name}”.	Zadejte přihlašovací údaje pro „{name}“.
+@msg	Save in the system keyring	Uložit do systémové klíčenky
+@msg	Server	Server
+@msg	Port	Port
+@msg	Username	Uživatelské jméno
+@msg	Password	Heslo
+@msg	SSH key file	Soubor klíče SSH
+@msg	Explicit TLS (FTPES)	Explicitní TLS (FTPES)
+@msg	Domain	Doména
+@msg	Vendor	Dodavatel
+@msg	Provider	Poskytovatel
+@msg	Access key ID	ID přístupového klíče
+@msg	Secret access key	Tajný přístupový klíč
+@msg	Region	Oblast
+@msg	Endpoint	Koncový bod
+@msg	Key ID	ID klíče
+@msg	Application key	Aplikační klíč
+@msg	Storage account	Účet úložiště
+@msg	Access key	Přístupový klíč
+@msg	Auth URL	URL ověření
+@msg	API key / password	Klíč API / heslo
+@msg	Tenant	Tenant
+	Cancel	Zrušit
+	OK	OK
+	Close	Zavřít
+	Columns	Sloupce
+	Search	Hledat
+	Clear	Vymazat
+	Apply	Použít
+	Delete	Smazat
+	Yes	Ano
+	No	Ne
+@msg	Update Available	Je k dispozici aktualizace
+@msg	Update Installed	Aktualizace nainstalována
+@msg	Update Failed	Aktualizace selhala
+@msg	Release Notes	Poznámky k vydání
+@msg	Skip This Version	Přeskočit tuto verzi
+@msg	Later	Později
+@msg	Download and Install	Stáhnout a nainstalovat
+@msg	Hide	Skrýt
+@msg	Restart Now	Restartovat nyní
+@msg	Cyberdog {version} is available. You have {current}.	Je k dispozici Cyberdog {version}. Máte verzi {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Tuto kopii aktualizuje jiný nástroj. Aktualizujte ji příkazem „{how}“.
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog ji stáhne z GitHubu, ověří a restartuje se, až budete připraveni.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} je nainstalován. Restartujte Cyberdog, abyste ho mohli používat.
+@msg	The update could not be installed: {error}	Aktualizaci se nepodařilo nainstalovat: {error}
+@msg	Downloading Cyberdog…	Stahování Cyberdogu…
+@msg	Downloading Cyberdog: {done} of {total}	Stahování Cyberdogu: {done} z {total}
+@msg	Downloading Cyberdog: {done}	Stahování Cyberdogu: {done}
+@msg	Checking the download…	Kontrola staženého souboru…
+@msg	Checking for updates…	Hledání aktualizací…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} je nejnovější verze.
+@msg	Cannot check for updates: {error}	Nelze hledat aktualizace: {error}
+@msg	no release of {repo} has been published yet	zatím nebyla vydána žádná verze {repo}
+@msg	GitHub API rate limit reached; try again later	dosažen limit GitHub API; zkuste to později
+@msg	cannot reach GitHub: {error}	GitHub není dostupný: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	kontrolní součet {archive} nesouhlasí; nic nebylo změněno
+@msg	there is no prebuilt Cyberdog for this platform	pro tuto platformu neexistuje hotový Cyberdog
+@msg	Updates	Aktualizace
+@msg	Check for updates when Cyberdog starts	Hledat aktualizace při spuštění Cyberdogu
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Verze {version}. Cyberdog hledá novější vydání na GitHubu.
+@msg	Check Now	Zkontrolovat nyní
+@msg	Preview	Náhled
+@msg	Show in File Manager	Zobrazit ve správci souborů
+@msg	Open Folder in File Manager	Otevřít složku ve správci souborů
+@msg	Copy Path	Kopírovat cestu
+@msg	Properties…	Vlastnosti…
+@msg	Folder Properties…	Vlastnosti složky…
+@msg	Properties	Vlastnosti
+@msg	Save	Uložit
+@msg	Open in App	Otevřít v aplikaci
+@msg	Text	Text
+@msg	This file is not text. Open it in its app to see it.	Tento soubor není textový. Otevřete ho v jeho aplikaci.
+@msg	Cannot read this file: {error}	Tento soubor nelze přečíst: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Zobrazuje se jen začátek tohoto velkého souboru; zde ho nelze upravit.
+@msg	Files on a connection are shown read-only.	Soubory na připojení se zobrazují jen pro čtení.
+@msg	Changed — Save writes it to the file.	Změněno — Uložit to zapíše do souboru.
+@msg	Created	Vytvořeno
+@msg	Accessed	Poslední přístup
+@msg	Link to	Odkaz na
+@msg	Permissions	Oprávnění
+@msg	Owner	Vlastník
+@msg	Read-only	Jen pro čtení
+@msg	Items	Položky
+@msg	Counting…	Počítání…
+@msg	Unknown	Neznámá
+@msg	Cannot count: {error}	Nelze spočítat: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} bajtů)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} bajtů) v {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Žádné přenosy. Přetáhněte soubory do druhého panelu, nebo je vyberte a stiskněte F6 pro kopírování.
+@msg	Remove from List	Odebrat ze seznamu
+@msg	Show in Folder	Zobrazit ve složce
+@msg	Copy · {from} → {to}	Kopírování · {from} → {to}
+@msg	Move · {from} → {to}	Přesun · {from} → {to}
+@msg	Started {time}	Zahájeno {time}
+@msg	{start} · took {duration}	{start} · trvalo {duration}
+@msg	Select a file to open.	Vyberte soubor k otevření.
+@msg	Downloading “{name}” to open it…	Stahování „{name}“ k otevření…
+@msg	Cannot open the file: {error}	Soubor nelze otevřít: {error}
+@msg	Select one file to preview.	Vyberte jeden soubor pro náhled.
+@msg	Select a file to preview.	Vyberte soubor pro náhled.
+@msg	Only files on this computer can be shown in the file manager.	Ve správci souborů lze zobrazit jen soubory z tohoto počítače.
+@msg	Path copied	Cesta zkopírována
+@msg	Save “{name}”	Uložit „{name}“
+@msg	Parent folder	Nadřazená složka
+@msg	Home or root folder	Domovská nebo kořenová složka
+@msg	Tabs	Karty
+@msg	Categories	Kategorie
+@msg	Category	Kategorie
+@msg	Check for Updates…	Zkontrolovat aktualizace…
+@msg	Show Preview	Zobrazit náhled
+@msg	Cannot preview this file: {error}	Náhled nelze zobrazit: {error}
+@msg	This file is larger than {size}.	Tento soubor je větší než {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Obrázek má {width} × {height}; náhled zobrazuje obrázky do {max_width} × {max_height}.
+@msg	Unknown image format	Neznámý formát obrázku
+@msg	Grayscale	Odstíny šedi
+@msg	Grayscale with alpha	Odstíny šedi s alfou
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Indexovaný
+@msg	{n} bits per channel	{n} bitů na kanál
+@msg	Vector image	Vektorový obrázek
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Server neuvádí velikost tohoto souboru, proto se pro náhled nestahuje.
+@msg	Files on a connection are previewed up to {size}.	Soubory na připojení mají náhled do {size}.
+@msg	Open With	Otevřít pomocí
+@msg	Open With…	Otevřít pomocí…
+@msg	No apps for this kind of file	Pro tento druh souboru nejsou aplikace
+@msg	{name} (default)	{name} (výchozí)
+@msg	{app} is no longer installed	{app} už není nainstalovaná
+@msg	Extract Here	Rozbalit sem
+@msg	Extract to Folder	Rozbalit do složky
+@msg	Select an archive to extract.	Vyberte archiv k rozbalení.
+@msg	RAR archives can be read but not changed.	Archivy RAR lze číst, ale ne měnit.
+@msg	Encrypted archives are not supported.	Šifrované archivy nejsou podporovány.
+@msg	Archives	Archivy
+@msg	Open archives like folders	Otevírat archivy jako složky
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	Soubory ZIP, TAR, 7z a RAR se otevřou v panelu a lze je procházet a měnit jako složku. Vypnuto: otevřou se v aplikaci systému.
+@msg	Synchronize Folders…	Synchronizovat složky…
+@msg	Synchronize Folders	Synchronizovat složky
+@msg	Synchronize	Synchronizovat
+@msg	Swap Direction	Prohodit směr
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Udělá cíl stejný jako zdroj: zkopíruje nové a změněné a smaže, co zdroj nemá.
+@msg	Comparing the folders…	Porovnávání složek…
+@msg	Cannot compare the folders: {error}	Složky nelze porovnat: {error}
+@msg	The folders are already the same.	Složky už jsou stejné.
+@msgplural	{n} file to copy|{n} files to copy	{n} soubor ke zkopírování|{n} soubory ke zkopírování|{n} souborů ke zkopírování
+@msgplural	{n} file to replace|{n} files to replace	{n} soubor k nahrazení|{n} soubory k nahrazení|{n} souborů k nahrazení
+@msgplural	{n} file to delete|{n} files to delete	{n} soubor ke smazání|{n} soubory ke smazání|{n} souborů ke smazání
+@msg	{n} unchanged	{n} beze změny
+@msg	…and {n} more	…a dalších {n}
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} soubor nelze porovnat.|{n} soubory nelze porovnat.|{n} souborů nelze porovnat.
+@msg	Files only in the destination are deleted. This cannot be undone.	Soubory, které jsou jen v cíli, se smažou. Nelze to vrátit.
+@msg	Sync · {from} → {to}	Synchronizace · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Složky v archivech nelze synchronizovat.
+@msg	The two folders are the same folder.	Obě složky jsou stejná složka.
+@msg	One folder is inside the other; they cannot be synchronized.	Jedna složka je uvnitř druhé; nelze je synchronizovat.
+@msg	Dimensions	Rozměry
+@msg	Colors	Barvy
+@msg	{bits}-bit	{bits}bitový
+@msg	From	Z
+@msg	To	Do
+@msg	New folder	Nová složka
+@msg	New name	Nový název
+@msg	In {path}	V {path}
+@msg	Enter a name.	Zadejte název.
+@msg	“.” and “..” cannot be used as names.	„.“ a „..“ nelze použít jako název.
+@msg	A name cannot contain “/”.	Název nesmí obsahovat „/“.
+@msg	The name is too long: most disks allow at most 255 bytes.	Název je příliš dlouhý: většina disků dovoluje nejvýše 255 bajtů.
+@msg	“{name}” already exists here.	„{name}“ zde již existuje.
+@msg	Windows does not allow these characters in names: {chars}	Windows tyto znaky v názvech nepovoluje: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Název obsahuje neviditelné řídicí znaky, které mnoho aplikací a Windows odmítá.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows nepovoluje, aby název končil tečkou nebo mezerou.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	„{name}“ je ve Windows vyhrazený název; takový soubor tam nelze otevřít.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Jiná položka se zde liší jen velikostí písmen; Windows a macOS považují oba názvy za stejné.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Názvy začínající tečkou jsou v Linuxu a macOS skryté.
+@msg	New Archive	Nový archiv
+@msg	New archive	Nový archiv
+@msg	Add to Archive	Přidat do archivu
+@msg	Archive	Archiv
+@msg	Archive name	Název archivu
+@msg	With “{name}”	S „{name}“
+@msg	With {items}	S {items}
+@msg	End the name with an archive extension: {exts}	Ukončete název příponou archivu: {exts}
+@msg	Create archive “{name}”	Vytvořit archiv „{name}“
+@msg	Creating “{name}”…	Vytváření „{name}“…
+@msg	Select the files to add to an archive.	Vyberte soubory pro přidání do archivu.
+@msg	New File…	Nový soubor…
+@msg	New File	Nový soubor
+@msg	New file	Nový soubor
+@msg	File name	Název souboru
+@msg	Create file “{name}”	Vytvořit soubor „{name}“
+@msg	{format} archive	Archiv {format}
+@msg	Undo	Zpět
+@msg	Redo	Znovu
+@msg	Cut	Vyjmout
+@msg	Paste	Vložit
+@msg	Find	Najít
+@msg	Replace	Nahradit
+@msg	Replace with	Nahradit čím
+@msg	Replace All	Nahradit vše
+@msg	Match case	Rozlišovat velikost písmen
+@msg	Next	Další
+@msg	Go to Line	Přejít na řádek
+@msg	Line	Řádek
+@msg	No such line	Takový řádek není
+@msg	Not found	Nenalezeno
+@msg	{n} replaced	Nahrazeno: {n}
+@msg	{n} selected	Vybráno: {n}
+@msg	{n} selected ({lines} lines)	Vybráno: {n} (řádků: {lines})
+@msg	Toggle Comment	Přepnout komentář
+@msg	This file has no line comments	Tento soubor nemá řádkové komentáře
+@msg	Indent	Odsadit
+@msg	Outdent	Zrušit odsazení
+@msg	Format Document	Formátovat dokument
+@msg	Nothing to format	Není co formátovat
+@msg	Wrap Lines	Zalamovat řádky
+@msg	Line Numbers	Čísla řádků
+@msg	Ln	Ř.
+@msg	Col	Sl.
+@msg	lines	řádků
+@msg	Spaces	Mezery
+@msg	with BOM	s BOM
+@msg	Unix, Linux and macOS	Unix, Linux a macOS
+@msg	Classic Mac	Klasický Mac
+@msg	Western Europe	Západní Evropa
+@msg	Central Europe	Střední Evropa
+@msg	Romania	Rumunsko
+@msg	South-Eastern Europe	Jihovýchodní Evropa
+@msg	Turkey	Turecko
+@msg	Greece	Řecko
+@msg	Russia	Rusko
+@msg	Ukraine	Ukrajina
+@msg	Baltic	Pobaltí
+@msg	Nordic	Severské
+@msg	Celtic	Keltské
+@msg	Arabic	Arabština
+@msg	Hebrew	Hebrejština
+@msg	Thailand	Thajsko
+@msg	Vietnam	Vietnam
+@msg	China	Čína
+@msg	Taiwan and Hong Kong	Tchaj-wan a Hongkong
+@msg	Japan	Japonsko
+@msg	Korea	Korea
+@msg	Unsaved changes	Neuložené změny
+@msg	Synchronized “{name}”	„{name}“ synchronizováno
+@msg	The folder is deleted with everything in it. This cannot be undone.	Složka se smaže i s celým obsahem. Nelze to vrátit.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Složky se smažou i s celým obsahem. Nelze to vrátit.
+@msg	Error	Chyba
+@msg	Information	Informace
+@msg	Version {version}	Verze {version}
+@msg	Authors	Autoři
+@msg	License	Licence
+@msg	Website	Web
+@msg	Date and time	Datum a čas
+@msg	Custom…	Vlastní…
+@msg	Day.Month.Year	Den.Měsíc.Rok
+@msg	Day/Month/Year	Den/Měsíc/Rok
+@msg	Month/Day/Year, 12-hour	Měsíc/Den/Rok, 12hodinový
+@msg	Day, month name, year	Den, název měsíce, rok
+@msg	Pattern	Vzor
+@msg	This pattern cannot be read.	Tento vzor nelze přečíst.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Zobrazí se jako „{sample}“. %d den, %m měsíc, %Y rok, %H:%M čas, %I a %p pro 12hodinový čas.
+@msg	Automatic follows the region settings of the operating system.	Automaticky se řídí místním nastavením operačního systému.
+@msg	Edit the path	Upravit cestu
+@msg	Edit the search	Upravit hledání
+@msg	Common places	Častá místa
+@msg	Folders above	Nadřazené složky
+@msg	Folders in it	Složky v ní
+@msg	Folders	Složky
+@msg	No folders	Žádné složky
+@msg	Recent places	Nedávná místa
+@msg	No recent places	Žádná nedávná místa
+@msg	Edit Path	Upravit cestu
+@msg	Desktop	Plocha
+@msg	Documents	Dokumenty
+@msg	Downloads	Stažené soubory
+@msg	Pictures	Obrázky
+@msg	Music	Hudba
+@msg	Videos	Videa
+@msg	Search {place}	Hledat v {place}
+@msg	Searching…	Hledá se…
+@msg	Nothing found	Nic nenalezeno
+@msg	In folder	Ve složce
+@msg	Search does not look inside archives.	Hledání nezasahuje do archivů.
+@msg	Showing the first {count} items found.	Zobrazeno prvních {count} nalezených položek.
+@msgplural	{n} item found|{n} items found	Nalezena {n} položka|Nalezeny {n} položky|Nalezeno {n} položek
+@msg	All buckets	Všechny buckety
+@msg	Bucket	Bucket
+@msg	Open Cyberdog	Otevřít Cyberdog
+@msg	Check for updates	Zkontrolovat aktualizace
+@msg	Keep running in the tray when the window is closed	Při zavření okna běžet dál v oznamovací oblasti
+@msg	Closing the window hides it; the tray icon opens it again.	Zavřením se okno skryje; ikona v oznamovací oblasti ho znovu otevře.
+@msg	Done	Hotovo

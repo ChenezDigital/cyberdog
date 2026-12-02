@@ -1,0 +1,21 @@
+# Rust build output (each workspace has its own)
+target/
+
+# Reference sources: other people's projects, not part of this one
+_refs/
+*.zip
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local settings
+.claude/settings.local.json
+.env

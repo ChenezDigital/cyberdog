@@ -1,0 +1,516 @@
+# Cyberdog's Bahasa Indonesia catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Bahasa Indonesia
+@msg	File	Berkas
+@msg	Edit	Sunting
+@msg	View	Tampilan
+@msg	Go	Buka
+@msg	Transfer	Transfer
+@msg	Help	Bantuan
+@msg	Window	Jendela
+@msg	Appearance	Tampilan
+@msg	New Connection…	Koneksi Baru…
+@msg	Change Password…	Ubah Kata Sandi…
+@msg	Delete Connection…	Hapus Koneksi…
+@msg	Close Tab	Tutup Tab
+@msg	Copy to Other Pane	Salin ke Panel Lain
+@msg	Move to Other Pane	Pindahkan ke Panel Lain
+@msg	Rename…	Ganti Nama…
+@msg	New Folder…	Folder Baru…
+@msg	Delete…	Hapus…
+@msg	Select All	Pilih Semua
+@msg	Preferences…	Preferensi…
+@msg	Refresh	Segarkan
+@msg	Show Hidden Files	Tampilkan Berkas Tersembunyi
+@msg	Show Transfers	Tampilkan Transfer
+@msg	Parent Folder	Folder Induk
+@msg	Home Folder	Folder Rumah
+@msg	Switch Pane	Ganti Panel
+@msg	Swap Panes	Tukar Panel
+@msg	Same Folder in Other Pane	Folder yang Sama di Panel Lain
+@msg	Stop All Transfers	Hentikan Semua Transfer
+@msg	Clear Finished	Bersihkan yang Selesai
+@msg	Toolbar	Bilah Alat
+@msg	Status Bar	Bilah Status
+@msg	Match System	Ikuti Sistem
+@msg	Light	Terang
+@msg	Dark	Gelap
+@msg	About	Tentang
+@msg	About {app}	Tentang {app}
+@msg	Quit {app}	Keluar dari {app}
+@msg	Quit	Keluar
+@msg	Exit	Keluar
+@msg	Hide {app}	Sembunyikan {app}
+@msg	Hide Others	Sembunyikan Lainnya
+@msg	Minimize	Minimalkan
+@msg	Settings…	Pengaturan…
+@msg	Settings	Pengaturan
+@msg	Language	Bahasa
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Transfer berkas dua panel untuk disk lokal dan penyimpanan awan, ditenagai rclone
+@msg	Connect	Sambungkan
+@msg	Copy	Salin
+@msg	Move	Pindahkan
+@msg	Rename	Ganti Nama
+@msg	New Folder	Folder Baru
+@msg	Delete	Hapus
+@msg	Transfers	Transfer
+@msgplural	{n} folder|{n} folders	{n} folder
+@msgplural	{n} file|{n} files	{n} berkas
+@msgplural	{n} item|{n} items	{n} item
+@msgplural	{n} connection|{n} connections	{n} koneksi
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	{picked} dari {total} dipilih · {size}
+@msg	Local ({drive})	Lokal ({drive})
+@msg	Local	Lokal
+@msg	Home	Rumah
+@msg	Drive	Drive
+@msg	Path	Jalur
+@msg	Loading…	Memuat…
+@msg	Cannot list this folder: {error}	Tidak dapat menampilkan folder ini: {error}
+@msg	Name	Nama
+@msg	Type	Jenis
+@msg	Size	Ukuran
+@msg	Modified	Diubah
+@msg	This folder is empty	Folder ini kosong
+@msg	Files	Berkas
+@msg	Folder	Folder
+@msg	+ Connection	+ Koneksi
+@msg	New connection…	Koneksi baru…
+@msg	Open connection	Buka koneksi
+@msg	Location	Lokasi
+@msg	Waiting	Menunggu
+@msg	{done} of {total}	{done} dari {total}
+@msg	{time} left	sisa {time}
+@msg	Done · {size}	Selesai · {size}
+@msg	Failed: {error}	Gagal: {error}
+@msg	Stopped	Dihentikan
+@msg	Transfers · {n} running	Transfer · {n} berjalan
+@msg	Stop	Hentikan
+@msg	This connection needs rclone: {error}	Koneksi ini memerlukan rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	Kata sandi diperlukan: Berkas › Ubah Kata Sandi… untuk memasukkannya.
+@msg	rclone is still starting. Try again in a moment.	rclone masih dimulai. Coba lagi sebentar lagi.
+@msg	rclone is being installed. Try again once it is ready.	rclone sedang dipasang. Coba lagi setelah siap.
+@msg	This needs rclone, which is not installed.	Ini memerlukan rclone, yang belum terpasang.
+@msg	Getting rclone…	Mengambil rclone…
+@msg	Installing rclone with winget…	Memasang rclone dengan winget…
+@msg	Select files to copy first.	Pilih berkas yang akan disalin terlebih dahulu.
+@msg	Both panes show the same folder.	Kedua panel menampilkan folder yang sama.
+@msg	Password not saved ({error}); it will be asked next time.	Kata sandi tidak disimpan ({error}); akan ditanyakan lagi nanti.
+@msg	Password not saved: {error}	Kata sandi tidak disimpan: {error}
+@msg	Installing rclone failed: {error}.	Gagal memasang rclone: {error}.
+@msg	rclone is not installed.	rclone belum terpasang.
+@msg	Cannot read the rclone configuration: {error}	Tidak dapat membaca konfigurasi rclone: {error}
+@msg	Cannot read the rclone services: {error}	Tidak dapat membaca daftar layanan rclone: {error}
+@msg	Connection “{name}” created	Koneksi “{name}” dibuat
+@msg	Connection deleted	Koneksi dihapus
+@msg	“{name}” failed: {error}	“{name}” gagal: {error}
+@msg	Moved “{name}”	“{name}” dipindahkan
+@msg	Copied “{name}”	“{name}” disalin
+@msg	Stop transfer	Hentikan transfer
+@msg	{what}: done	{what}: selesai
+@msg	{what} failed: {error}	{what} gagal: {error}
+@msg	Create folder “{path}”	Membuat folder “{path}”
+@msg	Delete “{path}”	Menghapus “{path}”
+@msg	Delete {items}	Menghapus {items}
+@msg	Rename “{from}” to “{to}”	Mengganti nama “{from}” menjadi “{to}”
+@msg	Starting…	Memulai…
+@msg	Working…	Memproses…
+@msg	Restarting rclone…	Memulai ulang rclone…
+@msg	Updating rclone with winget…	Memperbarui rclone dengan winget…
+@msg	Updating rclone…	Memperbarui rclone…
+@msg	Update this rclone where it was installed.	Perbarui rclone ini di tempat ia dipasang.
+@msg	Uninstalling rclone with winget…	Mencopot rclone dengan winget…
+@msg	Uninstalling rclone…	Mencopot rclone…
+@msg	Remove this rclone where it was installed.	Hapus rclone ini di tempat ia dipasang.
+@msg	Starting rclone…	Memulai rclone…
+@msg	Cannot open {path}: {error}	Tidak dapat membuka {path}: {error}
+@msg	Finding the current rclone release…	Mencari rilis rclone terbaru…
+@msg	Downloading rclone: {done} of {total}	Mengunduh rclone: {done} dari {total}
+@msg	Downloading rclone: {done}	Mengunduh rclone: {done}
+@msg	Checking the rclone download…	Memeriksa unduhan rclone…
+@msg	Waiting for rclone to start…	Menunggu rclone dimulai…
+@msg	Open a connection in the active pane first.	Buka koneksi di panel aktif terlebih dahulu.
+@msg	Select one item to rename.	Pilih satu item untuk diganti namanya.
+@msg	rclone unavailable: {error}	rclone tidak tersedia: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone dicopot; salinan lain sedang digunakan
+@msg	rclone {version} ready	rclone {version} siap
+@msg	the rclone program set in Preferences does not exist: {path}	program rclone yang diatur di Preferensi tidak ada: {path}
+@msg	rclone is not running	rclone tidak berjalan
+@msg	cannot remove {path}: {error}	tidak dapat menghapus {path}: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone belum terpasang (pasang dari https://rclone.org/downloads/ atau pengelola paket Anda)
+@msg	rclone daemon: {error}	layanan rclone: {error}
+@msg	cannot reach rclone: {error}	tidak dapat menghubungi rclone: {error}
+@msg	unexpected answer from rclone: {error}	jawaban tak terduga dari rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	“{name}” menyimpan kata sandinya di konfigurasi rclone.
+@msg	General	Umum
+@msg	Modules	Modul
+@msg	The interface language and how the file panes behave.	Bahasa antarmuka dan perilaku panel berkas.
+@msg	How Cyberdog looks.	Tampilan Cyberdog.
+@msg	The programs Cyberdog works with.	Program yang digunakan Cyberdog.
+@msg	Discard Changes	Buang Perubahan
+@msg	Keep Editing	Lanjutkan Menyunting
+@msg	Apply and Close	Terapkan dan Tutup
+@msg	Close	Tutup
+@msg	Apply	Terapkan
+@msg	Preferences	Preferensi
+@msg	Your changes are not applied.	Perubahan Anda belum diterapkan.
+@msg	Search settings	Cari pengaturan
+@msg	No setting matches.	Tidak ada pengaturan yang cocok.
+@msg	Interface	Antarmuka
+@msg	Automatic ({language})	Otomatis ({language})
+@msg	Automatic follows the language of the operating system.	Otomatis mengikuti bahasa sistem operasi.
+@msg	File panes	Panel berkas
+@msg	Hidden files	Berkas tersembunyi
+@msg	Show hidden files	Tampilkan berkas tersembunyi
+@msg	Files whose names start with a dot, and files the system marks hidden.	Berkas yang namanya diawali titik, dan berkas yang ditandai tersembunyi oleh sistem.
+@msg	Show the transfer queue	Tampilkan antrean transfer
+@msg	Copies and moves with their progress, under the panes.	Penyalinan dan pemindahan beserta kemajuannya, di bawah panel.
+@msg	Theme	Tema
+@msg	Match System follows the light or dark setting of the operating system.	“Ikuti Sistem” mengikuti pengaturan terang atau gelap sistem operasi.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Menghubungkan ke penyimpanan awan dan server jarak jauh. Tanpanya Cyberdog hanya menampilkan berkas lokal.
+@msg	Status	Status
+@msg	Program	Program
+@msg	Configuration file	Berkas konfigurasi
+@msg	Empty: found automatically.	Kosong: dicari otomatis.
+@msg	Empty: rclone's own default.	Kosong: bawaan rclone.
+@msg	In use: “{path}”	Digunakan: “{path}”
+@msg	Running · {version} · {connections}	Berjalan · {version} · {connections}
+@msg	Not installed	Belum terpasang
+@msg	Not running	Tidak berjalan
+@msg	Uninstall rclone? Connections stay in the configuration file.	Copot rclone? Koneksi tetap ada di berkas konfigurasi.
+@msg	Uninstall	Copot
+@msg	Cancel	Batal
+@msg	Install with winget	Pasang dengan winget
+@msg	Download from rclone.org	Unduh dari rclone.org
+@msg	Start	Mulai
+@msg	Update	Perbarui
+@msg	Uninstall…	Copot…
+@msg	Automatic	Otomatis
+@msg	Graphics	Grafis
+@msg	Takes effect when Cyberdog starts again.	Berlaku saat Cyberdog dimulai lagi.
+@msg	Open	Buka
+@msg	Create	Buat
+@msg	Create a folder in {path}	Buat folder di {path}
+@msg	Folder name	Nama folder
+@msg	New name for “{name}”	Nama baru untuk “{name}”
+@msg	Delete the folder “{name}” and everything in it?	Hapus folder “{name}” beserta seluruh isinya?
+@msg	Delete “{name}”?	Hapus “{name}”?
+@msg	Delete {items}? Folders are deleted with everything in them.	Hapus {items}? Folder dihapus beserta seluruh isinya.
+@msg	This cannot be undone.	Tindakan ini tidak dapat dibatalkan.
+@msg	Delete Connection	Hapus Koneksi
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	Hapus koneksi “{name}” dari konfigurasi rclone? Berkas di dalamnya tidak tersentuh.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog memasangnya dengan winget (Pengelola Paket Windows), yang menyetujui perjanjian paket rclone dan sumber winget. Jika gagal, Cyberdog mengunduh rilis terbaru dari rclone.org dan memeriksanya dengan checksum SHA256 rilis tersebut.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog mengunduh rilis terbaru dari rclone.org dan memeriksanya dengan checksum SHA256 rilis tersebut.
+@msg	Install rclone	Pasang rclone
+@msg	OK	OK
+@msg	Install it now?	Pasang sekarang?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog memakai rclone untuk setiap koneksi (SFTP, S3, Google Drive, dan lainnya). Folder lokal tetap berfungsi tanpanya.
+@msg	New Connection	Koneksi Baru
+@msg	Loading the list of services from rclone…	Memuat daftar layanan dari rclone…
+@msg	Service	Layanan
+@msg	Simple	Sederhana
+@msg	Advanced	Lanjutan
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Layanan ini masuk melalui peramban web: tekan Sambungkan. Jika gagal, jalankan “rclone config” sekali di terminal; koneksi lalu muncul di sini.
+@msg	Nothing to set up: press Connect.	Tidak ada yang perlu diatur: tekan Sambungkan.
+@msg	URL	URL
+@msg	This service has no other settings.	Layanan ini tidak memiliki pengaturan lain.
+@msg	Save password in the system keyring	Simpan kata sandi di gantungan kunci sistem
+@msg	Passwords and keys are stored in the system keyring.	Kata sandi dan kunci disimpan di gantungan kunci sistem.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Kata sandi dan kunci hanya disimpan untuk sesi ini dan akan ditanyakan lagi nanti.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Beri koneksi nama berupa huruf, angka, “-”, “_”, atau “.”.
+@msg	A connection named “{name}” already exists.	Koneksi bernama “{name}” sudah ada.
+@msg	Pick a service.	Pilih layanan.
+@msg	“{label}” is required.	“{label}” wajib diisi.
+@msg	Password Needed	Kata Sandi Diperlukan
+@msg	Enter the credentials for “{name}”.	Masukkan kredensial untuk “{name}”.
+@msg	Save in the system keyring	Simpan di gantungan kunci sistem
+@msg	Server	Server
+@msg	Port	Port
+@msg	Username	Nama pengguna
+@msg	Password	Kata sandi
+@msg	SSH key file	Berkas kunci SSH
+@msg	Explicit TLS (FTPES)	TLS eksplisit (FTPES)
+@msg	Domain	Domain
+@msg	Vendor	Vendor
+@msg	Provider	Penyedia
+@msg	Access key ID	ID kunci akses
+@msg	Secret access key	Kunci akses rahasia
+@msg	Region	Wilayah
+@msg	Endpoint	Endpoint
+@msg	Key ID	ID kunci
+@msg	Application key	Kunci aplikasi
+@msg	Storage account	Akun penyimpanan
+@msg	Access key	Kunci akses
+@msg	Auth URL	URL autentikasi
+@msg	API key / password	Kunci API / kata sandi
+@msg	Tenant	Tenant
+	Cancel	Batal
+	OK	OK
+	Close	Tutup
+	Columns	Kolom
+	Search	Cari
+	Clear	Bersihkan
+	Apply	Terapkan
+	Delete	Hapus
+	Yes	Ya
+	No	Tidak
+@msg	Update Available	Pembaruan Tersedia
+@msg	Update Installed	Pembaruan Terpasang
+@msg	Update Failed	Pembaruan Gagal
+@msg	Release Notes	Catatan Rilis
+@msg	Skip This Version	Lewati Versi Ini
+@msg	Later	Nanti
+@msg	Download and Install	Unduh dan Pasang
+@msg	Hide	Sembunyikan
+@msg	Restart Now	Mulai Ulang Sekarang
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} tersedia. Versi Anda {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Salinan ini diperbarui oleh alat lain. Perbarui dengan “{how}”.
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog mengunduhnya dari GitHub, memeriksanya, dan memulai ulang saat Anda siap.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} sudah terpasang. Mulai ulang Cyberdog untuk mulai menggunakannya.
+@msg	The update could not be installed: {error}	Pembaruan tidak dapat dipasang: {error}
+@msg	Downloading Cyberdog…	Mengunduh Cyberdog…
+@msg	Downloading Cyberdog: {done} of {total}	Mengunduh Cyberdog: {done} dari {total}
+@msg	Downloading Cyberdog: {done}	Mengunduh Cyberdog: {done}
+@msg	Checking the download…	Memeriksa unduhan…
+@msg	Checking for updates…	Memeriksa pembaruan…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} adalah versi terbaru.
+@msg	Cannot check for updates: {error}	Tidak dapat memeriksa pembaruan: {error}
+@msg	no release of {repo} has been published yet	belum ada rilis {repo} yang diterbitkan
+@msg	GitHub API rate limit reached; try again later	batas API GitHub tercapai; coba lagi nanti
+@msg	cannot reach GitHub: {error}	tidak dapat menghubungi GitHub: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	checksum {archive} tidak cocok; tidak ada yang diubah
+@msg	there is no prebuilt Cyberdog for this platform	tidak ada Cyberdog siap pakai untuk platform ini
+@msg	Updates	Pembaruan
+@msg	Check for updates when Cyberdog starts	Periksa pembaruan saat Cyberdog dimulai
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Versi {version}. Cyberdog mencari rilis yang lebih baru di GitHub.
+@msg	Check Now	Periksa Sekarang
+@msg	Preview	Pratinjau
+@msg	Show in File Manager	Tampilkan di Pengelola Berkas
+@msg	Open Folder in File Manager	Buka Folder di Pengelola Berkas
+@msg	Copy Path	Salin Jalur
+@msg	Properties…	Properti…
+@msg	Folder Properties…	Properti Folder…
+@msg	Properties	Properti
+@msg	Save	Simpan
+@msg	Open in App	Buka di Aplikasi
+@msg	Text	Teks
+@msg	This file is not text. Open it in its app to see it.	Berkas ini bukan teks. Buka di aplikasinya untuk melihatnya.
+@msg	Cannot read this file: {error}	Tidak dapat membaca berkas ini: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Hanya awal berkas besar ini yang ditampilkan; berkas tidak dapat diedit di sini.
+@msg	Files on a connection are shown read-only.	Berkas pada koneksi ditampilkan hanya-baca.
+@msg	Changed — Save writes it to the file.	Diubah — Simpan menulisnya ke berkas.
+@msg	Created	Dibuat
+@msg	Accessed	Diakses
+@msg	Link to	Tautan ke
+@msg	Permissions	Izin
+@msg	Owner	Pemilik
+@msg	Read-only	Hanya-baca
+@msg	Items	Item
+@msg	Counting…	Menghitung…
+@msg	Unknown	Tidak diketahui
+@msg	Cannot count: {error}	Tidak dapat menghitung: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} bita)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} bita) dalam {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Tidak ada transfer. Seret berkas ke panel lain, atau pilih lalu tekan F6 untuk menyalin.
+@msg	Remove from List	Hapus dari Daftar
+@msg	Show in Folder	Tampilkan di Folder
+@msg	Copy · {from} → {to}	Salin · {from} → {to}
+@msg	Move · {from} → {to}	Pindahkan · {from} → {to}
+@msg	Started {time}	Dimulai {time}
+@msg	{start} · took {duration}	{start} · selama {duration}
+@msg	Select a file to open.	Pilih berkas untuk dibuka.
+@msg	Downloading “{name}” to open it…	Mengunduh “{name}” untuk membukanya…
+@msg	Cannot open the file: {error}	Tidak dapat membuka berkas: {error}
+@msg	Select one file to preview.	Pilih satu berkas untuk dipratinjau.
+@msg	Select a file to preview.	Pilih berkas untuk dipratinjau.
+@msg	Only files on this computer can be shown in the file manager.	Hanya berkas di komputer ini yang dapat ditampilkan di pengelola berkas.
+@msg	Path copied	Jalur disalin
+@msg	Save “{name}”	Simpan “{name}”
+@msg	Parent folder	Folder induk
+@msg	Home or root folder	Folder beranda atau root
+@msg	Tabs	Tab
+@msg	Categories	Kategori
+@msg	Category	Kategori
+@msg	Check for Updates…	Periksa Pembaruan…
+@msg	Show Preview	Tampilkan Pratinjau
+@msg	Cannot preview this file: {error}	Tidak dapat menampilkan pratinjau: {error}
+@msg	This file is larger than {size}.	Berkas ini lebih besar dari {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Gambar berukuran {width} × {height}; pratinjau menampilkan gambar hingga {max_width} × {max_height}.
+@msg	Unknown image format	Format gambar tidak dikenal
+@msg	Grayscale	Skala abu-abu
+@msg	Grayscale with alpha	Skala abu-abu dengan alfa
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Terindeks
+@msg	{n} bits per channel	{n} bit per kanal
+@msg	Vector image	Gambar vektor
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Server tidak memberi tahu ukuran berkas ini, jadi berkas tidak diunduh untuk pratinjau.
+@msg	Files on a connection are previewed up to {size}.	Berkas pada koneksi dipratinjau hingga {size}.
+@msg	Open With	Buka dengan
+@msg	Open With…	Buka dengan…
+@msg	No apps for this kind of file	Tidak ada aplikasi untuk jenis berkas ini
+@msg	{name} (default)	{name} (bawaan)
+@msg	{app} is no longer installed	{app} sudah tidak terpasang
+@msg	Extract Here	Ekstrak di Sini
+@msg	Extract to Folder	Ekstrak ke Folder
+@msg	Select an archive to extract.	Pilih arsip untuk diekstrak.
+@msg	RAR archives can be read but not changed.	Arsip RAR dapat dibaca tetapi tidak dapat diubah.
+@msg	Encrypted archives are not supported.	Arsip terenkripsi tidak didukung.
+@msg	Archives	Arsip
+@msg	Open archives like folders	Buka arsip seperti folder
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	File ZIP, TAR, 7z, dan RAR terbuka di panel untuk dijelajahi dan diubah seperti folder. Jika mati, file dibuka di aplikasi sistem.
+@msg	Synchronize Folders…	Sinkronkan Folder…
+@msg	Synchronize Folders	Sinkronkan Folder
+@msg	Synchronize	Sinkronkan
+@msg	Swap Direction	Tukar Arah
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Membuat tujuan sama dengan sumber: menyalin yang baru atau berubah dan menghapus yang tidak ada di sumber.
+@msg	Comparing the folders…	Membandingkan folder…
+@msg	Cannot compare the folders: {error}	Tidak dapat membandingkan folder: {error}
+@msg	The folders are already the same.	Folder sudah sama.
+@msgplural	{n} file to copy|{n} files to copy	{n} file untuk disalin
+@msgplural	{n} file to replace|{n} files to replace	{n} file untuk diganti
+@msgplural	{n} file to delete|{n} files to delete	{n} file untuk dihapus
+@msg	{n} unchanged	{n} tidak berubah
+@msg	…and {n} more	…dan {n} lainnya
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} file tidak dapat dibandingkan.
+@msg	Files only in the destination are deleted. This cannot be undone.	File yang hanya ada di tujuan akan dihapus. Ini tidak dapat dibatalkan.
+@msg	Sync · {from} → {to}	Sinkronisasi · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Folder di dalam arsip tidak dapat disinkronkan.
+@msg	The two folders are the same folder.	Kedua folder adalah folder yang sama.
+@msg	One folder is inside the other; they cannot be synchronized.	Satu folder berada di dalam yang lain; tidak dapat disinkronkan.
+@msg	Dimensions	Dimensi
+@msg	Colors	Warna
+@msg	{bits}-bit	{bits}-bit
+@msg	From	Dari
+@msg	To	Ke
+@msg	New folder	Folder baru
+@msg	New name	Nama baru
+@msg	In {path}	Di {path}
+@msg	Enter a name.	Masukkan nama.
+@msg	“.” and “..” cannot be used as names.	“.” dan “..” tidak dapat dipakai sebagai nama.
+@msg	A name cannot contain “/”.	Nama tidak boleh berisi “/”.
+@msg	The name is too long: most disks allow at most 255 bytes.	Nama terlalu panjang: kebanyakan disk mengizinkan paling banyak 255 byte.
+@msg	“{name}” already exists here.	“{name}” sudah ada di sini.
+@msg	Windows does not allow these characters in names: {chars}	Windows tidak mengizinkan karakter ini dalam nama: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Nama berisi karakter kontrol tak terlihat yang ditolak banyak aplikasi dan Windows.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows tidak mengizinkan nama berakhir dengan titik atau spasi.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	“{name}” adalah nama khusus di Windows; file seperti itu tidak dapat dibuka di sana.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Item lain di sini hanya berbeda huruf besar dan kecil; Windows dan macOS menganggap kedua nama sama.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Nama yang diawali titik tersembunyi di Linux dan macOS.
+@msg	New Archive	Arsip Baru
+@msg	New archive	Arsip baru
+@msg	Add to Archive	Tambahkan ke Arsip
+@msg	Archive	Arsip
+@msg	Archive name	Nama arsip
+@msg	With “{name}”	Dengan “{name}”
+@msg	With {items}	Dengan {items}
+@msg	End the name with an archive extension: {exts}	Akhiri nama dengan ekstensi arsip: {exts}
+@msg	Create archive “{name}”	Buat arsip “{name}”
+@msg	Creating “{name}”…	Membuat “{name}”…
+@msg	Select the files to add to an archive.	Pilih file untuk ditambahkan ke arsip.
+@msg	New File…	File Baru…
+@msg	New File	File Baru
+@msg	New file	File baru
+@msg	File name	Nama file
+@msg	Create file “{name}”	Buat file “{name}”
+@msg	{format} archive	Arsip {format}
+@msg	Undo	Urungkan
+@msg	Redo	Ulangi
+@msg	Cut	Potong
+@msg	Paste	Tempel
+@msg	Find	Cari
+@msg	Replace	Ganti
+@msg	Replace with	Ganti dengan
+@msg	Replace All	Ganti Semua
+@msg	Match case	Cocokkan huruf besar/kecil
+@msg	Next	Berikutnya
+@msg	Go to Line	Ke Baris
+@msg	Line	Baris
+@msg	No such line	Baris tidak ada
+@msg	Not found	Tidak ditemukan
+@msg	{n} replaced	{n} diganti
+@msg	{n} selected	{n} dipilih
+@msg	{n} selected ({lines} lines)	{n} dipilih ({lines} baris)
+@msg	Toggle Comment	Alihkan Komentar
+@msg	This file has no line comments	File ini tidak punya komentar baris
+@msg	Indent	Indentasi
+@msg	Outdent	Kurangi Indentasi
+@msg	Format Document	Format Dokumen
+@msg	Nothing to format	Tidak ada yang perlu diformat
+@msg	Wrap Lines	Bungkus Baris
+@msg	Line Numbers	Nomor Baris
+@msg	Ln	Brs
+@msg	Col	Kol
+@msg	lines	baris
+@msg	Spaces	Spasi
+@msg	with BOM	dengan BOM
+@msg	Unix, Linux and macOS	Unix, Linux, dan macOS
+@msg	Classic Mac	Mac Klasik
+@msg	Western Europe	Eropa Barat
+@msg	Central Europe	Eropa Tengah
+@msg	Romania	Rumania
+@msg	South-Eastern Europe	Eropa Tenggara
+@msg	Turkey	Turki
+@msg	Greece	Yunani
+@msg	Russia	Rusia
+@msg	Ukraine	Ukraina
+@msg	Baltic	Baltik
+@msg	Nordic	Nordik
+@msg	Celtic	Kelt
+@msg	Arabic	Arab
+@msg	Hebrew	Ibrani
+@msg	Thailand	Thailand
+@msg	Vietnam	Vietnam
+@msg	China	Tiongkok
+@msg	Taiwan and Hong Kong	Taiwan dan Hong Kong
+@msg	Japan	Jepang
+@msg	Korea	Korea
+@msg	Unsaved changes	Perubahan belum disimpan
+@msg	Synchronized “{name}”	“{name}” disinkronkan
+@msg	The folder is deleted with everything in it. This cannot be undone.	Folder dihapus beserta seluruh isinya. Ini tidak dapat dibatalkan.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Folder dihapus beserta seluruh isinya. Ini tidak dapat dibatalkan.
+@msg	Error	Kesalahan
+@msg	Information	Informasi
+@msg	Version {version}	Versi {version}
+@msg	Authors	Pembuat
+@msg	License	Lisensi
+@msg	Website	Situs web
+@msg	Date and time	Tanggal dan waktu
+@msg	Custom…	Kustom…
+@msg	Day.Month.Year	Hari.Bulan.Tahun
+@msg	Day/Month/Year	Hari/Bulan/Tahun
+@msg	Month/Day/Year, 12-hour	Bulan/Hari/Tahun, 12 jam
+@msg	Day, month name, year	Hari, nama bulan, tahun
+@msg	Pattern	Pola
+@msg	This pattern cannot be read.	Pola ini tidak dapat dibaca.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Tampil sebagai “{sample}”. %d hari, %m bulan, %Y tahun, %H:%M waktu, %I dan %p untuk format 12 jam.
+@msg	Automatic follows the region settings of the operating system.	Otomatis mengikuti pengaturan wilayah sistem operasi.
+@msg	Edit the path	Edit jalur
+@msg	Edit the search	Edit pencarian
+@msg	Common places	Tempat umum
+@msg	Folders above	Folder di atas
+@msg	Folders in it	Folder di dalamnya
+@msg	Folders	Folder
+@msg	No folders	Tidak ada folder
+@msg	Recent places	Tempat terbaru
+@msg	No recent places	Tidak ada tempat terbaru
+@msg	Edit Path	Edit Jalur
+@msg	Desktop	Desktop
+@msg	Documents	Dokumen
+@msg	Downloads	Unduhan
+@msg	Pictures	Gambar
+@msg	Music	Musik
+@msg	Videos	Video
+@msg	Search {place}	Cari di {place}
+@msg	Searching…	Mencari…
+@msg	Nothing found	Tidak ada yang ditemukan
+@msg	In folder	Di folder
+@msg	Search does not look inside archives.	Pencarian tidak melihat ke dalam arsip.
+@msg	Showing the first {count} items found.	Menampilkan {count} item pertama yang ditemukan.
+@msgplural	{n} item found|{n} items found	{n} item ditemukan
+@msg	All buckets	Semua bucket
+@msg	Bucket	Bucket
+@msg	Open Cyberdog	Buka Cyberdog
+@msg	Check for updates	Periksa pembaruan
+@msg	Keep running in the tray when the window is closed	Tetap berjalan di baki saat jendela ditutup
+@msg	Closing the window hides it; the tray icon opens it again.	Menutup jendela menyembunyikannya; ikon baki membukanya lagi.
+@msg	Done	Selesai

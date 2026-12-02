@@ -1,0 +1,30 @@
+# Builds Cyberdog for Linux, macOS and Windows on x86_64 and aarch64 when a version tag is pushed, and publishes a
+# GitHub release: the shared release workflow in github.com/ChenezDigital/build-tools, set up by build-tools.toml.
+# The app's updater (apps/cyberdog/src/update.rs) reads exactly the names it gives: cyberdog-<target>.tar.gz (.zip on
+# Windows) holding cyberdog-<target>/cyberdog, and its .sha256. Windows also gets cyberdog-<target>-setup.exe, and
+# Linux cyberdog-<arch>.flatpak.
+#
+#   git tag -a v0.2.0 -m "Cyberdog v0.2.0" && git push origin v0.2.0
+#
+# Disabled until the repository variable CYBERDOG_WORKFLOWS is set to "enabled"
+# (Settings › Secrets and variables › Actions › Variables): a tag pushed before then publishes nothing.
+name: Release
+
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+*"]
+
+permissions: {}
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: vars.CYBERDOG_WORKFLOWS == 'enabled'
+    uses: ChenezDigital/build-tools/.github/workflows/release.yml@v1
+    permissions:
+      contents: write
+      id-token: write # build-provenance attestations (Sigstore)
+      attestations: write

@@ -1,0 +1,516 @@
+# Cyberdog's Nederlands catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Nederlands
+@msg	File	Bestand
+@msg	Edit	Bewerken
+@msg	View	Beeld
+@msg	Go	Ga
+@msg	Transfer	Overdracht
+@msg	Help	Help
+@msg	Window	Venster
+@msg	Appearance	Weergave
+@msg	New Connection…	Nieuwe verbinding…
+@msg	Change Password…	Wachtwoord wijzigen…
+@msg	Delete Connection…	Verbinding verwijderen…
+@msg	Close Tab	Tabblad sluiten
+@msg	Copy to Other Pane	Kopiëren naar ander paneel
+@msg	Move to Other Pane	Verplaatsen naar ander paneel
+@msg	Rename…	Naam wijzigen…
+@msg	New Folder…	Nieuwe map…
+@msg	Delete…	Verwijderen…
+@msg	Select All	Alles selecteren
+@msg	Preferences…	Voorkeuren…
+@msg	Refresh	Vernieuwen
+@msg	Show Hidden Files	Verborgen bestanden tonen
+@msg	Show Transfers	Overdrachten tonen
+@msg	Parent Folder	Bovenliggende map
+@msg	Home Folder	Persoonlijke map
+@msg	Switch Pane	Ander paneel
+@msg	Swap Panes	Panelen omwisselen
+@msg	Same Folder in Other Pane	Dezelfde map in ander paneel
+@msg	Stop All Transfers	Alle overdrachten stoppen
+@msg	Clear Finished	Voltooide wissen
+@msg	Toolbar	Werkbalk
+@msg	Status Bar	Statusbalk
+@msg	Match System	Zoals systeem
+@msg	Light	Licht
+@msg	Dark	Donker
+@msg	About	Over
+@msg	About {app}	Over {app}
+@msg	Quit {app}	{app} afsluiten
+@msg	Quit	Afsluiten
+@msg	Exit	Afsluiten
+@msg	Hide {app}	{app} verbergen
+@msg	Hide Others	Andere verbergen
+@msg	Minimize	Minimaliseren
+@msg	Settings…	Instellingen…
+@msg	Settings	Instellingen
+@msg	Language	Taal
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Bestandsoverdracht met twee panelen voor de lokale schijf en cloudopslag, aangedreven door rclone
+@msg	Connect	Verbinden
+@msg	Copy	Kopiëren
+@msg	Move	Verplaatsen
+@msg	Rename	Naam wijzigen
+@msg	New Folder	Nieuwe map
+@msg	Delete	Verwijderen
+@msg	Transfers	Overdrachten
+@msgplural	{n} folder|{n} folders	{n} map|{n} mappen
+@msgplural	{n} file|{n} files	{n} bestand|{n} bestanden
+@msgplural	{n} item|{n} items	{n} item|{n} items
+@msgplural	{n} connection|{n} connections	{n} verbinding|{n} verbindingen
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	{picked} van {total} geselecteerd · {size}
+@msg	Local ({drive})	Lokaal ({drive})
+@msg	Local	Lokaal
+@msg	Home	Persoonlijk
+@msg	Drive	Station
+@msg	Path	Pad
+@msg	Loading…	Laden…
+@msg	Cannot list this folder: {error}	Deze map kan niet worden getoond: {error}
+@msg	Name	Naam
+@msg	Type	Type
+@msg	Size	Grootte
+@msg	Modified	Gewijzigd
+@msg	This folder is empty	Deze map is leeg
+@msg	Files	Bestanden
+@msg	Folder	Map
+@msg	+ Connection	+ Verbinding
+@msg	New connection…	Nieuwe verbinding…
+@msg	Open connection	Verbinding openen
+@msg	Location	Locatie
+@msg	Waiting	Wachtend
+@msg	{done} of {total}	{done} van {total}
+@msg	{time} left	nog {time}
+@msg	Done · {size}	Klaar · {size}
+@msg	Failed: {error}	Mislukt: {error}
+@msg	Stopped	Gestopt
+@msg	Transfers · {n} running	Overdrachten · {n} bezig
+@msg	Stop	Stoppen
+@msg	This connection needs rclone: {error}	Deze verbinding heeft rclone nodig: {error}
+@msg	Password needed: File › Change Password… to enter it.	Wachtwoord nodig: Bestand › Wachtwoord wijzigen… om het in te voeren.
+@msg	rclone is still starting. Try again in a moment.	rclone wordt nog gestart. Probeer het zo opnieuw.
+@msg	rclone is being installed. Try again once it is ready.	rclone wordt geïnstalleerd. Probeer het opnieuw zodra het klaar is.
+@msg	This needs rclone, which is not installed.	Hiervoor is rclone nodig, maar dat is niet geïnstalleerd.
+@msg	Getting rclone…	rclone ophalen…
+@msg	Installing rclone with winget…	rclone installeren met winget…
+@msg	Select files to copy first.	Selecteer eerst bestanden om te kopiëren.
+@msg	Both panes show the same folder.	Beide panelen tonen dezelfde map.
+@msg	Password not saved ({error}); it will be asked next time.	Wachtwoord niet bewaard ({error}); het wordt de volgende keer opnieuw gevraagd.
+@msg	Password not saved: {error}	Wachtwoord niet bewaard: {error}
+@msg	Installing rclone failed: {error}.	Installeren van rclone mislukt: {error}.
+@msg	rclone is not installed.	rclone is niet geïnstalleerd.
+@msg	Cannot read the rclone configuration: {error}	Kan de rclone-configuratie niet lezen: {error}
+@msg	Cannot read the rclone services: {error}	Kan de rclone-diensten niet lezen: {error}
+@msg	Connection “{name}” created	Verbinding ‘{name}’ aangemaakt
+@msg	Connection deleted	Verbinding verwijderd
+@msg	“{name}” failed: {error}	‘{name}’ mislukt: {error}
+@msg	Moved “{name}”	‘{name}’ verplaatst
+@msg	Copied “{name}”	‘{name}’ gekopieerd
+@msg	Stop transfer	Overdracht stoppen
+@msg	{what}: done	{what}: klaar
+@msg	{what} failed: {error}	{what} mislukt: {error}
+@msg	Create folder “{path}”	Map ‘{path}’ aanmaken
+@msg	Delete “{path}”	‘{path}’ verwijderen
+@msg	Delete {items}	{items} verwijderen
+@msg	Rename “{from}” to “{to}”	‘{from}’ hernoemen naar ‘{to}’
+@msg	Starting…	Starten…
+@msg	Working…	Bezig…
+@msg	Restarting rclone…	rclone opnieuw starten…
+@msg	Updating rclone with winget…	rclone bijwerken met winget…
+@msg	Updating rclone…	rclone bijwerken…
+@msg	Update this rclone where it was installed.	Werk deze rclone bij waar hij is geïnstalleerd.
+@msg	Uninstalling rclone with winget…	rclone verwijderen met winget…
+@msg	Uninstalling rclone…	rclone verwijderen…
+@msg	Remove this rclone where it was installed.	Verwijder deze rclone waar hij is geïnstalleerd.
+@msg	Starting rclone…	rclone starten…
+@msg	Cannot open {path}: {error}	Kan {path} niet openen: {error}
+@msg	Finding the current rclone release…	Huidige rclone-versie zoeken…
+@msg	Downloading rclone: {done} of {total}	rclone downloaden: {done} van {total}
+@msg	Downloading rclone: {done}	rclone downloaden: {done}
+@msg	Checking the rclone download…	rclone-download controleren…
+@msg	Waiting for rclone to start…	Wachten tot rclone is gestart…
+@msg	Open a connection in the active pane first.	Open eerst een verbinding in het actieve paneel.
+@msg	Select one item to rename.	Selecteer één item om de naam te wijzigen.
+@msg	rclone unavailable: {error}	rclone niet beschikbaar: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone verwijderd; er is een andere kopie in gebruik
+@msg	rclone {version} ready	rclone {version} gereed
+@msg	the rclone program set in Preferences does not exist: {path}	het in Voorkeuren ingestelde rclone-programma bestaat niet: {path}
+@msg	rclone is not running	rclone draait niet
+@msg	cannot remove {path}: {error}	kan {path} niet verwijderen: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone is niet geïnstalleerd (installeer het via https://rclone.org/downloads/ of uw pakketbeheerder)
+@msg	rclone daemon: {error}	rclone-dienst: {error}
+@msg	cannot reach rclone: {error}	rclone is niet bereikbaar: {error}
+@msg	unexpected answer from rclone: {error}	onverwacht antwoord van rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	‘{name}’ bewaart zijn wachtwoord in de rclone-configuratie.
+@msg	General	Algemeen
+@msg	Modules	Modules
+@msg	The interface language and how the file panes behave.	De taal van de interface en hoe de bestandspanelen werken.
+@msg	How Cyberdog looks.	Hoe Cyberdog eruitziet.
+@msg	The programs Cyberdog works with.	De programma’s waarmee Cyberdog werkt.
+@msg	Discard Changes	Wijzigingen negeren
+@msg	Keep Editing	Verder bewerken
+@msg	Apply and Close	Toepassen en sluiten
+@msg	Close	Sluiten
+@msg	Apply	Toepassen
+@msg	Preferences	Voorkeuren
+@msg	Your changes are not applied.	Uw wijzigingen zijn niet toegepast.
+@msg	Search settings	Instellingen zoeken
+@msg	No setting matches.	Geen instelling gevonden.
+@msg	Interface	Interface
+@msg	Automatic ({language})	Automatisch ({language})
+@msg	Automatic follows the language of the operating system.	Automatisch volgt de taal van het besturingssysteem.
+@msg	File panes	Bestandspanelen
+@msg	Hidden files	Verborgen bestanden
+@msg	Show hidden files	Verborgen bestanden tonen
+@msg	Files whose names start with a dot, and files the system marks hidden.	Bestanden waarvan de naam met een punt begint, en bestanden die het systeem als verborgen markeert.
+@msg	Show the transfer queue	Overdrachtswachtrij tonen
+@msg	Copies and moves with their progress, under the panes.	Kopieer- en verplaatsacties met hun voortgang, onder de panelen.
+@msg	Theme	Thema
+@msg	Match System follows the light or dark setting of the operating system.	‘Zoals systeem’ volgt de lichte of donkere instelling van het besturingssysteem.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Maakt verbinding met cloudopslag en externe servers. Zonder rclone toont Cyberdog alleen lokale bestanden.
+@msg	Status	Status
+@msg	Program	Programma
+@msg	Configuration file	Configuratiebestand
+@msg	Empty: found automatically.	Leeg: wordt automatisch gevonden.
+@msg	Empty: rclone's own default.	Leeg: de standaard van rclone.
+@msg	In use: “{path}”	In gebruik: ‘{path}’
+@msg	Running · {version} · {connections}	Actief · {version} · {connections}
+@msg	Not installed	Niet geïnstalleerd
+@msg	Not running	Niet actief
+@msg	Uninstall rclone? Connections stay in the configuration file.	rclone verwijderen? De verbindingen blijven in het configuratiebestand.
+@msg	Uninstall	Verwijderen
+@msg	Cancel	Annuleren
+@msg	Install with winget	Installeren met winget
+@msg	Download from rclone.org	Downloaden van rclone.org
+@msg	Start	Starten
+@msg	Update	Bijwerken
+@msg	Uninstall…	Verwijderen…
+@msg	Automatic	Automatisch
+@msg	Graphics	Grafisch
+@msg	Takes effect when Cyberdog starts again.	Werkt bij de volgende start van Cyberdog.
+@msg	Open	Openen
+@msg	Create	Aanmaken
+@msg	Create a folder in {path}	Een map aanmaken in {path}
+@msg	Folder name	Mapnaam
+@msg	New name for “{name}”	Nieuwe naam voor ‘{name}’
+@msg	Delete the folder “{name}” and everything in it?	De map ‘{name}’ en alles erin verwijderen?
+@msg	Delete “{name}”?	‘{name}’ verwijderen?
+@msg	Delete {items}? Folders are deleted with everything in them.	{items} verwijderen? Mappen worden met hun volledige inhoud verwijderd.
+@msg	This cannot be undone.	Dit kan niet ongedaan worden gemaakt.
+@msg	Delete Connection	Verbinding verwijderen
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	De verbinding ‘{name}’ uit de rclone-configuratie verwijderen? De bestanden erop blijven ongemoeid.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog installeert het met winget (Windows Pakketbeheer), waarbij de overeenkomsten van het rclone-pakket en de winget-bron worden geaccepteerd. Als dat mislukt, downloadt het in plaats daarvan de huidige versie van rclone.org en controleert die met de SHA256-controlesommen van de versie.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog downloadt de huidige versie van rclone.org en controleert die met de SHA256-controlesommen van de versie.
+@msg	Install rclone	rclone installeren
+@msg	OK	OK
+@msg	Install it now?	Nu installeren?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog gebruikt rclone voor elke verbinding (SFTP, S3, Google Drive en de rest). Lokale mappen werken zonder.
+@msg	New Connection	Nieuwe verbinding
+@msg	Loading the list of services from rclone…	Lijst met diensten laden uit rclone…
+@msg	Service	Dienst
+@msg	Simple	Eenvoudig
+@msg	Advanced	Geavanceerd
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Deze dienst meldt zich aan via een webbrowser: klik op Verbinden. Als dat mislukt, voer dan eenmaal ‘rclone config’ uit in een terminal; de verbinding verschijnt daarna hier.
+@msg	Nothing to set up: press Connect.	Niets in te stellen: klik op Verbinden.
+@msg	URL	URL
+@msg	This service has no other settings.	Deze dienst heeft geen andere instellingen.
+@msg	Save password in the system keyring	Wachtwoord bewaren in de sleutelbos van het systeem
+@msg	Passwords and keys are stored in the system keyring.	Wachtwoorden en sleutels worden in de sleutelbos van het systeem bewaard.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Wachtwoorden en sleutels worden alleen voor deze sessie bewaard en de volgende keer opnieuw gevraagd.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Geef de verbinding een naam van letters, cijfers, ‘-’, ‘_’ of ‘.’.
+@msg	A connection named “{name}” already exists.	Er bestaat al een verbinding met de naam ‘{name}’.
+@msg	Pick a service.	Kies een dienst.
+@msg	“{label}” is required.	‘{label}’ is verplicht.
+@msg	Password Needed	Wachtwoord nodig
+@msg	Enter the credentials for “{name}”.	Voer de inloggegevens in voor ‘{name}’.
+@msg	Save in the system keyring	Bewaren in de sleutelbos van het systeem
+@msg	Server	Server
+@msg	Port	Poort
+@msg	Username	Gebruikersnaam
+@msg	Password	Wachtwoord
+@msg	SSH key file	SSH-sleutelbestand
+@msg	Explicit TLS (FTPES)	Expliciete TLS (FTPES)
+@msg	Domain	Domein
+@msg	Vendor	Leverancier
+@msg	Provider	Aanbieder
+@msg	Access key ID	Toegangssleutel-ID
+@msg	Secret access key	Geheime toegangssleutel
+@msg	Region	Regio
+@msg	Endpoint	Eindpunt
+@msg	Key ID	Sleutel-ID
+@msg	Application key	Applicatiesleutel
+@msg	Storage account	Opslagaccount
+@msg	Access key	Toegangssleutel
+@msg	Auth URL	Authenticatie-URL
+@msg	API key / password	API-sleutel / wachtwoord
+@msg	Tenant	Tenant
+	Cancel	Annuleren
+	OK	OK
+	Close	Sluiten
+	Columns	Kolommen
+	Search	Zoeken
+	Clear	Wissen
+	Apply	Toepassen
+	Delete	Verwijderen
+	Yes	Ja
+	No	Nee
+@msg	Update Available	Update beschikbaar
+@msg	Update Installed	Update geïnstalleerd
+@msg	Update Failed	Update mislukt
+@msg	Release Notes	Release-opmerkingen
+@msg	Skip This Version	Deze versie overslaan
+@msg	Later	Later
+@msg	Download and Install	Downloaden en installeren
+@msg	Hide	Verbergen
+@msg	Restart Now	Nu herstarten
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} is beschikbaar. U hebt {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Deze kopie wordt door een ander programma bijgewerkt. Werk haar bij met ‘{how}’.
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog downloadt haar van GitHub, controleert haar en herstart wanneer u er klaar voor bent.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} is geïnstalleerd. Herstart Cyberdog om deze te gebruiken.
+@msg	The update could not be installed: {error}	De update kon niet worden geïnstalleerd: {error}
+@msg	Downloading Cyberdog…	Cyberdog downloaden…
+@msg	Downloading Cyberdog: {done} of {total}	Cyberdog downloaden: {done} van {total}
+@msg	Downloading Cyberdog: {done}	Cyberdog downloaden: {done}
+@msg	Checking the download…	Download controleren…
+@msg	Checking for updates…	Zoeken naar updates…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} is de nieuwste versie.
+@msg	Cannot check for updates: {error}	Kan niet zoeken naar updates: {error}
+@msg	no release of {repo} has been published yet	er is nog geen versie van {repo} gepubliceerd
+@msg	GitHub API rate limit reached; try again later	limiet van de GitHub-API bereikt; probeer het later opnieuw
+@msg	cannot reach GitHub: {error}	GitHub is niet bereikbaar: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	controlesom klopt niet voor {archive}; er is niets gewijzigd
+@msg	there is no prebuilt Cyberdog for this platform	er is geen kant-en-klare Cyberdog voor dit platform
+@msg	Updates	Updates
+@msg	Check for updates when Cyberdog starts	Bij het starten van Cyberdog naar updates zoeken
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Versie {version}. Cyberdog zoekt op GitHub naar een nieuwere versie.
+@msg	Check Now	Nu zoeken
+@msg	Preview	Voorbeeld
+@msg	Show in File Manager	Tonen in bestandsbeheer
+@msg	Open Folder in File Manager	Map openen in bestandsbeheer
+@msg	Copy Path	Pad kopiëren
+@msg	Properties…	Eigenschappen…
+@msg	Folder Properties…	Mapeigenschappen…
+@msg	Properties	Eigenschappen
+@msg	Save	Opslaan
+@msg	Open in App	Openen in app
+@msg	Text	Tekst
+@msg	This file is not text. Open it in its app to see it.	Dit bestand is geen tekst. Open het in de bijbehorende app om het te bekijken.
+@msg	Cannot read this file: {error}	Kan dit bestand niet lezen: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Alleen het begin van dit grote bestand wordt getoond; het kan hier niet worden bewerkt.
+@msg	Files on a connection are shown read-only.	Bestanden op een verbinding worden alleen-lezen getoond.
+@msg	Changed — Save writes it to the file.	Gewijzigd — Opslaan schrijft het naar het bestand.
+@msg	Created	Aangemaakt
+@msg	Accessed	Laatst geopend
+@msg	Link to	Verwijst naar
+@msg	Permissions	Rechten
+@msg	Owner	Eigenaar
+@msg	Read-only	Alleen-lezen
+@msg	Items	Items
+@msg	Counting…	Tellen…
+@msg	Unknown	Onbekend
+@msg	Cannot count: {error}	Kan niet tellen: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} bytes)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} bytes) in {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Geen overdrachten. Sleep bestanden naar het andere paneel, of selecteer ze en druk op F6 om te kopiëren.
+@msg	Remove from List	Uit lijst verwijderen
+@msg	Show in Folder	Tonen in map
+@msg	Copy · {from} → {to}	Kopiëren · {from} → {to}
+@msg	Move · {from} → {to}	Verplaatsen · {from} → {to}
+@msg	Started {time}	Gestart {time}
+@msg	{start} · took {duration}	{start} · duurde {duration}
+@msg	Select a file to open.	Selecteer een bestand om te openen.
+@msg	Downloading “{name}” to open it…	‘{name}’ downloaden om te openen…
+@msg	Cannot open the file: {error}	Kan het bestand niet openen: {error}
+@msg	Select one file to preview.	Selecteer één bestand voor een voorbeeld.
+@msg	Select a file to preview.	Selecteer een bestand voor een voorbeeld.
+@msg	Only files on this computer can be shown in the file manager.	Alleen bestanden op deze computer kunnen in bestandsbeheer worden getoond.
+@msg	Path copied	Pad gekopieerd
+@msg	Save “{name}”	‘{name}’ opslaan
+@msg	Parent folder	Bovenliggende map
+@msg	Home or root folder	Persoonlijke map of hoofdmap
+@msg	Tabs	Tabbladen
+@msg	Categories	Categorieën
+@msg	Category	Categorie
+@msg	Check for Updates…	Controleren op updates…
+@msg	Show Preview	Voorbeeld tonen
+@msg	Cannot preview this file: {error}	Geen voorbeeld mogelijk: {error}
+@msg	This file is larger than {size}.	Dit bestand is groter dan {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	De afbeelding is {width} × {height}; het voorbeeld toont afbeeldingen tot {max_width} × {max_height}.
+@msg	Unknown image format	Onbekend afbeeldingsformaat
+@msg	Grayscale	Grijswaarden
+@msg	Grayscale with alpha	Grijswaarden met alfa
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Geïndexeerd
+@msg	{n} bits per channel	{n} bits per kanaal
+@msg	Vector image	Vectorafbeelding
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	De server geeft de grootte van dit bestand niet op, dus het wordt niet gedownload voor een voorbeeld.
+@msg	Files on a connection are previewed up to {size}.	Bestanden op een verbinding krijgen een voorbeeld tot {size}.
+@msg	Open With	Openen met
+@msg	Open With…	Openen met…
+@msg	No apps for this kind of file	Geen apps voor dit soort bestand
+@msg	{name} (default)	{name} (standaard)
+@msg	{app} is no longer installed	{app} is niet meer geïnstalleerd
+@msg	Extract Here	Hier uitpakken
+@msg	Extract to Folder	Uitpakken naar map
+@msg	Select an archive to extract.	Selecteer een archief om uit te pakken.
+@msg	RAR archives can be read but not changed.	RAR-archieven kunnen worden gelezen maar niet gewijzigd.
+@msg	Encrypted archives are not supported.	Versleutelde archieven worden niet ondersteund.
+@msg	Archives	Archieven
+@msg	Open archives like folders	Archieven openen als mappen
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ZIP-, TAR-, 7z- en RAR-bestanden openen in het paneel, om als een map te bekijken en te wijzigen. Uit: ze openen in de app van het systeem.
+@msg	Synchronize Folders…	Mappen synchroniseren…
+@msg	Synchronize Folders	Mappen synchroniseren
+@msg	Synchronize	Synchroniseren
+@msg	Swap Direction	Richting omdraaien
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Maakt het doel gelijk aan de bron: kopieert wat nieuw of gewijzigd is en verwijdert wat de bron niet heeft.
+@msg	Comparing the folders…	Mappen worden vergeleken…
+@msg	Cannot compare the folders: {error}	Kan de mappen niet vergelijken: {error}
+@msg	The folders are already the same.	De mappen zijn al gelijk.
+@msgplural	{n} file to copy|{n} files to copy	{n} bestand te kopiëren|{n} bestanden te kopiëren
+@msgplural	{n} file to replace|{n} files to replace	{n} bestand te vervangen|{n} bestanden te vervangen
+@msgplural	{n} file to delete|{n} files to delete	{n} bestand te verwijderen|{n} bestanden te verwijderen
+@msg	{n} unchanged	{n} ongewijzigd
+@msg	…and {n} more	…en nog {n}
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} bestand kon niet worden vergeleken.|{n} bestanden konden niet worden vergeleken.
+@msg	Files only in the destination are deleted. This cannot be undone.	Bestanden die alleen in het doel staan, worden verwijderd. Dit kan niet ongedaan worden gemaakt.
+@msg	Sync · {from} → {to}	Synchroniseren · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Mappen in archieven kunnen niet worden gesynchroniseerd.
+@msg	The two folders are the same folder.	De twee mappen zijn dezelfde map.
+@msg	One folder is inside the other; they cannot be synchronized.	De ene map staat in de andere; ze kunnen niet worden gesynchroniseerd.
+@msg	Dimensions	Afmetingen
+@msg	Colors	Kleuren
+@msg	{bits}-bit	{bits}-bits
+@msg	From	Van
+@msg	To	Naar
+@msg	New folder	Nieuwe map
+@msg	New name	Nieuwe naam
+@msg	In {path}	In {path}
+@msg	Enter a name.	Voer een naam in.
+@msg	“.” and “..” cannot be used as names.	‘.’ en ‘..’ kunnen niet als naam worden gebruikt.
+@msg	A name cannot contain “/”.	Een naam mag geen ‘/’ bevatten.
+@msg	The name is too long: most disks allow at most 255 bytes.	De naam is te lang: de meeste schijven staan maximaal 255 bytes toe.
+@msg	“{name}” already exists here.	‘{name}’ bestaat hier al.
+@msg	Windows does not allow these characters in names: {chars}	Windows staat deze tekens niet toe in namen: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	De naam bevat onzichtbare stuurtekens, die veel apps en Windows weigeren.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows staat niet toe dat een naam eindigt op een punt of spatie.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	‘{name}’ is een gereserveerde naam in Windows; zo'n bestand kan daar niet worden geopend.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Een ander item hier verschilt alleen in hoofd- en kleine letters; Windows en macOS zien beide namen als dezelfde.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Namen die met een punt beginnen, zijn verborgen in Linux en macOS.
+@msg	New Archive	Nieuw archief
+@msg	New archive	Nieuw archief
+@msg	Add to Archive	Toevoegen aan archief
+@msg	Archive	Archief
+@msg	Archive name	Naam van het archief
+@msg	With “{name}”	Met ‘{name}’
+@msg	With {items}	Met {items}
+@msg	End the name with an archive extension: {exts}	Eindig de naam met een archiefextensie: {exts}
+@msg	Create archive “{name}”	Archief ‘{name}’ maken
+@msg	Creating “{name}”…	‘{name}’ wordt gemaakt…
+@msg	Select the files to add to an archive.	Selecteer de bestanden voor een archief.
+@msg	New File…	Nieuw bestand…
+@msg	New File	Nieuw bestand
+@msg	New file	Nieuw bestand
+@msg	File name	Bestandsnaam
+@msg	Create file “{name}”	Bestand ‘{name}’ maken
+@msg	{format} archive	{format}-archief
+@msg	Undo	Ongedaan maken
+@msg	Redo	Opnieuw
+@msg	Cut	Knippen
+@msg	Paste	Plakken
+@msg	Find	Zoeken
+@msg	Replace	Vervangen
+@msg	Replace with	Vervangen door
+@msg	Replace All	Alles vervangen
+@msg	Match case	Hoofdlettergevoelig
+@msg	Next	Volgende
+@msg	Go to Line	Ga naar regel
+@msg	Line	Regel
+@msg	No such line	Die regel bestaat niet
+@msg	Not found	Niet gevonden
+@msg	{n} replaced	{n} vervangen
+@msg	{n} selected	{n} geselecteerd
+@msg	{n} selected ({lines} lines)	{n} geselecteerd ({lines} regels)
+@msg	Toggle Comment	Commentaar aan/uit
+@msg	This file has no line comments	Dit bestand kent geen regelcommentaar
+@msg	Indent	Inspringen
+@msg	Outdent	Uitspringen
+@msg	Format Document	Document opmaken
+@msg	Nothing to format	Niets op te maken
+@msg	Wrap Lines	Regels laten teruglopen
+@msg	Line Numbers	Regelnummers
+@msg	Ln	Rg.
+@msg	Col	Kol.
+@msg	lines	regels
+@msg	Spaces	Spaties
+@msg	with BOM	met BOM
+@msg	Unix, Linux and macOS	Unix, Linux en macOS
+@msg	Classic Mac	Klassieke Mac
+@msg	Western Europe	West-Europa
+@msg	Central Europe	Centraal-Europa
+@msg	Romania	Roemenië
+@msg	South-Eastern Europe	Zuidoost-Europa
+@msg	Turkey	Turkije
+@msg	Greece	Griekenland
+@msg	Russia	Rusland
+@msg	Ukraine	Oekraïne
+@msg	Baltic	Baltisch
+@msg	Nordic	Noords
+@msg	Celtic	Keltisch
+@msg	Arabic	Arabisch
+@msg	Hebrew	Hebreeuws
+@msg	Thailand	Thailand
+@msg	Vietnam	Vietnam
+@msg	China	China
+@msg	Taiwan and Hong Kong	Taiwan en Hongkong
+@msg	Japan	Japan
+@msg	Korea	Korea
+@msg	Unsaved changes	Niet-opgeslagen wijzigingen
+@msg	Synchronized “{name}”	‘{name}’ gesynchroniseerd
+@msg	The folder is deleted with everything in it. This cannot be undone.	De map wordt met alles erin verwijderd. Dit kan niet ongedaan worden gemaakt.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Mappen worden met alles erin verwijderd. Dit kan niet ongedaan worden gemaakt.
+@msg	Error	Fout
+@msg	Information	Informatie
+@msg	Version {version}	Versie {version}
+@msg	Authors	Auteurs
+@msg	License	Licentie
+@msg	Website	Website
+@msg	Date and time	Datum en tijd
+@msg	Custom…	Aangepast…
+@msg	Day.Month.Year	Dag.Maand.Jaar
+@msg	Day/Month/Year	Dag/Maand/Jaar
+@msg	Month/Day/Year, 12-hour	Maand/Dag/Jaar, 12-uurs
+@msg	Day, month name, year	Dag, maandnaam, jaar
+@msg	Pattern	Patroon
+@msg	This pattern cannot be read.	Dit patroon kan niet worden gelezen.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Wordt getoond als ‘{sample}’. %d dag, %m maand, %Y jaar, %H:%M tijd, %I en %p voor 12-uurs.
+@msg	Automatic follows the region settings of the operating system.	Automatisch volgt de regio-instellingen van het besturingssysteem.
+@msg	Edit the path	Pad bewerken
+@msg	Edit the search	Zoekopdracht bewerken
+@msg	Common places	Veelgebruikte locaties
+@msg	Folders above	Bovenliggende mappen
+@msg	Folders in it	Mappen hierin
+@msg	Folders	Mappen
+@msg	No folders	Geen mappen
+@msg	Recent places	Recente locaties
+@msg	No recent places	Geen recente locaties
+@msg	Edit Path	Pad bewerken
+@msg	Desktop	Bureaublad
+@msg	Documents	Documenten
+@msg	Downloads	Downloads
+@msg	Pictures	Afbeeldingen
+@msg	Music	Muziek
+@msg	Videos	Video’s
+@msg	Search {place}	Zoeken in {place}
+@msg	Searching…	Bezig met zoeken…
+@msg	Nothing found	Niets gevonden
+@msg	In folder	In map
+@msg	Search does not look inside archives.	Zoeken kijkt niet in archieven.
+@msg	Showing the first {count} items found.	De eerste {count} gevonden items worden getoond.
+@msgplural	{n} item found|{n} items found	{n} item gevonden|{n} items gevonden
+@msg	All buckets	Alle buckets
+@msg	Bucket	Bucket
+@msg	Open Cyberdog	Cyberdog openen
+@msg	Check for updates	Zoeken naar updates
+@msg	Keep running in the tray when the window is closed	Blijven draaien in het systeemvak als het venster sluit
+@msg	Closing the window hides it; the tray icon opens it again.	Sluiten verbergt het venster; het pictogram in het systeemvak opent het weer.
+@msg	Done	Klaar

@@ -1,0 +1,40 @@
+# OSV-Scanner (the Security workflow) on Cargo.lock. Each entry needs a reason, and stops being ignored on its date.
+# deny.toml's [advisories] ignore list covers the ones cargo-deny also reports.
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2027-06-01
+reason = "chrono is unmaintained; no known vulnerability. Replacing it with jiff is planned."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0429"
+ignoreUntil = 2027-06-01
+reason = """glib 0.18 (gtk3 bindings, via file_icon_provider for file icons on Linux): the unsound functions are
+glib::VariantStrIter's iterator methods, which neither Cyberdog nor gtk's icon lookup calls. The fix is in glib 0.20,
+which has no gtk3 bindings."""
+
+[[IgnoredVulns]]
+id = "GHSA-wrw7-89jp-8q8g"
+ignoreUntil = 2027-06-01
+reason = "The GitHub advisory for RUSTSEC-2024-0429 (glib); see there."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0370"
+ignoreUntil = 2027-06-01
+reason = "proc-macro-error is unmaintained (a build-time macro helper of glib-macros 0.18); no known vulnerability."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0370"
+ignoreUntil = 2027-06-01
+reason = """zvariant is unmaintained: merged into zbus 6. zbus 5 still comes from ksni, secret-service, xcap and the
+keyring store, as well as gui-platform; no known vulnerability. Moves with them to zbus 6."""
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0371"
+ignoreUntil = 2027-06-01
+reason = "zbus_names is unmaintained: merged into zbus 6; as for zvariant (RUSTSEC-2026-0370)."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0372"
+ignoreUntil = 2027-06-01
+reason = "zvariant_derive is unmaintained: merged into zbus 6; as for zvariant (RUSTSEC-2026-0370)."

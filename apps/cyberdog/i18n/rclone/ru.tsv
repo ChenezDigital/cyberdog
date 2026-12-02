@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Русский, for the New Connection dialog. Embedded after ru.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Удалённое хранилище
+	Description	Описание
+	Namenode	NameNode
+	Service principal name	Имя участника-службы
+	Data transfer protection	Защита передачи данных
+	Encoding	Кодировка
+	Nounc	Без UNC
+	Copy links	Копировать ссылки
+	Links	Ссылки
+	Skip links	Пропускать ссылки
+	Skip specials	Пропускать особые файлы
+	Zero size links	Ссылки нулевого размера
+	Unicode normalization	Нормализация Unicode
+	No check updated	Не проверять изменения
+	One file system	Одна файловая система
+	Case sensitive	С учётом регистра
+	Case insensitive	Без учёта регистра
+	No clone	Не клонировать
+	No preallocate	Не резервировать место
+	No sparse	Без разреженных файлов
+	No set modtime	Не задавать время изменения
+	Metadata restore special bits	Восстанавливать особые биты из метаданных
+	Fatal if no space	Ошибка при нехватке места
+	Time type	Тип времени
+	Hashes	Хеши
+	Access grant	Грант доступа
+	Satellite address	Адрес сателлита
+	Api key	Ключ API
+	Passphrase	Парольная фраза
+	Cloud name	Имя облака
+	Api secret	Секрет API
+	Upload prefix	Префикс загрузки
+	Upload preset	Пресет загрузки
+	Eventually consistent delay	Задержка согласованности
+	Adjust media files extensions	Исправлять расширения медиафайлов
+	Media extensions	Расширения медиафайлов
+	Doi	DOI
+	Doi resolver api url	URL API резолвера DOI
+	Workspace id	ID рабочего пространства
+	Api url	URL API
+	Upload concurrency	Параллельные загрузки
+	Shared folder	Общая папка
+	File password	Пароль файла
+	Folder password	Пароль папки
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID корневой папки
+	Permanent token	Постоянный токен
+	Token	Токен
+	Token expiry	Срок действия токена
+	Version	Версия
+	Site	Сайт
+	Host	Хост
+	User	Пользователь
+	Pass	Пароль
+	Tls	TLS
+	Explicit tls	Явный TLS
+	Concurrency	Параллельность
+	No check certificate	Не проверять сертификат
+	Disable epsv	Отключить EPSV
+	Disable mlsd	Отключить MLSD
+	Disable utf8	Отключить UTF-8
+	Writing mdtm	Записывать MDTM
+	Force list hidden	Показывать скрытые элементы
+	Idle timeout	Тайм-аут простоя
+	Close timeout	Тайм-аут закрытия
+	Tls cache size	Размер кэша TLS
+	Disable tls13	Отключить TLS 1.3
+	Allow insecure tls ciphers	Разрешить небезопасные шифры TLS
+	Shut timeout	Тайм-аут завершения
+	Ask password	Запрашивать пароль
+	Socks proxy	Прокси SOCKS
+	Http proxy	Прокси HTTP
+	No check upload	Не проверять загрузку
+	Headers	Заголовки
+	No slash	Без косой черты
+	No head	Без HEAD
+	No head size	Размер без HEAD
+	No head time	Время без HEAD
+	No escape	Без экранирования
+	Public key	Открытый ключ
+	Private key	Закрытый ключ
+	Only signed	Только подписанные
+	Versions	Версии
+	Upload tags	Теги загрузки
+	Access key id	ID ключа доступа
+	Front endpoint	Конечная точка фронтенда
+	Item metadata	Метаданные элемента
+	Item derive	Производные элемента
+	Disable checksum	Отключить контрольную сумму
+	Wait archive	Ждать архивации
+	Mountid	ID точки монтирования
+	Setmtime	Задавать время изменения
+	2fa	2FA
+	Session id	ID сеанса
+	Master key	Главный ключ
+	Debug	Отладка
+	Hard delete	Удалять безвозвратно
+	Use https	Использовать HTTPS
+	Mailbox password	Пароль почтового ящика
+	Otp secret key	Секретный ключ OTP
+	Client uid	UID клиента
+	Client access token	Токен доступа клиента
+	Client refresh token	Токен обновления клиента
+	Client salted key pass	Солёный пароль ключа клиента
+	Original file size	Исходный размер файла
+	App version	Версия приложения
+	Replace existing draft	Заменять существующий черновик
+	Enable caching	Включить кэш
+	Library	Библиотека
+	Library key	Ключ библиотеки
+	Create library	Создать библиотеку
+	Auth token	Токен аутентификации
+	Key pem	Ключ PEM
+	Key file	Файл ключа
+	Key file pass	Пароль файла ключа
+	Pubkey	Открытый ключ
+	Pubkey file	Файл открытого ключа
+	Known hosts file	Файл known_hosts
+	Pin host key	Закрепить ключ хоста
+	Host keys	Ключи хоста
+	Key use agent	Ключ через агент
+	Use insecure cipher	Использовать небезопасный шифр
+	Disable hashcheck	Отключить проверку хеша
+	Path override	Переопределить путь
+	Set modtime	Задавать время изменения
+	Shell type	Тип оболочки
+	Md5sum command	Команда MD5
+	Sha1sum command	Команда SHA-1
+	Crc32sum command	Команда CRC-32
+	Sha256sum command	Команда SHA-256
+	Blake3sum command	Команда BLAKE3
+	Xxh3sum command	Команда XXH3
+	Xxh128sum command	Команда XXH128
+	Subsystem	Подсистема
+	Server command	Команда сервера
+	Use fstat	Использовать fstat
+	Disable concurrent reads	Отключить параллельное чтение
+	Disable concurrent writes	Отключить параллельную запись
+	Multithread upload	Многопоточная загрузка
+	Chunk size	Размер блока
+	Connections	Соединения
+	Set env	Переменные среды
+	Ciphers	Шифры
+	Key exchange	Обмен ключами
+	Macs	MAC
+	Host key algorithms	Алгоритмы ключа хоста
+	Ssh	SSH
+	Copy is hardlink	Копировать жёсткой ссылкой
+	Api password	Пароль API
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	Рабочая станция
+	Use kerberos	Использовать Kerberos
+	Hide special share	Скрыть особые общие ресурсы
+	Kerberos ccache	Кэш Kerberos
+	App token	Токен приложения
+	Root folder slug	Slug корневой папки
+	List page size	Размер страницы списка
+	Account	Учётная запись
+	Env auth	Аутентификация из среды
+	Key	Ключ
+	Sas url	URL SAS
+	Connection string	Строка подключения
+	Client id	ID клиента
+	Client secret	Секрет клиента
+	Client certificate path	Путь к сертификату клиента
+	Client certificate password	Пароль сертификата клиента
+	Client send certificate chain	Отправлять цепочку сертификатов
+	Service principal file	Файл субъекта-службы
+	Disable instance discovery	Отключить обнаружение экземпляра
+	Use msi	Использовать MSI
+	Msi object id	ID объекта MSI
+	Msi client id	ID клиента MSI
+	Msi mi res id	ID ресурса MSI
+	Use emulator	Использовать эмулятор
+	Use az	Использовать az
+	Share name	Имя общего ресурса
+	Max stream size	Максимальный размер потока
+	Filename encryption	Шифрование имён файлов
+	Directory name encryption	Шифрование имён каталогов
+	Password2	Пароль 2
+	Server side across configs	На сервере между конфигурациями
+	Show mapping	Показывать соответствие
+	No data encryption	Без шифрования данных
+	Pass bad blocks	Пропускать повреждённые блоки
+	Strict names	Строгие имена
+	Filename encoding	Кодировка имён файлов
+	Suffix	Суффикс
+	Email	Эл. почта
+	Master keys	Главные ключи
+	Auth version	Версия аутентификации
+	Base folder uuid	UUID базовой папки
+	Access token	Токен доступа
+	Account id	ID учётной записи
+	List chunk	Блок списка
+	Apple id	Apple ID
+	Trust token	Токен доверия
+	Cookies	Cookie
+	Discard	Отбрасывать
+	Protocol	Протокол
+	Secret	Секрет
+	Zone	Зона
+	Connection retries	Повторы подключения
+	Upload cutoff	Порог загрузки
+	Bearer token	Токен Bearer
+	Bearer token command	Команда токена Bearer
+	Pacer min sleep	Минимальная пауза между вызовами
+	Nextcloud chunk size	Размер блока Nextcloud
+	Owncloud exclude shares	Исключить общие ресурсы ownCloud
+	Owncloud exclude mounts	Исключить подключения ownCloud
+	Unix socket	Сокет Unix
+	Auth redirect	Аутентификация при перенаправлении
+	Copy cutoff	Порог копирования
+	Copy concurrency	Параллельность копирования
+	Copy total concurrency	Общая параллельность копирования
+	Use copy blob	Использовать Copy Blob
+	Use arrow list	Списки в формате Arrow
+	List parallelism	Параллельность списков
+	Access tier	Уровень доступа
+	Archive tier delete	Удалять архивный уровень
+	Memory pool flush time	Интервал очистки пула памяти
+	Memory pool use mmap	mmap в пуле памяти
+	Public access	Публичный доступ
+	Directory markers	Маркеры каталогов
+	Hns	HNS
+	No check container	Не проверять контейнер
+	No head object	Без HEAD для объектов
+	Delete snapshots	Удалять снимки
+	Decompress	Распаковывать
+	Web token	Веб-токен
+	Access	Доступ
+	Effective upload time	Эффективное время загрузки
+	Minimal chunk size	Минимальный размер блока
+	Maximal summary chunk size	Максимальный суммарный размер блоков
+	Skip project folders	Пропускать папки проектов
+	Drive id	ID диска
+	Max upload parts	Максимум частей загрузки
+	Test mode	Тестовый режим
+	Version at	Версия на момент
+	Download url	URL скачивания
+	Download auth duration	Срок авторизации скачивания
+	Lifecycle	Жизненный цикл
+	Sse customer algorithm	Алгоритм ключа клиента SSE
+	Sse customer key	Ключ клиента SSE
+	Sse customer key base64	Ключ клиента SSE (Base64)
+	Sse customer key md5	MD5 ключа клиента SSE
+	Plex url	URL Plex
+	Plex username	Имя пользователя Plex
+	Plex password	Пароль Plex
+	Plex token	Токен Plex
+	Plex insecure	Plex без проверки
+	Info age	Возраст сведений
+	Chunk total size	Общий размер блоков
+	Db path	Путь к базе данных
+	Chunk path	Путь к блокам
+	Db purge	Очистить базу данных
+	Chunk clean interval	Интервал очистки блоков
+	Read retries	Повторы чтения
+	Workers	Рабочие потоки
+	Chunk no memory	Блоки без памяти
+	Rps	Запросов в секунду
+	Writes	Запись
+	Tmp upload path	Временный путь загрузки
+	Tmp wait time	Временное ожидание
+	Db wait time	Ожидание базы данных
+	Name format	Формат имён
+	Start from	Начинать с
+	Meta format	Формат метаданных
+	Hash type	Тип хеша
+	Fail hard	Прерывать при ошибке
+	Transactions	Транзакции
+	Upstreams	Источники
+	Max age	Максимальный возраст
+	Auto size	Автоматический размер
+	Namespace	Пространство имён
+	Compartment	Compartment
+	Config file	Файл конфигурации
+	Config profile	Профиль конфигурации
+	Storage tier	Уровень хранения
+	Copy timeout	Тайм-аут копирования
+	Leave parts on error	Сохранять части при ошибке
+	Attempt resume upload	Пытаться возобновить загрузку
+	No check bucket	Не проверять бакет
+	Sse customer key file	Файл ключа клиента SSE
+	Sse customer key sha256	SHA256 ключа клиента SSE
+	Sse kms key id	ID ключа SSE KMS
+	Location constraint	Ограничение расположения
+	Acl	ACL
+	Bucket acl	ACL бакета
+	Requester pays	Платит запрашивающий
+	Server side encryption	Шифрование на стороне сервера
+	Storage class	Класс хранения
+	Shared credentials file	Файл общих учётных данных
+	Profile	Профиль
+	Session token	Токен сеанса
+	Role arn	ARN роли
+	Role session name	Имя сеанса роли
+	Role session duration	Длительность сеанса роли
+	Role external id	Внешний ID роли
+	Force path style	Принудительно стиль пути
+	V2 auth	Аутентификация V2
+	Use dual stack	Использовать двойной стек
+	Use accelerate endpoint	Использовать ускоренную конечную точку
+	Use arn region	Использовать регион из ARN
+	List version	Версия списка
+	List url encode	Кодировать списки для URL
+	Disable http2	Отключить HTTP/2
+	Use multipart etag	Использовать ETag составной загрузки
+	Use unsigned payload	Использовать неподписанные данные
+	Use presigned request	Использовать предподписанный запрос
+	Use data integrity protections	Использовать защиту целостности данных
+	Version deleted	Удалённые версии
+	Might gzip	Возможно gzip
+	Use accept encoding gzip	Использовать Accept-Encoding gzip
+	No system metadata	Без системных метаданных
+	Sts endpoint	Конечная точка STS
+	Use already exists	Использовать «уже существует»
+	Use multipart uploads	Использовать составные загрузки
+	List versions oldest first	Сначала старые версии
+	Use x id	Использовать x-id
+	Sign accept encoding	Подписывать Accept-Encoding
+	Directory bucket	Бакет каталога
+	Sdk log mode	Режим журнала SDK
+	Ibm api key	Ключ API IBM
+	Ibm resource instance id	ID экземпляра ресурса IBM
+	Ibm iam endpoint	Конечная точка IBM IAM
+	Object lock mode	Режим Object Lock
+	Object lock retain until date	Object Lock: хранить до
+	Object lock legal hold status	Статус юридического удержания Object Lock
+	Bypass governance retention	Обходить хранение governance
+	Bucket object lock enabled	Object Lock бакета включён
+	Object lock set after upload	Задавать Object Lock после загрузки
+	Object lock supported	Object Lock поддерживается
+	App id	ID приложения
+	Private access key	Закрытый ключ доступа
+	Refresh token	Токен обновления
+	Authorization	Авторизация
+	Authorization expiry	Срок авторизации
+	Root id	ID корня
+	Deleted id	ID удалённых
+	Auth	Аутентификация
+	User id	ID пользователя
+	Tenant id	ID арендатора
+	Tenant domain	Домен арендатора
+	Storage url	URL хранилища
+	Application credential id	ID учётных данных приложения
+	Application credential name	Имя учётных данных приложения
+	Application credential secret	Секрет учётных данных приложения
+	Endpoint type	Тип конечной точки
+	Storage policy	Политика хранения
+	Fetch until empty page	Запрашивать до пустой страницы
+	Partial page fetch threshold	Порог неполной страницы
+	No chunk	Не разбивать
+	No large objects	Без больших объектов
+	Use segments container	Использовать контейнер сегментов
+	Action policy	Политика для действий
+	Create policy	Политика для создания
+	Search policy	Политика для поиска
+	Cache time	Время кэширования
+	Min free space	Минимум свободного места
+	Mode	Режим
+	Level	Уровень
+	Ram cache limit	Лимит кэша в ОЗУ
+	Auth url	URL аутентификации
+	Token url	URL токена
+	Client credentials	Учётные данные клиента
+	Impersonate	Действовать от имени
+	Impersonate admin	Действовать от имени администратора
+	Shared files	Общие файлы
+	Shared folders	Общие папки
+	Skip shared folders	Пропускать общие папки
+	Skip unowned folders	Пропускать чужие папки
+	Root namespace	Корневое пространство имён
+	Export formats	Форматы экспорта
+	Skip exports	Пропускать экспорт
+	Show all exports	Показывать все форматы экспорта
+	Batch mode	Пакетный режим
+	Batch size	Размер пакета
+	Batch timeout	Тайм-аут пакета
+	Batch commit timeout	Тайм-аут фиксации пакета
+	Read only	Только чтение
+	Read size	Читать размер
+	Start year	Начальный год
+	Include archived	Включать архивные
+	Proxy	Прокси
+	Scope access	Область доступа
+	Scope role	Область роли
+	Root prefix	Корневой префикс
+	Disable fetching member count	Не запрашивать число участников
+	Mnemonic	Мнемоническая фраза
+	Skip hash validation	Пропускать проверку хеша
+	Md5 memory limit	Лимит памяти для MD5
+	Trashed only	Только корзина
+	Upload resume limit	Порог возобновления загрузки
+	No versions	Без версий
+	Speedup enable	Включить ускорение
+	Speedup file patterns	Шаблоны файлов для ускорения
+	Speedup max disk	Макс. диск для ускорения
+	Speedup max memory	Макс. память для ускорения
+	Check hash	Проверять хеш
+	Quirks	Особенности
+	Tenant url	URL арендатора
+	Tenant api version	Версия API арендатора
+	Drive type	Тип диска
+	Access scopes	Области доступа
+	Disable site permission	Отключить разрешение сайта
+	Expose onenote files	Показывать файлы OneNote
+	Link scope	Область ссылки
+	Link type	Тип ссылки
+	Link password	Пароль ссылки
+	Av override	Игнорировать предупреждение о вирусе
+	Delta	Дельта
+	Metadata permissions	Разрешения в метаданных
+	Hostname	Имя хоста
+	Device id	ID устройства
+	Use trash	Использовать корзину
+	No media link	Без медиассылок
+	Hash memory limit	Лимит памяти для хешей
+	Spoof ua	Подменять User-Agent
+	Upload wait	Ожидание после загрузки
+	App folder	Папка приложения
+	Tpslimit	Запросов в секунду
+	Tpslimit burst	Запросов подряд
+	List folder limit	Лимит списков папки
+	List folder window	Окно списков папки
+	List folder burst	Списков папки подряд
+	Box config file	Файл конфигурации Box
+	Config credentials	Учётные данные конфигурации
+	Box sub type	Подтип Box
+	Commit retries	Повторы фиксации
+	Owned by	Владелец
+	Scope	Область
+	Service account file	Файл сервисного аккаунта
+	Service account credentials	Учётные данные сервисного аккаунта
+	Team drive	Диск команды
+	Auth owner only	Только свои файлы
+	Copy shortcut content	Копировать содержимое ярлыков
+	Skip gdocs	Пропускать Google Docs
+	Show all gdocs	Показывать все Google Docs
+	Skip checksum gphotos	Пропускать контрольную сумму Google Фото
+	Shared with me	Доступные мне
+	Starred only	Только помеченные
+	Formats	Форматы
+	Import formats	Форматы импорта
+	Allow import name change	Разрешить смену имени при импорте
+	Use created date	Использовать дату создания
+	Use shared date	Использовать дату предоставления доступа
+	Alternate export	Альтернативный экспорт
+	Acknowledge abuse	Подтвердить предупреждение о нарушении
+	Keep revision forever	Хранить версию бессрочно
+	Size as quota	Размер как квота
+	V2 download min size	Мин. размер для скачивания V2
+	Pacer burst	Запросов подряд
+	Stop on upload limit	Останавливаться на лимите загрузки
+	Stop on download limit	Останавливаться на лимите скачивания
+	Skip shortcuts	Пропускать ярлыки
+	Skip dangling shortcuts	Пропускать висячие ярлыки
+	Resource key	Ключ ресурса
+	Fast list bug fix	Исправление быстрого списка
+	Metadata owner	Владелец в метаданных
+	Metadata labels	Метки в метаданных
+	Metadata enforce expansive access	Применять расширенные правила доступа
+	Project number	Номер проекта
+	User project	Проект пользователя
+	Anonymous	Анонимно
+	Object acl	ACL объекта
+	Bucket policy only	Только политика бакета
+	Remote or path to alias.	Удалённое хранилище или путь, на который указывает псевдоним.
+	Description of the remote.	Описание удалённого хранилища.
+	Hadoop name nodes and ports.	NameNode и порты Hadoop.
+	Hadoop user name.	Имя пользователя Hadoop.
+	Kerberos service principal name for the namenode.	Имя участника-службы Kerberos для NameNode.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Защита передачи данных Kerberos: authentication|integrity|privacy.
+	The encoding for the backend.	Кодировка для бэкенда.
+	Disable UNC (long path names) conversion on Windows.	Отключить преобразование UNC (длинные пути) в Windows.
+	Follow symlinks and copy the pointed to item.	Переходить по символическим ссылкам и копировать объект, на который они указывают.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Превращать символические ссылки в обычные файлы с расширением «.rclonelink» и обратно (локальный бэкенд).
+	Don't warn about skipped symlinks.	Не предупреждать о пропущенных символических ссылках.
+	Don't warn about skipped pipes, sockets and device objects.	Не предупреждать о пропущенных каналах, сокетах и устройствах.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Считать размер ссылок по Stat нулевым (и читать их вместо этого) (устарело).
+	Apply unicode NFC normalization to paths and filenames.	Применять нормализацию Unicode NFC к путям и именам файлов.
+	Don't check to see if the files change during upload.	Не проверять, меняются ли файлы во время загрузки.
+	Don't cross filesystem boundaries (unix/macOS only).	Не выходить за пределы файловой системы (только Unix/macOS).
+	Force the filesystem to report itself as case sensitive.	Заставить файловую систему считать себя чувствительной к регистру.
+	Force the filesystem to report itself as case insensitive.	Заставить файловую систему считать себя нечувствительной к регистру.
+	Disable reflink cloning for server-side copies.	Отключить клонирование reflink при копировании на сервере.
+	Disable preallocation of disk space for transferred files.	Отключить резервирование места на диске для передаваемых файлов.
+	Disable sparse files for multi-thread downloads.	Отключить разреженные файлы при многопоточном скачивании.
+	Disable setting modtime.	Отключить установку времени изменения.
+	Restore the setuid, setgid and sticky bits from metadata.	Восстанавливать биты setuid, setgid и sticky из метаданных.
+	Make out-of-space errors fatal during transfers.	Считать ошибки нехватки места при передаче фатальными.
+	Set what kind of time is returned.	Задать, какое время возвращается.
+	Comma separated list of supported checksum types.	Список поддерживаемых типов контрольных сумм через запятую.
+	Choose an authentication method.	Выберите способ аутентификации.
+	Access grant.	Грант доступа.
+	Satellite address.	Адрес сателлита.
+	API key.	Ключ API.
+	Encryption passphrase.	Парольная фраза для шифрования.
+	Cloudinary Environment Name	Имя среды Cloudinary
+	Cloudinary API Key	Ключ API Cloudinary
+	Cloudinary API Secret	Секрет API Cloudinary
+	Specify the API endpoint for environments out of the US	Укажите конечную точку API для сред за пределами США
+	Upload Preset to select asset manipulation on upload	Пресет загрузки, определяющий обработку файлов при загрузке
+	Wait N seconds for eventual consistency of the databases that support the backend operation	Ждать N секунд согласования баз данных, на которых работает операция бэкенда
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary считает формат медиа атрибутом файла и убирает его из имени, в отличие от большинства файловых систем
+	Cloudinary supported media extensions	Расширения медиафайлов, поддерживаемые Cloudinary
+	The DOI or the doi.org URL.	DOI или URL doi.org.
+	DOI provider.	Поставщик DOI.
+	The URL of the DOI resolver API to use.	URL API резолвера DOI.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	Ваш ключ API; получите его на https://dosya.dev/profile в разделе «API keys».
+	Your workspace ID.	ID вашего рабочего пространства.
+	API base URL.	Базовый URL API.
+	Concurrency for multipart uploads.	Параллельность составных загрузок.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	Ваш ключ API; получите его на https://1fichier.com/console/params.pl.
+	If you want to download a shared folder, add this parameter.	Чтобы скачать общую папку, добавьте этот параметр.
+	If you want to download a shared file that is password protected, add this parameter.	Чтобы скачать общий файл, защищённый паролем, добавьте этот параметр.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Чтобы вывести список файлов общей папки, защищённой паролем, добавьте этот параметр.
+	Set if you wish to use CDN download links.	Включите, чтобы использовать ссылки на скачивание через CDN.
+	URL of the Enterprise File Fabric to connect to.	URL Enterprise File Fabric для подключения.
+	ID of the root folder.	ID корневой папки.
+	Permanent Authentication Token.	Постоянный токен аутентификации.
+	Session Token.	Токен сеанса.
+	Token expiry time.	Время истечения токена.
+	Version read from the file fabric.	Версия, прочитанная из File Fabric.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Ваш поддомен (например, mysite) или собственный домен (например, myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	Имя пользователя для входа в Files.com.
+	The password used to authenticate with Files.com.	Пароль для входа в Files.com.
+	The API key used to authenticate with Files.com.	Ключ API для входа в Files.com.
+	FTP host to connect to.	Хост FTP для подключения.
+	FTP username.	Имя пользователя FTP.
+	FTP port number.	Номер порта FTP.
+	FTP password.	Пароль FTP.
+	Use Implicit FTPS (FTP over TLS).	Использовать неявный FTPS (FTP поверх TLS).
+	Use Explicit FTPS (FTP over TLS).	Использовать явный FTPS (FTP поверх TLS).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	Максимум одновременных соединений FTP, 0 — без ограничения.
+	Do not verify the TLS certificate of the server.	Не проверять сертификат TLS сервера.
+	Disable using EPSV even if server advertises support.	Не использовать EPSV, даже если сервер его поддерживает.
+	Disable using MLSD even if server advertises support.	Не использовать MLSD, даже если сервер его поддерживает.
+	Disable using UTF-8 even if server advertises support.	Не использовать UTF-8, даже если сервер его поддерживает.
+	Use MDTM to set modification time (VsFtpd quirk)	Задавать время изменения через MDTM (особенность VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	Использовать LIST -a для вывода скрытых файлов и папок. MLSD при этом не используется.
+	Max time before closing idle connections.	Максимальное время до закрытия простаивающих соединений.
+	Maximum time to wait for a response to close.	Максимальное время ожидания ответа при закрытии.
+	Size of TLS session cache for all control and data connections.	Размер кэша сеансов TLS для всех управляющих соединений и соединений данных.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	Отключить TLS 1.3 (обход для FTP-серверов с неисправным TLS)
+	Allow insecure TLS ciphers	Разрешить небезопасные шифры TLS
+	Maximum time to wait for data connection closing status.	Максимальное время ожидания статуса закрытия соединения данных.
+	Allow asking for FTP password when needed.	Запрашивать пароль FTP при необходимости.
+	Socks 5 proxy host.	Хост прокси SOCKS5.
+	URL for HTTP CONNECT proxy	URL прокси HTTP CONNECT
+	Don't check the upload is OK	Не проверять, что загрузка прошла успешно
+	URL of HTTP host to connect to.	URL хоста HTTP для подключения.
+	Set HTTP headers for all transactions.	Задать заголовки HTTP для всех запросов.
+	Set this if the site doesn't end directories with /.	Включите, если сайт не завершает каталоги символом /.
+	Don't use HEAD requests.	Не использовать запросы HEAD.
+	Set the reported file size for --http-no-head.	Задать сообщаемый размер файла для --http-no-head.
+	Set a default modification time for --http-no-head.	Задать время изменения по умолчанию для --http-no-head.
+	Do not escape URL metacharacters in path names.	Не экранировать метасимволы URL в путях.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Конечную точку URL ImageKit.io можно найти в вашей [панели управления](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Открытый ключ ImageKit.io можно найти в вашей [панели управления](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Закрытый ключ ImageKit.io можно найти в вашей [панели управления](https://imagekit.io/dashboard/developer/api-keys)
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Если в настройках панели включено `Restrict unsigned image URLs`, установите true.
+	Include old versions in directory listings.	Включать старые версии в списки каталогов.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Теги для загруженных файлов, например «tag1,tag2».
+	IAS3 Access Key.	Ключ доступа IAS3.
+	IAS3 Secret Key (password).	Секретный ключ IAS3 (пароль).
+	IAS3 Endpoint.	Конечная точка IAS3.
+	Host of InternetArchive Frontend.	Хост фронтенда InternetArchive.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	Метаданные элемента IA; отличаются от метаданных отдельных файлов, задаваемых через --metadata-set.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	Запускать ли создание производных для элемента IA. При false IA не создаёт производные после загрузки.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	Не просить сервер сверять контрольную сумму MD5, вычисленную rclone.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Тайм-аут ожидания завершения обработки на сервере (в частности archive и book_op).
+	Choose your storage provider.	Выберите поставщика хранилища.
+	The Koofr API endpoint to use.	Конечная точка API Koofr.
+	Mount ID of the mount to use.	ID точки монтирования.
+	Does the backend support setting modification time.	Поддерживает ли бэкенд установку времени изменения.
+	Your user name.	Ваше имя пользователя.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	Ваш пароль для rclone; создайте его на https://app.koofr.net/app/admin/preferences/password.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	Ваш пароль для rclone; создайте его на https://storage.rcs-rds.ro/app/admin/preferences/password.
+	Your password for rclone (generate one at your service's settings page).	Ваш пароль для rclone (создайте его на странице настроек вашего сервиса).
+	User name.	Имя пользователя.
+	Password.	Пароль.
+	The 2FA code of your MEGA account if the account is set up with one	Код 2FA вашей учётной записи MEGA, если он используется
+	Session (internal use only)	Сеанс (только для внутреннего использования)
+	Master key (internal use only)	Главный ключ (только для внутреннего использования)
+	Output more debug from Mega.	Больше отладочного вывода от Mega.
+	Delete files permanently rather than putting them into the trash.	Удалять файлы безвозвратно, а не перемещать в корзину.
+	Use HTTPS for transfers.	Использовать HTTPS для передачи.
+	API key for your pixeldrain account.	Ключ API вашей учётной записи pixeldrain.
+	Root of the filesystem to use.	Корень используемой файловой системы.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Конечная точка API для подключения. В подавляющем большинстве случаев её можно оставить
+	The username of your proton account	Имя пользователя вашей учётной записи Proton
+	The password of your proton account.	Пароль вашей учётной записи Proton.
+	The mailbox password of your two-password proton account.	Пароль почтового ящика вашей учётной записи Proton с двумя паролями.
+	The 2FA code	Код 2FA
+	The OTP secret key	Секретный ключ OTP
+	Client uid key (internal use only)	Ключ UID клиента (только для внутреннего использования)
+	Client access token key (internal use only)	Ключ токена доступа клиента (только для внутреннего использования)
+	Client refresh token key (internal use only)	Ключ токена обновления клиента (только для внутреннего использования)
+	Client salted key pass key (internal use only)	Солёный пароль ключа клиента (только для внутреннего использования)
+	Return the file size before encryption	Возвращать размер файла до шифрования
+	The app version string 	Строка версии приложения
+	Create a new revision when filename conflict is detected	Создавать новую версию при конфликте имён файлов
+	Caches the files and folders metadata to reduce API calls	Кэшировать метаданные файлов и папок, чтобы сократить число вызовов API
+	URL of seafile host to connect to.	URL хоста Seafile для подключения.
+	User name (usually email address).	Имя пользователя (обычно адрес эл. почты).
+	Two-factor authentication ('true' if the account has 2FA enabled).	Двухфакторная аутентификация («true», если в учётной записи включена 2FA).
+	Name of the library.	Имя библиотеки.
+	Library password (for encrypted libraries only).	Пароль библиотеки (только для зашифрованных библиотек).
+	Should rclone create a library if it doesn't exist.	Создавать ли библиотеку, если её нет.
+	Authentication token.	Токен аутентификации.
+	SSH host to connect to.	Хост SSH для подключения.
+	SSH username.	Имя пользователя SSH.
+	SSH port number.	Номер порта SSH.
+	SSH password, leave blank to use ssh-agent.	Пароль SSH; оставьте пустым, чтобы использовать ssh-agent.
+	Raw PEM-encoded private key.	Закрытый ключ в формате PEM как есть.
+	Path to PEM-encoded private key file.	Путь к файлу закрытого ключа в формате PEM.
+	The passphrase to decrypt the PEM-encoded private key file.	Парольная фраза для расшифровки файла закрытого ключа PEM.
+	SSH public certificate for public certificate based authentication.	Открытый сертификат SSH для аутентификации по сертификату.
+	Optional path to public key file.	Необязательный путь к файлу открытого ключа.
+	Optional path to known_hosts file.	Необязательный путь к файлу known_hosts.
+	Pin the server host key on first connection (Trust On First Use).	Закрепить ключ хоста сервера при первом подключении (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Закреплённые ключи хоста этого хранилища для проверки сервера.
+	When set forces the usage of the ssh-agent.	Если задано, всегда использовать ssh-agent.
+	Enable the use of insecure ciphers and key exchange methods.	Разрешить небезопасные шифры и методы обмена ключами.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Не выполнять команды SSH, чтобы выяснить, доступно ли хеширование файлов на сервере.
+	Allow asking for SFTP password when needed.	Запрашивать пароль SFTP при необходимости.
+	Override path used by SSH shell commands.	Переопределить путь, используемый командами оболочки SSH.
+	Set the modified time on the remote if set.	Если задано, устанавливать время изменения в удалённом хранилище.
+	The type of SSH shell on remote server, if any.	Тип оболочки SSH на сервере, если есть.
+	The command used to read MD5 hashes.	Команда для чтения хешей MD5.
+	The command used to read SHA-1 hashes.	Команда для чтения хешей SHA-1.
+	The command used to read CRC-32 hashes.	Команда для чтения хешей CRC-32.
+	The command used to read SHA-256 hashes.	Команда для чтения хешей SHA-256.
+	The command used to read BLAKE3 hashes.	Команда для чтения хешей BLAKE3.
+	The command used to read XXH3 hashes.	Команда для чтения хешей XXH3.
+	The command used to read XXH128 hashes.	Команда для чтения хешей XXH128.
+	Set to skip any symlinks and any other non regular files.	Включите, чтобы пропускать символические ссылки и другие необычные файлы.
+	Specifies the SSH2 subsystem on the remote host.	Задаёт подсистему SSH2 на удалённом хосте.
+	Specifies the path or command to run a sftp server on the remote host.	Задаёт путь или команду запуска сервера SFTP на удалённом хосте.
+	If set use fstat instead of stat.	Если задано, использовать fstat вместо stat.
+	If set don't use concurrent reads.	Если задано, не использовать параллельное чтение.
+	If set don't use concurrent writes.	Если задано, не использовать параллельную запись.
+	Set this to use multi-thread (multi-connection) uploads.	Включите для многопоточной загрузки (несколько соединений).
+	Upload and download chunk size.	Размер блока для загрузки и скачивания.
+	The maximum number of outstanding requests for one file	Максимальное число незавершённых запросов на один файл
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	Максимум одновременных соединений SFTP, 0 — без ограничения.
+	Environment variables to pass to sftp and commands	Переменные среды для sftp и команд
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Список шифров сеанса через пробел, в порядке предпочтения.
+	Space separated list of key exchange algorithms, ordered by preference.	Список алгоритмов обмена ключами через пробел, в порядке предпочтения.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	Список алгоритмов MAC (код аутентификации сообщений) через пробел, в порядке предпочтения.
+	Space separated list of host key algorithms, ordered by preference.	Список алгоритмов ключа хоста через пробел, в порядке предпочтения.
+	Path and arguments to external ssh binary.	Путь и аргументы внешней программы ssh.
+	Set to enable server side copies using hardlinks.	Включите для копирования на сервере с помощью жёстких ссылок.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL API демона Sia, например http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Пароль API демона Sia.
+	Siad User Agent	User-Agent Siad
+	SMB server hostname to connect to.	Имя хоста сервера SMB для подключения.
+	SMB username.	Имя пользователя SMB.
+	SMB port number.	Номер порта SMB.
+	SMB password.	Пароль SMB.
+	Domain name for NTLM authentication.	Имя домена для аутентификации NTLM.
+	Service principal name.	Имя участника-службы.
+	Workstation name sent in NTLM authentication.	Имя рабочей станции, отправляемое при аутентификации NTLM.
+	Use Kerberos authentication.	Использовать аутентификацию Kerberos.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Скрыть особые общие ресурсы (например, print$), к которым пользователям не следует обращаться.
+	Whether the server is configured to be case-insensitive.	Настроен ли сервер без учёта регистра.
+	Path to the Kerberos credential cache (krb5cc).	Путь к кэшу учётных данных Kerberos (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Токен, идентифицирующий приложение. Ключ API приложения можно найти в API
+	The username of the principal to operate as.	Имя пользователя участника, от имени которого выполняются действия.
+	The password for the user.	Пароль пользователя.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Если задано, rclone использует эту папку как корень для всех операций. Например,
+	The size of a single page for list commands. 1-500	Размер одной страницы для команд вывода списка. 1-500
+	Azure Storage Account Name.	Имя учётной записи хранения Azure.
+	Read credentials from runtime (environment variables, CLI or MSI).	Читать учётные данные во время работы (переменные среды, CLI или MSI).
+	Storage Account Shared Key.	Общий ключ учётной записи хранения.
+	SAS URL for container level access only.	URL SAS только для доступа на уровне контейнера.
+	Storage Connection String.	Строка подключения к хранилищу.
+	ID of the service principal's tenant. Also called its directory ID.	ID арендатора субъекта-службы, он же ID каталога.
+	The ID of the client in use.	ID используемого клиента.
+	One of the service principal's client secrets	Один из секретов клиента субъекта-службы
+	Path to a PEM or PKCS12 certificate file including the private key.	Путь к файлу сертификата PEM или PKCS12 с закрытым ключом.
+	Password for the certificate file (optional).	Пароль файла сертификата (необязательно).
+	Send the certificate chain when using certificate auth.	Отправлять цепочку сертификатов при аутентификации по сертификату.
+	User name (usually an email address)	Имя пользователя (обычно адрес эл. почты)
+	The user's password	Пароль пользователя
+	Path to file containing credentials for use with a service principal.	Путь к файлу с учётными данными субъекта-службы.
+	Skip requesting Microsoft Entra instance metadata	Не запрашивать метаданные экземпляра Microsoft Entra
+	Use a managed service identity to authenticate (only works in Azure).	Аутентифицироваться с помощью управляемого удостоверения (только в Azure).
+	Object ID of the user-assigned MSI to use, if any.	ID объекта назначаемого пользователем MSI, если есть.
+	Azure resource ID of the user-assigned MSI to use, if any.	ID ресурса Azure назначаемого пользователем MSI, если есть.
+	Uses local storage emulator if provided as 'true'.	Использует локальный эмулятор хранилища, если указано «true».
+	Use Azure CLI tool az for authentication	Использовать для аутентификации программу az из Azure CLI
+	Endpoint for the service.	Конечная точка сервиса.
+	Azure Files Share Name.	Имя общего ресурса Azure Files.
+	Upload chunk size.	Размер блока загрузки.
+	Max size for streamed files.	Максимальный размер потоковых файлов.
+	Remote to encrypt/decrypt.	Хранилище для шифрования и расшифровки.
+	How to encrypt the filenames.	Как шифровать имена файлов.
+	Option to either encrypt directory names or leave them intact.	Шифровать ли имена каталогов или оставлять их как есть.
+	Password or pass phrase for encryption.	Пароль или парольная фраза для шифрования.
+	Password or pass phrase for salt.	Пароль или парольная фраза для соли.
+	Deprecated: use --server-side-across-configs instead.	Устарело: используйте --server-side-across-configs.
+	For all files listed show how the names encrypt.	Для всех файлов в списке показывать, как шифруются имена.
+	Option to either encrypt file data or leave it unencrypted.	Шифровать ли данные файлов или оставлять их незашифрованными.
+	If set this will pass bad blocks through as all 0.	Если задано, повреждённые блоки пропускаются как нули.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Если задано, crypt выдаёт ошибку, встретив имя файла, которое не удаётся расшифровать.
+	How to encode the encrypted filename to text string.	Как кодировать зашифрованное имя файла в текст.
+	If this is set it will override the default suffix of ".bin".	Если задано, заменяет суффикс по умолчанию «.bin».
+	Email of your Filen account	Эл. почта вашей учётной записи Filen
+	Password of your Filen account	Пароль вашей учётной записи Filen
+	API Key for your Filen account	Ключ API вашей учётной записи Filen
+	Concurrency for chunked uploads.	Параллельность загрузок по блокам.
+	Master Keys (internal use only)	Главные ключи (только для внутреннего использования)
+	Private RSA Key (internal use only)	Закрытый ключ RSA (только для внутреннего использования)
+	Public RSA Key (internal use only)	Открытый ключ RSA (только для внутреннего использования)
+	Authentication Version (internal use only)	Версия аутентификации (только для внутреннего использования)
+	UUID of Account Root Directory (internal use only)	UUID корневого каталога учётной записи (только для внутреннего использования)
+	API Access token	Токен доступа к API
+	ID of the root folder	ID корневой папки
+	Account ID	ID учётной записи
+	Number of items to list in each call	Число элементов в одном запросе списка
+	iCloud service to use.	Используемый сервис iCloud.
+	Apple ID.	Apple ID.
+	Trust token for session authentication.	Токен доверия для аутентификации сеанса.
+	Session cookies.	Cookie сеанса.
+	Client ID for iCloud API access.	ID клиента для доступа к API iCloud.
+	If set all writes will be discarded and reads will return an error	Если задано, все записи отбрасываются, а чтение возвращает ошибку
+	Select between HTTP or HTTPS protocol.	Выбрать HTTP или HTTPS.
+	Domain+path of NetStorage host to connect to.	Домен и путь хоста NetStorage для подключения.
+	Set the NetStorage account name	Задать имя учётной записи NetStorage
+	Set the NetStorage account secret/G2O key for authentication.	Задать секрет или ключ G2O учётной записи NetStorage для аутентификации.
+	Get QingStor credentials from runtime.	Получать учётные данные QingStor во время работы.
+	QingStor Access Key ID.	ID ключа доступа QingStor.
+	QingStor Secret Access Key (password).	Секретный ключ доступа QingStor (пароль).
+	Enter an endpoint URL to connection QingStor API.	Укажите URL конечной точки для подключения к API QingStor.
+	Zone to connect to.	Зона для подключения.
+	Number of connection retries.	Число повторов подключения.
+	Cutoff for switching to chunked upload.	Порог, начиная с которого загрузка идёт по блокам.
+	Chunk size to use for uploading.	Размер блока загрузки.
+	URL of http host to connect to.	URL хоста HTTP для подключения.
+	Name of the WebDAV site/service/software you are using.	Название используемого сайта, сервиса или ПО WebDAV.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Токен Bearer вместо пользователя и пароля (например, Macaroon).
+	Command to run to get a bearer token.	Команда, возвращающая токен Bearer.
+	Minimum time to sleep between API calls.	Минимальная пауза между вызовами API.
+	Nextcloud upload chunk size.	Размер блока загрузки в Nextcloud.
+	Exclude ownCloud shares	Исключить общие ресурсы ownCloud
+	Exclude ownCloud mounted storages	Исключить подключённые хранилища ownCloud
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Путь к доменному сокету Unix для подключения вместо прямого соединения TCP
+	Preserve authentication on redirect.	Сохранять аутентификацию при перенаправлении.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Порог, начиная с которого загрузка идёт по блокам (<= 256 MiB) (устарело).
+	Cutoff for switching to multipart copy.	Порог, начиная с которого копирование идёт по частям.
+	Concurrency for multipart copy.	Параллельность составного копирования.
+	Global concurrency limit for multipart copy chunks.	Общий лимит параллельности блоков при составном копировании.
+	Whether to use the Copy Blob API when copying to the same storage account.	Использовать ли API Copy Blob при копировании в ту же учётную запись хранения.
+	Size of blob list.	Размер списка BLOB-объектов.
+	Use the Apache Arrow listing format.	Использовать формат списков Apache Arrow.
+	Number of parallel shards to list a directory with.	Число параллельных частей при выводе списка каталога.
+	Access tier of blob: hot, cool, cold or archive.	Уровень доступа BLOB-объекта: hot, cool, cold или archive.
+	Delete archive tier blobs before overwriting.	Удалять BLOB-объекты архивного уровня перед перезаписью.
+	Don't store MD5 checksum with object metadata.	Не сохранять контрольную сумму MD5 в метаданных объекта.
+	How often internal memory buffer pools will be flushed. (no longer used)	Как часто очищаются внутренние пулы памяти. (больше не используется)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	Использовать ли буферы mmap во внутреннем пуле памяти. (больше не используется)
+	Public access level of a container: blob or container.	Уровень публичного доступа к контейнеру: blob или container.
+	Upload an empty object with a trailing slash when a new directory is created	При создании каталога загружать пустой объект с косой чертой в конце
+	Set if the storage account has a hierarchical namespace.	Включите, если у учётной записи хранения иерархическое пространство имён.
+	If set, don't attempt to check the container exists or create it.	Если задано, не проверять наличие контейнера и не создавать его.
+	If set, do not do HEAD before GET when getting objects.	Если задано, не выполнять HEAD перед GET при получении объектов.
+	Set to specify how to deal with snapshots on blob deletion.	Задаёт, что делать со снимками при удалении BLOB-объекта.
+	If set this will decompress gzip encoded objects.	Если задано, распаковывать объекты, сжатые gzip.
+	Concurrency for multipart uploads and copies.	Параллельность составных загрузок и копирования.
+	Your FileLu Rclone key from My Account	Ваш ключ FileLu для rclone из «My Account»
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Порог, начиная с которого загрузка идёт по блокам. Файлы крупнее загружаются блоками размера chunk_size.
+	Chunk size to use for uploading. Used for multipart uploads.	Размер блока загрузки. Используется при составных загрузках.
+	Token from https://www.linkbox.to/admin/account	Токен с https://www.linkbox.to/admin/account
+	Email for login	Эл. почта для входа
+	Password for login	Пароль для входа
+	Web API login token - set automatically.	Токен входа веб-API, задаётся автоматически.
+	Username.	Имя пользователя.
+	Files will be uploaded in chunks this size.	Файлы загружаются блоками этого размера.
+	Files and folders will be uploaded with this access permission (default private)	Файлы и папки загружаются с этим разрешением доступа (по умолчанию закрытое)
+	API key for accessing Quatrix account	Ключ API для доступа к учётной записи Quatrix
+	Host name of Quatrix account	Имя хоста учётной записи Quatrix
+	Wanted upload time for one chunk	Желаемое время загрузки одного блока
+	The minimal size for one chunk	Минимальный размер одного блока
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	Максимальный суммарный размер всех блоков. Должен быть не меньше 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	Удалять файлы безвозвратно, а не перемещать в корзину
+	Skip project folders in operations	Пропускать папки проектов при операциях
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	ID вашего диска, указан в его настройках. Для каждого диска нужна своя конфигурация rclone.
+	An API key for your account.	Ключ API для вашей учётной записи.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Параллельность составных загрузок и копирования: число блоков одного файла, передаваемых одновременно.
+	Maximum amount of parts in a multipart upload.	Максимальное число частей составной загрузки.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Токен JWT для операций Shade FS. Не задавайте его — rclone задаёт его сам
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	Срок действия токена JWT. Не задавайте его — rclone задаёт его сам
+	Account ID or Application Key ID.	ID учётной записи или ID ключа приложения.
+	Application Key.	Ключ приложения.
+	A flag string for X-Bz-Test-Mode header for debugging.	Строка флагов для заголовка X-Bz-Test-Mode, для отладки.
+	Show file versions as they were at the specified time.	Показывать версии файлов на указанный момент времени.
+	Permanently delete files on remote removal, otherwise hide files.	Удалять файлы безвозвратно при удалении из хранилища, иначе скрывать.
+	Disable checksums for large (> upload cutoff) files.	Отключить контрольные суммы для больших файлов (> порога загрузки).
+	Custom endpoint for downloads.	Собственная конечная точка для скачивания.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Время до истечения токена авторизации публичных ссылок, в с или с суффиксом ms|s|m|h|d.
+	Set the number of days deleted files should be kept when creating a bucket.	Задать, сколько дней хранить удалённые файлы при создании бакета.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	При SSE-C — алгоритм шифрования на сервере, которым объект сохраняется в B2.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	Для SSE-C можно указать секретный ключ строкой, совместимой с UTF-8, для шифрования и расшифровки данных
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	Для SSE-C можно указать секретный ключ в формате Base64 для шифрования и расшифровки данных
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	При SSE-C можно указать контрольную сумму MD5 секретного ключа (необязательно).
+	Remote to cache.	Хранилище для кэширования.
+	The URL of the Plex server.	URL сервера Plex.
+	The username of the Plex user.	Имя пользователя Plex.
+	The password of the Plex user.	Пароль пользователя Plex.
+	The plex token for authentication - auto set normally.	Токен Plex для аутентификации, обычно задаётся автоматически.
+	Skip all certificate verification when connecting to the Plex server.	Пропускать любую проверку сертификатов при подключении к серверу Plex.
+	The size of a chunk (partial file data).	Размер блока (части данных файла).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Как долго кэшировать сведения о структуре файлов (списки каталогов, размеры, время и т. д.).
+	The total size that the chunks can take up on the local disk.	Общий объём, который блоки могут занимать на локальном диске.
+	Directory to store file structure metadata DB.	Каталог для базы метаданных структуры файлов.
+	Directory to cache chunk files.	Каталог для кэшированных блоков.
+	Clear all the cached data for this remote on start.	При запуске очищать все кэшированные данные этого хранилища.
+	How often should the cache perform cleanups of the chunk storage.	Как часто кэш очищает хранилище блоков.
+	How many times to retry a read from a cache storage.	Сколько раз повторять чтение из кэша.
+	How many workers should run in parallel to download chunks.	Сколько рабочих потоков параллельно скачивают блоки.
+	Disable the in-memory cache for storing chunks during streaming.	Отключить кэш блоков в памяти при потоковой передаче.
+	Limits the number of requests per second to the source FS (-1 to disable).	Ограничивает число запросов в секунду к исходной файловой системе (-1 — без ограничения).
+	Cache file data on writes through the FS.	Кэшировать данные файлов при записи через файловую систему.
+	Directory to keep temporary files until they are uploaded.	Каталог для временных файлов до их загрузки.
+	How long should files be stored in local cache before being uploaded.	Как долго файлы хранятся в локальном кэше перед загрузкой.
+	How long to wait for the DB to be available - 0 is unlimited.	Как долго ждать доступности базы данных; 0 — бесконечно.
+	Remote to chunk/unchunk.	Хранилище, файлы которого разбиваются на части и собираются.
+	Files larger than chunk size will be split in chunks.	Файлы крупнее размера блока разбиваются на блоки.
+	String format of chunk file names.	Формат имён файлов блоков.
+	Minimum valid chunk number. Usually 0 or 1.	Минимальный допустимый номер блока, обычно 0 или 1.
+	Format of the metadata object or "none".	Формат объекта метаданных или «none».
+	Choose how chunker handles hash sums.	Выберите, как chunker обрабатывает хеш-суммы.
+	Choose how chunker should handle files with missing or invalid chunks.	Выберите, как chunker обрабатывает файлы с отсутствующими или неверными блоками.
+	Choose how chunker should handle temporary files during transactions.	Выберите, как chunker обрабатывает временные файлы во время транзакций.
+	Upstreams for combining	Источники для объединения
+	Remote to cache checksums for (e.g. myRemote:path).	Хранилище, для которого кэшируются контрольные суммы (например, myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Максимальное время хранения контрольных сумм в кэше (0 — без кэша, off — навсегда).
+	Auto-update checksum for files smaller than this size (disabled by default).	Автоматически обновлять контрольную сумму файлов меньше этого размера (по умолчанию выключено).
+	Choose your Auth Provider	Выберите поставщика аутентификации
+	Object storage namespace	Пространство имён объектного хранилища
+	Specify compartment OCID, if you need to list buckets.	Укажите OCID compartment, если нужно выводить список бакетов.
+	Object storage Region	Регион объектного хранилища
+	Endpoint for Object storage API.	Конечная точка API объектного хранилища.
+	Path to OCI config file	Путь к файлу конфигурации OCI
+	Profile name inside the oci config file	Имя профиля в файле конфигурации OCI
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	Класс хранения новых объектов. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Максимальное число частей составной загрузки.
+	Timeout for copy.	Тайм-аут копирования.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	При true не прерывать загрузку при сбое и сохранять загруженные части для ручного восстановления.
+	If true attempt to resume previously started multipart upload for the object.	При true пытаться возобновить начатую составную загрузку объекта.
+	If set, don't attempt to check the bucket exists or create it.	Если задано, не проверять наличие бакета и не создавать его.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	Для SSE-C — файл со строкой Base64 связанного ключа шифрования AES-256
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	Для SSE-C — необязательный заголовок с 256-битным ключом шифрования в Base64, которым
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	При SSE-C — необязательный заголовок с хешем SHA256 ключа шифрования в Base64
+	if using your own master key in vault, this header specifies the	если вы используете собственный главный ключ в хранилище ключей, этот заголовок задаёт
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	При SSE-C — необязательный заголовок, указывающий «AES256» как алгоритм шифрования.
+	Choose your S3 provider.	Выберите поставщика S3.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	Получать учётные данные AWS во время работы (переменные среды или метаданные EC2/ECS, если переменных нет).
+	AWS Access Key ID.	ID ключа доступа AWS.
+	AWS Secret Access Key (password).	Секретный ключ доступа AWS (пароль).
+	Region to connect to.	Регион для подключения.
+	Endpoint for S3 API.	Конечная точка API S3.
+	Location constraint - must be set to match the Region.	Ограничение расположения — должно соответствовать региону.
+	Canned ACL used when creating buckets and storing or copying objects.	Стандартный ACL при создании бакетов и сохранении или копировании объектов.
+	Canned ACL used when creating buckets.	Стандартный ACL при создании бакетов.
+	Enables requester pays option when interacting with S3 bucket.	Включает оплату запрашивающим при работе с бакетом S3.
+	The server-side encryption algorithm used when storing this object in S3.	Алгоритм шифрования на сервере, которым объект сохраняется в S3.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	При SSE-C — алгоритм шифрования на сервере, которым объект сохраняется в S3.
+	If using KMS ID you must provide the ARN of Key.	При использовании ID KMS нужно указать ARN ключа.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	Для SSE-C можно указать секретный ключ для шифрования и расшифровки данных.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	При SSE-C нужно указать секретный ключ в формате Base64 для шифрования и расшифровки данных.
+	The storage class to use when storing new objects in S3.	Класс хранения новых объектов в S3.
+	Path to the shared credentials file.	Путь к файлу общих учётных данных.
+	Profile to use in the shared credentials file.	Профиль в файле общих учётных данных.
+	An AWS session token.	Токен сеанса AWS.
+	ARN of the IAM role to assume.	ARN принимаемой роли IAM.
+	Session name for assumed role.	Имя сеанса принятой роли.
+	Session duration for assumed role.	Длительность сеанса принятой роли.
+	External ID for assumed role.	Внешний ID принятой роли.
+	If true use path style access if false use virtual hosted style.	При true — доступ в стиле пути, при false — в стиле виртуального хоста.
+	If true use v2 authentication.	При true использовать аутентификацию V2.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	При true использовать конечную точку двойного стека AWS S3 (IPv6).
+	If true use the AWS S3 accelerated endpoint.	При true использовать ускоренную конечную точку AWS S3.
+	If true, enables arn region support for the service.	При true включает поддержку региона из ARN.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	При true не прерывать загрузку при сбое и сохранять загруженные части в S3 для ручного восстановления.
+	Size of listing chunk (response list for each ListObject S3 request).	Размер блока списка (список ответа на каждый запрос ListObject к S3).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Версия ListObjects: 1, 2 или 0 — автоматически.
+	Whether to url encode listings: true/false/unset	Кодировать ли списки для URL: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Если задано, не выполнять HEAD загруженных объектов для проверки целостности.
+	Disable usage of http2 for S3 backends.	Не использовать HTTP/2 для бэкендов S3.
+	Whether to use ETag in multipart uploads for verification	Использовать ли ETag при составных загрузках для проверки
+	Whether to use an unsigned payload in PutObject	Использовать ли неподписанные данные в PutObject
+	Whether to use a presigned request or PutObject for single part uploads	Использовать ли предподписанный запрос или PutObject для загрузок одной частью
+	If true use AWS S3 data integrity protections.	При true использовать защиту целостности данных AWS S3.
+	Show deleted file markers when using versions.	Показывать маркеры удалённых файлов при работе с версиями.
+	Set this if the backend might gzip objects.	Включите, если бэкенд может сжимать объекты gzip.
+	Whether to send `Accept-Encoding: gzip` header.	Отправлять ли заголовок `Accept-Encoding: gzip`.
+	Suppress setting and reading of system metadata	Не задавать и не читать системные метаданные
+	Endpoint for STS (deprecated).	Конечная точка STS (устарело).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	Включите, если rclone должен сообщать об ошибках BucketAlreadyExists при создании бакета.
+	Set if rclone should use multipart uploads.	Включите, если rclone должен использовать составные загрузки.
+	Set if the backend returns object versions oldest first.	Включите, если бэкенд возвращает версии объектов от старых к новым.
+	Set if rclone should add x-id URL parameters.	Включите, если rclone должен добавлять параметр URL x-id.
+	Set if rclone should include Accept-Encoding as part of the signature.	Включите, если rclone должен включать Accept-Encoding в подпись.
+	Set to use AWS Directory Buckets	Включите для использования AWS Directory Buckets
+	Set to debug the SDK	Включите для отладки SDK
+	IBM API Key to be used to obtain IAM token	Ключ API IBM для получения токена IAM
+	IBM service instance id	ID экземпляра сервиса IBM
+	IBM IAM Endpoint to use for authentication.	Конечная точка IBM IAM для аутентификации.
+	Object Lock mode to apply when uploading or copying objects.	Режим Object Lock при загрузке или копировании объектов.
+	Object Lock retention until date to apply when uploading or copying objects.	Дата хранения Object Lock при загрузке или копировании объектов.
+	Object Lock legal hold status to apply when uploading or copying objects.	Статус юридического удержания Object Lock при загрузке или копировании объектов.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	Разрешить удаление или изменение объектов, заблокированных в режиме GOVERNANCE.
+	Enable Object Lock when creating new buckets.	Включать Object Lock при создании новых бакетов.
+	Set Object Lock via separate API calls after upload.	Задавать Object Lock отдельными вызовами API после загрузки.
+	Whether the provider supports S3 Object Lock.	Поддерживает ли поставщик S3 Object Lock.
+	Sugarsync App ID.	ID приложения SugarSync.
+	Sugarsync Access Key ID.	ID ключа доступа SugarSync.
+	Sugarsync Private Access Key.	Закрытый ключ доступа SugarSync.
+	Permanently delete files if true	При true удалять файлы безвозвратно
+	Sugarsync refresh token.	Токен обновления SugarSync.
+	Sugarsync authorization.	Авторизация SugarSync.
+	Sugarsync authorization expiry.	Срок авторизации SugarSync.
+	Sugarsync user.	Пользователь SugarSync.
+	Sugarsync root id.	ID корня SugarSync.
+	Sugarsync deleted folder id.	ID папки удалённых SugarSync.
+	Get swift credentials from environment variables in standard OpenStack form.	Брать учётные данные Swift из переменных среды в стандартной форме OpenStack.
+	User name to log in (OS_USERNAME).	Имя пользователя для входа (OS_USERNAME).
+	API key or password (OS_PASSWORD).	Ключ API или пароль (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	URL аутентификации сервера (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ID пользователя для входа — необязательно — большинство систем Swift используют имя и оставляют это пустым (auth v3) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Домен пользователя — необязательно (auth v3) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Имя арендатора — необязательно для auth v1, иначе нужно это или tenant_id (OS_TENANT_NAME или OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	ID арендатора — необязательно для auth v1, иначе нужно это или tenant (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Домен арендатора — необязательно (auth v3) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Имя региона — необязательно (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	URL хранилища — необязательно (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Токен аутентификации от другого входа — необязательно (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID учётных данных приложения (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Имя учётных данных приложения (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Секрет учётных данных приложения (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion — необязательно — укажите 1, 2 или 3, если в URL аутентификации нет версии (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Тип конечной точки из каталога сервисов (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	При true не прерывать загрузку при сбое.
+	The storage policy to use when creating a new container.	Политика хранения при создании нового контейнера.
+	When paginating, always fetch unless we received an empty page.	При постраничном выводе запрашивать до получения пустой страницы.
+	When paginating, fetch if the current page is within this percentage of the limit.	При постраничном выводе запрашивать дальше, если текущая страница в пределах этого процента от лимита.
+	Above this size files will be chunked.	Файлы больше этого размера разбиваются.
+	Don't chunk files during streaming upload.	Не разбивать файлы при потоковой загрузке.
+	Disable support for static and dynamic large objects	Отключить поддержку статических и динамических больших объектов
+	Choose destination for large object segments	Выберите место для сегментов больших объектов
+	List of space separated upstreams.	Список источников через пробел.
+	Policy to choose upstream on ACTION category.	Политика выбора источника для категории ACTION.
+	Policy to choose upstream on CREATE category.	Политика выбора источника для категории CREATE.
+	Policy to choose upstream on SEARCH category.	Политика выбора источника для категории SEARCH.
+	Cache time of usage and free space (in seconds).	Время кэширования занятого и свободного места (в секундах).
+	Minimum viable free space for lfs/eplfs policies.	Минимум свободного места для политик lfs/eplfs.
+	Remote to compress.	Хранилище для сжатия.
+	Compression mode.	Режим сжатия.
+	GZIP (levels -2 to 9):	GZIP (уровни от -2 до 9):
+	Some remotes don't allow the upload of files with unknown size.	Некоторые хранилища не позволяют загружать файлы неизвестного размера.
+	OAuth Client Id.	ID клиента OAuth.
+	OAuth Client Secret.	Секрет клиента OAuth.
+	OAuth Access Token as a JSON blob.	Токен доступа OAuth в виде JSON.
+	Auth server URL.	URL сервера аутентификации.
+	Token server url.	URL сервера токенов.
+	Use client credentials OAuth flow.	Использовать поток OAuth с учётными данными клиента.
+	Upload chunk size (< 150Mi).	Размер блока загрузки (< 150Mi).
+	Impersonate this user when using a business account.	Действовать от имени этого пользователя в бизнес-аккаунте.
+	Team admin ID to use when performing actions as a team administrator.	ID администратора команды для действий от его имени.
+	Instructs rclone to work on individual shared files.	Указывает rclone работать с отдельными общими файлами.
+	Instructs rclone to work on shared folders.	Указывает rclone работать с общими папками.
+	Instructs rclone to skip all shared folders.	Указывает rclone пропускать все общие папки.
+	Instructs rclone to skip shared folders not owned by the current user.	Указывает rclone пропускать общие папки, не принадлежащие текущему пользователю.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Укажите другой ID пространства имён Dropbox как корень всех путей.
+	Comma separated list of preferred formats for exporting files	Список предпочтительных форматов экспорта файлов через запятую
+	Skip exportable files in all listings.	Пропускать экспортируемые файлы во всех списках.
+	Show all exportable files in listings.	Показывать в списках все экспортируемые файлы.
+	Upload file batching sync|async|off.	Пакетная загрузка: sync|async|off.
+	Max number of files in upload batch.	Максимум файлов в пакете загрузки.
+	Max time to allow an idle upload batch before uploading.	Максимальное время простоя пакета загрузки перед отправкой.
+	Max time to wait for a batch to finish committing. (no longer used)	Максимальное время ожидания фиксации пакета. (больше не используется)
+	Set to make the Google Photos backend read only.	Включите, чтобы бэкенд Google Фото был только для чтения.
+	Set to read the size of media items.	Включите, чтобы читать размер медиаэлементов.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Скачивать только фото, загруженные после указанного года.
+	Also view and download archived media.	Показывать и скачивать также архивные медиафайлы.
+	Use the gphotosdl proxy for downloading the full resolution images	Использовать прокси gphotosdl для скачивания изображений в полном разрешении
+	Access permissions that rclone should use when requesting access from HiDrive.	Разрешения доступа, которые rclone запрашивает у HiDrive.
+	User-level that rclone should use when requesting access from HiDrive.	Уровень пользователя, который rclone запрашивает у HiDrive.
+	The root/parent folder for all paths.	Корневая или родительская папка для всех путей.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Не запрашивать число объектов в каталогах без крайней необходимости.
+	Chunksize for chunked uploads.	Размер блока для загрузки по блокам.
+	Cutoff/Threshold for chunked uploads.	Порог для загрузки по блокам.
+	Size of listing chunk 1-1000.	Размер блока списка, 1-1000.
+	Cutoff for switching to resumable upload.	Порог, начиная с которого используется возобновляемая загрузка.
+	Email of your Internxt account.	Эл. почта вашей учётной записи Internxt.
+	Mnemonic (internal use only)	Мнемоническая фраза (только для внутреннего использования)
+	Skip hash validation when downloading files.	Пропускать проверку хеша при скачивании.
+	Cutoff for switching to multipart upload.	Порог, начиная с которого загрузка идёт по частям.
+	Chunk size for multipart uploads.	Размер блока для составных загрузок.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Файлы крупнее кэшируются на диске для вычисления MD5 при необходимости.
+	Only show files that are in the trash.	Показывать только файлы в корзине.
+	Files bigger than this can be resumed if the upload fail's.	Загрузку файлов крупнее можно возобновить после сбоя.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Избегать версионирования на сервере, удаляя и создавая файлы заново вместо перезаписи.
+	The folder to use as root.	Папка, используемая как корень.
+	ID of the kDrive to use.	ID используемого kDrive.
+	Files above this size are uploaded in chunks of this size.	Файлы больше этого размера загружаются блоками этого размера.
+	The API endpoint to use.	Используемая конечная точка API.
+	User name (usually email).	Имя пользователя (обычно эл. почта).
+	Skip full upload if there is another file with same data hash.	Пропускать полную загрузку, если уже есть файл с таким же хешем данных.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Список шаблонов имён файлов, подходящих для ускорения (загрузка по хешу), через запятую.
+	This option allows you to disable speedup (put by hash) for large files.	Позволяет отключить ускорение (загрузку по хешу) для больших файлов.
+	Files larger than the size given below will always be hashed on disk.	Файлы крупнее указанного ниже размера всегда хешируются на диске.
+	What should copy do if file checksum is mismatched or invalid.	Что делать при копировании, если контрольная сумма не совпадает или неверна.
+	HTTP user agent used internally by client.	HTTP User-Agent, используемый клиентом.
+	Comma separated list of internal maintenance flags.	Список внутренних служебных флагов через запятую.
+	Choose national cloud region for OneDrive.	Выберите национальный облачный регион для OneDrive.
+	The tenant URL for non-admin OneDrive access.	URL арендатора для доступа к OneDrive без прав администратора.
+	The SharePoint API version to use with tenant_url.	Версия API SharePoint для использования с tenant_url.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Размер блока загрузки — должен быть кратен 320k (327 680 байт).
+	The ID of the drive to use.	ID используемого диска.
+	The type of the drive (personal | business | documentLibrary).	Тип диска (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	Задать области, запрашиваемые rclone.
+	Disable the request for Sites.Read.All permission.	Отключить запрос разрешения Sites.Read.All.
+	Set to make OneNote files show up in directory listings.	Включите, чтобы файлы OneNote показывались в списках каталогов.
+	Size of listing chunk.	Размер блока списка.
+	Remove all versions on modifying operations.	Удалять все версии при изменяющих операциях.
+	Permanently delete files on removal.	Удалять файлы безвозвратно.
+	Set the scope of the links created by the link command.	Задать область ссылок, создаваемых командой link.
+	Set the type of the links created by the link command.	Задать тип ссылок, создаваемых командой link.
+	Set the password for links created by the link command.	Задать пароль ссылок, создаваемых командой link.
+	Specify the hash in use for the backend.	Указать хеш, используемый бэкендом.
+	Allows download of files the server thinks has a virus.	Разрешает скачивать файлы, которые сервер считает заражёнными.
+	If set rclone will use delta listing to implement recursive listings.	Если задано, rclone использует дельта-списки для рекурсивного вывода.
+	Control whether permissions should be read or written in metadata.	Определяет, читаются или записываются разрешения в метаданных.
+	Fill in for rclone to use a non root folder as its starting point.	Заполните, чтобы rclone начинал не с корневой папки.
+	Hostname to connect to.	Имя хоста для подключения.
+	Your pcloud username.	Ваше имя пользователя pCloud.
+	Your pcloud password.	Ваш пароль pCloud.
+	Pikpak username.	Имя пользователя PikPak.
+	Pikpak password.	Пароль PikPak.
+	Device ID used for authorization.	ID устройства для авторизации.
+	HTTP user agent for pikpak.	HTTP User-Agent для PikPak.
+	Send files to the trash instead of deleting permanently.	Перемещать файлы в корзину, а не удалять безвозвратно.
+	Use original file links instead of media links.	Использовать ссылки на исходные файлы вместо медиассылок.
+	Files bigger than this will be cached on disk to calculate hash if required.	Файлы крупнее кэшируются на диске для вычисления хеша при необходимости.
+	API Key.	Ключ API.
+	Endpoint for API calls.	Конечная точка вызовов API.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	Использовать User-Agent официальной версии клиента Яндекс Диска. Может ускорить загрузку.
+	Wait this long after an upload before setting the modification time.	Ждать столько после загрузки, прежде чем задавать время изменения.
+	Use the application folder as the root.	Использовать папку приложения как корень.
+	Zoho region to connect to.	Регион Zoho для подключения.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Порог перехода на API загрузки больших файлов (>= 10 MiB).
+	Max number of API transactions per second.	Максимум транзакций API в секунду.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	Число вызовов API подряд без пауз для --zoho-tpslimit.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	Максимум списков ОДНОЙ И ТОЙ ЖЕ папки за --zoho-list-folder-window.
+	The window for --zoho-list-folder-limit.	Окно для --zoho-list-folder-limit.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	Списки одной папки подряд, прежде чем --zoho-list-folder-limit начнёт их сдерживать.
+	Box App config.json location	Расположение config.json приложения Box
+	Box App config.json contents.	Содержимое config.json приложения Box.
+	Box App Primary Access Token	Основной токен доступа приложения Box
+	Cutoff for switching to multipart upload (>= 50 MiB).	Порог, начиная с которого загрузка идёт по частям (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Максимум попыток фиксации составного файла.
+	Only show items owned by the login (email address) passed in.	Показывать только элементы, принадлежащие указанному логину (адресу эл. почты).
+	Impersonate this user ID when using a service account.	Действовать от имени этого ID пользователя в сервисном аккаунте.
+	Remote to wrap to read archives from.	Хранилище, из которого читаются архивы.
+	Google Application Client Id	ID клиента приложения Google
+	Google Application Client Secret	Секрет клиента приложения Google
+	Comma separated list of scopes that rclone should use when requesting access from drive.	Список областей, которые rclone запрашивает у Диска, через запятую.
+	Service Account Credentials JSON file path.	Путь к JSON-файлу учётных данных сервисного аккаунта.
+	Service Account Credentials JSON blob.	Учётные данные сервисного аккаунта в виде JSON.
+	ID of the Shared Drive (Team Drive).	ID общего диска (Team Drive).
+	Only consider files owned by the authenticated user.	Учитывать только файлы вошедшего пользователя.
+	Server side copy contents of shortcuts instead of the shortcut.	Копировать на сервере содержимое ярлыков, а не сами ярлыки.
+	Skip google documents in all listings.	Пропускать документы Google во всех списках.
+	Show all Google Docs including non-exportable ones in listings.	Показывать в списках все документы Google, включая неэкспортируемые.
+	Skip checksums on Google photos and videos only.	Пропускать контрольные суммы только для фото и видео Google.
+	Only show files that are shared with me.	Показывать только файлы, к которым мне открыт доступ.
+	Only show files that are starred.	Показывать только помеченные файлы.
+	Deprecated: See export_formats.	Устарело: см. export_formats.
+	Comma separated list of preferred formats for downloading Google docs.	Список предпочтительных форматов для скачивания документов Google через запятую.
+	Comma separated list of preferred formats for uploading Google docs.	Список предпочтительных форматов для загрузки документов Google через запятую.
+	Allow the filetype to change when uploading Google docs.	Разрешить смену типа файла при загрузке документов Google.
+	Use file created date instead of modified date.	Использовать дату создания файла вместо даты изменения.
+	Use date file was shared instead of modified date.	Использовать дату предоставления доступа вместо даты изменения.
+	Size of listing chunk 100-1000, 0 to disable.	Размер блока списка, 100-1000, 0 — отключить.
+	Impersonate this user when using a service account.	Действовать от имени этого пользователя в сервисном аккаунте.
+	Deprecated: No longer needed.	Устарело: больше не требуется.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	Включите, чтобы скачивать файлы, возвращающие cannotDownloadAbusiveFile.
+	Keep new head revision of each file forever.	Хранить новую основную версию каждого файла бессрочно.
+	Show sizes as storage quota usage, not actual size.	Показывать размеры как использование квоты, а не реальный размер.
+	If Object's are greater, use drive v2 API to download.	Скачивать объекты крупнее через API Диска v2.
+	Number of API calls to allow without sleeping.	Число вызовов API без пауз.
+	Disable drive using http2.	Отключить HTTP/2 для Диска.
+	Make upload limit errors be fatal.	Считать ошибки лимита загрузки фатальными.
+	Make download limit errors be fatal.	Считать ошибки лимита скачивания фатальными.
+	If set skip shortcut files.	Если задано, пропускать файлы-ярлыки.
+	If set skip dangling shortcut files.	Если задано, пропускать висячие ярлыки.
+	Resource key for accessing a link-shared file.	Ключ ресурса для доступа к файлу, открытому по ссылке.
+	Work around a bug in Google Drive listing.	Обходить ошибку в списках Google Диска.
+	Control whether owner should be read or written in metadata.	Определяет, читается или записывается владелец в метаданных.
+	Control whether labels should be read or written in metadata.	Определяет, читаются или записываются метки в метаданных.
+	Whether the request should enforce expansive access rules.	Должен ли запрос применять расширенные правила доступа.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	Получать учётные данные IAM во время работы (переменные среды или метаданные экземпляра, если переменных нет).
+	Project number.	Номер проекта.
+	User project.	Проект пользователя.
+	Short-lived access token.	Краткосрочный токен доступа.
+	Access public buckets and objects without credentials.	Обращаться к публичным бакетам и объектам без учётных данных.
+	Access Control List for new objects.	Список управления доступом для новых объектов.
+	Access Control List for new buckets.	Список управления доступом для новых бакетов.
+	Access checks should use bucket-level IAM policies.	Проверки доступа должны использовать политики IAM на уровне бакета.
+	Location for the newly created buckets.	Расположение новых бакетов.
+	The storage class to use when storing objects in Google Cloud Storage.	Класс хранения объектов в Google Cloud Storage.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Собственная конечная точка API хранилища. Оставьте пустым для значения поставщика по умолчанию.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	Получать учётные данные GCP IAM во время работы (переменные среды или метаданные экземпляра, если переменных нет).

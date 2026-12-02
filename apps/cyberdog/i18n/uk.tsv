@@ -1,0 +1,516 @@
+# Cyberdog's Українська catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Українська
+@msg	File	Файл
+@msg	Edit	Зміни
+@msg	View	Перегляд
+@msg	Go	Перехід
+@msg	Transfer	Передавання
+@msg	Help	Довідка
+@msg	Window	Вікно
+@msg	Appearance	Вигляд
+@msg	New Connection…	Нове з’єднання…
+@msg	Change Password…	Змінити пароль…
+@msg	Delete Connection…	Видалити з’єднання…
+@msg	Close Tab	Закрити вкладку
+@msg	Copy to Other Pane	Копіювати в іншу панель
+@msg	Move to Other Pane	Перемістити в іншу панель
+@msg	Rename…	Перейменувати…
+@msg	New Folder…	Нова тека…
+@msg	Delete…	Видалити…
+@msg	Select All	Вибрати все
+@msg	Preferences…	Налаштування…
+@msg	Refresh	Оновити
+@msg	Show Hidden Files	Показувати приховані файли
+@msg	Show Transfers	Показувати передавання
+@msg	Parent Folder	Батьківська тека
+@msg	Home Folder	Домашня тека
+@msg	Switch Pane	Змінити панель
+@msg	Swap Panes	Поміняти панелі місцями
+@msg	Same Folder in Other Pane	Та сама тека в іншій панелі
+@msg	Stop All Transfers	Зупинити всі передавання
+@msg	Clear Finished	Прибрати завершені
+@msg	Toolbar	Панель інструментів
+@msg	Status Bar	Рядок стану
+@msg	Match System	Як у системі
+@msg	Light	Світла
+@msg	Dark	Темна
+@msg	About	Про програму
+@msg	About {app}	Про {app}
+@msg	Quit {app}	Вийти з {app}
+@msg	Quit	Вийти
+@msg	Exit	Вийти
+@msg	Hide {app}	Сховати {app}
+@msg	Hide Others	Сховати інші
+@msg	Minimize	Згорнути
+@msg	Settings…	Налаштування…
+@msg	Settings	Налаштування
+@msg	Language	Мова
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Двопанельне передавання файлів для локального диска й хмарних сховищ на основі rclone
+@msg	Connect	Під’єднати
+@msg	Copy	Копіювати
+@msg	Move	Перемістити
+@msg	Rename	Перейменувати
+@msg	New Folder	Нова тека
+@msg	Delete	Видалити
+@msg	Transfers	Передавання
+@msgplural	{n} folder|{n} folders	{n} тека|{n} теки|{n} тек
+@msgplural	{n} file|{n} files	{n} файл|{n} файли|{n} файлів
+@msgplural	{n} item|{n} items	{n} елемент|{n} елементи|{n} елементів
+@msgplural	{n} connection|{n} connections	{n} з’єднання|{n} з’єднання|{n} з’єднань
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	Вибрано {picked} з {total} · {size}
+@msg	Local ({drive})	Локальний ({drive})
+@msg	Local	Локальний
+@msg	Home	Домашня
+@msg	Drive	Диск
+@msg	Path	Шлях
+@msg	Loading…	Завантаження…
+@msg	Cannot list this folder: {error}	Не вдається показати цю теку: {error}
+@msg	Name	Назва
+@msg	Type	Тип
+@msg	Size	Розмір
+@msg	Modified	Змінено
+@msg	This folder is empty	Ця тека порожня
+@msg	Files	Файли
+@msg	Folder	Тека
+@msg	+ Connection	+ З’єднання
+@msg	New connection…	Нове з’єднання…
+@msg	Open connection	Відкрити з’єднання
+@msg	Location	Розташування
+@msg	Waiting	Очікування
+@msg	{done} of {total}	{done} з {total}
+@msg	{time} left	залишилося {time}
+@msg	Done · {size}	Готово · {size}
+@msg	Failed: {error}	Помилка: {error}
+@msg	Stopped	Зупинено
+@msg	Transfers · {n} running	Передавання · виконується: {n}
+@msg	Stop	Зупинити
+@msg	This connection needs rclone: {error}	Для цього з’єднання потрібен rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	Потрібен пароль: введіть його через Файл › Змінити пароль….
+@msg	rclone is still starting. Try again in a moment.	rclone ще запускається. Спробуйте ще раз за мить.
+@msg	rclone is being installed. Try again once it is ready.	rclone встановлюється. Спробуйте ще раз, коли він буде готовий.
+@msg	This needs rclone, which is not installed.	Для цього потрібен rclone, але його не встановлено.
+@msg	Getting rclone…	Отримання rclone…
+@msg	Installing rclone with winget…	Встановлення rclone через winget…
+@msg	Select files to copy first.	Спочатку виберіть файли для копіювання.
+@msg	Both panes show the same folder.	Обидві панелі показують ту саму теку.
+@msg	Password not saved ({error}); it will be asked next time.	Пароль не збережено ({error}); його буде запитано наступного разу.
+@msg	Password not saved: {error}	Пароль не збережено: {error}
+@msg	Installing rclone failed: {error}.	Не вдалося встановити rclone: {error}.
+@msg	rclone is not installed.	rclone не встановлено.
+@msg	Cannot read the rclone configuration: {error}	Не вдається прочитати конфігурацію rclone: {error}
+@msg	Cannot read the rclone services: {error}	Не вдається прочитати список сервісів rclone: {error}
+@msg	Connection “{name}” created	З’єднання «{name}» створено
+@msg	Connection deleted	З’єднання видалено
+@msg	“{name}” failed: {error}	«{name}»: помилка: {error}
+@msg	Moved “{name}”	«{name}» переміщено
+@msg	Copied “{name}”	«{name}» скопійовано
+@msg	Stop transfer	Зупинення передавання
+@msg	{what}: done	{what}: готово
+@msg	{what} failed: {error}	{what}: помилка: {error}
+@msg	Create folder “{path}”	Створення теки «{path}»
+@msg	Delete “{path}”	Видалення «{path}»
+@msg	Delete {items}	Видалення: {items}
+@msg	Rename “{from}” to “{to}”	Перейменування «{from}» на «{to}»
+@msg	Starting…	Запуск…
+@msg	Working…	Виконується…
+@msg	Restarting rclone…	Перезапуск rclone…
+@msg	Updating rclone with winget…	Оновлення rclone через winget…
+@msg	Updating rclone…	Оновлення rclone…
+@msg	Update this rclone where it was installed.	Оновіть цей rclone там, де його встановлено.
+@msg	Uninstalling rclone with winget…	Вилучення rclone через winget…
+@msg	Uninstalling rclone…	Вилучення rclone…
+@msg	Remove this rclone where it was installed.	Вилучіть цей rclone там, де його встановлено.
+@msg	Starting rclone…	Запуск rclone…
+@msg	Cannot open {path}: {error}	Не вдається відкрити {path}: {error}
+@msg	Finding the current rclone release…	Пошук поточної версії rclone…
+@msg	Downloading rclone: {done} of {total}	Завантаження rclone: {done} з {total}
+@msg	Downloading rclone: {done}	Завантаження rclone: {done}
+@msg	Checking the rclone download…	Перевірка завантаження rclone…
+@msg	Waiting for rclone to start…	Очікування запуску rclone…
+@msg	Open a connection in the active pane first.	Спочатку відкрийте з’єднання в активній панелі.
+@msg	Select one item to rename.	Виберіть один елемент для перейменування.
+@msg	rclone unavailable: {error}	rclone недоступний: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone вилучено; використовується інша його копія
+@msg	rclone {version} ready	rclone {version} готовий
+@msg	the rclone program set in Preferences does not exist: {path}	програми rclone, вказаної в налаштуваннях, не існує: {path}
+@msg	rclone is not running	rclone не запущено
+@msg	cannot remove {path}: {error}	не вдається вилучити {path}: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone не встановлено (встановіть його з https://rclone.org/downloads/ або через менеджер пакунків)
+@msg	rclone daemon: {error}	служба rclone: {error}
+@msg	cannot reach rclone: {error}	немає зв’язку з rclone: {error}
+@msg	unexpected answer from rclone: {error}	неочікувана відповідь rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	«{name}» зберігає пароль у конфігурації rclone.
+@msg	General	Загальні
+@msg	Modules	Модулі
+@msg	The interface language and how the file panes behave.	Мова інтерфейсу та поведінка файлових панелей.
+@msg	How Cyberdog looks.	Вигляд Cyberdog.
+@msg	The programs Cyberdog works with.	Програми, з якими працює Cyberdog.
+@msg	Discard Changes	Скасувати зміни
+@msg	Keep Editing	Продовжити
+@msg	Apply and Close	Застосувати й закрити
+@msg	Close	Закрити
+@msg	Apply	Застосувати
+@msg	Preferences	Налаштування
+@msg	Your changes are not applied.	Зміни не застосовано.
+@msg	Search settings	Пошук налаштувань
+@msg	No setting matches.	Відповідних налаштувань немає.
+@msg	Interface	Інтерфейс
+@msg	Automatic ({language})	Автоматично ({language})
+@msg	Automatic follows the language of the operating system.	«Автоматично» — мова операційної системи.
+@msg	File panes	Файлові панелі
+@msg	Hidden files	Приховані файли
+@msg	Show hidden files	Показувати приховані файли
+@msg	Files whose names start with a dot, and files the system marks hidden.	Файли, назви яких починаються з крапки, і файли, позначені системою як приховані.
+@msg	Show the transfer queue	Показувати чергу передавань
+@msg	Copies and moves with their progress, under the panes.	Копіювання й переміщення з поступом, під панелями.
+@msg	Theme	Тема
+@msg	Match System follows the light or dark setting of the operating system.	«Як у системі» відповідає світлій або темній темі операційної системи.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Під’єднується до хмарних сховищ і віддалених серверів. Без нього Cyberdog показує лише локальні файли.
+@msg	Status	Стан
+@msg	Program	Програма
+@msg	Configuration file	Файл конфігурації
+@msg	Empty: found automatically.	Порожньо: знаходиться автоматично.
+@msg	Empty: rclone's own default.	Порожньо: типове значення rclone.
+@msg	In use: “{path}”	Використовується: «{path}»
+@msg	Running · {version} · {connections}	Працює · {version} · {connections}
+@msg	Not installed	Не встановлено
+@msg	Not running	Не запущено
+@msg	Uninstall rclone? Connections stay in the configuration file.	Вилучити rclone? З’єднання залишаться у файлі конфігурації.
+@msg	Uninstall	Вилучити
+@msg	Cancel	Скасувати
+@msg	Install with winget	Встановити через winget
+@msg	Download from rclone.org	Завантажити з rclone.org
+@msg	Start	Запустити
+@msg	Update	Оновити
+@msg	Uninstall…	Вилучити…
+@msg	Automatic	Автоматично
+@msg	Graphics	Графіка
+@msg	Takes effect when Cyberdog starts again.	Набуде чинності під час наступного запуску Cyberdog.
+@msg	Open	Відкрити
+@msg	Create	Створити
+@msg	Create a folder in {path}	Створити теку в {path}
+@msg	Folder name	Назва теки
+@msg	New name for “{name}”	Нова назва для «{name}»
+@msg	Delete the folder “{name}” and everything in it?	Видалити теку «{name}» з усім вмістом?
+@msg	Delete “{name}”?	Видалити «{name}»?
+@msg	Delete {items}? Folders are deleted with everything in them.	Видалити: {items}? Теки видаляються з усім вмістом.
+@msg	This cannot be undone.	Цю дію неможливо скасувати.
+@msg	Delete Connection	Видалити з’єднання
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	Вилучити з’єднання «{name}» з конфігурації rclone? Файли на ньому не зачіпаються.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog встановлює його через winget (менеджер пакунків Windows), приймаючи угоди пакунка rclone і джерела winget. Якщо це не вдасться, він завантажить поточну версію з rclone.org і перевірить її за контрольними сумами SHA256 цієї версії.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog завантажує поточну версію з rclone.org і перевіряє її за контрольними сумами SHA256 цієї версії.
+@msg	Install rclone	Встановити rclone
+@msg	OK	Гаразд
+@msg	Install it now?	Встановити зараз?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog використовує rclone для кожного з’єднання (SFTP, S3, Google Drive та інших). Локальні теки працюють і без нього.
+@msg	New Connection	Нове з’єднання
+@msg	Loading the list of services from rclone…	Завантаження списку сервісів з rclone…
+@msg	Service	Сервіс
+@msg	Simple	Основні
+@msg	Advanced	Додатково
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Цей сервіс входить через вебпереглядач: натисніть «Під’єднати». Якщо не вийде, один раз виконайте «rclone config» у терміналі; після цього з’єднання з’явиться тут.
+@msg	Nothing to set up: press Connect.	Налаштовувати нічого: натисніть «Під’єднати».
+@msg	URL	URL
+@msg	This service has no other settings.	Цей сервіс не має інших налаштувань.
+@msg	Save password in the system keyring	Зберегти пароль у системній в’язці ключів
+@msg	Passwords and keys are stored in the system keyring.	Паролі й ключі зберігаються в системній в’язці ключів.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Паролі й ключі зберігаються лише в цьому сеансі й наступного разу будуть запитані знову.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Дайте з’єднанню назву з літер, цифр, «-», «_» або «.».
+@msg	A connection named “{name}” already exists.	З’єднання з назвою «{name}» уже існує.
+@msg	Pick a service.	Виберіть сервіс.
+@msg	“{label}” is required.	Поле «{label}» обов’язкове.
+@msg	Password Needed	Потрібен пароль
+@msg	Enter the credentials for “{name}”.	Введіть облікові дані для «{name}».
+@msg	Save in the system keyring	Зберегти в системній в’язці ключів
+@msg	Server	Сервер
+@msg	Port	Порт
+@msg	Username	Ім’я користувача
+@msg	Password	Пароль
+@msg	SSH key file	Файл ключа SSH
+@msg	Explicit TLS (FTPES)	Явний TLS (FTPES)
+@msg	Domain	Домен
+@msg	Vendor	Постачальник
+@msg	Provider	Провайдер
+@msg	Access key ID	ID ключа доступу
+@msg	Secret access key	Секретний ключ доступу
+@msg	Region	Регіон
+@msg	Endpoint	Кінцева точка
+@msg	Key ID	ID ключа
+@msg	Application key	Ключ застосунку
+@msg	Storage account	Обліковий запис сховища
+@msg	Access key	Ключ доступу
+@msg	Auth URL	URL автентифікації
+@msg	API key / password	Ключ API / пароль
+@msg	Tenant	Орендар
+	Cancel	Скасувати
+	OK	Гаразд
+	Close	Закрити
+	Columns	Стовпці
+	Search	Пошук
+	Clear	Очистити
+	Apply	Застосувати
+	Delete	Видалити
+	Yes	Так
+	No	Ні
+@msg	Update Available	Доступне оновлення
+@msg	Update Installed	Оновлення встановлено
+@msg	Update Failed	Не вдалося оновити
+@msg	Release Notes	Примітки до випуску
+@msg	Skip This Version	Пропустити цю версію
+@msg	Later	Пізніше
+@msg	Download and Install	Завантажити й установити
+@msg	Hide	Сховати
+@msg	Restart Now	Перезапустити
+@msg	Cyberdog {version} is available. You have {current}.	Доступний Cyberdog {version}. У вас версія {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Цю копію оновлює інший інструмент. Оновіть її командою «{how}».
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog завантажить її з GitHub, перевірить і перезапуститься, коли ви будете готові.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} встановлено. Перезапустіть Cyberdog, щоб почати ним користуватися.
+@msg	The update could not be installed: {error}	Не вдалося встановити оновлення: {error}
+@msg	Downloading Cyberdog…	Завантаження Cyberdog…
+@msg	Downloading Cyberdog: {done} of {total}	Завантаження Cyberdog: {done} з {total}
+@msg	Downloading Cyberdog: {done}	Завантаження Cyberdog: {done}
+@msg	Checking the download…	Перевірка завантаження…
+@msg	Checking for updates…	Пошук оновлень…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} — найновіша версія.
+@msg	Cannot check for updates: {error}	Не вдається перевірити оновлення: {error}
+@msg	no release of {repo} has been published yet	жодної версії {repo} ще не опубліковано
+@msg	GitHub API rate limit reached; try again later	досягнуто ліміту API GitHub; спробуйте пізніше
+@msg	cannot reach GitHub: {error}	немає зв’язку з GitHub: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	контрольна сума {archive} не збігається; нічого не змінено
+@msg	there is no prebuilt Cyberdog for this platform	для цієї платформи немає готової збірки Cyberdog
+@msg	Updates	Оновлення
+@msg	Check for updates when Cyberdog starts	Перевіряти оновлення під час запуску Cyberdog
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Версія {version}. Cyberdog шукає новіший випуск на GitHub.
+@msg	Check Now	Перевірити зараз
+@msg	Preview	Перегляд
+@msg	Show in File Manager	Показати у файловому менеджері
+@msg	Open Folder in File Manager	Відкрити теку у файловому менеджері
+@msg	Copy Path	Копіювати шлях
+@msg	Properties…	Властивості…
+@msg	Folder Properties…	Властивості теки…
+@msg	Properties	Властивості
+@msg	Save	Зберегти
+@msg	Open in App	Відкрити в застосунку
+@msg	Text	Текст
+@msg	This file is not text. Open it in its app to see it.	Цей файл не текстовий. Відкрийте його у відповідному застосунку.
+@msg	Cannot read this file: {error}	Не вдається прочитати файл: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Показано лише початок цього великого файлу; тут його не можна змінити.
+@msg	Files on a connection are shown read-only.	Файли на з’єднанні показуються лише для читання.
+@msg	Changed — Save writes it to the file.	Змінено — «Зберегти» запише це у файл.
+@msg	Created	Створено
+@msg	Accessed	Останній доступ
+@msg	Link to	Посилання на
+@msg	Permissions	Права доступу
+@msg	Owner	Власник
+@msg	Read-only	Лише читання
+@msg	Items	Елементи
+@msg	Counting…	Підрахунок…
+@msg	Unknown	Невідомо
+@msg	Cannot count: {error}	Не вдається підрахувати: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} байтів)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} байтів) у {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Немає передавань. Перетягніть файли в іншу панель або виберіть їх і натисніть F6, щоб скопіювати.
+@msg	Remove from List	Прибрати зі списку
+@msg	Show in Folder	Показати в теці
+@msg	Copy · {from} → {to}	Копіювання · {from} → {to}
+@msg	Move · {from} → {to}	Переміщення · {from} → {to}
+@msg	Started {time}	Розпочато {time}
+@msg	{start} · took {duration}	{start} · тривало {duration}
+@msg	Select a file to open.	Виберіть файл, щоб відкрити його.
+@msg	Downloading “{name}” to open it…	Завантаження «{name}» для відкриття…
+@msg	Cannot open the file: {error}	Не вдається відкрити файл: {error}
+@msg	Select one file to preview.	Виберіть один файл для перегляду.
+@msg	Select a file to preview.	Виберіть файл для перегляду.
+@msg	Only files on this computer can be shown in the file manager.	У файловому менеджері можна показати лише файли на цьому комп’ютері.
+@msg	Path copied	Шлях скопійовано
+@msg	Save “{name}”	Зберегти «{name}»
+@msg	Parent folder	Батьківська тека
+@msg	Home or root folder	Домашня або коренева тека
+@msg	Tabs	Вкладки
+@msg	Categories	Категорії
+@msg	Category	Категорія
+@msg	Check for Updates…	Перевірити оновлення…
+@msg	Show Preview	Показати перегляд
+@msg	Cannot preview this file: {error}	Не вдається показати: {error}
+@msg	This file is larger than {size}.	Цей файл більший за {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Зображення {width} × {height}; перегляд показує зображення до {max_width} × {max_height}.
+@msg	Unknown image format	Невідомий формат зображення
+@msg	Grayscale	Відтінки сірого
+@msg	Grayscale with alpha	Відтінки сірого з альфа-каналом
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Індексований
+@msg	{n} bits per channel	{n} біт на канал
+@msg	Vector image	Векторне зображення
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Сервер не повідомляє розмір цього файлу, тому він не завантажується для перегляду.
+@msg	Files on a connection are previewed up to {size}.	Файли на з’єднанні переглядаються до {size}.
+@msg	Open With	Відкрити за допомогою
+@msg	Open With…	Відкрити за допомогою…
+@msg	No apps for this kind of file	Немає застосунків для цього типу файлів
+@msg	{name} (default)	{name} (типово)
+@msg	{app} is no longer installed	{app} більше не встановлено
+@msg	Extract Here	Видобути сюди
+@msg	Extract to Folder	Видобути в теку
+@msg	Select an archive to extract.	Виберіть архів для видобування.
+@msg	RAR archives can be read but not changed.	Архіви RAR можна читати, але не змінювати.
+@msg	Encrypted archives are not supported.	Зашифровані архіви не підтримуються.
+@msg	Archives	Архіви
+@msg	Open archives like folders	Відкривати архіви як теки
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	Файли ZIP, TAR, 7z і RAR відкриваються в панелі, їх можна переглядати й змінювати як теку. Якщо вимкнено, вони відкриваються в системному застосунку.
+@msg	Synchronize Folders…	Синхронізувати теки…
+@msg	Synchronize Folders	Синхронізувати теки
+@msg	Synchronize	Синхронізувати
+@msg	Swap Direction	Змінити напрямок
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Робить призначення таким самим, як джерело: копіює нове та змінене й видаляє те, чого немає в джерелі.
+@msg	Comparing the folders…	Порівняння тек…
+@msg	Cannot compare the folders: {error}	Не вдається порівняти теки: {error}
+@msg	The folders are already the same.	Теки вже однакові.
+@msgplural	{n} file to copy|{n} files to copy	{n} файл для копіювання|{n} файли для копіювання|{n} файлів для копіювання
+@msgplural	{n} file to replace|{n} files to replace	{n} файл для заміни|{n} файли для заміни|{n} файлів для заміни
+@msgplural	{n} file to delete|{n} files to delete	{n} файл для видалення|{n} файли для видалення|{n} файлів для видалення
+@msg	{n} unchanged	без змін: {n}
+@msg	…and {n} more	…і ще {n}
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	Не вдалося порівняти {n} файл.|Не вдалося порівняти {n} файли.|Не вдалося порівняти {n} файлів.
+@msg	Files only in the destination are deleted. This cannot be undone.	Файли, що є лише в призначенні, буде видалено. Це не можна скасувати.
+@msg	Sync · {from} → {to}	Синхронізація · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Теки всередині архівів не можна синхронізувати.
+@msg	The two folders are the same folder.	Обидві теки — та сама тека.
+@msg	One folder is inside the other; they cannot be synchronized.	Одна тека всередині іншої; їх не можна синхронізувати.
+@msg	Dimensions	Розміри
+@msg	Colors	Кольори
+@msg	{bits}-bit	{bits} біт
+@msg	From	Звідки
+@msg	To	Куди
+@msg	New folder	Нова тека
+@msg	New name	Нове ім'я
+@msg	In {path}	У {path}
+@msg	Enter a name.	Введіть ім'я.
+@msg	“.” and “..” cannot be used as names.	«.» і «..» не можна використовувати як імена.
+@msg	A name cannot contain “/”.	Ім'я не може містити «/».
+@msg	The name is too long: most disks allow at most 255 bytes.	Ім'я задовге: більшість дисків дозволяють не більше 255 байтів.
+@msg	“{name}” already exists here.	«{name}» тут уже є.
+@msg	Windows does not allow these characters in names: {chars}	Windows не дозволяє в іменах ці символи: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Ім'я містить невидимі керівні символи, які багато застосунків і Windows не приймають.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows не дозволяє імен, що закінчуються крапкою чи пробілом.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	«{name}» — зарезервоване ім'я у Windows; такий файл там не відкрити.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Інший елемент тут відрізняється лише регістром літер; Windows і macOS вважають ці імена однаковими.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Імена, що починаються з крапки, приховані в Linux і macOS.
+@msg	New Archive	Новий архів
+@msg	New archive	Новий архів
+@msg	Add to Archive	Додати до архіву
+@msg	Archive	Архів
+@msg	Archive name	Назва архіву
+@msg	With “{name}”	З «{name}»
+@msg	With {items}	З {items}
+@msg	End the name with an archive extension: {exts}	Закінчіть назву розширенням архіву: {exts}
+@msg	Create archive “{name}”	Створити архів «{name}»
+@msg	Creating “{name}”…	Створення «{name}»…
+@msg	Select the files to add to an archive.	Виберіть файли для додавання до архіву.
+@msg	New File…	Новий файл…
+@msg	New File	Новий файл
+@msg	New file	Новий файл
+@msg	File name	Назва файлу
+@msg	Create file “{name}”	Створити файл «{name}»
+@msg	{format} archive	Архів {format}
+@msg	Undo	Скасувати
+@msg	Redo	Повторити
+@msg	Cut	Вирізати
+@msg	Paste	Вставити
+@msg	Find	Знайти
+@msg	Replace	Замінити
+@msg	Replace with	Замінити на
+@msg	Replace All	Замінити все
+@msg	Match case	Враховувати регістр
+@msg	Next	Далі
+@msg	Go to Line	Перейти до рядка
+@msg	Line	Рядок
+@msg	No such line	Немає такого рядка
+@msg	Not found	Не знайдено
+@msg	{n} replaced	Замінено: {n}
+@msg	{n} selected	Виділено: {n}
+@msg	{n} selected ({lines} lines)	Виділено: {n} (рядків: {lines})
+@msg	Toggle Comment	Закоментувати/розкоментувати
+@msg	This file has no line comments	У цьому файлі немає рядкових коментарів
+@msg	Indent	Збільшити відступ
+@msg	Outdent	Зменшити відступ
+@msg	Format Document	Форматувати документ
+@msg	Nothing to format	Нічого форматувати
+@msg	Wrap Lines	Переносити рядки
+@msg	Line Numbers	Номери рядків
+@msg	Ln	Ряд.
+@msg	Col	Стовп.
+@msg	lines	рядків
+@msg	Spaces	Пробіли
+@msg	with BOM	з BOM
+@msg	Unix, Linux and macOS	Unix, Linux і macOS
+@msg	Classic Mac	Класичний Mac
+@msg	Western Europe	Західна Європа
+@msg	Central Europe	Центральна Європа
+@msg	Romania	Румунія
+@msg	South-Eastern Europe	Південно-Східна Європа
+@msg	Turkey	Туреччина
+@msg	Greece	Греція
+@msg	Russia	Росія
+@msg	Ukraine	Україна
+@msg	Baltic	Балтія
+@msg	Nordic	Північна Європа
+@msg	Celtic	Кельтська
+@msg	Arabic	Арабська
+@msg	Hebrew	Іврит
+@msg	Thailand	Таїланд
+@msg	Vietnam	В'єтнам
+@msg	China	Китай
+@msg	Taiwan and Hong Kong	Тайвань і Гонконг
+@msg	Japan	Японія
+@msg	Korea	Корея
+@msg	Unsaved changes	Незбережені зміни
+@msg	Synchronized “{name}”	«{name}» синхронізовано
+@msg	The folder is deleted with everything in it. This cannot be undone.	Теку буде видалено з усім вмістом. Це не можна скасувати.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Теки буде видалено з усім вмістом. Це не можна скасувати.
+@msg	Error	Помилка
+@msg	Information	Інформація
+@msg	Version {version}	Версія {version}
+@msg	Authors	Автори
+@msg	License	Ліцензія
+@msg	Website	Вебсайт
+@msg	Date and time	Дата й час
+@msg	Custom…	Власний…
+@msg	Day.Month.Year	День.Місяць.Рік
+@msg	Day/Month/Year	День/Місяць/Рік
+@msg	Month/Day/Year, 12-hour	Місяць/День/Рік, 12-годинний
+@msg	Day, month name, year	День, назва місяця, рік
+@msg	Pattern	Шаблон
+@msg	This pattern cannot be read.	Цей шаблон не вдається прочитати.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Виглядає так: «{sample}». %d день, %m місяць, %Y рік, %H:%M час, %I і %p для 12-годинного формату.
+@msg	Automatic follows the region settings of the operating system.	«Автоматично» відповідає регіональним налаштуванням операційної системи.
+@msg	Edit the path	Змінити шлях
+@msg	Edit the search	Змінити пошук
+@msg	Common places	Часті місця
+@msg	Folders above	Папки вище
+@msg	Folders in it	Папки всередині
+@msg	Folders	Папки
+@msg	No folders	Немає папок
+@msg	Recent places	Нещодавні місця
+@msg	No recent places	Немає нещодавніх місць
+@msg	Edit Path	Змінити шлях
+@msg	Desktop	Робочий стіл
+@msg	Documents	Документи
+@msg	Downloads	Завантаження
+@msg	Pictures	Зображення
+@msg	Music	Музика
+@msg	Videos	Відео
+@msg	Search {place}	Пошук: {place}
+@msg	Searching…	Триває пошук…
+@msg	Nothing found	Нічого не знайдено
+@msg	In folder	У папці
+@msg	Search does not look inside archives.	Пошук не зазирає всередину архівів.
+@msg	Showing the first {count} items found.	Показано перші {count} знайдених елементів.
+@msgplural	{n} item found|{n} items found	Знайдено {n} елемент|Знайдено {n} елементи|Знайдено {n} елементів
+@msg	All buckets	Усі бакети
+@msg	Bucket	Бакет
+@msg	Open Cyberdog	Відкрити Cyberdog
+@msg	Check for updates	Перевірити оновлення
+@msg	Keep running in the tray when the window is closed	Залишатися в треї після закриття вікна
+@msg	Closing the window hides it; the tray icon opens it again.	Закриття вікна ховає його; значок у треї відкриває його знову.
+@msg	Done	Готово

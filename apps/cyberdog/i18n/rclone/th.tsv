@@ -1,0 +1,1120 @@
+# rclone's option labels and help in ไทย, for the New Connection dialog. Embedded after th.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	รีโมต
+	Description	คำอธิบาย
+	Namenode	NameNode
+	Service principal name	ชื่อหลักของบริการ
+	Data transfer protection	การป้องกันการส่งข้อมูล
+	Encoding	การเข้ารหัสอักขระ
+	Nounc	ไม่ใช้ UNC
+	Copy links	คัดลอกลิงก์
+	Links	ลิงก์
+	Skip links	ข้ามลิงก์
+	Skip specials	ข้ามไฟล์พิเศษ
+	Zero size links	ลิงก์ขนาดศูนย์
+	Unicode normalization	การปรับ Unicode ให้เป็นมาตรฐาน
+	No check updated	ไม่ตรวจการเปลี่ยนแปลง
+	One file system	ระบบไฟล์เดียว
+	Case sensitive	แยกตัวพิมพ์เล็ก-ใหญ่
+	Case insensitive	ไม่แยกตัวพิมพ์เล็ก-ใหญ่
+	No clone	ไม่โคลน
+	No preallocate	ไม่จองพื้นที่ล่วงหน้า
+	No sparse	ไม่ใช้ไฟล์แบบกระจาย
+	No set modtime	ไม่ตั้งเวลาแก้ไข
+	Metadata restore special bits	กู้คืนบิตพิเศษจากเมทาดาตา
+	Fatal if no space	ล้มเหลวเมื่อพื้นที่เต็ม
+	Time type	ชนิดของเวลา
+	Hashes	แฮช
+	Access grant	สิทธิ์การเข้าถึง
+	Satellite address	ที่อยู่ดาวเทียม
+	Api key	คีย์ API
+	Passphrase	วลีรหัสผ่าน
+	Cloud name	ชื่อคลาวด์
+	Api secret	ข้อมูลลับ API
+	Upload prefix	คำนำหน้าการอัปโหลด
+	Upload preset	ค่าตั้งล่วงหน้าการอัปโหลด
+	Eventually consistent delay	เวลารอความสอดคล้อง
+	Adjust media files extensions	ปรับนามสกุลไฟล์สื่อ
+	Media extensions	นามสกุลสื่อ
+	Doi	DOI
+	Doi resolver api url	URL API ตัวแปลง DOI
+	Workspace id	ID พื้นที่ทำงาน
+	Api url	URL API
+	Upload concurrency	การอัปโหลดพร้อมกัน
+	Shared folder	โฟลเดอร์ที่แชร์
+	File password	รหัสผ่านไฟล์
+	Folder password	รหัสผ่านโฟลเดอร์
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID โฟลเดอร์ราก
+	Permanent token	โทเค็นถาวร
+	Token	โทเค็น
+	Token expiry	การหมดอายุของโทเค็น
+	Version	เวอร์ชัน
+	Site	ไซต์
+	Host	โฮสต์
+	User	ผู้ใช้
+	Pass	รหัสผ่าน
+	Tls	TLS
+	Explicit tls	TLS แบบชัดแจ้ง
+	Concurrency	การทำงานพร้อมกัน
+	No check certificate	ไม่ตรวจใบรับรอง
+	Disable epsv	ปิด EPSV
+	Disable mlsd	ปิด MLSD
+	Disable utf8	ปิด UTF-8
+	Writing mdtm	เขียน MDTM
+	Force list hidden	แสดงรายการที่ซ่อน
+	Idle timeout	หมดเวลาเมื่อว่าง
+	Close timeout	หมดเวลาเมื่อปิด
+	Tls cache size	ขนาดแคช TLS
+	Disable tls13	ปิด TLS 1.3
+	Allow insecure tls ciphers	อนุญาตการเข้ารหัส TLS ที่ไม่ปลอดภัย
+	Shut timeout	หมดเวลาเมื่อปิดการเชื่อมต่อ
+	Ask password	ถามรหัสผ่าน
+	Socks proxy	พร็อกซี SOCKS
+	Http proxy	พร็อกซี HTTP
+	No check upload	ไม่ตรวจการอัปโหลด
+	Headers	ส่วนหัว
+	No slash	ไม่มีเครื่องหมายทับ
+	No head	ไม่ใช้ HEAD
+	No head size	ขนาดเมื่อไม่ใช้ HEAD
+	No head time	เวลาเมื่อไม่ใช้ HEAD
+	No escape	ไม่ escape
+	Public key	คีย์สาธารณะ
+	Private key	คีย์ส่วนตัว
+	Only signed	เฉพาะที่ลงนามแล้ว
+	Versions	เวอร์ชัน
+	Upload tags	แท็กการอัปโหลด
+	Access key id	ID คีย์การเข้าถึง
+	Front endpoint	ปลายทางฟรอนต์เอนด์
+	Item metadata	เมทาดาตาของรายการ
+	Item derive	สร้างอนุพันธ์ของรายการ
+	Disable checksum	ปิดผลรวมตรวจสอบ
+	Wait archive	รอการเก็บถาวร
+	Mountid	ID จุดเมานต์
+	Setmtime	ตั้งเวลาแก้ไข
+	2fa	2FA
+	Session id	ID เซสชัน
+	Master key	คีย์หลัก
+	Debug	ดีบัก
+	Hard delete	ลบถาวร
+	Use https	ใช้ HTTPS
+	Mailbox password	รหัสผ่านกล่องจดหมาย
+	Otp secret key	คีย์ลับ OTP
+	Client uid	UID ไคลเอ็นต์
+	Client access token	โทเค็นการเข้าถึงของไคลเอ็นต์
+	Client refresh token	โทเค็นรีเฟรชของไคลเอ็นต์
+	Client salted key pass	รหัสผ่านคีย์แบบเติมเกลือของไคลเอ็นต์
+	Original file size	ขนาดไฟล์เดิม
+	App version	เวอร์ชันแอป
+	Replace existing draft	แทนที่ฉบับร่างที่มีอยู่
+	Enable caching	เปิดใช้แคช
+	Library	ไลบรารี
+	Library key	คีย์ไลบรารี
+	Create library	สร้างไลบรารี
+	Auth token	โทเค็นยืนยันตัวตน
+	Key pem	คีย์ PEM
+	Key file	ไฟล์คีย์
+	Key file pass	รหัสผ่านไฟล์คีย์
+	Pubkey	คีย์สาธารณะ
+	Pubkey file	ไฟล์คีย์สาธารณะ
+	Known hosts file	ไฟล์ known_hosts
+	Pin host key	ปักหมุดคีย์โฮสต์
+	Host keys	คีย์โฮสต์
+	Key use agent	ใช้คีย์ผ่านเอเจนต์
+	Use insecure cipher	ใช้การเข้ารหัสที่ไม่ปลอดภัย
+	Disable hashcheck	ปิดการตรวจแฮช
+	Path override	แทนที่พาธ
+	Set modtime	ตั้งเวลาแก้ไข
+	Shell type	ชนิดเชลล์
+	Md5sum command	คำสั่ง MD5
+	Sha1sum command	คำสั่ง SHA-1
+	Crc32sum command	คำสั่ง CRC-32
+	Sha256sum command	คำสั่ง SHA-256
+	Blake3sum command	คำสั่ง BLAKE3
+	Xxh3sum command	คำสั่ง XXH3
+	Xxh128sum command	คำสั่ง XXH128
+	Subsystem	ระบบย่อย
+	Server command	คำสั่งเซิร์ฟเวอร์
+	Use fstat	ใช้ fstat
+	Disable concurrent reads	ปิดการอ่านพร้อมกัน
+	Disable concurrent writes	ปิดการเขียนพร้อมกัน
+	Multithread upload	อัปโหลดแบบหลายเธรด
+	Chunk size	ขนาดชิ้นส่วน
+	Connections	การเชื่อมต่อ
+	Set env	ตัวแปรสภาพแวดล้อม
+	Ciphers	อัลกอริทึมการเข้ารหัส
+	Key exchange	การแลกเปลี่ยนคีย์
+	Macs	MAC
+	Host key algorithms	อัลกอริทึมคีย์โฮสต์
+	Ssh	SSH
+	Copy is hardlink	คัดลอกเป็นฮาร์ดลิงก์
+	Api password	รหัสผ่าน API
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	เวิร์กสเตชัน
+	Use kerberos	ใช้ Kerberos
+	Hide special share	ซ่อนการแชร์พิเศษ
+	Kerberos ccache	แคช Kerberos
+	App token	โทเค็นแอป
+	Root folder slug	สลักโฟลเดอร์ราก
+	List page size	ขนาดหน้ารายการ
+	Account	บัญชี
+	Env auth	ยืนยันตัวตนจากสภาพแวดล้อม
+	Key	คีย์
+	Sas url	URL SAS
+	Connection string	สตริงการเชื่อมต่อ
+	Client id	ID ไคลเอ็นต์
+	Client secret	ข้อมูลลับไคลเอ็นต์
+	Client certificate path	พาธใบรับรองไคลเอ็นต์
+	Client certificate password	รหัสผ่านใบรับรองไคลเอ็นต์
+	Client send certificate chain	ส่งห่วงโซ่ใบรับรอง
+	Service principal file	ไฟล์ service principal
+	Disable instance discovery	ปิดการค้นหาอินสแตนซ์
+	Use msi	ใช้ MSI
+	Msi object id	ID ออบเจ็กต์ MSI
+	Msi client id	ID ไคลเอ็นต์ MSI
+	Msi mi res id	ID ทรัพยากร MSI
+	Use emulator	ใช้ตัวจำลอง
+	Use az	ใช้ az
+	Share name	ชื่อการแชร์
+	Max stream size	ขนาดสตรีมสูงสุด
+	Filename encryption	การเข้ารหัสชื่อไฟล์
+	Directory name encryption	การเข้ารหัสชื่อไดเรกทอรี
+	Password2	รหัสผ่าน 2
+	Server side across configs	ฝั่งเซิร์ฟเวอร์ข้ามการตั้งค่า
+	Show mapping	แสดงการจับคู่
+	No data encryption	ไม่เข้ารหัสข้อมูล
+	Pass bad blocks	ปล่อยผ่านบล็อกเสีย
+	Strict names	ชื่อแบบเข้มงวด
+	Filename encoding	การเข้ารหัสชื่อไฟล์เป็นข้อความ
+	Suffix	ส่วนต่อท้าย
+	Email	อีเมล
+	Master keys	คีย์หลัก
+	Auth version	เวอร์ชันการยืนยันตัวตน
+	Base folder uuid	UUID โฟลเดอร์ฐาน
+	Access token	โทเค็นการเข้าถึง
+	Account id	ID บัญชี
+	List chunk	ชิ้นส่วนรายการ
+	Apple id	Apple ID
+	Trust token	โทเค็นความเชื่อถือ
+	Cookies	คุกกี้
+	Discard	ทิ้ง
+	Protocol	โปรโตคอล
+	Secret	ข้อมูลลับ
+	Zone	โซน
+	Connection retries	การลองเชื่อมต่อใหม่
+	Upload cutoff	เกณฑ์การอัปโหลด
+	Bearer token	โทเค็น Bearer
+	Bearer token command	คำสั่งโทเค็น Bearer
+	Pacer min sleep	การพักขั้นต่ำระหว่างการเรียก
+	Nextcloud chunk size	ขนาดชิ้นส่วน Nextcloud
+	Owncloud exclude shares	ไม่รวมการแชร์ ownCloud
+	Owncloud exclude mounts	ไม่รวมการเมานต์ ownCloud
+	Unix socket	ซ็อกเก็ต Unix
+	Auth redirect	ยืนยันตัวตนเมื่อเปลี่ยนเส้นทาง
+	Copy cutoff	เกณฑ์การคัดลอก
+	Copy concurrency	การคัดลอกพร้อมกัน
+	Copy total concurrency	การคัดลอกพร้อมกันรวม
+	Use copy blob	ใช้ Copy Blob
+	Use arrow list	ใช้รายการ Arrow
+	List parallelism	การแสดงรายการแบบขนาน
+	Access tier	ระดับการเข้าถึง
+	Archive tier delete	ลบระดับเก็บถาวร
+	Memory pool flush time	ช่วงเวลาล้างพูลหน่วยความจำ
+	Memory pool use mmap	mmap ในพูลหน่วยความจำ
+	Public access	การเข้าถึงสาธารณะ
+	Directory markers	ตัวทำเครื่องหมายไดเรกทอรี
+	Hns	HNS
+	No check container	ไม่ตรวจคอนเทนเนอร์
+	No head object	ไม่ใช้ HEAD กับออบเจ็กต์
+	Delete snapshots	ลบสแนปช็อต
+	Decompress	คลายการบีบอัด
+	Web token	โทเค็นเว็บ
+	Access	การเข้าถึง
+	Effective upload time	เวลาอัปโหลดจริง
+	Minimal chunk size	ขนาดชิ้นส่วนขั้นต่ำ
+	Maximal summary chunk size	ขนาดรวมชิ้นส่วนสูงสุด
+	Skip project folders	ข้ามโฟลเดอร์โปรเจกต์
+	Drive id	ID ไดรฟ์
+	Max upload parts	จำนวนส่วนอัปโหลดสูงสุด
+	Test mode	โหมดทดสอบ
+	Version at	เวอร์ชัน ณ เวลา
+	Download url	URL ดาวน์โหลด
+	Download auth duration	ระยะเวลาสิทธิ์ดาวน์โหลด
+	Lifecycle	วงจรชีวิต
+	Sse customer algorithm	อัลกอริทึมคีย์ลูกค้า SSE
+	Sse customer key	คีย์ลูกค้า SSE
+	Sse customer key base64	คีย์ลูกค้า SSE (Base64)
+	Sse customer key md5	MD5 ของคีย์ลูกค้า SSE
+	Plex url	URL Plex
+	Plex username	ชื่อผู้ใช้ Plex
+	Plex password	รหัสผ่าน Plex
+	Plex token	โทเค็น Plex
+	Plex insecure	Plex ไม่ตรวจความปลอดภัย
+	Info age	อายุข้อมูล
+	Chunk total size	ขนาดรวมของชิ้นส่วน
+	Db path	พาธฐานข้อมูล
+	Chunk path	พาธชิ้นส่วน
+	Db purge	ล้างฐานข้อมูล
+	Chunk clean interval	ช่วงเวลาล้างชิ้นส่วน
+	Read retries	การลองอ่านใหม่
+	Workers	เวิร์กเกอร์
+	Chunk no memory	ชิ้นส่วนไม่ใช้หน่วยความจำ
+	Rps	คำขอต่อวินาที
+	Writes	การเขียน
+	Tmp upload path	พาธอัปโหลดชั่วคราว
+	Tmp wait time	เวลารอชั่วคราว
+	Db wait time	เวลารอฐานข้อมูล
+	Name format	รูปแบบชื่อ
+	Start from	เริ่มจาก
+	Meta format	รูปแบบเมทาดาตา
+	Hash type	ชนิดแฮช
+	Fail hard	ล้มเหลวทันที
+	Transactions	ทรานแซกชัน
+	Upstreams	อัปสตรีม
+	Max age	อายุสูงสุด
+	Auto size	ขนาดอัตโนมัติ
+	Namespace	เนมสเปซ
+	Compartment	Compartment
+	Config file	ไฟล์การตั้งค่า
+	Config profile	โปรไฟล์การตั้งค่า
+	Storage tier	ระดับพื้นที่จัดเก็บ
+	Copy timeout	หมดเวลาการคัดลอก
+	Leave parts on error	เก็บส่วนไว้เมื่อผิดพลาด
+	Attempt resume upload	พยายามอัปโหลดต่อ
+	No check bucket	ไม่ตรวจบักเก็ต
+	Sse customer key file	ไฟล์คีย์ลูกค้า SSE
+	Sse customer key sha256	SHA256 ของคีย์ลูกค้า SSE
+	Sse kms key id	ID คีย์ SSE KMS
+	Location constraint	ข้อจำกัดตำแหน่ง
+	Acl	ACL
+	Bucket acl	ACL บักเก็ต
+	Requester pays	ผู้ร้องขอจ่าย
+	Server side encryption	การเข้ารหัสฝั่งเซิร์ฟเวอร์
+	Storage class	คลาสพื้นที่จัดเก็บ
+	Shared credentials file	ไฟล์ข้อมูลรับรองที่ใช้ร่วมกัน
+	Profile	โปรไฟล์
+	Session token	โทเค็นเซสชัน
+	Role arn	ARN ของบทบาท
+	Role session name	ชื่อเซสชันบทบาท
+	Role session duration	ระยะเวลาเซสชันบทบาท
+	Role external id	ID ภายนอกของบทบาท
+	Force path style	บังคับรูปแบบพาธ
+	V2 auth	การยืนยันตัวตน V2
+	Use dual stack	ใช้ dual-stack
+	Use accelerate endpoint	ใช้ปลายทางเร่งความเร็ว
+	Use arn region	ใช้รีเจียนจาก ARN
+	List version	เวอร์ชันรายการ
+	List url encode	เข้ารหัส URL ของรายการ
+	Disable http2	ปิด HTTP/2
+	Use multipart etag	ใช้ ETag แบบหลายส่วน
+	Use unsigned payload	ใช้ข้อมูลที่ไม่ลงนาม
+	Use presigned request	ใช้คำขอที่ลงนามล่วงหน้า
+	Use data integrity protections	ใช้การป้องกันความถูกต้องของข้อมูล
+	Version deleted	เวอร์ชันที่ลบแล้ว
+	Might gzip	อาจเป็น gzip
+	Use accept encoding gzip	ใช้ Accept-Encoding gzip
+	No system metadata	ไม่มีเมทาดาตาระบบ
+	Sts endpoint	ปลายทาง STS
+	Use already exists	ใช้ “มีอยู่แล้ว”
+	Use multipart uploads	ใช้การอัปโหลดหลายส่วน
+	List versions oldest first	เวอร์ชันเก่าสุดก่อน
+	Use x id	ใช้ x-id
+	Sign accept encoding	ลงนาม Accept-Encoding
+	Directory bucket	บักเก็ตไดเรกทอรี
+	Sdk log mode	โหมดบันทึก SDK
+	Ibm api key	คีย์ API ของ IBM
+	Ibm resource instance id	ID อินสแตนซ์ทรัพยากร IBM
+	Ibm iam endpoint	ปลายทาง IBM IAM
+	Object lock mode	โหมด Object Lock
+	Object lock retain until date	Object Lock: เก็บไว้ถึง
+	Object lock legal hold status	สถานะการระงับทางกฎหมายของ Object Lock
+	Bypass governance retention	ข้ามการเก็บรักษาแบบ governance
+	Bucket object lock enabled	เปิด Object Lock ของบักเก็ตแล้ว
+	Object lock set after upload	ตั้ง Object Lock หลังอัปโหลด
+	Object lock supported	รองรับ Object Lock
+	App id	ID แอป
+	Private access key	คีย์การเข้าถึงส่วนตัว
+	Refresh token	โทเค็นรีเฟรช
+	Authorization	การอนุญาต
+	Authorization expiry	การหมดอายุของการอนุญาต
+	Root id	ID ราก
+	Deleted id	ID รายการที่ลบ
+	Auth	การยืนยันตัวตน
+	User id	ID ผู้ใช้
+	Tenant id	ID ผู้เช่า
+	Tenant domain	โดเมนผู้เช่า
+	Storage url	URL พื้นที่จัดเก็บ
+	Application credential id	ID ข้อมูลรับรองแอปพลิเคชัน
+	Application credential name	ชื่อข้อมูลรับรองแอปพลิเคชัน
+	Application credential secret	ข้อมูลลับข้อมูลรับรองแอปพลิเคชัน
+	Endpoint type	ชนิดปลายทาง
+	Storage policy	นโยบายพื้นที่จัดเก็บ
+	Fetch until empty page	ดึงจนถึงหน้าว่าง
+	Partial page fetch threshold	เกณฑ์หน้าบางส่วน
+	No chunk	ไม่แบ่งชิ้น
+	No large objects	ไม่มีออบเจ็กต์ขนาดใหญ่
+	Use segments container	ใช้คอนเทนเนอร์ส่วนย่อย
+	Action policy	นโยบายการกระทำ
+	Create policy	นโยบายการสร้าง
+	Search policy	นโยบายการค้นหา
+	Cache time	เวลาแคช
+	Min free space	พื้นที่ว่างขั้นต่ำ
+	Mode	โหมด
+	Level	ระดับ
+	Ram cache limit	ขีดจำกัดแคช RAM
+	Auth url	URL ยืนยันตัวตน
+	Token url	URL โทเค็น
+	Client credentials	ข้อมูลรับรองไคลเอ็นต์
+	Impersonate	สวมบทบาท
+	Impersonate admin	สวมบทบาทผู้ดูแล
+	Shared files	ไฟล์ที่แชร์
+	Shared folders	โฟลเดอร์ที่แชร์
+	Skip shared folders	ข้ามโฟลเดอร์ที่แชร์
+	Skip unowned folders	ข้ามโฟลเดอร์ของผู้อื่น
+	Root namespace	เนมสเปซราก
+	Export formats	รูปแบบการส่งออก
+	Skip exports	ข้ามการส่งออก
+	Show all exports	แสดงการส่งออกทั้งหมด
+	Batch mode	โหมดกลุ่ม
+	Batch size	ขนาดกลุ่ม
+	Batch timeout	หมดเวลากลุ่ม
+	Batch commit timeout	หมดเวลายืนยันกลุ่ม
+	Read only	อ่านอย่างเดียว
+	Read size	อ่านขนาด
+	Start year	ปีเริ่มต้น
+	Include archived	รวมรายการที่เก็บถาวร
+	Proxy	พร็อกซี
+	Scope access	ขอบเขตการเข้าถึง
+	Scope role	ขอบเขตบทบาท
+	Root prefix	คำนำหน้าราก
+	Disable fetching member count	ไม่ดึงจำนวนสมาชิก
+	Mnemonic	ชุดคำช่วยจำ
+	Skip hash validation	ข้ามการตรวจแฮช
+	Md5 memory limit	ขีดจำกัดหน่วยความจำสำหรับ MD5
+	Trashed only	เฉพาะถังขยะ
+	Upload resume limit	ขีดจำกัดการอัปโหลดต่อ
+	No versions	ไม่มีเวอร์ชัน
+	Speedup enable	เปิดการเร่งความเร็ว
+	Speedup file patterns	รูปแบบไฟล์ที่เร่งความเร็ว
+	Speedup max disk	ดิสก์สูงสุดสำหรับการเร่งความเร็ว
+	Speedup max memory	หน่วยความจำสูงสุดสำหรับการเร่งความเร็ว
+	Check hash	ตรวจแฮช
+	Quirks	การจัดการพิเศษ
+	Tenant url	URL ผู้เช่า
+	Tenant api version	เวอร์ชัน API ผู้เช่า
+	Drive type	ชนิดไดรฟ์
+	Access scopes	ขอบเขตการเข้าถึง
+	Disable site permission	ปิดสิทธิ์ไซต์
+	Expose onenote files	แสดงไฟล์ OneNote
+	Link scope	ขอบเขตลิงก์
+	Link type	ชนิดลิงก์
+	Link password	รหัสผ่านลิงก์
+	Av override	ข้ามคำเตือนไวรัส
+	Delta	เดลต้า
+	Metadata permissions	สิทธิ์ในเมทาดาตา
+	Hostname	ชื่อโฮสต์
+	Device id	ID อุปกรณ์
+	Use trash	ใช้ถังขยะ
+	No media link	ไม่มีลิงก์สื่อ
+	Hash memory limit	ขีดจำกัดหน่วยความจำสำหรับแฮช
+	Spoof ua	ปลอม User-Agent
+	Upload wait	รอหลังอัปโหลด
+	App folder	โฟลเดอร์แอป
+	Tpslimit	คำขอต่อวินาที
+	Tpslimit burst	คำขอต่อเนื่อง
+	List folder limit	ขีดจำกัดการแสดงรายการโฟลเดอร์
+	List folder window	ช่วงเวลาการแสดงรายการโฟลเดอร์
+	List folder burst	การแสดงรายการโฟลเดอร์ต่อเนื่อง
+	Box config file	ไฟล์การตั้งค่า Box
+	Config credentials	ข้อมูลรับรองการตั้งค่า
+	Box sub type	ชนิดย่อย Box
+	Commit retries	การลองยืนยันใหม่
+	Owned by	เป็นของ
+	Scope	ขอบเขต
+	Service account file	ไฟล์บัญชีบริการ
+	Service account credentials	ข้อมูลรับรองบัญชีบริการ
+	Team drive	ไดรฟ์ทีม
+	Auth owner only	เฉพาะไฟล์ของตนเอง
+	Copy shortcut content	คัดลอกเนื้อหาของทางลัด
+	Skip gdocs	ข้าม Google Docs
+	Show all gdocs	แสดง Google Docs ทั้งหมด
+	Skip checksum gphotos	ข้ามผลรวมตรวจสอบ Google Photos
+	Shared with me	แชร์กับฉัน
+	Starred only	เฉพาะที่ติดดาว
+	Formats	รูปแบบ
+	Import formats	รูปแบบการนำเข้า
+	Allow import name change	อนุญาตเปลี่ยนชื่อเมื่อนำเข้า
+	Use created date	ใช้วันที่สร้าง
+	Use shared date	ใช้วันที่แชร์
+	Alternate export	การส่งออกแบบอื่น
+	Acknowledge abuse	รับทราบคำเตือนการใช้ในทางที่ผิด
+	Keep revision forever	เก็บรุ่นแก้ไขตลอดไป
+	Size as quota	ขนาดตามโควตา
+	V2 download min size	ขนาดขั้นต่ำสำหรับดาวน์โหลด V2
+	Pacer burst	คำขอต่อเนื่อง
+	Stop on upload limit	หยุดเมื่อถึงขีดจำกัดอัปโหลด
+	Stop on download limit	หยุดเมื่อถึงขีดจำกัดดาวน์โหลด
+	Skip shortcuts	ข้ามทางลัด
+	Skip dangling shortcuts	ข้ามทางลัดที่ขาด
+	Resource key	คีย์ทรัพยากร
+	Fast list bug fix	แก้บั๊กการแสดงรายการเร็ว
+	Metadata owner	เจ้าของในเมทาดาตา
+	Metadata labels	ป้ายกำกับในเมทาดาตา
+	Metadata enforce expansive access	บังคับใช้กฎการเข้าถึงแบบขยาย
+	Project number	หมายเลขโปรเจกต์
+	User project	โปรเจกต์ผู้ใช้
+	Anonymous	ไม่ระบุตัวตน
+	Object acl	ACL ออบเจ็กต์
+	Bucket policy only	เฉพาะนโยบายบักเก็ต
+	Remote or path to alias.	รีโมตหรือพาธที่ชื่อแทนชี้ไป
+	Description of the remote.	คำอธิบายของรีโมต
+	Hadoop name nodes and ports.	NameNode และพอร์ตของ Hadoop
+	Hadoop user name.	ชื่อผู้ใช้ Hadoop
+	Kerberos service principal name for the namenode.	ชื่อหลักของบริการ Kerberos สำหรับ NameNode
+	Kerberos data transfer protection: authentication|integrity|privacy.	การป้องกันการส่งข้อมูลของ Kerberos: authentication|integrity|privacy
+	The encoding for the backend.	การเข้ารหัสอักขระสำหรับแบ็กเอนด์
+	Disable UNC (long path names) conversion on Windows.	ปิดการแปลง UNC (ชื่อพาธยาว) บน Windows
+	Follow symlinks and copy the pointed to item.	ตามลิงก์สัญลักษณ์และคัดลอกรายการที่ลิงก์ชี้ไป
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	แปลงลิงก์สัญลักษณ์เป็นไฟล์ปกตินามสกุล “.rclonelink” และแปลงกลับ (แบ็กเอนด์ในเครื่อง)
+	Don't warn about skipped symlinks.	ไม่เตือนเรื่องลิงก์สัญลักษณ์ที่ข้าม
+	Don't warn about skipped pipes, sockets and device objects.	ไม่เตือนเรื่องไปป์ ซ็อกเก็ต และอุปกรณ์ที่ข้าม
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	ถือว่าขนาด Stat ของลิงก์เป็นศูนย์ (และอ่านเนื้อหาแทน) (เลิกใช้แล้ว)
+	Apply unicode NFC normalization to paths and filenames.	ใช้การปรับ Unicode NFC กับพาธและชื่อไฟล์
+	Don't check to see if the files change during upload.	ไม่ตรวจว่าไฟล์เปลี่ยนระหว่างอัปโหลดหรือไม่
+	Don't cross filesystem boundaries (unix/macOS only).	ไม่ข้ามขอบเขตระบบไฟล์ (เฉพาะ Unix/macOS)
+	Force the filesystem to report itself as case sensitive.	บังคับให้ระบบไฟล์รายงานว่าแยกตัวพิมพ์เล็ก-ใหญ่
+	Force the filesystem to report itself as case insensitive.	บังคับให้ระบบไฟล์รายงานว่าไม่แยกตัวพิมพ์เล็ก-ใหญ่
+	Disable reflink cloning for server-side copies.	ปิดการโคลน reflink สำหรับการคัดลอกฝั่งเซิร์ฟเวอร์
+	Disable preallocation of disk space for transferred files.	ปิดการจองพื้นที่ดิสก์ล่วงหน้าสำหรับไฟล์ที่ถ่ายโอน
+	Disable sparse files for multi-thread downloads.	ปิดไฟล์แบบกระจายในการดาวน์โหลดหลายเธรด
+	Disable setting modtime.	ปิดการตั้งเวลาแก้ไข
+	Restore the setuid, setgid and sticky bits from metadata.	กู้คืนบิต setuid, setgid และ sticky จากเมทาดาตา
+	Make out-of-space errors fatal during transfers.	ให้ข้อผิดพลาดพื้นที่เต็มระหว่างถ่ายโอนเป็นข้อผิดพลาดร้ายแรง
+	Set what kind of time is returned.	ตั้งชนิดของเวลาที่ส่งกลับ
+	Comma separated list of supported checksum types.	รายการชนิดผลรวมตรวจสอบที่รองรับ คั่นด้วยจุลภาค
+	Choose an authentication method.	เลือกวิธียืนยันตัวตน
+	Access grant.	สิทธิ์การเข้าถึง
+	Satellite address.	ที่อยู่ดาวเทียม
+	API key.	คีย์ API
+	Encryption passphrase.	วลีรหัสผ่านสำหรับการเข้ารหัส
+	Cloudinary Environment Name	ชื่อสภาพแวดล้อม Cloudinary
+	Cloudinary API Key	คีย์ API ของ Cloudinary
+	Cloudinary API Secret	ข้อมูลลับ API ของ Cloudinary
+	Specify the API endpoint for environments out of the US	ระบุปลายทาง API สำหรับสภาพแวดล้อมนอกสหรัฐฯ
+	Upload Preset to select asset manipulation on upload	ค่าตั้งล่วงหน้าการอัปโหลดที่กำหนดการจัดการไฟล์ตอนอัปโหลด
+	Wait N seconds for eventual consistency of the databases that support the backend operation	รอ N วินาทีให้ฐานข้อมูลที่รองรับการทำงานของแบ็กเอนด์สอดคล้องกันในที่สุด
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary ถือรูปแบบสื่อเป็นคุณสมบัติของไฟล์และตัดออกจากชื่อ ต่างจากระบบไฟล์ส่วนใหญ่
+	Cloudinary supported media extensions	นามสกุลสื่อที่ Cloudinary รองรับ
+	The DOI or the doi.org URL.	DOI หรือ URL ของ doi.org
+	DOI provider.	ผู้ให้บริการ DOI
+	The URL of the DOI resolver API to use.	URL ของ API ตัวแปลง DOI ที่จะใช้
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	คีย์ API ของคุณ รับได้ที่ https://dosya.dev/profile ในส่วน “API keys”
+	Your workspace ID.	ID พื้นที่ทำงานของคุณ
+	API base URL.	URL ฐานของ API
+	Concurrency for multipart uploads.	การทำงานพร้อมกันของการอัปโหลดหลายส่วน
+	Your API Key, get it from https://1fichier.com/console/params.pl.	คีย์ API ของคุณ รับได้ที่ https://1fichier.com/console/params.pl
+	If you want to download a shared folder, add this parameter.	เพิ่มพารามิเตอร์นี้หากต้องการดาวน์โหลดโฟลเดอร์ที่แชร์
+	If you want to download a shared file that is password protected, add this parameter.	เพิ่มพารามิเตอร์นี้หากต้องการดาวน์โหลดไฟล์ที่แชร์ซึ่งมีรหัสผ่าน
+	If you want to list the files in a shared folder that is password protected, add this parameter.	เพิ่มพารามิเตอร์นี้หากต้องการแสดงไฟล์ในโฟลเดอร์ที่แชร์ซึ่งมีรหัสผ่าน
+	Set if you wish to use CDN download links.	ตั้งค่านี้หากต้องการใช้ลิงก์ดาวน์โหลดผ่าน CDN
+	URL of the Enterprise File Fabric to connect to.	URL ของ Enterprise File Fabric ที่จะเชื่อมต่อ
+	ID of the root folder.	ID ของโฟลเดอร์ราก
+	Permanent Authentication Token.	โทเค็นยืนยันตัวตนแบบถาวร
+	Session Token.	โทเค็นเซสชัน
+	Token expiry time.	เวลาหมดอายุของโทเค็น
+	Version read from the file fabric.	เวอร์ชันที่อ่านจาก File Fabric
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	โดเมนย่อยของไซต์ (เช่น mysite) หรือโดเมนที่กำหนดเอง (เช่น myfiles.customdomain.com)
+	The username used to authenticate with Files.com.	ชื่อผู้ใช้สำหรับยืนยันตัวตนกับ Files.com
+	The password used to authenticate with Files.com.	รหัสผ่านสำหรับยืนยันตัวตนกับ Files.com
+	The API key used to authenticate with Files.com.	คีย์ API สำหรับยืนยันตัวตนกับ Files.com
+	FTP host to connect to.	โฮสต์ FTP ที่จะเชื่อมต่อ
+	FTP username.	ชื่อผู้ใช้ FTP
+	FTP port number.	หมายเลขพอร์ต FTP
+	FTP password.	รหัสผ่าน FTP
+	Use Implicit FTPS (FTP over TLS).	ใช้ FTPS แบบโดยนัย (FTP ผ่าน TLS)
+	Use Explicit FTPS (FTP over TLS).	ใช้ FTPS แบบชัดแจ้ง (FTP ผ่าน TLS)
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	จำนวนการเชื่อมต่อ FTP พร้อมกันสูงสุด 0 คือไม่จำกัด
+	Do not verify the TLS certificate of the server.	ไม่ตรวจสอบใบรับรอง TLS ของเซิร์ฟเวอร์
+	Disable using EPSV even if server advertises support.	ไม่ใช้ EPSV แม้เซิร์ฟเวอร์จะรองรับ
+	Disable using MLSD even if server advertises support.	ไม่ใช้ MLSD แม้เซิร์ฟเวอร์จะรองรับ
+	Disable using UTF-8 even if server advertises support.	ไม่ใช้ UTF-8 แม้เซิร์ฟเวอร์จะรองรับ
+	Use MDTM to set modification time (VsFtpd quirk)	ใช้ MDTM ตั้งเวลาแก้ไข (การจัดการพิเศษของ VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	ใช้ LIST -a เพื่อแสดงไฟล์และโฟลเดอร์ที่ซ่อน จะไม่ใช้ MLSD อีก
+	Max time before closing idle connections.	เวลาสูงสุดก่อนปิดการเชื่อมต่อที่ว่าง
+	Maximum time to wait for a response to close.	เวลาสูงสุดที่รอการตอบกลับเมื่อปิด
+	Size of TLS session cache for all control and data connections.	ขนาดแคชเซสชัน TLS สำหรับการเชื่อมต่อควบคุมและข้อมูลทั้งหมด
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	ปิด TLS 1.3 (วิธีแก้สำหรับเซิร์ฟเวอร์ FTP ที่ TLS มีปัญหา)
+	Allow insecure TLS ciphers	อนุญาตการเข้ารหัส TLS ที่ไม่ปลอดภัย
+	Maximum time to wait for data connection closing status.	เวลาสูงสุดที่รอสถานะการปิดการเชื่อมต่อข้อมูล
+	Allow asking for FTP password when needed.	ถามรหัสผ่าน FTP เมื่อจำเป็น
+	Socks 5 proxy host.	โฮสต์พร็อกซี SOCKS5
+	URL for HTTP CONNECT proxy	URL ของพร็อกซี HTTP CONNECT
+	Don't check the upload is OK	ไม่ตรวจว่าการอัปโหลดสำเร็จ
+	URL of HTTP host to connect to.	URL ของโฮสต์ HTTP ที่จะเชื่อมต่อ
+	Set HTTP headers for all transactions.	ตั้งส่วนหัว HTTP สำหรับคำขอทั้งหมด
+	Set this if the site doesn't end directories with /.	ตั้งค่านี้หากไซต์ไม่ปิดท้ายไดเรกทอรีด้วย /
+	Don't use HEAD requests.	ไม่ใช้คำขอ HEAD
+	Set the reported file size for --http-no-head.	ตั้งขนาดไฟล์ที่รายงานสำหรับ --http-no-head
+	Set a default modification time for --http-no-head.	ตั้งเวลาแก้ไขเริ่มต้นสำหรับ --http-no-head
+	Do not escape URL metacharacters in path names.	ไม่ escape อักขระพิเศษของ URL ในชื่อพาธ
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ดูปลายทาง URL ของ ImageKit.io ได้ใน[แดชบอร์ด](https://imagekit.io/dashboard/developer/api-keys)ของคุณ
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ดูคีย์สาธารณะ ImageKit.io ได้ใน[แดชบอร์ด](https://imagekit.io/dashboard/developer/api-keys)ของคุณ
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ดูคีย์ส่วนตัว ImageKit.io ได้ใน[แดชบอร์ด](https://imagekit.io/dashboard/developer/api-keys)ของคุณ
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	หากตั้ง `Restrict unsigned image URLs` ในการตั้งค่าแดชบอร์ด ให้ตั้งค่านี้เป็น true
+	Include old versions in directory listings.	รวมเวอร์ชันเก่าในรายการไดเรกทอรี
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	แท็กที่จะใส่ให้ไฟล์ที่อัปโหลด เช่น “tag1,tag2”
+	IAS3 Access Key.	คีย์การเข้าถึง IAS3
+	IAS3 Secret Key (password).	คีย์ลับ IAS3 (รหัสผ่าน)
+	IAS3 Endpoint.	ปลายทาง IAS3
+	Host of InternetArchive Frontend.	โฮสต์ฟรอนต์เอนด์ของ InternetArchive
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	เมทาดาตาที่ตั้งให้รายการ IA ซึ่งต่างจากเมทาดาตาระดับไฟล์ที่ตั้งด้วย --metadata-set
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	จะสั่งให้สร้างอนุพันธ์ของรายการ IA หรือไม่ หากเป็น false IA จะไม่สร้างอนุพันธ์หลังอัปโหลด
+	Don't ask the server to test against MD5 checksum calculated by rclone.	ไม่ขอให้เซิร์ฟเวอร์ตรวจกับผลรวม MD5 ที่ rclone คำนวณ
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	เวลาสูงสุดที่รองานประมวลผลของเซิร์ฟเวอร์ (โดยเฉพาะ archive และ book_op) เสร็จ
+	Choose your storage provider.	เลือกผู้ให้บริการพื้นที่จัดเก็บ
+	The Koofr API endpoint to use.	ปลายทาง API ของ Koofr ที่จะใช้
+	Mount ID of the mount to use.	ID ของจุดเมานต์ที่จะใช้
+	Does the backend support setting modification time.	แบ็กเอนด์รองรับการตั้งเวลาแก้ไขหรือไม่
+	Your user name.	ชื่อผู้ใช้ของคุณ
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	รหัสผ่านสำหรับ rclone สร้างได้ที่ https://app.koofr.net/app/admin/preferences/password
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	รหัสผ่านสำหรับ rclone สร้างได้ที่ https://storage.rcs-rds.ro/app/admin/preferences/password
+	Your password for rclone (generate one at your service's settings page).	รหัสผ่านสำหรับ rclone (สร้างในหน้าการตั้งค่าของบริการ)
+	User name.	ชื่อผู้ใช้
+	Password.	รหัสผ่าน
+	The 2FA code of your MEGA account if the account is set up with one	รหัส 2FA ของบัญชี MEGA หากบัญชีใช้งานอยู่
+	Session (internal use only)	เซสชัน (ใช้ภายในเท่านั้น)
+	Master key (internal use only)	คีย์หลัก (ใช้ภายในเท่านั้น)
+	Output more debug from Mega.	แสดงข้อมูลดีบักจาก Mega มากขึ้น
+	Delete files permanently rather than putting them into the trash.	ลบไฟล์ถาวรแทนการย้ายไปถังขยะ
+	Use HTTPS for transfers.	ใช้ HTTPS ในการถ่ายโอน
+	API key for your pixeldrain account.	คีย์ API ของบัญชี pixeldrain
+	Root of the filesystem to use.	รากของระบบไฟล์ที่จะใช้
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	ปลายทาง API ที่จะเชื่อมต่อ ในกรณีส่วนใหญ่ปล่อยว่างได้
+	The username of your proton account	ชื่อผู้ใช้บัญชี Proton ของคุณ
+	The password of your proton account.	รหัสผ่านบัญชี Proton ของคุณ
+	The mailbox password of your two-password proton account.	รหัสผ่านกล่องจดหมายของบัญชี Proton แบบสองรหัสผ่าน
+	The 2FA code	รหัส 2FA
+	The OTP secret key	คีย์ลับ OTP
+	Client uid key (internal use only)	คีย์ UID ไคลเอ็นต์ (ใช้ภายในเท่านั้น)
+	Client access token key (internal use only)	คีย์โทเค็นการเข้าถึงของไคลเอ็นต์ (ใช้ภายในเท่านั้น)
+	Client refresh token key (internal use only)	คีย์โทเค็นรีเฟรชของไคลเอ็นต์ (ใช้ภายในเท่านั้น)
+	Client salted key pass key (internal use only)	รหัสผ่านคีย์แบบเติมเกลือของไคลเอ็นต์ (ใช้ภายในเท่านั้น)
+	Return the file size before encryption	ส่งกลับขนาดไฟล์ก่อนเข้ารหัส
+	The app version string 	สตริงเวอร์ชันแอป
+	Create a new revision when filename conflict is detected	สร้างรุ่นแก้ไขใหม่เมื่อชื่อไฟล์ชนกัน
+	Caches the files and folders metadata to reduce API calls	แคชเมทาดาตาของไฟล์และโฟลเดอร์เพื่อลดการเรียก API
+	URL of seafile host to connect to.	URL ของโฮสต์ Seafile ที่จะเชื่อมต่อ
+	User name (usually email address).	ชื่อผู้ใช้ (มักเป็นที่อยู่อีเมล)
+	Two-factor authentication ('true' if the account has 2FA enabled).	การยืนยันตัวตนสองขั้นตอน (“true” หากบัญชีเปิด 2FA)
+	Name of the library.	ชื่อไลบรารี
+	Library password (for encrypted libraries only).	รหัสผ่านไลบรารี (เฉพาะไลบรารีที่เข้ารหัส)
+	Should rclone create a library if it doesn't exist.	rclone จะสร้างไลบรารีหากยังไม่มีหรือไม่
+	Authentication token.	โทเค็นยืนยันตัวตน
+	SSH host to connect to.	โฮสต์ SSH ที่จะเชื่อมต่อ
+	SSH username.	ชื่อผู้ใช้ SSH
+	SSH port number.	หมายเลขพอร์ต SSH
+	SSH password, leave blank to use ssh-agent.	รหัสผ่าน SSH ปล่อยว่างเพื่อใช้ ssh-agent
+	Raw PEM-encoded private key.	คีย์ส่วนตัวแบบ PEM ตามต้นฉบับ
+	Path to PEM-encoded private key file.	พาธไปยังไฟล์คีย์ส่วนตัวแบบ PEM
+	The passphrase to decrypt the PEM-encoded private key file.	วลีรหัสผ่านสำหรับถอดรหัสไฟล์คีย์ส่วนตัว PEM
+	SSH public certificate for public certificate based authentication.	ใบรับรองสาธารณะ SSH สำหรับการยืนยันตัวตนด้วยใบรับรอง
+	Optional path to public key file.	พาธไปยังไฟล์คีย์สาธารณะ (ไม่บังคับ)
+	Optional path to known_hosts file.	พาธไปยังไฟล์ known_hosts (ไม่บังคับ)
+	Pin the server host key on first connection (Trust On First Use).	ปักหมุดคีย์โฮสต์ของเซิร์ฟเวอร์เมื่อเชื่อมต่อครั้งแรก (Trust On First Use)
+	Pinned host keys for this remote, used to verify the server.	คีย์โฮสต์ที่ปักหมุดไว้ของรีโมตนี้ ใช้ตรวจสอบเซิร์ฟเวอร์
+	When set forces the usage of the ssh-agent.	เมื่อตั้งค่า จะบังคับใช้ ssh-agent
+	Enable the use of insecure ciphers and key exchange methods.	อนุญาตการเข้ารหัสและวิธีแลกเปลี่ยนคีย์ที่ไม่ปลอดภัย
+	Disable the execution of SSH commands to determine if remote file hashing is available.	ไม่รันคำสั่ง SSH เพื่อตรวจว่ามีการแฮชไฟล์ระยะไกลหรือไม่
+	Allow asking for SFTP password when needed.	ถามรหัสผ่าน SFTP เมื่อจำเป็น
+	Override path used by SSH shell commands.	แทนที่พาธที่คำสั่งเชลล์ SSH ใช้
+	Set the modified time on the remote if set.	เมื่อตั้งค่า จะตั้งเวลาแก้ไขบนรีโมต
+	The type of SSH shell on remote server, if any.	ชนิดเชลล์ SSH บนเซิร์ฟเวอร์ระยะไกล (ถ้ามี)
+	The command used to read MD5 hashes.	คำสั่งที่ใช้อ่านแฮช MD5
+	The command used to read SHA-1 hashes.	คำสั่งที่ใช้อ่านแฮช SHA-1
+	The command used to read CRC-32 hashes.	คำสั่งที่ใช้อ่านแฮช CRC-32
+	The command used to read SHA-256 hashes.	คำสั่งที่ใช้อ่านแฮช SHA-256
+	The command used to read BLAKE3 hashes.	คำสั่งที่ใช้อ่านแฮช BLAKE3
+	The command used to read XXH3 hashes.	คำสั่งที่ใช้อ่านแฮช XXH3
+	The command used to read XXH128 hashes.	คำสั่งที่ใช้อ่านแฮช XXH128
+	Set to skip any symlinks and any other non regular files.	ตั้งค่านี้เพื่อข้ามลิงก์สัญลักษณ์และไฟล์ที่ไม่ใช่ไฟล์ปกติอื่น ๆ
+	Specifies the SSH2 subsystem on the remote host.	ระบุระบบย่อย SSH2 บนโฮสต์ระยะไกล
+	Specifies the path or command to run a sftp server on the remote host.	ระบุพาธหรือคำสั่งที่เรียกเซิร์ฟเวอร์ SFTP บนโฮสต์ระยะไกล
+	If set use fstat instead of stat.	เมื่อตั้งค่า จะใช้ fstat แทน stat
+	If set don't use concurrent reads.	เมื่อตั้งค่า จะไม่อ่านพร้อมกัน
+	If set don't use concurrent writes.	เมื่อตั้งค่า จะไม่เขียนพร้อมกัน
+	Set this to use multi-thread (multi-connection) uploads.	ตั้งค่านี้เพื่ออัปโหลดแบบหลายเธรด (หลายการเชื่อมต่อ)
+	Upload and download chunk size.	ขนาดชิ้นส่วนสำหรับอัปโหลดและดาวน์โหลด
+	The maximum number of outstanding requests for one file	จำนวนคำขอที่ค้างอยู่สูงสุดต่อไฟล์
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	จำนวนการเชื่อมต่อ SFTP พร้อมกันสูงสุด 0 คือไม่จำกัด
+	Environment variables to pass to sftp and commands	ตัวแปรสภาพแวดล้อมที่ส่งให้ sftp และคำสั่ง
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	รายการอัลกอริทึมเข้ารหัสเซสชัน คั่นด้วยช่องว่าง เรียงตามลำดับที่ต้องการ
+	Space separated list of key exchange algorithms, ordered by preference.	รายการอัลกอริทึมแลกเปลี่ยนคีย์ คั่นด้วยช่องว่าง เรียงตามลำดับที่ต้องการ
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	รายการอัลกอริทึม MAC (รหัสยืนยันข้อความ) คั่นด้วยช่องว่าง เรียงตามลำดับที่ต้องการ
+	Space separated list of host key algorithms, ordered by preference.	รายการอัลกอริทึมคีย์โฮสต์ คั่นด้วยช่องว่าง เรียงตามลำดับที่ต้องการ
+	Path and arguments to external ssh binary.	พาธและอาร์กิวเมนต์ของโปรแกรม ssh ภายนอก
+	Set to enable server side copies using hardlinks.	ตั้งค่านี้เพื่อคัดลอกฝั่งเซิร์ฟเวอร์ด้วยฮาร์ดลิงก์
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL API ของเดมอน Sia เช่น http://sia.daemon.host:9980
+	Sia Daemon API Password.	รหัสผ่าน API ของเดมอน Sia
+	Siad User Agent	User-Agent ของ Siad
+	SMB server hostname to connect to.	ชื่อโฮสต์ของเซิร์ฟเวอร์ SMB ที่จะเชื่อมต่อ
+	SMB username.	ชื่อผู้ใช้ SMB
+	SMB port number.	หมายเลขพอร์ต SMB
+	SMB password.	รหัสผ่าน SMB
+	Domain name for NTLM authentication.	ชื่อโดเมนสำหรับการยืนยันตัวตน NTLM
+	Service principal name.	ชื่อหลักของบริการ
+	Workstation name sent in NTLM authentication.	ชื่อเวิร์กสเตชันที่ส่งในการยืนยันตัวตน NTLM
+	Use Kerberos authentication.	ใช้การยืนยันตัวตน Kerberos
+	Hide special shares (e.g. print$) which users aren't supposed to access.	ซ่อนการแชร์พิเศษ (เช่น print$) ที่ผู้ใช้ไม่ควรเข้าถึง
+	Whether the server is configured to be case-insensitive.	เซิร์ฟเวอร์ตั้งค่าให้ไม่แยกตัวพิมพ์เล็ก-ใหญ่หรือไม่
+	Path to the Kerberos credential cache (krb5cc).	พาธไปยังแคชข้อมูลรับรอง Kerberos (krb5cc)
+	The application token identifying the app. An app API key can be either found in the API	โทเค็นแอปพลิเคชันที่ระบุตัวแอป คีย์ API ของแอปอยู่ใน API
+	The username of the principal to operate as.	ชื่อผู้ใช้ของ principal ที่ใช้ดำเนินการ
+	The password for the user.	รหัสผ่านของผู้ใช้
+	If set, rclone will use this folder as the root folder for all operations. For example,	เมื่อตั้งค่า rclone จะใช้โฟลเดอร์นี้เป็นรากในการทำงานทั้งหมด ตัวอย่างเช่น
+	The size of a single page for list commands. 1-500	ขนาดหนึ่งหน้าสำหรับคำสั่งแสดงรายการ 1-500
+	Azure Storage Account Name.	ชื่อบัญชีพื้นที่จัดเก็บ Azure
+	Read credentials from runtime (environment variables, CLI or MSI).	อ่านข้อมูลรับรองขณะทำงาน (ตัวแปรสภาพแวดล้อม, CLI หรือ MSI)
+	Storage Account Shared Key.	คีย์ที่ใช้ร่วมกันของบัญชีพื้นที่จัดเก็บ
+	SAS URL for container level access only.	URL SAS สำหรับการเข้าถึงระดับคอนเทนเนอร์เท่านั้น
+	Storage Connection String.	สตริงการเชื่อมต่อพื้นที่จัดเก็บ
+	ID of the service principal's tenant. Also called its directory ID.	ID ผู้เช่าของ service principal หรือที่เรียกว่า ID ไดเรกทอรี
+	The ID of the client in use.	ID ของไคลเอ็นต์ที่ใช้
+	One of the service principal's client secrets	ข้อมูลลับไคลเอ็นต์หนึ่งของ service principal
+	Path to a PEM or PKCS12 certificate file including the private key.	พาธไปยังไฟล์ใบรับรอง PEM หรือ PKCS12 ที่มีคีย์ส่วนตัว
+	Password for the certificate file (optional).	รหัสผ่านของไฟล์ใบรับรอง (ไม่บังคับ)
+	Send the certificate chain when using certificate auth.	ส่งห่วงโซ่ใบรับรองเมื่อยืนยันตัวตนด้วยใบรับรอง
+	User name (usually an email address)	ชื่อผู้ใช้ (มักเป็นที่อยู่อีเมล)
+	The user's password	รหัสผ่านของผู้ใช้
+	Path to file containing credentials for use with a service principal.	พาธไปยังไฟล์ที่มีข้อมูลรับรองของ service principal
+	Skip requesting Microsoft Entra instance metadata	ข้ามการขอเมทาดาตาอินสแตนซ์ Microsoft Entra
+	Use a managed service identity to authenticate (only works in Azure).	ยืนยันตัวตนด้วย managed service identity (ใช้ได้เฉพาะใน Azure)
+	Object ID of the user-assigned MSI to use, if any.	ID ออบเจ็กต์ของ MSI ที่ผู้ใช้กำหนด (ถ้ามี)
+	Azure resource ID of the user-assigned MSI to use, if any.	ID ทรัพยากร Azure ของ MSI ที่ผู้ใช้กำหนด (ถ้ามี)
+	Uses local storage emulator if provided as 'true'.	ใช้ตัวจำลองพื้นที่จัดเก็บในเครื่องหากระบุเป็น “true”
+	Use Azure CLI tool az for authentication	ใช้เครื่องมือ az ของ Azure CLI ในการยืนยันตัวตน
+	Endpoint for the service.	ปลายทางของบริการ
+	Azure Files Share Name.	ชื่อการแชร์ Azure Files
+	Upload chunk size.	ขนาดชิ้นส่วนอัปโหลด
+	Max size for streamed files.	ขนาดสูงสุดของไฟล์แบบสตรีม
+	Remote to encrypt/decrypt.	รีโมตที่จะเข้ารหัส/ถอดรหัส
+	How to encrypt the filenames.	วิธีเข้ารหัสชื่อไฟล์
+	Option to either encrypt directory names or leave them intact.	เลือกว่าจะเข้ารหัสชื่อไดเรกทอรีหรือคงไว้
+	Password or pass phrase for encryption.	รหัสผ่านหรือวลีรหัสผ่านสำหรับการเข้ารหัส
+	Password or pass phrase for salt.	รหัสผ่านหรือวลีรหัสผ่านสำหรับเกลือ
+	Deprecated: use --server-side-across-configs instead.	เลิกใช้แล้ว: ใช้ --server-side-across-configs แทน
+	For all files listed show how the names encrypt.	แสดงว่าชื่อไฟล์ที่แสดงทั้งหมดถูกเข้ารหัสอย่างไร
+	Option to either encrypt file data or leave it unencrypted.	เลือกว่าจะเข้ารหัสข้อมูลไฟล์หรือคงไว้แบบไม่เข้ารหัส
+	If set this will pass bad blocks through as all 0.	เมื่อตั้งค่า จะปล่อยบล็อกเสียผ่านเป็นศูนย์ทั้งหมด
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	เมื่อตั้งค่า crypt จะแจ้งข้อผิดพลาดเมื่อพบชื่อไฟล์ที่ถอดรหัสไม่ได้
+	How to encode the encrypted filename to text string.	วิธีเข้ารหัสชื่อไฟล์ที่เข้ารหัสแล้วเป็นข้อความ
+	If this is set it will override the default suffix of ".bin".	เมื่อตั้งค่า จะแทนที่ส่วนต่อท้ายเริ่มต้น “.bin”
+	Email of your Filen account	อีเมลบัญชี Filen ของคุณ
+	Password of your Filen account	รหัสผ่านบัญชี Filen ของคุณ
+	API Key for your Filen account	คีย์ API ของบัญชี Filen
+	Concurrency for chunked uploads.	การทำงานพร้อมกันของการอัปโหลดแบบแบ่งชิ้น
+	Master Keys (internal use only)	คีย์หลัก (ใช้ภายในเท่านั้น)
+	Private RSA Key (internal use only)	คีย์ RSA ส่วนตัว (ใช้ภายในเท่านั้น)
+	Public RSA Key (internal use only)	คีย์ RSA สาธารณะ (ใช้ภายในเท่านั้น)
+	Authentication Version (internal use only)	เวอร์ชันการยืนยันตัวตน (ใช้ภายในเท่านั้น)
+	UUID of Account Root Directory (internal use only)	UUID ของไดเรกทอรีรากของบัญชี (ใช้ภายในเท่านั้น)
+	API Access token	โทเค็นการเข้าถึง API
+	ID of the root folder	ID ของโฟลเดอร์ราก
+	Account ID	ID บัญชี
+	Number of items to list in each call	จำนวนรายการที่แสดงต่อการเรียก
+	iCloud service to use.	บริการ iCloud ที่จะใช้
+	Apple ID.	Apple ID
+	Trust token for session authentication.	โทเค็นความเชื่อถือสำหรับยืนยันตัวตนเซสชัน
+	Session cookies.	คุกกี้เซสชัน
+	Client ID for iCloud API access.	ID ไคลเอ็นต์สำหรับเข้าถึง API ของ iCloud
+	If set all writes will be discarded and reads will return an error	เมื่อตั้งค่า การเขียนทั้งหมดจะถูกทิ้งและการอ่านจะส่งข้อผิดพลาด
+	Select between HTTP or HTTPS protocol.	เลือกระหว่าง HTTP หรือ HTTPS
+	Domain+path of NetStorage host to connect to.	โดเมนและพาธของโฮสต์ NetStorage ที่จะเชื่อมต่อ
+	Set the NetStorage account name	ตั้งชื่อบัญชี NetStorage
+	Set the NetStorage account secret/G2O key for authentication.	ตั้งข้อมูลลับ/คีย์ G2O ของบัญชี NetStorage สำหรับยืนยันตัวตน
+	Get QingStor credentials from runtime.	รับข้อมูลรับรอง QingStor ขณะทำงาน
+	QingStor Access Key ID.	ID คีย์การเข้าถึง QingStor
+	QingStor Secret Access Key (password).	คีย์การเข้าถึงลับ QingStor (รหัสผ่าน)
+	Enter an endpoint URL to connection QingStor API.	ป้อน URL ปลายทางเพื่อเชื่อมต่อ API ของ QingStor
+	Zone to connect to.	โซนที่จะเชื่อมต่อ
+	Number of connection retries.	จำนวนครั้งที่ลองเชื่อมต่อใหม่
+	Cutoff for switching to chunked upload.	เกณฑ์ที่จะเปลี่ยนไปอัปโหลดแบบแบ่งชิ้น
+	Chunk size to use for uploading.	ขนาดชิ้นส่วนที่ใช้อัปโหลด
+	URL of http host to connect to.	URL ของโฮสต์ HTTP ที่จะเชื่อมต่อ
+	Name of the WebDAV site/service/software you are using.	ชื่อไซต์/บริการ/ซอฟต์แวร์ WebDAV ที่คุณใช้
+	Bearer token instead of user/pass (e.g. a Macaroon).	โทเค็น Bearer แทนผู้ใช้/รหัสผ่าน (เช่น Macaroon)
+	Command to run to get a bearer token.	คำสั่งที่ใช้รับโทเค็น Bearer
+	Minimum time to sleep between API calls.	เวลาพักขั้นต่ำระหว่างการเรียก API
+	Nextcloud upload chunk size.	ขนาดชิ้นส่วนอัปโหลด Nextcloud
+	Exclude ownCloud shares	ไม่รวมการแชร์ ownCloud
+	Exclude ownCloud mounted storages	ไม่รวมพื้นที่จัดเก็บที่เมานต์ของ ownCloud
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	พาธไปยังซ็อกเก็ตโดเมน Unix ที่จะเชื่อมต่อแทนการเปิดการเชื่อมต่อ TCP โดยตรง
+	Preserve authentication on redirect.	คงการยืนยันตัวตนไว้เมื่อเปลี่ยนเส้นทาง
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	เกณฑ์ที่จะเปลี่ยนไปอัปโหลดแบบแบ่งชิ้น (<= 256 MiB) (เลิกใช้แล้ว)
+	Cutoff for switching to multipart copy.	เกณฑ์ที่จะเปลี่ยนไปคัดลอกแบบหลายส่วน
+	Concurrency for multipart copy.	การทำงานพร้อมกันของการคัดลอกหลายส่วน
+	Global concurrency limit for multipart copy chunks.	ขีดจำกัดการทำงานพร้อมกันรวมของชิ้นส่วนการคัดลอกหลายส่วน
+	Whether to use the Copy Blob API when copying to the same storage account.	จะใช้ API Copy Blob เมื่อคัดลอกภายในบัญชีพื้นที่จัดเก็บเดียวกันหรือไม่
+	Size of blob list.	ขนาดรายการ blob
+	Use the Apache Arrow listing format.	ใช้รูปแบบรายการ Apache Arrow
+	Number of parallel shards to list a directory with.	จำนวนชาร์ดแบบขนานที่ใช้แสดงรายการไดเรกทอรี
+	Access tier of blob: hot, cool, cold or archive.	ระดับการเข้าถึงของ blob: hot, cool, cold หรือ archive
+	Delete archive tier blobs before overwriting.	ลบ blob ระดับเก็บถาวรก่อนเขียนทับ
+	Don't store MD5 checksum with object metadata.	ไม่เก็บผลรวม MD5 ในเมทาดาตาออบเจ็กต์
+	How often internal memory buffer pools will be flushed. (no longer used)	ความถี่ในการล้างพูลบัฟเฟอร์หน่วยความจำภายใน (ไม่ใช้แล้ว)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	จะใช้บัฟเฟอร์ mmap ในพูลหน่วยความจำภายในหรือไม่ (ไม่ใช้แล้ว)
+	Public access level of a container: blob or container.	ระดับการเข้าถึงสาธารณะของคอนเทนเนอร์: blob หรือ container
+	Upload an empty object with a trailing slash when a new directory is created	อัปโหลดออบเจ็กต์ว่างที่ลงท้ายด้วยเครื่องหมายทับเมื่อสร้างไดเรกทอรีใหม่
+	Set if the storage account has a hierarchical namespace.	ตั้งค่านี้หากบัญชีพื้นที่จัดเก็บมีเนมสเปซแบบลำดับชั้น
+	If set, don't attempt to check the container exists or create it.	เมื่อตั้งค่า จะไม่ตรวจว่าคอนเทนเนอร์มีอยู่หรือสร้างใหม่
+	If set, do not do HEAD before GET when getting objects.	เมื่อตั้งค่า จะไม่ใช้ HEAD ก่อน GET เมื่อดึงออบเจ็กต์
+	Set to specify how to deal with snapshots on blob deletion.	ตั้งวิธีจัดการสแนปช็อตเมื่อลบ blob
+	If set this will decompress gzip encoded objects.	เมื่อตั้งค่า จะคลายการบีบอัดออบเจ็กต์ที่เข้ารหัสด้วย gzip
+	Concurrency for multipart uploads and copies.	การทำงานพร้อมกันของการอัปโหลดและคัดลอกหลายส่วน
+	Your FileLu Rclone key from My Account	คีย์ Rclone ของ FileLu จาก “My Account”
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	เกณฑ์ที่จะเปลี่ยนไปอัปโหลดแบบแบ่งชิ้น ไฟล์ที่ใหญ่กว่าจะอัปโหลดเป็นชิ้นขนาด chunk_size
+	Chunk size to use for uploading. Used for multipart uploads.	ขนาดชิ้นส่วนที่ใช้อัปโหลด ใช้กับการอัปโหลดหลายส่วน
+	Token from https://www.linkbox.to/admin/account	โทเค็นจาก https://www.linkbox.to/admin/account
+	Email for login	อีเมลสำหรับเข้าสู่ระบบ
+	Password for login	รหัสผ่านสำหรับเข้าสู่ระบบ
+	Web API login token - set automatically.	โทเค็นเข้าสู่ระบบ Web API ตั้งค่าให้อัตโนมัติ
+	Username.	ชื่อผู้ใช้
+	Files will be uploaded in chunks this size.	ไฟล์จะอัปโหลดเป็นชิ้นขนาดนี้
+	Files and folders will be uploaded with this access permission (default private)	ไฟล์และโฟลเดอร์จะอัปโหลดด้วยสิทธิ์การเข้าถึงนี้ (ค่าเริ่มต้นเป็นส่วนตัว)
+	API key for accessing Quatrix account	คีย์ API สำหรับเข้าถึงบัญชี Quatrix
+	Host name of Quatrix account	ชื่อโฮสต์ของบัญชี Quatrix
+	Wanted upload time for one chunk	เวลาอัปโหลดที่ต้องการต่อหนึ่งชิ้น
+	The minimal size for one chunk	ขนาดขั้นต่ำของหนึ่งชิ้น
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	ขนาดรวมสูงสุดของทุกชิ้น ไม่ควรน้อยกว่า 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	ลบไฟล์ถาวรแทนการย้ายไปถังขยะ
+	Skip project folders in operations	ข้ามโฟลเดอร์โปรเจกต์ในการทำงาน
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	ID ไดรฟ์ของคุณ ดูได้ในการตั้งค่าไดรฟ์ ต้องสร้างการตั้งค่า rclone แยกสำหรับแต่ละไดรฟ์
+	An API key for your account.	คีย์ API สำหรับบัญชีของคุณ
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	การทำงานพร้อมกันของการอัปโหลดและคัดลอกหลายส่วน คือจำนวนชิ้นของไฟล์เดียวกันที่ถ่ายโอนพร้อมกัน
+	Maximum amount of parts in a multipart upload.	จำนวนส่วนสูงสุดในการอัปโหลดหลายส่วน
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	โทเค็น JWT สำหรับการทำงานของ Shade FS อย่าตั้งค่านี้ rclone จะตั้งให้อัตโนมัติ
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	เวลาหมดอายุของโทเค็น JWT อย่าตั้งค่านี้ rclone จะตั้งให้อัตโนมัติ
+	Account ID or Application Key ID.	ID บัญชีหรือ ID คีย์แอปพลิเคชัน
+	Application Key.	คีย์แอปพลิเคชัน
+	A flag string for X-Bz-Test-Mode header for debugging.	สตริงแฟล็กสำหรับส่วนหัว X-Bz-Test-Mode เพื่อการดีบัก
+	Show file versions as they were at the specified time.	แสดงเวอร์ชันไฟล์ตามที่เป็น ณ เวลาที่ระบุ
+	Permanently delete files on remote removal, otherwise hide files.	ลบไฟล์ถาวรเมื่อเอาออกจากรีโมต มิฉะนั้นจะซ่อนไว้
+	Disable checksums for large (> upload cutoff) files.	ปิดผลรวมตรวจสอบสำหรับไฟล์ขนาดใหญ่ (> เกณฑ์การอัปโหลด)
+	Custom endpoint for downloads.	ปลายทางที่กำหนดเองสำหรับดาวน์โหลด
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	เวลาก่อนโทเค็นอนุญาตลิงก์สาธารณะหมดอายุ เป็นวินาทีหรือใช้ส่วนต่อท้าย ms|s|m|h|d
+	Set the number of days deleted files should be kept when creating a bucket.	ตั้งจำนวนวันที่เก็บไฟล์ที่ลบไว้เมื่อสร้างบักเก็ต
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	เมื่อใช้ SSE-C คืออัลกอริทึมเข้ารหัสฝั่งเซิร์ฟเวอร์ที่ใช้เก็บออบเจ็กต์นี้ใน B2
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	เมื่อใช้ SSE-C คุณระบุคีย์ลับเป็นสตริงที่เข้ากันได้กับ UTF-8 เพื่อเข้ารหัส/ถอดรหัสข้อมูลได้
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	เมื่อใช้ SSE-C คุณระบุคีย์ลับในรูปแบบ Base64 เพื่อเข้ารหัส/ถอดรหัสข้อมูลได้
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	เมื่อใช้ SSE-C คุณระบุผลรวม MD5 ของคีย์ลับได้ (ไม่บังคับ)
+	Remote to cache.	รีโมตที่จะแคช
+	The URL of the Plex server.	URL ของเซิร์ฟเวอร์ Plex
+	The username of the Plex user.	ชื่อผู้ใช้ของผู้ใช้ Plex
+	The password of the Plex user.	รหัสผ่านของผู้ใช้ Plex
+	The plex token for authentication - auto set normally.	โทเค็น Plex สำหรับยืนยันตัวตน ปกติตั้งให้อัตโนมัติ
+	Skip all certificate verification when connecting to the Plex server.	ข้ามการตรวจใบรับรองทั้งหมดเมื่อเชื่อมต่อเซิร์ฟเวอร์ Plex
+	The size of a chunk (partial file data).	ขนาดชิ้นส่วน (ส่วนหนึ่งของข้อมูลไฟล์)
+	How long to cache file structure information (directory listings, file size, times, etc.). 	ระยะเวลาแคชข้อมูลโครงสร้างไฟล์ (รายการไดเรกทอรี ขนาดไฟล์ เวลา ฯลฯ)
+	The total size that the chunks can take up on the local disk.	ขนาดรวมที่ชิ้นส่วนใช้บนดิสก์ในเครื่องได้
+	Directory to store file structure metadata DB.	ไดเรกทอรีเก็บฐานข้อมูลเมทาดาตาโครงสร้างไฟล์
+	Directory to cache chunk files.	ไดเรกทอรีแคชไฟล์ชิ้นส่วน
+	Clear all the cached data for this remote on start.	ล้างข้อมูลแคชทั้งหมดของรีโมตนี้เมื่อเริ่ม
+	How often should the cache perform cleanups of the chunk storage.	ความถี่ที่แคชล้างพื้นที่เก็บชิ้นส่วน
+	How many times to retry a read from a cache storage.	จำนวนครั้งที่ลองอ่านจากแคชใหม่
+	How many workers should run in parallel to download chunks.	จำนวนเวิร์กเกอร์ที่ดาวน์โหลดชิ้นส่วนแบบขนาน
+	Disable the in-memory cache for storing chunks during streaming.	ปิดแคชในหน่วยความจำสำหรับชิ้นส่วนระหว่างสตรีม
+	Limits the number of requests per second to the source FS (-1 to disable).	จำกัดจำนวนคำขอต่อวินาทีไปยังระบบไฟล์ต้นทาง (-1 เพื่อปิด)
+	Cache file data on writes through the FS.	แคชข้อมูลไฟล์เมื่อเขียนผ่านระบบไฟล์
+	Directory to keep temporary files until they are uploaded.	ไดเรกทอรีเก็บไฟล์ชั่วคราวจนกว่าจะอัปโหลด
+	How long should files be stored in local cache before being uploaded.	ระยะเวลาที่ไฟล์อยู่ในแคชในเครื่องก่อนอัปโหลด
+	How long to wait for the DB to be available - 0 is unlimited.	ระยะเวลารอให้ฐานข้อมูลพร้อม 0 คือไม่จำกัด
+	Remote to chunk/unchunk.	รีโมตที่จะแบ่งชิ้น/รวมชิ้น
+	Files larger than chunk size will be split in chunks.	ไฟล์ที่ใหญ่กว่าขนาดชิ้นส่วนจะถูกแบ่งเป็นชิ้น
+	String format of chunk file names.	รูปแบบสตริงของชื่อไฟล์ชิ้นส่วน
+	Minimum valid chunk number. Usually 0 or 1.	หมายเลขชิ้นส่วนที่ใช้ได้ต่ำสุด ปกติคือ 0 หรือ 1
+	Format of the metadata object or "none".	รูปแบบของออบเจ็กต์เมทาดาตาหรือ “none”
+	Choose how chunker handles hash sums.	เลือกวิธีที่ chunker จัดการผลรวมแฮช
+	Choose how chunker should handle files with missing or invalid chunks.	เลือกวิธีที่ chunker จัดการไฟล์ที่ชิ้นส่วนหายหรือไม่ถูกต้อง
+	Choose how chunker should handle temporary files during transactions.	เลือกวิธีที่ chunker จัดการไฟล์ชั่วคราวระหว่างทรานแซกชัน
+	Upstreams for combining	อัปสตรีมที่จะรวม
+	Remote to cache checksums for (e.g. myRemote:path).	รีโมตที่จะแคชผลรวมตรวจสอบ (เช่น myRemote:path)
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	เวลาสูงสุดที่เก็บผลรวมตรวจสอบในแคช (0 = ไม่แคช, off = แคชตลอดไป)
+	Auto-update checksum for files smaller than this size (disabled by default).	อัปเดตผลรวมตรวจสอบอัตโนมัติสำหรับไฟล์ที่เล็กกว่าขนาดนี้ (ค่าเริ่มต้นปิด)
+	Choose your Auth Provider	เลือกผู้ให้บริการยืนยันตัวตน
+	Object storage namespace	เนมสเปซพื้นที่จัดเก็บออบเจ็กต์
+	Specify compartment OCID, if you need to list buckets.	ระบุ OCID ของ compartment หากต้องการแสดงรายการบักเก็ต
+	Object storage Region	รีเจียนพื้นที่จัดเก็บออบเจ็กต์
+	Endpoint for Object storage API.	ปลายทางของ API พื้นที่จัดเก็บออบเจ็กต์
+	Path to OCI config file	พาธไปยังไฟล์การตั้งค่า OCI
+	Profile name inside the oci config file	ชื่อโปรไฟล์ในไฟล์การตั้งค่า OCI
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	คลาสพื้นที่จัดเก็บที่ใช้เก็บออบเจ็กต์ใหม่ https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	จำนวนส่วนสูงสุดในการอัปโหลดหลายส่วน
+	Timeout for copy.	เวลาหมดของการคัดลอก
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	หากเป็น true จะไม่ยกเลิกการอัปโหลดเมื่อล้มเหลว และเก็บส่วนที่อัปโหลดแล้วไว้กู้คืนด้วยตนเอง
+	If true attempt to resume previously started multipart upload for the object.	หากเป็น true จะพยายามอัปโหลดหลายส่วนของออบเจ็กต์ที่เริ่มไว้แล้วต่อ
+	If set, don't attempt to check the bucket exists or create it.	เมื่อตั้งค่า จะไม่ตรวจว่าบักเก็ตมีอยู่หรือสร้างใหม่
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	เมื่อใช้ SSE-C คือไฟล์ที่มีสตริง Base64 ของคีย์เข้ารหัส AES-256 ที่เกี่ยวข้อง
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	เมื่อใช้ SSE-C คือส่วนหัวที่ไม่บังคับซึ่งระบุคีย์เข้ารหัส 256 บิตแบบ Base64 ที่ใช้
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	เมื่อใช้ SSE-C คือส่วนหัวที่ไม่บังคับซึ่งระบุแฮช SHA256 แบบ Base64 ของคีย์เข้ารหัส
+	if using your own master key in vault, this header specifies the	หากใช้คีย์หลักของคุณเองใน vault ส่วนหัวนี้จะระบุ
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	เมื่อใช้ SSE-C คือส่วนหัวที่ไม่บังคับซึ่งระบุ “AES256” เป็นอัลกอริทึมเข้ารหัส
+	Choose your S3 provider.	เลือกผู้ให้บริการ S3
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	รับข้อมูลรับรอง AWS ขณะทำงาน (ตัวแปรสภาพแวดล้อม หรือเมทาดาตา EC2/ECS หากไม่มี)
+	AWS Access Key ID.	ID คีย์การเข้าถึง AWS
+	AWS Secret Access Key (password).	คีย์การเข้าถึงลับ AWS (รหัสผ่าน)
+	Region to connect to.	รีเจียนที่จะเชื่อมต่อ
+	Endpoint for S3 API.	ปลายทางของ API S3
+	Location constraint - must be set to match the Region.	ข้อจำกัดตำแหน่ง ต้องตรงกับรีเจียน
+	Canned ACL used when creating buckets and storing or copying objects.	ACL สำเร็จรูปที่ใช้เมื่อสร้างบักเก็ตและเก็บหรือคัดลอกออบเจ็กต์
+	Canned ACL used when creating buckets.	ACL สำเร็จรูปที่ใช้เมื่อสร้างบักเก็ต
+	Enables requester pays option when interacting with S3 bucket.	เปิดตัวเลือกผู้ร้องขอจ่ายเมื่อทำงานกับบักเก็ต S3
+	The server-side encryption algorithm used when storing this object in S3.	อัลกอริทึมเข้ารหัสฝั่งเซิร์ฟเวอร์ที่ใช้เก็บออบเจ็กต์นี้ใน S3
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	เมื่อใช้ SSE-C คืออัลกอริทึมเข้ารหัสฝั่งเซิร์ฟเวอร์ที่ใช้เก็บออบเจ็กต์นี้ใน S3
+	If using KMS ID you must provide the ARN of Key.	หากใช้ ID ของ KMS ต้องระบุ ARN ของคีย์
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	เมื่อใช้ SSE-C คุณระบุคีย์ลับที่ใช้เข้ารหัส/ถอดรหัสข้อมูลได้
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	เมื่อใช้ SSE-C คุณต้องระบุคีย์ลับในรูปแบบ Base64 เพื่อเข้ารหัส/ถอดรหัสข้อมูล
+	The storage class to use when storing new objects in S3.	คลาสพื้นที่จัดเก็บที่ใช้เก็บออบเจ็กต์ใหม่ใน S3
+	Path to the shared credentials file.	พาธไปยังไฟล์ข้อมูลรับรองที่ใช้ร่วมกัน
+	Profile to use in the shared credentials file.	โปรไฟล์ที่ใช้ในไฟล์ข้อมูลรับรองที่ใช้ร่วมกัน
+	An AWS session token.	โทเค็นเซสชัน AWS
+	ARN of the IAM role to assume.	ARN ของบทบาท IAM ที่จะสวม
+	Session name for assumed role.	ชื่อเซสชันของบทบาทที่สวม
+	Session duration for assumed role.	ระยะเวลาเซสชันของบทบาทที่สวม
+	External ID for assumed role.	ID ภายนอกของบทบาทที่สวม
+	If true use path style access if false use virtual hosted style.	หากเป็น true ใช้การเข้าถึงแบบพาธ หากเป็น false ใช้แบบโฮสต์เสมือน
+	If true use v2 authentication.	หากเป็น true ใช้การยืนยันตัวตน v2
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	หากเป็น true ใช้ปลายทาง dual-stack ของ AWS S3 (รองรับ IPv6)
+	If true use the AWS S3 accelerated endpoint.	หากเป็น true ใช้ปลายทางเร่งความเร็วของ AWS S3
+	If true, enables arn region support for the service.	หากเป็น true จะเปิดการรองรับรีเจียนจาก ARN สำหรับบริการ
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	หากเป็น true จะไม่ยกเลิกการอัปโหลดเมื่อล้มเหลว และเก็บส่วนที่อัปโหลดแล้วไว้บน S3 เพื่อกู้คืนด้วยตนเอง
+	Size of listing chunk (response list for each ListObject S3 request).	ขนาดชิ้นส่วนรายการ (รายการตอบกลับของแต่ละคำขอ ListObject ของ S3)
+	Version of ListObjects to use: 1,2 or 0 for auto.	เวอร์ชัน ListObjects ที่จะใช้: 1, 2 หรือ 0 สำหรับอัตโนมัติ
+	Whether to url encode listings: true/false/unset	จะเข้ารหัส URL ของรายการหรือไม่: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	เมื่อตั้งค่า จะไม่ใช้ HEAD กับออบเจ็กต์ที่อัปโหลดเพื่อตรวจความถูกต้อง
+	Disable usage of http2 for S3 backends.	ไม่ใช้ http2 สำหรับแบ็กเอนด์ S3
+	Whether to use ETag in multipart uploads for verification	จะใช้ ETag ในการอัปโหลดหลายส่วนเพื่อตรวจสอบหรือไม่
+	Whether to use an unsigned payload in PutObject	จะใช้ข้อมูลที่ไม่ลงนามใน PutObject หรือไม่
+	Whether to use a presigned request or PutObject for single part uploads	จะใช้คำขอที่ลงนามล่วงหน้าหรือ PutObject สำหรับการอัปโหลดส่วนเดียว
+	If true use AWS S3 data integrity protections.	หากเป็น true ใช้การป้องกันความถูกต้องของข้อมูลของ AWS S3
+	Show deleted file markers when using versions.	แสดงเครื่องหมายไฟล์ที่ลบเมื่อใช้เวอร์ชัน
+	Set this if the backend might gzip objects.	ตั้งค่านี้หากแบ็กเอนด์อาจบีบอัดออบเจ็กต์ด้วย gzip
+	Whether to send `Accept-Encoding: gzip` header.	จะส่งส่วนหัว `Accept-Encoding: gzip` หรือไม่
+	Suppress setting and reading of system metadata	ไม่ตั้งและไม่อ่านเมทาดาตาระบบ
+	Endpoint for STS (deprecated).	ปลายทางสำหรับ STS (เลิกใช้แล้ว)
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	ตั้งค่านี้หาก rclone ควรรายงานข้อผิดพลาด BucketAlreadyExists เมื่อสร้างบักเก็ต
+	Set if rclone should use multipart uploads.	ตั้งค่านี้หาก rclone ควรใช้การอัปโหลดหลายส่วน
+	Set if the backend returns object versions oldest first.	ตั้งค่านี้หากแบ็กเอนด์ส่งเวอร์ชันออบเจ็กต์จากเก่าสุดก่อน
+	Set if rclone should add x-id URL parameters.	ตั้งค่านี้หาก rclone ควรเพิ่มพารามิเตอร์ URL x-id
+	Set if rclone should include Accept-Encoding as part of the signature.	ตั้งค่านี้หาก rclone ควรรวม Accept-Encoding ในลายเซ็น
+	Set to use AWS Directory Buckets	ตั้งค่านี้เพื่อใช้ AWS Directory Buckets
+	Set to debug the SDK	ตั้งค่านี้เพื่อดีบัก SDK
+	IBM API Key to be used to obtain IAM token	คีย์ API ของ IBM ที่ใช้รับโทเค็น IAM
+	IBM service instance id	ID อินสแตนซ์บริการ IBM
+	IBM IAM Endpoint to use for authentication.	ปลายทาง IBM IAM ที่ใช้ยืนยันตัวตน
+	Object Lock mode to apply when uploading or copying objects.	โหมด Object Lock ที่ใช้เมื่ออัปโหลดหรือคัดลอกออบเจ็กต์
+	Object Lock retention until date to apply when uploading or copying objects.	วันที่เก็บรักษาของ Object Lock ที่ใช้เมื่ออัปโหลดหรือคัดลอกออบเจ็กต์
+	Object Lock legal hold status to apply when uploading or copying objects.	สถานะการระงับทางกฎหมายของ Object Lock ที่ใช้เมื่ออัปโหลดหรือคัดลอกออบเจ็กต์
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	อนุญาตให้ลบหรือแก้ไขออบเจ็กต์ที่ล็อกด้วยโหมด GOVERNANCE
+	Enable Object Lock when creating new buckets.	เปิด Object Lock เมื่อสร้างบักเก็ตใหม่
+	Set Object Lock via separate API calls after upload.	ตั้ง Object Lock ด้วยการเรียก API แยกหลังอัปโหลด
+	Whether the provider supports S3 Object Lock.	ผู้ให้บริการรองรับ S3 Object Lock หรือไม่
+	Sugarsync App ID.	ID แอป Sugarsync
+	Sugarsync Access Key ID.	ID คีย์การเข้าถึง Sugarsync
+	Sugarsync Private Access Key.	คีย์การเข้าถึงส่วนตัว Sugarsync
+	Permanently delete files if true	ลบไฟล์ถาวรหากเป็น true
+	Sugarsync refresh token.	โทเค็นรีเฟรช Sugarsync
+	Sugarsync authorization.	การอนุญาต Sugarsync
+	Sugarsync authorization expiry.	การหมดอายุการอนุญาต Sugarsync
+	Sugarsync user.	ผู้ใช้ Sugarsync
+	Sugarsync root id.	ID ราก Sugarsync
+	Sugarsync deleted folder id.	ID โฟลเดอร์รายการที่ลบของ Sugarsync
+	Get swift credentials from environment variables in standard OpenStack form.	รับข้อมูลรับรอง swift จากตัวแปรสภาพแวดล้อมในรูปแบบ OpenStack มาตรฐาน
+	User name to log in (OS_USERNAME).	ชื่อผู้ใช้สำหรับเข้าสู่ระบบ (OS_USERNAME)
+	API key or password (OS_PASSWORD).	คีย์ API หรือรหัสผ่าน (OS_PASSWORD)
+	Authentication URL for server (OS_AUTH_URL).	URL ยืนยันตัวตนของเซิร์ฟเวอร์ (OS_AUTH_URL)
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ID ผู้ใช้สำหรับเข้าสู่ระบบ ไม่บังคับ ระบบ swift ส่วนใหญ่ใช้ชื่อผู้ใช้และปล่อยช่องนี้ว่าง (auth v3) (OS_USER_ID)
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	โดเมนผู้ใช้ ไม่บังคับ (auth v3) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	ชื่อผู้เช่า ไม่บังคับสำหรับ auth v1 นอกนั้นต้องใช้ค่านี้หรือ tenant_id (OS_TENANT_NAME หรือ OS_PROJECT_NAME)
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	ID ผู้เช่า ไม่บังคับสำหรับ auth v1 นอกนั้นต้องใช้ค่านี้หรือ tenant (OS_TENANT_ID)
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	โดเมนผู้เช่า ไม่บังคับ (auth v3) (OS_PROJECT_DOMAIN_NAME)
+	Region name - optional (OS_REGION_NAME).	ชื่อรีเจียน ไม่บังคับ (OS_REGION_NAME)
+	Storage URL - optional (OS_STORAGE_URL).	URL พื้นที่จัดเก็บ ไม่บังคับ (OS_STORAGE_URL)
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	โทเค็นยืนยันตัวตนจากการยืนยันตัวตนอื่น ไม่บังคับ (OS_AUTH_TOKEN)
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID ข้อมูลรับรองแอปพลิเคชัน (OS_APPLICATION_CREDENTIAL_ID)
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	ชื่อข้อมูลรับรองแอปพลิเคชัน (OS_APPLICATION_CREDENTIAL_NAME)
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	ข้อมูลลับข้อมูลรับรองแอปพลิเคชัน (OS_APPLICATION_CREDENTIAL_SECRET)
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion ไม่บังคับ ตั้งเป็น 1, 2 หรือ 3 หาก URL ยืนยันตัวตนไม่มีเวอร์ชัน (ST_AUTH_VERSION)
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	ชนิดปลายทางที่เลือกจากแค็ตตาล็อกบริการ (OS_ENDPOINT_TYPE)
+	If true avoid calling abort upload on a failure.	หากเป็น true จะไม่ยกเลิกการอัปโหลดเมื่อล้มเหลว
+	The storage policy to use when creating a new container.	นโยบายพื้นที่จัดเก็บที่ใช้เมื่อสร้างคอนเทนเนอร์ใหม่
+	When paginating, always fetch unless we received an empty page.	เมื่อแบ่งหน้า ให้ดึงต่อเสมอจนกว่าจะได้หน้าว่าง
+	When paginating, fetch if the current page is within this percentage of the limit.	เมื่อแบ่งหน้า ให้ดึงต่อหากหน้าปัจจุบันอยู่ภายในร้อยละนี้ของขีดจำกัด
+	Above this size files will be chunked.	ไฟล์ที่ใหญ่กว่าขนาดนี้จะถูกแบ่งชิ้น
+	Don't chunk files during streaming upload.	ไม่แบ่งชิ้นไฟล์ระหว่างอัปโหลดแบบสตรีม
+	Disable support for static and dynamic large objects	ปิดการรองรับออบเจ็กต์ขนาดใหญ่แบบคงที่และแบบไดนามิก
+	Choose destination for large object segments	เลือกปลายทางสำหรับส่วนย่อยของออบเจ็กต์ขนาดใหญ่
+	List of space separated upstreams.	รายการอัปสตรีมคั่นด้วยช่องว่าง
+	Policy to choose upstream on ACTION category.	นโยบายเลือกอัปสตรีมสำหรับหมวด ACTION
+	Policy to choose upstream on CREATE category.	นโยบายเลือกอัปสตรีมสำหรับหมวด CREATE
+	Policy to choose upstream on SEARCH category.	นโยบายเลือกอัปสตรีมสำหรับหมวด SEARCH
+	Cache time of usage and free space (in seconds).	เวลาแคชของพื้นที่ที่ใช้และพื้นที่ว่าง (วินาที)
+	Minimum viable free space for lfs/eplfs policies.	พื้นที่ว่างขั้นต่ำที่ใช้ได้สำหรับนโยบาย lfs/eplfs
+	Remote to compress.	รีโมตที่จะบีบอัด
+	Compression mode.	โหมดการบีบอัด
+	GZIP (levels -2 to 9):	GZIP (ระดับ -2 ถึง 9):
+	Some remotes don't allow the upload of files with unknown size.	รีโมตบางแห่งไม่อนุญาตให้อัปโหลดไฟล์ที่ไม่ทราบขนาด
+	OAuth Client Id.	ID ไคลเอ็นต์ OAuth
+	OAuth Client Secret.	ข้อมูลลับไคลเอ็นต์ OAuth
+	OAuth Access Token as a JSON blob.	โทเค็นการเข้าถึง OAuth ในรูปแบบ JSON
+	Auth server URL.	URL เซิร์ฟเวอร์ยืนยันตัวตน
+	Token server url.	URL เซิร์ฟเวอร์โทเค็น
+	Use client credentials OAuth flow.	ใช้โฟลว์ OAuth แบบข้อมูลรับรองไคลเอ็นต์
+	Upload chunk size (< 150Mi).	ขนาดชิ้นส่วนอัปโหลด (< 150Mi)
+	Impersonate this user when using a business account.	สวมบทบาทผู้ใช้นี้เมื่อใช้บัญชีธุรกิจ
+	Team admin ID to use when performing actions as a team administrator.	ID ผู้ดูแลทีมที่ใช้เมื่อดำเนินการในฐานะผู้ดูแลทีม
+	Instructs rclone to work on individual shared files.	สั่งให้ rclone ทำงานกับไฟล์ที่แชร์ทีละไฟล์
+	Instructs rclone to work on shared folders.	สั่งให้ rclone ทำงานกับโฟลเดอร์ที่แชร์
+	Instructs rclone to skip all shared folders.	สั่งให้ rclone ข้ามโฟลเดอร์ที่แชร์ทั้งหมด
+	Instructs rclone to skip shared folders not owned by the current user.	สั่งให้ rclone ข้ามโฟลเดอร์ที่แชร์ซึ่งไม่ใช่ของผู้ใช้ปัจจุบัน
+	Specify a different Dropbox namespace ID to use as the root for all paths.	ระบุ ID เนมสเปซ Dropbox อื่นเป็นรากของทุกพาธ
+	Comma separated list of preferred formats for exporting files	รายการรูปแบบที่ต้องการสำหรับส่งออกไฟล์ คั่นด้วยจุลภาค
+	Skip exportable files in all listings.	ข้ามไฟล์ที่ส่งออกได้ในทุกรายการ
+	Show all exportable files in listings.	แสดงไฟล์ที่ส่งออกได้ทั้งหมดในรายการ
+	Upload file batching sync|async|off.	การอัปโหลดไฟล์เป็นกลุ่ม: sync|async|off
+	Max number of files in upload batch.	จำนวนไฟล์สูงสุดในกลุ่มอัปโหลด
+	Max time to allow an idle upload batch before uploading.	เวลาสูงสุดที่ให้กลุ่มอัปโหลดว่างก่อนอัปโหลด
+	Max time to wait for a batch to finish committing. (no longer used)	เวลาสูงสุดที่รอให้กลุ่มยืนยันเสร็จ (ไม่ใช้แล้ว)
+	Set to make the Google Photos backend read only.	ตั้งค่านี้เพื่อให้แบ็กเอนด์ Google Photos อ่านอย่างเดียว
+	Set to read the size of media items.	ตั้งค่านี้เพื่ออ่านขนาดของรายการสื่อ
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	ดาวน์โหลดเฉพาะรูปที่อัปโหลดหลังปีที่ระบุ
+	Also view and download archived media.	ดูและดาวน์โหลดสื่อที่เก็บถาวรด้วย
+	Use the gphotosdl proxy for downloading the full resolution images	ใช้พร็อกซี gphotosdl เพื่อดาวน์โหลดรูปความละเอียดเต็ม
+	Access permissions that rclone should use when requesting access from HiDrive.	สิทธิ์การเข้าถึงที่ rclone ใช้เมื่อขอสิทธิ์จาก HiDrive
+	User-level that rclone should use when requesting access from HiDrive.	ระดับผู้ใช้ที่ rclone ใช้เมื่อขอสิทธิ์จาก HiDrive
+	The root/parent folder for all paths.	โฟลเดอร์ราก/แม่ของทุกพาธ
+	Do not fetch number of objects in directories unless it is absolutely necessary.	ไม่ดึงจำนวนออบเจ็กต์ในไดเรกทอรีเว้นแต่จำเป็นจริง ๆ
+	Chunksize for chunked uploads.	ขนาดชิ้นส่วนสำหรับการอัปโหลดแบบแบ่งชิ้น
+	Cutoff/Threshold for chunked uploads.	เกณฑ์สำหรับการอัปโหลดแบบแบ่งชิ้น
+	Size of listing chunk 1-1000.	ขนาดชิ้นส่วนรายการ 1-1000
+	Cutoff for switching to resumable upload.	เกณฑ์ที่จะเปลี่ยนไปอัปโหลดแบบอัปโหลดต่อได้
+	Email of your Internxt account.	อีเมลบัญชี Internxt ของคุณ
+	Mnemonic (internal use only)	ชุดคำช่วยจำ (ใช้ภายในเท่านั้น)
+	Skip hash validation when downloading files.	ข้ามการตรวจแฮชเมื่อดาวน์โหลดไฟล์
+	Cutoff for switching to multipart upload.	เกณฑ์ที่จะเปลี่ยนไปอัปโหลดหลายส่วน
+	Chunk size for multipart uploads.	ขนาดชิ้นส่วนสำหรับการอัปโหลดหลายส่วน
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	ไฟล์ที่ใหญ่กว่านี้จะแคชบนดิสก์เพื่อคำนวณ MD5 เมื่อจำเป็น
+	Only show files that are in the trash.	แสดงเฉพาะไฟล์ในถังขยะ
+	Files bigger than this can be resumed if the upload fail's.	ไฟล์ที่ใหญ่กว่านี้อัปโหลดต่อได้หากอัปโหลดล้มเหลว
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	เลี่ยงการทำเวอร์ชันฝั่งเซิร์ฟเวอร์โดยลบและสร้างไฟล์ใหม่แทนการเขียนทับ
+	The folder to use as root.	โฟลเดอร์ที่ใช้เป็นราก
+	ID of the kDrive to use.	ID ของ kDrive ที่จะใช้
+	Files above this size are uploaded in chunks of this size.	ไฟล์ที่ใหญ่กว่าขนาดนี้จะอัปโหลดเป็นชิ้นขนาดนี้
+	The API endpoint to use.	ปลายทาง API ที่จะใช้
+	User name (usually email).	ชื่อผู้ใช้ (มักเป็นอีเมล)
+	Skip full upload if there is another file with same data hash.	ข้ามการอัปโหลดทั้งไฟล์หากมีไฟล์อื่นที่แฮชข้อมูลเหมือนกัน
+	Comma separated list of file name patterns eligible for speedup (put by hash).	รายการรูปแบบชื่อไฟล์ที่เร่งความเร็วได้ (วางด้วยแฮช) คั่นด้วยจุลภาค
+	This option allows you to disable speedup (put by hash) for large files.	ตัวเลือกนี้ใช้ปิดการเร่งความเร็ว (วางด้วยแฮช) สำหรับไฟล์ขนาดใหญ่
+	Files larger than the size given below will always be hashed on disk.	ไฟล์ที่ใหญ่กว่าขนาดด้านล่างจะแฮชบนดิสก์เสมอ
+	What should copy do if file checksum is mismatched or invalid.	การคัดลอกควรทำอย่างไรหากผลรวมตรวจสอบไม่ตรงหรือไม่ถูกต้อง
+	HTTP user agent used internally by client.	User-Agent HTTP ที่ไคลเอ็นต์ใช้ภายใน
+	Comma separated list of internal maintenance flags.	รายการแฟล็กการบำรุงรักษาภายใน คั่นด้วยจุลภาค
+	Choose national cloud region for OneDrive.	เลือกรีเจียนคลาวด์ระดับประเทศสำหรับ OneDrive
+	The tenant URL for non-admin OneDrive access.	URL ผู้เช่าสำหรับการเข้าถึง OneDrive แบบไม่ใช่ผู้ดูแล
+	The SharePoint API version to use with tenant_url.	เวอร์ชัน API ของ SharePoint ที่ใช้กับ tenant_url
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	ขนาดชิ้นส่วนอัปโหลด ต้องเป็นผลคูณของ 320k (327,680 ไบต์)
+	The ID of the drive to use.	ID ของไดรฟ์ที่จะใช้
+	The type of the drive (personal | business | documentLibrary).	ชนิดของไดรฟ์ (personal | business | documentLibrary)
+	Set scopes to be requested by rclone.	ตั้งขอบเขตที่ rclone จะขอ
+	Disable the request for Sites.Read.All permission.	ปิดการขอสิทธิ์ Sites.Read.All
+	Set to make OneNote files show up in directory listings.	ตั้งค่านี้เพื่อให้ไฟล์ OneNote แสดงในรายการไดเรกทอรี
+	Size of listing chunk.	ขนาดชิ้นส่วนรายการ
+	Remove all versions on modifying operations.	ลบทุกเวอร์ชันเมื่อมีการแก้ไข
+	Permanently delete files on removal.	ลบไฟล์ถาวรเมื่อเอาออก
+	Set the scope of the links created by the link command.	ตั้งขอบเขตของลิงก์ที่คำสั่ง link สร้าง
+	Set the type of the links created by the link command.	ตั้งชนิดของลิงก์ที่คำสั่ง link สร้าง
+	Set the password for links created by the link command.	ตั้งรหัสผ่านของลิงก์ที่คำสั่ง link สร้าง
+	Specify the hash in use for the backend.	ระบุแฮชที่แบ็กเอนด์ใช้
+	Allows download of files the server thinks has a virus.	อนุญาตให้ดาวน์โหลดไฟล์ที่เซิร์ฟเวอร์คิดว่ามีไวรัส
+	If set rclone will use delta listing to implement recursive listings.	เมื่อตั้งค่า rclone จะใช้รายการแบบเดลต้าสำหรับรายการแบบเรียกซ้ำ
+	Control whether permissions should be read or written in metadata.	ควบคุมว่าจะอ่านหรือเขียนสิทธิ์ในเมทาดาตาหรือไม่
+	Fill in for rclone to use a non root folder as its starting point.	กรอกเพื่อให้ rclone ใช้โฟลเดอร์ที่ไม่ใช่รากเป็นจุดเริ่มต้น
+	Hostname to connect to.	ชื่อโฮสต์ที่จะเชื่อมต่อ
+	Your pcloud username.	ชื่อผู้ใช้ pCloud ของคุณ
+	Your pcloud password.	รหัสผ่าน pCloud ของคุณ
+	Pikpak username.	ชื่อผู้ใช้ PikPak
+	Pikpak password.	รหัสผ่าน PikPak
+	Device ID used for authorization.	ID อุปกรณ์ที่ใช้ในการอนุญาต
+	HTTP user agent for pikpak.	User-Agent HTTP สำหรับ PikPak
+	Send files to the trash instead of deleting permanently.	ย้ายไฟล์ไปถังขยะแทนการลบถาวร
+	Use original file links instead of media links.	ใช้ลิงก์ไฟล์ต้นฉบับแทนลิงก์สื่อ
+	Files bigger than this will be cached on disk to calculate hash if required.	ไฟล์ที่ใหญ่กว่านี้จะแคชบนดิสก์เพื่อคำนวณแฮชเมื่อจำเป็น
+	API Key.	คีย์ API
+	Endpoint for API calls.	ปลายทางสำหรับการเรียก API
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	ตั้ง User-Agent ให้ตรงกับไคลเอ็นต์ Yandex Disk เวอร์ชันทางการ อาจช่วยให้อัปโหลดเร็วขึ้น
+	Wait this long after an upload before setting the modification time.	รอเท่านี้หลังอัปโหลดก่อนตั้งเวลาแก้ไข
+	Use the application folder as the root.	ใช้โฟลเดอร์แอปพลิเคชันเป็นราก
+	Zoho region to connect to.	รีเจียน Zoho ที่จะเชื่อมต่อ
+	Cutoff for switching to large file upload api (>= 10 MiB).	เกณฑ์ที่จะเปลี่ยนไปใช้ API อัปโหลดไฟล์ขนาดใหญ่ (>= 10 MiB)
+	Max number of API transactions per second.	จำนวนทรานแซกชัน API สูงสุดต่อวินาที
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	จำนวนการเรียก API ที่ทำต่อเนื่องได้โดยไม่พัก สำหรับ --zoho-tpslimit
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	จำนวนครั้งสูงสุดที่แสดงรายการโฟลเดอร์เดียวกันต่อ --zoho-list-folder-window
+	The window for --zoho-list-folder-limit.	ช่วงเวลาสำหรับ --zoho-list-folder-limit
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	จำนวนการแสดงรายการโฟลเดอร์เดียวกันที่ทำต่อเนื่องได้ก่อนที่ --zoho-list-folder-limit จะหน่วง
+	Box App config.json location	ตำแหน่ง config.json ของแอป Box
+	Box App config.json contents.	เนื้อหา config.json ของแอป Box
+	Box App Primary Access Token	โทเค็นการเข้าถึงหลักของแอป Box
+	Cutoff for switching to multipart upload (>= 50 MiB).	เกณฑ์ที่จะเปลี่ยนไปอัปโหลดหลายส่วน (>= 50 MiB)
+	Max number of times to try committing a multipart file.	จำนวนครั้งสูงสุดที่ลองยืนยันไฟล์หลายส่วน
+	Only show items owned by the login (email address) passed in.	แสดงเฉพาะรายการที่เป็นของบัญชีเข้าสู่ระบบ (ที่อยู่อีเมล) ที่ระบุ
+	Impersonate this user ID when using a service account.	สวมบทบาท ID ผู้ใช้นี้เมื่อใช้บัญชีบริการ
+	Remote to wrap to read archives from.	รีโมตที่ครอบไว้เพื่ออ่านไฟล์เก็บถาวร
+	Google Application Client Id	ID ไคลเอ็นต์ของแอปพลิเคชัน Google
+	Google Application Client Secret	ข้อมูลลับไคลเอ็นต์ของแอปพลิเคชัน Google
+	Comma separated list of scopes that rclone should use when requesting access from drive.	รายการขอบเขตที่ rclone ใช้เมื่อขอสิทธิ์จากไดรฟ์ คั่นด้วยจุลภาค
+	Service Account Credentials JSON file path.	พาธไฟล์ JSON ข้อมูลรับรองบัญชีบริการ
+	Service Account Credentials JSON blob.	ข้อมูลรับรองบัญชีบริการในรูปแบบ JSON
+	ID of the Shared Drive (Team Drive).	ID ของไดรฟ์ที่แชร์ (ไดรฟ์ทีม)
+	Only consider files owned by the authenticated user.	พิจารณาเฉพาะไฟล์ของผู้ใช้ที่ยืนยันตัวตนแล้ว
+	Server side copy contents of shortcuts instead of the shortcut.	คัดลอกเนื้อหาของทางลัดฝั่งเซิร์ฟเวอร์แทนตัวทางลัด
+	Skip google documents in all listings.	ข้ามเอกสาร Google ในทุกรายการ
+	Show all Google Docs including non-exportable ones in listings.	แสดง Google Docs ทั้งหมดรวมถึงที่ส่งออกไม่ได้ในรายการ
+	Skip checksums on Google photos and videos only.	ข้ามผลรวมตรวจสอบเฉพาะรูปและวิดีโอของ Google
+	Only show files that are shared with me.	แสดงเฉพาะไฟล์ที่แชร์กับฉัน
+	Only show files that are starred.	แสดงเฉพาะไฟล์ที่ติดดาว
+	Deprecated: See export_formats.	เลิกใช้แล้ว: ดู export_formats
+	Comma separated list of preferred formats for downloading Google docs.	รายการรูปแบบที่ต้องการสำหรับดาวน์โหลดเอกสาร Google คั่นด้วยจุลภาค
+	Comma separated list of preferred formats for uploading Google docs.	รายการรูปแบบที่ต้องการสำหรับอัปโหลดเอกสาร Google คั่นด้วยจุลภาค
+	Allow the filetype to change when uploading Google docs.	อนุญาตให้ชนิดไฟล์เปลี่ยนเมื่ออัปโหลดเอกสาร Google
+	Use file created date instead of modified date.	ใช้วันที่สร้างไฟล์แทนวันที่แก้ไข
+	Use date file was shared instead of modified date.	ใช้วันที่แชร์ไฟล์แทนวันที่แก้ไข
+	Size of listing chunk 100-1000, 0 to disable.	ขนาดชิ้นส่วนรายการ 100-1000 ใส่ 0 เพื่อปิด
+	Impersonate this user when using a service account.	สวมบทบาทผู้ใช้นี้เมื่อใช้บัญชีบริการ
+	Deprecated: No longer needed.	เลิกใช้แล้ว: ไม่จำเป็นอีกต่อไป
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	ตั้งค่านี้เพื่อให้ดาวน์โหลดไฟล์ที่ส่งกลับ cannotDownloadAbusiveFile ได้
+	Keep new head revision of each file forever.	เก็บรุ่นแก้ไขหัวใหม่ของแต่ละไฟล์ไว้ตลอดไป
+	Show sizes as storage quota usage, not actual size.	แสดงขนาดตามการใช้โควตาพื้นที่ ไม่ใช่ขนาดจริง
+	If Object's are greater, use drive v2 API to download.	หากออบเจ็กต์ใหญ่กว่านี้ ให้ใช้ API drive v2 ดาวน์โหลด
+	Number of API calls to allow without sleeping.	จำนวนการเรียก API ที่อนุญาตโดยไม่พัก
+	Disable drive using http2.	ปิดการใช้ http2 สำหรับไดรฟ์
+	Make upload limit errors be fatal.	ให้ข้อผิดพลาดขีดจำกัดอัปโหลดเป็นข้อผิดพลาดร้ายแรง
+	Make download limit errors be fatal.	ให้ข้อผิดพลาดขีดจำกัดดาวน์โหลดเป็นข้อผิดพลาดร้ายแรง
+	If set skip shortcut files.	เมื่อตั้งค่า จะข้ามไฟล์ทางลัด
+	If set skip dangling shortcut files.	เมื่อตั้งค่า จะข้ามไฟล์ทางลัดที่ขาด
+	Resource key for accessing a link-shared file.	คีย์ทรัพยากรสำหรับเข้าถึงไฟล์ที่แชร์ผ่านลิงก์
+	Work around a bug in Google Drive listing.	แก้ปัญหาบั๊กในการแสดงรายการของ Google Drive
+	Control whether owner should be read or written in metadata.	ควบคุมว่าจะอ่านหรือเขียนเจ้าของในเมทาดาตาหรือไม่
+	Control whether labels should be read or written in metadata.	ควบคุมว่าจะอ่านหรือเขียนป้ายกำกับในเมทาดาตาหรือไม่
+	Whether the request should enforce expansive access rules.	คำขอควรบังคับใช้กฎการเข้าถึงแบบขยายหรือไม่
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	รับข้อมูลรับรอง IAM ขณะทำงาน (ตัวแปรสภาพแวดล้อม หรือเมทาดาตาอินสแตนซ์หากไม่มี)
+	Project number.	หมายเลขโปรเจกต์
+	User project.	โปรเจกต์ผู้ใช้
+	Short-lived access token.	โทเค็นการเข้าถึงอายุสั้น
+	Access public buckets and objects without credentials.	เข้าถึงบักเก็ตและออบเจ็กต์สาธารณะโดยไม่ต้องใช้ข้อมูลรับรอง
+	Access Control List for new objects.	รายการควบคุมการเข้าถึงสำหรับออบเจ็กต์ใหม่
+	Access Control List for new buckets.	รายการควบคุมการเข้าถึงสำหรับบักเก็ตใหม่
+	Access checks should use bucket-level IAM policies.	การตรวจสิทธิ์ควรใช้นโยบาย IAM ระดับบักเก็ต
+	Location for the newly created buckets.	ตำแหน่งของบักเก็ตที่สร้างใหม่
+	The storage class to use when storing objects in Google Cloud Storage.	คลาสพื้นที่จัดเก็บที่ใช้เก็บออบเจ็กต์ใน Google Cloud Storage
+	Custom endpoint for the storage API. Leave blank to use the provider default.	ปลายทางที่กำหนดเองสำหรับ API พื้นที่จัดเก็บ ปล่อยว่างเพื่อใช้ค่าเริ่มต้นของผู้ให้บริการ
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	รับข้อมูลรับรอง GCP IAM ขณะทำงาน (ตัวแปรสภาพแวดล้อม หรือเมทาดาตาอินสแตนซ์หากไม่มี)

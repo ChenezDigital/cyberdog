@@ -1,0 +1,516 @@
+# Cyberdog's 日本語 catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	日本語
+@msg	File	ファイル
+@msg	Edit	編集
+@msg	View	表示
+@msg	Go	移動
+@msg	Transfer	転送
+@msg	Help	ヘルプ
+@msg	Window	ウインドウ
+@msg	Appearance	外観
+@msg	New Connection…	新しい接続…
+@msg	Change Password…	パスワードを変更…
+@msg	Delete Connection…	接続を削除…
+@msg	Close Tab	タブを閉じる
+@msg	Copy to Other Pane	反対側のペインにコピー
+@msg	Move to Other Pane	反対側のペインに移動
+@msg	Rename…	名前を変更…
+@msg	New Folder…	新規フォルダ…
+@msg	Delete…	削除…
+@msg	Select All	すべてを選択
+@msg	Preferences…	環境設定…
+@msg	Refresh	更新
+@msg	Show Hidden Files	隠しファイルを表示
+@msg	Show Transfers	転送を表示
+@msg	Parent Folder	親フォルダ
+@msg	Home Folder	ホームフォルダ
+@msg	Switch Pane	ペインを切り替え
+@msg	Swap Panes	ペインを入れ替え
+@msg	Same Folder in Other Pane	反対側のペインで同じフォルダ
+@msg	Stop All Transfers	すべての転送を停止
+@msg	Clear Finished	完了した転送を消去
+@msg	Toolbar	ツールバー
+@msg	Status Bar	ステータスバー
+@msg	Match System	システムに合わせる
+@msg	Light	ライト
+@msg	Dark	ダーク
+@msg	About	このアプリについて
+@msg	About {app}	{app}について
+@msg	Quit {app}	{app}を終了
+@msg	Quit	終了
+@msg	Exit	終了
+@msg	Hide {app}	{app}を隠す
+@msg	Hide Others	ほかを隠す
+@msg	Minimize	最小化
+@msg	Settings…	設定…
+@msg	Settings	設定
+@msg	Language	言語
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	ローカルディスクとクラウドストレージのための 2 ペイン式ファイル転送（rclone で動作）
+@msg	Connect	接続
+@msg	Copy	コピー
+@msg	Move	移動
+@msg	Rename	名前を変更
+@msg	New Folder	新規フォルダ
+@msg	Delete	削除
+@msg	Transfers	転送
+@msgplural	{n} folder|{n} folders	{n} 個のフォルダ
+@msgplural	{n} file|{n} files	{n} 個のファイル
+@msgplural	{n} item|{n} items	{n} 項目
+@msgplural	{n} connection|{n} connections	{n} 件の接続
+@msg	{folders}, {files} · {size}	{folders}、{files} · {size}
+@msg	{picked} of {total} selected · {size}	{total} 項目中 {picked} 項目を選択 · {size}
+@msg	Local ({drive})	ローカル（{drive}）
+@msg	Local	ローカル
+@msg	Home	ホーム
+@msg	Drive	ドライブ
+@msg	Path	パス
+@msg	Loading…	読み込み中…
+@msg	Cannot list this folder: {error}	このフォルダを表示できません: {error}
+@msg	Name	名前
+@msg	Type	種類
+@msg	Size	サイズ
+@msg	Modified	変更日
+@msg	This folder is empty	このフォルダは空です
+@msg	Files	ファイル
+@msg	Folder	フォルダ
+@msg	+ Connection	+ 接続
+@msg	New connection…	新しい接続…
+@msg	Open connection	接続を開く
+@msg	Location	場所
+@msg	Waiting	待機中
+@msg	{done} of {total}	{done} / {total}
+@msg	{time} left	残り {time}
+@msg	Done · {size}	完了 · {size}
+@msg	Failed: {error}	失敗: {error}
+@msg	Stopped	停止
+@msg	Transfers · {n} running	転送 · {n} 件実行中
+@msg	Stop	停止
+@msg	This connection needs rclone: {error}	この接続には rclone が必要です: {error}
+@msg	Password needed: File › Change Password… to enter it.	パスワードが必要です。「ファイル › パスワードを変更…」で入力してください。
+@msg	rclone is still starting. Try again in a moment.	rclone はまだ起動中です。しばらくしてからもう一度お試しください。
+@msg	rclone is being installed. Try again once it is ready.	rclone をインストール中です。準備ができたらもう一度お試しください。
+@msg	This needs rclone, which is not installed.	rclone が必要ですが、インストールされていません。
+@msg	Getting rclone…	rclone を取得中…
+@msg	Installing rclone with winget…	winget で rclone をインストール中…
+@msg	Select files to copy first.	先にコピーするファイルを選択してください。
+@msg	Both panes show the same folder.	両方のペインが同じフォルダを表示しています。
+@msg	Password not saved ({error}); it will be asked next time.	パスワードは保存されませんでした（{error}）。次回もう一度入力を求められます。
+@msg	Password not saved: {error}	パスワードは保存されませんでした: {error}
+@msg	Installing rclone failed: {error}.	rclone のインストールに失敗しました: {error}。
+@msg	rclone is not installed.	rclone がインストールされていません。
+@msg	Cannot read the rclone configuration: {error}	rclone の設定を読み込めません: {error}
+@msg	Cannot read the rclone services: {error}	rclone のサービス一覧を読み込めません: {error}
+@msg	Connection “{name}” created	接続「{name}」を作成しました
+@msg	Connection deleted	接続を削除しました
+@msg	“{name}” failed: {error}	「{name}」に失敗しました: {error}
+@msg	Moved “{name}”	「{name}」を移動しました
+@msg	Copied “{name}”	「{name}」をコピーしました
+@msg	Stop transfer	転送の停止
+@msg	{what}: done	{what}: 完了
+@msg	{what} failed: {error}	{what} に失敗しました: {error}
+@msg	Create folder “{path}”	フォルダ「{path}」の作成
+@msg	Delete “{path}”	「{path}」の削除
+@msg	Delete {items}	{items}の削除
+@msg	Rename “{from}” to “{to}”	「{from}」の名前を「{to}」に変更
+@msg	Starting…	起動中…
+@msg	Working…	処理中…
+@msg	Restarting rclone…	rclone を再起動中…
+@msg	Updating rclone with winget…	winget で rclone を更新中…
+@msg	Updating rclone…	rclone を更新中…
+@msg	Update this rclone where it was installed.	この rclone はインストール元で更新してください。
+@msg	Uninstalling rclone with winget…	winget で rclone をアンインストール中…
+@msg	Uninstalling rclone…	rclone をアンインストール中…
+@msg	Remove this rclone where it was installed.	この rclone はインストール元で削除してください。
+@msg	Starting rclone…	rclone を起動中…
+@msg	Cannot open {path}: {error}	{path} を開けません: {error}
+@msg	Finding the current rclone release…	rclone の最新リリースを確認中…
+@msg	Downloading rclone: {done} of {total}	rclone をダウンロード中: {done} / {total}
+@msg	Downloading rclone: {done}	rclone をダウンロード中: {done}
+@msg	Checking the rclone download…	rclone のダウンロードを検証中…
+@msg	Waiting for rclone to start…	rclone の起動を待っています…
+@msg	Open a connection in the active pane first.	先にアクティブなペインで接続を開いてください。
+@msg	Select one item to rename.	名前を変更する項目を 1 つ選択してください。
+@msg	rclone unavailable: {error}	rclone を利用できません: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone をアンインストールしました。別のコピーが使用されています
+@msg	rclone {version} ready	rclone {version} の準備ができました
+@msg	the rclone program set in Preferences does not exist: {path}	環境設定で指定した rclone プログラムが存在しません: {path}
+@msg	rclone is not running	rclone が実行されていません
+@msg	cannot remove {path}: {error}	{path} を削除できません: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone がインストールされていません（https://rclone.org/downloads/ またはパッケージマネージャからインストールしてください）
+@msg	rclone daemon: {error}	rclone サービス: {error}
+@msg	cannot reach rclone: {error}	rclone に接続できません: {error}
+@msg	unexpected answer from rclone: {error}	rclone から予期しない応答: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	「{name}」のパスワードは rclone の設定に保存されています。
+@msg	General	一般
+@msg	Modules	モジュール
+@msg	The interface language and how the file panes behave.	表示言語とファイルペインの動作。
+@msg	How Cyberdog looks.	Cyberdog の見た目。
+@msg	The programs Cyberdog works with.	Cyberdog が連携するプログラム。
+@msg	Discard Changes	変更を破棄
+@msg	Keep Editing	編集を続ける
+@msg	Apply and Close	適用して閉じる
+@msg	Close	閉じる
+@msg	Apply	適用
+@msg	Preferences	環境設定
+@msg	Your changes are not applied.	変更はまだ適用されていません。
+@msg	Search settings	設定を検索
+@msg	No setting matches.	一致する設定はありません。
+@msg	Interface	インターフェイス
+@msg	Automatic ({language})	自動（{language}）
+@msg	Automatic follows the language of the operating system.	「自動」はオペレーティングシステムの言語に従います。
+@msg	File panes	ファイルペイン
+@msg	Hidden files	隠しファイル
+@msg	Show hidden files	隠しファイルを表示
+@msg	Files whose names start with a dot, and files the system marks hidden.	名前がドットで始まるファイルと、システムが隠しファイルに指定したファイル。
+@msg	Show the transfer queue	転送キューを表示
+@msg	Copies and moves with their progress, under the panes.	コピーと移動の進行状況を、ペインの下に表示します。
+@msg	Theme	テーマ
+@msg	Match System follows the light or dark setting of the operating system.	「システムに合わせる」はオペレーティングシステムのライト／ダーク設定に従います。
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	クラウドストレージやリモートサーバに接続します。これがないと、Cyberdog はローカルファイルのみを表示します。
+@msg	Status	状態
+@msg	Program	プログラム
+@msg	Configuration file	設定ファイル
+@msg	Empty: found automatically.	空欄: 自動的に検出します。
+@msg	Empty: rclone's own default.	空欄: rclone の既定値を使います。
+@msg	In use: “{path}”	使用中: 「{path}」
+@msg	Running · {version} · {connections}	実行中 · {version} · {connections}
+@msg	Not installed	未インストール
+@msg	Not running	停止中
+@msg	Uninstall rclone? Connections stay in the configuration file.	rclone をアンインストールしますか？接続は設定ファイルに残ります。
+@msg	Uninstall	アンインストール
+@msg	Cancel	キャンセル
+@msg	Install with winget	winget でインストール
+@msg	Download from rclone.org	rclone.org からダウンロード
+@msg	Start	起動
+@msg	Update	更新
+@msg	Uninstall…	アンインストール…
+@msg	Automatic	自動
+@msg	Graphics	グラフィックス
+@msg	Takes effect when Cyberdog starts again.	Cyberdog の次回起動時に反映されます。
+@msg	Open	開く
+@msg	Create	作成
+@msg	Create a folder in {path}	{path} にフォルダを作成
+@msg	Folder name	フォルダ名
+@msg	New name for “{name}”	「{name}」の新しい名前
+@msg	Delete the folder “{name}” and everything in it?	フォルダ「{name}」とその中身をすべて削除しますか？
+@msg	Delete “{name}”?	「{name}」を削除しますか？
+@msg	Delete {items}? Folders are deleted with everything in them.	{items}を削除しますか？フォルダは中身ごと削除されます。
+@msg	This cannot be undone.	この操作は取り消せません。
+@msg	Delete Connection	接続を削除
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	接続「{name}」を rclone の設定から削除しますか？接続先のファイルには影響しません。
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog は winget（Windows パッケージ マネージャー）でインストールします。その際、rclone パッケージと winget ソースの使用許諾に同意します。失敗した場合は、代わりに rclone.org から最新リリースをダウンロードし、リリースの SHA256 チェックサムで検証します。
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog は rclone.org から最新リリースをダウンロードし、リリースの SHA256 チェックサムで検証します。
+@msg	Install rclone	rclone をインストール
+@msg	OK	OK
+@msg	Install it now?	今すぐインストールしますか？
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog はすべての接続（SFTP、S3、Google Drive など）に rclone を使います。ローカルフォルダは rclone なしでも使えます。
+@msg	New Connection	新しい接続
+@msg	Loading the list of services from rclone…	rclone からサービス一覧を読み込み中…
+@msg	Service	サービス
+@msg	Simple	基本
+@msg	Advanced	詳細
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	このサービスは Web ブラウザでサインインします。「接続」を押してください。うまくいかない場合は、ターミナルで「rclone config」を一度実行すると、接続がここに表示されます。
+@msg	Nothing to set up: press Connect.	設定は不要です。「接続」を押してください。
+@msg	URL	URL
+@msg	This service has no other settings.	このサービスにはほかの設定はありません。
+@msg	Save password in the system keyring	パスワードをシステムのキーリングに保存
+@msg	Passwords and keys are stored in the system keyring.	パスワードとキーはシステムのキーリングに保存されます。
+@msg	Passwords and keys are kept for this session only and asked again next time.	パスワードとキーはこのセッションの間だけ保持され、次回もう一度入力を求められます。
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	接続の名前には、文字、数字、「-」「_」「.」を使ってください。
+@msg	A connection named “{name}” already exists.	「{name}」という名前の接続はすでに存在します。
+@msg	Pick a service.	サービスを選択してください。
+@msg	“{label}” is required.	「{label}」は必須です。
+@msg	Password Needed	パスワードが必要です
+@msg	Enter the credentials for “{name}”.	「{name}」の認証情報を入力してください。
+@msg	Save in the system keyring	システムのキーリングに保存
+@msg	Server	サーバ
+@msg	Port	ポート
+@msg	Username	ユーザ名
+@msg	Password	パスワード
+@msg	SSH key file	SSH 鍵ファイル
+@msg	Explicit TLS (FTPES)	明示的 TLS（FTPES）
+@msg	Domain	ドメイン
+@msg	Vendor	ベンダー
+@msg	Provider	プロバイダ
+@msg	Access key ID	アクセスキー ID
+@msg	Secret access key	シークレットアクセスキー
+@msg	Region	リージョン
+@msg	Endpoint	エンドポイント
+@msg	Key ID	キー ID
+@msg	Application key	アプリケーションキー
+@msg	Storage account	ストレージアカウント
+@msg	Access key	アクセスキー
+@msg	Auth URL	認証 URL
+@msg	API key / password	API キー／パスワード
+@msg	Tenant	テナント
+	Cancel	キャンセル
+	OK	OK
+	Close	閉じる
+	Columns	列
+	Search	検索
+	Clear	消去
+	Apply	適用
+	Delete	削除
+	Yes	はい
+	No	いいえ
+@msg	Update Available	アップデートがあります
+@msg	Update Installed	アップデートをインストールしました
+@msg	Update Failed	アップデートに失敗しました
+@msg	Release Notes	リリースノート
+@msg	Skip This Version	このバージョンをスキップ
+@msg	Later	後で
+@msg	Download and Install	ダウンロードしてインストール
+@msg	Hide	隠す
+@msg	Restart Now	今すぐ再起動
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} が利用できます。現在のバージョンは {current} です。
+@msg	This copy is updated by another tool. Update it with “{how}”.	このコピーは別のツールで更新されます。「{how}」で更新してください。
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog が GitHub からダウンロードして検証し、準備ができたら再起動します。
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} をインストールしました。使い始めるには Cyberdog を再起動してください。
+@msg	The update could not be installed: {error}	アップデートをインストールできませんでした: {error}
+@msg	Downloading Cyberdog…	Cyberdog をダウンロード中…
+@msg	Downloading Cyberdog: {done} of {total}	Cyberdog をダウンロード中: {done} / {total}
+@msg	Downloading Cyberdog: {done}	Cyberdog をダウンロード中: {done}
+@msg	Checking the download…	ダウンロードを検証中…
+@msg	Checking for updates…	アップデートを確認中…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} は最新バージョンです。
+@msg	Cannot check for updates: {error}	アップデートを確認できません: {error}
+@msg	no release of {repo} has been published yet	{repo} のリリースはまだ公開されていません
+@msg	GitHub API rate limit reached; try again later	GitHub API の制限に達しました。後でもう一度お試しください
+@msg	cannot reach GitHub: {error}	GitHub に接続できません: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	{archive} のチェックサムが一致しません。何も変更されていません
+@msg	there is no prebuilt Cyberdog for this platform	このプラットフォーム向けのビルド済み Cyberdog はありません
+@msg	Updates	アップデート
+@msg	Check for updates when Cyberdog starts	Cyberdog の起動時にアップデートを確認
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	バージョン {version}。Cyberdog は GitHub で新しいリリースを探します。
+@msg	Check Now	今すぐ確認
+@msg	Preview	プレビュー
+@msg	Show in File Manager	ファイルマネージャーで表示
+@msg	Open Folder in File Manager	フォルダをファイルマネージャーで開く
+@msg	Copy Path	パスをコピー
+@msg	Properties…	プロパティ…
+@msg	Folder Properties…	フォルダのプロパティ…
+@msg	Properties	プロパティ
+@msg	Save	保存
+@msg	Open in App	アプリで開く
+@msg	Text	テキスト
+@msg	This file is not text. Open it in its app to see it.	このファイルはテキストではありません。対応するアプリで開いてください。
+@msg	Cannot read this file: {error}	このファイルを読み取れません: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	この大きなファイルは先頭部分のみ表示しています。ここでは編集できません。
+@msg	Files on a connection are shown read-only.	接続上のファイルは読み取り専用で表示されます。
+@msg	Changed — Save writes it to the file.	変更あり — 保存するとファイルに書き込まれます。
+@msg	Created	作成日時
+@msg	Accessed	アクセス日時
+@msg	Link to	リンク先
+@msg	Permissions	アクセス権
+@msg	Owner	所有者
+@msg	Read-only	読み取り専用
+@msg	Items	項目
+@msg	Counting…	集計中…
+@msg	Unknown	不明
+@msg	Cannot count: {error}	集計できません: {error}
+@msg	{size} ({bytes} bytes)	{size}（{bytes} バイト）
+@msg	{size} ({bytes} bytes) in {files}	{size}（{bytes} バイト）、{files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	転送はありません。ファイルを反対側のペインにドラッグするか、選択して F6 キーでコピーします。
+@msg	Remove from List	リストから削除
+@msg	Show in Folder	フォルダで表示
+@msg	Copy · {from} → {to}	コピー · {from} → {to}
+@msg	Move · {from} → {to}	移動 · {from} → {to}
+@msg	Started {time}	開始 {time}
+@msg	{start} · took {duration}	{start} · 所要時間 {duration}
+@msg	Select a file to open.	開くファイルを選択してください。
+@msg	Downloading “{name}” to open it…	「{name}」を開くためにダウンロードしています…
+@msg	Cannot open the file: {error}	ファイルを開けません: {error}
+@msg	Select one file to preview.	プレビューするファイルを 1 つ選択してください。
+@msg	Select a file to preview.	プレビューするファイルを選択してください。
+@msg	Only files on this computer can be shown in the file manager.	ファイルマネージャーで表示できるのはこのコンピューター上のファイルのみです。
+@msg	Path copied	パスをコピーしました
+@msg	Save “{name}”	「{name}」を保存
+@msg	Parent folder	親フォルダ
+@msg	Home or root folder	ホームまたはルートフォルダ
+@msg	Tabs	タブ
+@msg	Categories	カテゴリ
+@msg	Category	カテゴリ
+@msg	Check for Updates…	アップデートを確認…
+@msg	Show Preview	プレビューを表示
+@msg	Cannot preview this file: {error}	プレビューできません: {error}
+@msg	This file is larger than {size}.	このファイルは {size} を超えています。
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	画像は {width} × {height} です。プレビューは {max_width} × {max_height} までの画像を表示します。
+@msg	Unknown image format	不明な画像形式
+@msg	Grayscale	グレースケール
+@msg	Grayscale with alpha	アルファ付きグレースケール
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	インデックス
+@msg	{n} bits per channel	チャンネルあたり {n} ビット
+@msg	Vector image	ベクター画像
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	サーバーがこのファイルのサイズを返さないため、プレビュー用にダウンロードしません。
+@msg	Files on a connection are previewed up to {size}.	接続上のファイルは {size} までプレビューします。
+@msg	Open With	このアプリで開く
+@msg	Open With…	このアプリで開く…
+@msg	No apps for this kind of file	この種類のファイルを開けるアプリはありません
+@msg	{name} (default)	{name}（既定）
+@msg	{app} is no longer installed	{app} はインストールされていません
+@msg	Extract Here	ここに展開
+@msg	Extract to Folder	フォルダに展開
+@msg	Select an archive to extract.	展開するアーカイブを選択してください。
+@msg	RAR archives can be read but not changed.	RAR アーカイブは読み取りのみで変更できません。
+@msg	Encrypted archives are not supported.	暗号化されたアーカイブには対応していません。
+@msg	Archives	アーカイブ
+@msg	Open archives like folders	アーカイブをフォルダのように開く
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ZIP、TAR、7z、RAR ファイルをパネル内で開き、フォルダのように閲覧・変更できます。オフにすると、システムのアプリで開きます。
+@msg	Synchronize Folders…	フォルダを同期…
+@msg	Synchronize Folders	フォルダを同期
+@msg	Synchronize	同期
+@msg	Swap Direction	方向を入れ替え
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	宛先を元と同じにします。新しいものや変更されたものをコピーし、元にないものを削除します。
+@msg	Comparing the folders…	フォルダを比較しています…
+@msg	Cannot compare the folders: {error}	フォルダを比較できません: {error}
+@msg	The folders are already the same.	フォルダはすでに同じです。
+@msgplural	{n} file to copy|{n} files to copy	コピー {n} 件
+@msgplural	{n} file to replace|{n} files to replace	置き換え {n} 件
+@msgplural	{n} file to delete|{n} files to delete	削除 {n} 件
+@msg	{n} unchanged	変更なし {n} 件
+@msg	…and {n} more	…ほか {n} 件
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} 件のファイルを比較できませんでした。
+@msg	Files only in the destination are deleted. This cannot be undone.	宛先にしかないファイルは削除されます。元に戻せません。
+@msg	Sync · {from} → {to}	同期 · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	アーカイブ内のフォルダは同期できません。
+@msg	The two folders are the same folder.	2 つのフォルダは同じフォルダです。
+@msg	One folder is inside the other; they cannot be synchronized.	一方のフォルダがもう一方の中にあるため、同期できません。
+@msg	Dimensions	寸法
+@msg	Colors	色
+@msg	{bits}-bit	{bits} ビット
+@msg	From	元
+@msg	To	宛先
+@msg	New folder	新しいフォルダ
+@msg	New name	新しい名前
+@msg	In {path}	場所: {path}
+@msg	Enter a name.	名前を入力してください。
+@msg	“.” and “..” cannot be used as names.	「.」と「..」は名前に使えません。
+@msg	A name cannot contain “/”.	名前に「/」は使えません。
+@msg	The name is too long: most disks allow at most 255 bytes.	名前が長すぎます。ほとんどのディスクでは 255 バイトまでです。
+@msg	“{name}” already exists here.	「{name}」はすでにここにあります。
+@msg	Windows does not allow these characters in names: {chars}	Windows では名前に次の文字を使えません: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	名前に目に見えない制御文字が含まれています。多くのアプリや Windows では使えません。
+@msg	Windows does not allow a name to end with a dot or a space.	Windows では名前の末尾にピリオドや空白を使えません。
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	「{name}」は Windows の予約名です。そのようなファイルは Windows で開けません。
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	ここには大文字と小文字だけが違う項目があります。Windows と macOS では同じ名前として扱われます。
+@msg	Names starting with a dot are hidden on Linux and macOS.	ピリオドで始まる名前は Linux と macOS で非表示になります。
+@msg	New Archive	新しいアーカイブ
+@msg	New archive	新しいアーカイブ
+@msg	Add to Archive	アーカイブに追加
+@msg	Archive	アーカイブ
+@msg	Archive name	アーカイブ名
+@msg	With “{name}”	「{name}」を含む
+@msg	With {items}	{items}を含む
+@msg	End the name with an archive extension: {exts}	名前の末尾をアーカイブの拡張子にしてください: {exts}
+@msg	Create archive “{name}”	アーカイブ「{name}」を作成
+@msg	Creating “{name}”…	「{name}」を作成しています…
+@msg	Select the files to add to an archive.	アーカイブに追加するファイルを選択してください。
+@msg	New File…	新しいファイル…
+@msg	New File	新しいファイル
+@msg	New file	新しいファイル
+@msg	File name	ファイル名
+@msg	Create file “{name}”	ファイル「{name}」を作成
+@msg	{format} archive	{format} アーカイブ
+@msg	Undo	元に戻す
+@msg	Redo	やり直す
+@msg	Cut	切り取り
+@msg	Paste	貼り付け
+@msg	Find	検索
+@msg	Replace	置換
+@msg	Replace with	置換後
+@msg	Replace All	すべて置換
+@msg	Match case	大文字と小文字を区別
+@msg	Next	次へ
+@msg	Go to Line	行へ移動
+@msg	Line	行
+@msg	No such line	その行はありません
+@msg	Not found	見つかりません
+@msg	{n} replaced	{n} 件置換
+@msg	{n} selected	{n} 選択
+@msg	{n} selected ({lines} lines)	{n} 選択 ({lines} 行)
+@msg	Toggle Comment	コメントの切り替え
+@msg	This file has no line comments	このファイルには行コメントがありません
+@msg	Indent	インデント
+@msg	Outdent	インデント解除
+@msg	Format Document	ドキュメントのフォーマット
+@msg	Nothing to format	フォーマットするものがありません
+@msg	Wrap Lines	行を折り返す
+@msg	Line Numbers	行番号
+@msg	Ln	行
+@msg	Col	列
+@msg	lines	行
+@msg	Spaces	スペース
+@msg	with BOM	BOM 付き
+@msg	Unix, Linux and macOS	Unix、Linux、macOS
+@msg	Classic Mac	旧 Mac OS
+@msg	Western Europe	西ヨーロッパ
+@msg	Central Europe	中央ヨーロッパ
+@msg	Romania	ルーマニア
+@msg	South-Eastern Europe	南東ヨーロッパ
+@msg	Turkey	トルコ
+@msg	Greece	ギリシャ
+@msg	Russia	ロシア
+@msg	Ukraine	ウクライナ
+@msg	Baltic	バルト
+@msg	Nordic	北欧
+@msg	Celtic	ケルト
+@msg	Arabic	アラビア語
+@msg	Hebrew	ヘブライ語
+@msg	Thailand	タイ
+@msg	Vietnam	ベトナム
+@msg	China	中国
+@msg	Taiwan and Hong Kong	台湾と香港
+@msg	Japan	日本
+@msg	Korea	韓国
+@msg	Unsaved changes	未保存の変更
+@msg	Synchronized “{name}”	「{name}」を同期しました
+@msg	The folder is deleted with everything in it. This cannot be undone.	フォルダは中身ごと削除されます。元に戻せません。
+@msg	Folders are deleted with everything in them. This cannot be undone.	フォルダは中身ごと削除されます。元に戻せません。
+@msg	Error	エラー
+@msg	Information	情報
+@msg	Version {version}	バージョン {version}
+@msg	Authors	作成者
+@msg	License	ライセンス
+@msg	Website	Web サイト
+@msg	Date and time	日付と時刻
+@msg	Custom…	カスタム…
+@msg	Day.Month.Year	日.月.年
+@msg	Day/Month/Year	日/月/年
+@msg	Month/Day/Year, 12-hour	月/日/年、12 時間制
+@msg	Day, month name, year	日、月名、年
+@msg	Pattern	パターン
+@msg	This pattern cannot be read.	このパターンは読み取れません。
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	「{sample}」と表示されます。%d 日、%m 月、%Y 年、%H:%M 時刻、12 時間制は %I と %p。
+@msg	Automatic follows the region settings of the operating system.	「自動」はオペレーティング システムの地域設定に従います。
+@msg	Edit the path	パスを編集
+@msg	Edit the search	検索を編集
+@msg	Common places	よく使う場所
+@msg	Folders above	上位のフォルダー
+@msg	Folders in it	中のフォルダー
+@msg	Folders	フォルダー
+@msg	No folders	フォルダーはありません
+@msg	Recent places	最近の場所
+@msg	No recent places	最近の場所はありません
+@msg	Edit Path	パスを編集
+@msg	Desktop	デスクトップ
+@msg	Documents	ドキュメント
+@msg	Downloads	ダウンロード
+@msg	Pictures	ピクチャ
+@msg	Music	ミュージック
+@msg	Videos	ビデオ
+@msg	Search {place}	{place} を検索
+@msg	Searching…	検索中…
+@msg	Nothing found	見つかりませんでした
+@msg	In folder	場所
+@msg	Search does not look inside archives.	アーカイブの中は検索しません。
+@msg	Showing the first {count} items found.	見つかった最初の {count} 項目を表示しています。
+@msgplural	{n} item found|{n} items found	{n} 項目が見つかりました
+@msg	All buckets	すべてのバケット
+@msg	Bucket	バケット
+@msg	Open Cyberdog	Cyberdog を開く
+@msg	Check for updates	アップデートを確認
+@msg	Keep running in the tray when the window is closed	ウィンドウを閉じてもトレイで実行を続ける
+@msg	Closing the window hides it; the tray icon opens it again.	ウィンドウを閉じると非表示になり、トレイアイコンで再び開けます。
+@msg	Done	完了

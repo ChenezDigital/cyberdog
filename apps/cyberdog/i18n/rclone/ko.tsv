@@ -1,0 +1,1120 @@
+# rclone's option labels and help in 한국어, for the New Connection dialog. Embedded after ko.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	원격
+	Description	설명
+	Namenode	NameNode
+	Service principal name	서비스 주체 이름
+	Data transfer protection	데이터 전송 보호
+	Encoding	인코딩
+	Nounc	UNC 사용 안 함
+	Copy links	링크 복사
+	Links	링크
+	Skip links	링크 건너뛰기
+	Skip specials	특수 파일 건너뛰기
+	Zero size links	크기가 0인 링크
+	Unicode normalization	유니코드 정규화
+	No check updated	변경 확인 안 함
+	One file system	단일 파일 시스템
+	Case sensitive	대소문자 구분
+	Case insensitive	대소문자 구분 안 함
+	No clone	복제 안 함
+	No preallocate	미리 할당 안 함
+	No sparse	스파스 파일 사용 안 함
+	No set modtime	수정 시간 설정 안 함
+	Metadata restore special bits	메타데이터에서 특수 비트 복원
+	Fatal if no space	공간 부족 시 중단
+	Time type	시간 종류
+	Hashes	해시
+	Access grant	액세스 권한 부여
+	Satellite address	위성 주소
+	Api key	API 키
+	Passphrase	암호 구문
+	Cloud name	클라우드 이름
+	Api secret	API 비밀
+	Upload prefix	업로드 접두사
+	Upload preset	업로드 사전 설정
+	Eventually consistent delay	일관성 대기 시간
+	Adjust media files extensions	미디어 파일 확장자 조정
+	Media extensions	미디어 확장자
+	Doi	DOI
+	Doi resolver api url	DOI 리졸버 API URL
+	Workspace id	작업 공간 ID
+	Api url	API URL
+	Upload concurrency	동시 업로드
+	Shared folder	공유 폴더
+	File password	파일 암호
+	Folder password	폴더 암호
+	Cdn	CDN
+	Url	URL
+	Root folder id	루트 폴더 ID
+	Permanent token	영구 토큰
+	Token	토큰
+	Token expiry	토큰 만료
+	Version	버전
+	Site	사이트
+	Host	호스트
+	User	사용자
+	Pass	암호
+	Tls	TLS
+	Explicit tls	명시적 TLS
+	Concurrency	동시성
+	No check certificate	인증서 확인 안 함
+	Disable epsv	EPSV 사용 안 함
+	Disable mlsd	MLSD 사용 안 함
+	Disable utf8	UTF-8 사용 안 함
+	Writing mdtm	MDTM 쓰기
+	Force list hidden	숨김 항목 나열
+	Idle timeout	유휴 시간 제한
+	Close timeout	닫기 시간 제한
+	Tls cache size	TLS 캐시 크기
+	Disable tls13	TLS 1.3 사용 안 함
+	Allow insecure tls ciphers	안전하지 않은 TLS 암호 허용
+	Shut timeout	종료 시간 제한
+	Ask password	암호 묻기
+	Socks proxy	SOCKS 프록시
+	Http proxy	HTTP 프록시
+	No check upload	업로드 확인 안 함
+	Headers	헤더
+	No slash	슬래시 없음
+	No head	HEAD 없음
+	No head size	HEAD 없이 크기
+	No head time	HEAD 없이 시간
+	No escape	이스케이프 안 함
+	Public key	공개 키
+	Private key	개인 키
+	Only signed	서명된 것만
+	Versions	버전
+	Upload tags	업로드 태그
+	Access key id	액세스 키 ID
+	Front endpoint	프런트엔드 엔드포인트
+	Item metadata	항목 메타데이터
+	Item derive	항목 파생
+	Disable checksum	체크섬 사용 안 함
+	Wait archive	보관 대기
+	Mountid	마운트 ID
+	Setmtime	수정 시간 설정
+	2fa	2FA
+	Session id	세션 ID
+	Master key	마스터 키
+	Debug	디버그
+	Hard delete	영구 삭제
+	Use https	HTTPS 사용
+	Mailbox password	메일함 암호
+	Otp secret key	OTP 비밀 키
+	Client uid	클라이언트 UID
+	Client access token	클라이언트 액세스 토큰
+	Client refresh token	클라이언트 새로 고침 토큰
+	Client salted key pass	클라이언트 솔트 키 암호
+	Original file size	원래 파일 크기
+	App version	앱 버전
+	Replace existing draft	기존 초안 바꾸기
+	Enable caching	캐시 사용
+	Library	라이브러리
+	Library key	라이브러리 키
+	Create library	라이브러리 만들기
+	Auth token	인증 토큰
+	Key pem	PEM 키
+	Key file	키 파일
+	Key file pass	키 파일 암호
+	Pubkey	공개 키
+	Pubkey file	공개 키 파일
+	Known hosts file	known_hosts 파일
+	Pin host key	호스트 키 고정
+	Host keys	호스트 키
+	Key use agent	에이전트로 키 사용
+	Use insecure cipher	안전하지 않은 암호 사용
+	Disable hashcheck	해시 확인 사용 안 함
+	Path override	경로 재정의
+	Set modtime	수정 시간 설정
+	Shell type	셸 종류
+	Md5sum command	MD5 명령
+	Sha1sum command	SHA-1 명령
+	Crc32sum command	CRC-32 명령
+	Sha256sum command	SHA-256 명령
+	Blake3sum command	BLAKE3 명령
+	Xxh3sum command	XXH3 명령
+	Xxh128sum command	XXH128 명령
+	Subsystem	하위 시스템
+	Server command	서버 명령
+	Use fstat	fstat 사용
+	Disable concurrent reads	동시 읽기 사용 안 함
+	Disable concurrent writes	동시 쓰기 사용 안 함
+	Multithread upload	다중 스레드 업로드
+	Chunk size	청크 크기
+	Connections	연결
+	Set env	환경 변수
+	Ciphers	암호화 방식
+	Key exchange	키 교환
+	Macs	MAC
+	Host key algorithms	호스트 키 알고리즘
+	Ssh	SSH
+	Copy is hardlink	하드 링크로 복사
+	Api password	API 암호
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	워크스테이션
+	Use kerberos	Kerberos 사용
+	Hide special share	특수 공유 숨기기
+	Kerberos ccache	Kerberos 캐시
+	App token	앱 토큰
+	Root folder slug	루트 폴더 슬러그
+	List page size	목록 페이지 크기
+	Account	계정
+	Env auth	환경으로 인증
+	Key	키
+	Sas url	SAS URL
+	Connection string	연결 문자열
+	Client id	클라이언트 ID
+	Client secret	클라이언트 비밀
+	Client certificate path	클라이언트 인증서 경로
+	Client certificate password	클라이언트 인증서 암호
+	Client send certificate chain	인증서 체인 보내기
+	Service principal file	서비스 주체 파일
+	Disable instance discovery	인스턴스 검색 사용 안 함
+	Use msi	MSI 사용
+	Msi object id	MSI 개체 ID
+	Msi client id	MSI 클라이언트 ID
+	Msi mi res id	MSI 리소스 ID
+	Use emulator	에뮬레이터 사용
+	Use az	az 사용
+	Share name	공유 이름
+	Max stream size	최대 스트림 크기
+	Filename encryption	파일 이름 암호화
+	Directory name encryption	디렉터리 이름 암호화
+	Password2	암호 2
+	Server side across configs	구성 간 서버 측 처리
+	Show mapping	매핑 표시
+	No data encryption	데이터 암호화 안 함
+	Pass bad blocks	불량 블록 통과
+	Strict names	엄격한 이름
+	Filename encoding	파일 이름 인코딩
+	Suffix	접미사
+	Email	이메일
+	Master keys	마스터 키
+	Auth version	인증 버전
+	Base folder uuid	기본 폴더 UUID
+	Access token	액세스 토큰
+	Account id	계정 ID
+	List chunk	목록 청크
+	Apple id	Apple ID
+	Trust token	신뢰 토큰
+	Cookies	쿠키
+	Discard	버리기
+	Protocol	프로토콜
+	Secret	비밀
+	Zone	영역
+	Connection retries	연결 재시도
+	Upload cutoff	업로드 임계값
+	Bearer token	Bearer 토큰
+	Bearer token command	Bearer 토큰 명령
+	Pacer min sleep	호출 간 최소 대기
+	Nextcloud chunk size	Nextcloud 청크 크기
+	Owncloud exclude shares	ownCloud 공유 제외
+	Owncloud exclude mounts	ownCloud 마운트 제외
+	Unix socket	Unix 소켓
+	Auth redirect	리디렉션 시 인증
+	Copy cutoff	복사 임계값
+	Copy concurrency	복사 동시성
+	Copy total concurrency	전체 복사 동시성
+	Use copy blob	Copy Blob 사용
+	Use arrow list	Arrow 목록 사용
+	List parallelism	목록 병렬 처리
+	Access tier	액세스 계층
+	Archive tier delete	보관 계층 삭제
+	Memory pool flush time	메모리 풀 비우기 간격
+	Memory pool use mmap	메모리 풀에서 mmap
+	Public access	공개 액세스
+	Directory markers	디렉터리 표식
+	Hns	HNS
+	No check container	컨테이너 확인 안 함
+	No head object	개체에 HEAD 안 함
+	Delete snapshots	스냅샷 삭제
+	Decompress	압축 해제
+	Web token	웹 토큰
+	Access	액세스
+	Effective upload time	유효 업로드 시간
+	Minimal chunk size	최소 청크 크기
+	Maximal summary chunk size	최대 청크 합계 크기
+	Skip project folders	프로젝트 폴더 건너뛰기
+	Drive id	드라이브 ID
+	Max upload parts	최대 업로드 파트 수
+	Test mode	테스트 모드
+	Version at	특정 시점 버전
+	Download url	다운로드 URL
+	Download auth duration	다운로드 권한 기간
+	Lifecycle	수명 주기
+	Sse customer algorithm	SSE 고객 키 알고리즘
+	Sse customer key	SSE 고객 키
+	Sse customer key base64	SSE 고객 키(Base64)
+	Sse customer key md5	SSE 고객 키 MD5
+	Plex url	Plex URL
+	Plex username	Plex 사용자 이름
+	Plex password	Plex 암호
+	Plex token	Plex 토큰
+	Plex insecure	Plex 보안 확인 안 함
+	Info age	정보 유효 기간
+	Chunk total size	청크 전체 크기
+	Db path	데이터베이스 경로
+	Chunk path	청크 경로
+	Db purge	데이터베이스 비우기
+	Chunk clean interval	청크 정리 간격
+	Read retries	읽기 재시도
+	Workers	작업자
+	Chunk no memory	메모리 없는 청크
+	Rps	초당 요청 수
+	Writes	쓰기
+	Tmp upload path	임시 업로드 경로
+	Tmp wait time	임시 대기 시간
+	Db wait time	데이터베이스 대기 시간
+	Name format	이름 형식
+	Start from	시작 번호
+	Meta format	메타데이터 형식
+	Hash type	해시 종류
+	Fail hard	오류 시 중단
+	Transactions	트랜잭션
+	Upstreams	업스트림
+	Max age	최대 보관 기간
+	Auto size	자동 크기
+	Namespace	네임스페이스
+	Compartment	구획
+	Config file	구성 파일
+	Config profile	구성 프로필
+	Storage tier	스토리지 계층
+	Copy timeout	복사 시간 제한
+	Leave parts on error	오류 시 파트 유지
+	Attempt resume upload	업로드 재개 시도
+	No check bucket	버킷 확인 안 함
+	Sse customer key file	SSE 고객 키 파일
+	Sse customer key sha256	SSE 고객 키 SHA256
+	Sse kms key id	SSE KMS 키 ID
+	Location constraint	위치 제약
+	Acl	ACL
+	Bucket acl	버킷 ACL
+	Requester pays	요청자 지불
+	Server side encryption	서버 측 암호화
+	Storage class	스토리지 클래스
+	Shared credentials file	공유 자격 증명 파일
+	Profile	프로필
+	Session token	세션 토큰
+	Role arn	역할 ARN
+	Role session name	역할 세션 이름
+	Role session duration	역할 세션 기간
+	Role external id	역할 외부 ID
+	Force path style	경로 방식 강제
+	V2 auth	V2 인증
+	Use dual stack	듀얼 스택 사용
+	Use accelerate endpoint	가속 엔드포인트 사용
+	Use arn region	ARN 리전 사용
+	List version	목록 버전
+	List url encode	목록 URL 인코딩
+	Disable http2	HTTP/2 사용 안 함
+	Use multipart etag	멀티파트 ETag 사용
+	Use unsigned payload	서명되지 않은 페이로드 사용
+	Use presigned request	미리 서명된 요청 사용
+	Use data integrity protections	데이터 무결성 보호 사용
+	Version deleted	삭제된 버전
+	Might gzip	gzip 가능성
+	Use accept encoding gzip	Accept-Encoding gzip 사용
+	No system metadata	시스템 메타데이터 없음
+	Sts endpoint	STS 엔드포인트
+	Use already exists	"이미 있음" 사용
+	Use multipart uploads	멀티파트 업로드 사용
+	List versions oldest first	오래된 버전부터
+	Use x id	x-id 사용
+	Sign accept encoding	Accept-Encoding 서명
+	Directory bucket	디렉터리 버킷
+	Sdk log mode	SDK 로그 모드
+	Ibm api key	IBM API 키
+	Ibm resource instance id	IBM 리소스 인스턴스 ID
+	Ibm iam endpoint	IBM IAM 엔드포인트
+	Object lock mode	Object Lock 모드
+	Object lock retain until date	Object Lock 보존 기한
+	Object lock legal hold status	Object Lock 법적 보존 상태
+	Bypass governance retention	거버넌스 보존 우회
+	Bucket object lock enabled	버킷 Object Lock 사용
+	Object lock set after upload	업로드 후 Object Lock 설정
+	Object lock supported	Object Lock 지원
+	App id	앱 ID
+	Private access key	개인 액세스 키
+	Refresh token	새로 고침 토큰
+	Authorization	권한 부여
+	Authorization expiry	권한 만료
+	Root id	루트 ID
+	Deleted id	삭제 항목 ID
+	Auth	인증
+	User id	사용자 ID
+	Tenant id	테넌트 ID
+	Tenant domain	테넌트 도메인
+	Storage url	스토리지 URL
+	Application credential id	애플리케이션 자격 증명 ID
+	Application credential name	애플리케이션 자격 증명 이름
+	Application credential secret	애플리케이션 자격 증명 비밀
+	Endpoint type	엔드포인트 종류
+	Storage policy	스토리지 정책
+	Fetch until empty page	빈 페이지까지 가져오기
+	Partial page fetch threshold	부분 페이지 임계값
+	No chunk	나누지 않음
+	No large objects	대형 개체 없음
+	Use segments container	세그먼트 컨테이너 사용
+	Action policy	작업 정책
+	Create policy	생성 정책
+	Search policy	검색 정책
+	Cache time	캐시 시간
+	Min free space	최소 여유 공간
+	Mode	모드
+	Level	수준
+	Ram cache limit	RAM 캐시 한도
+	Auth url	인증 URL
+	Token url	토큰 URL
+	Client credentials	클라이언트 자격 증명
+	Impersonate	가장
+	Impersonate admin	관리자로 가장
+	Shared files	공유 파일
+	Shared folders	공유 폴더
+	Skip shared folders	공유 폴더 건너뛰기
+	Skip unowned folders	다른 사람 폴더 건너뛰기
+	Root namespace	루트 네임스페이스
+	Export formats	내보내기 형식
+	Skip exports	내보내기 건너뛰기
+	Show all exports	모든 내보내기 표시
+	Batch mode	일괄 처리 모드
+	Batch size	일괄 처리 크기
+	Batch timeout	일괄 처리 시간 제한
+	Batch commit timeout	일괄 커밋 시간 제한
+	Read only	읽기 전용
+	Read size	크기 읽기
+	Start year	시작 연도
+	Include archived	보관된 항목 포함
+	Proxy	프록시
+	Scope access	액세스 범위
+	Scope role	역할 범위
+	Root prefix	루트 접두사
+	Disable fetching member count	구성원 수 가져오지 않음
+	Mnemonic	니모닉
+	Skip hash validation	해시 검증 건너뛰기
+	Md5 memory limit	MD5 메모리 한도
+	Trashed only	휴지통만
+	Upload resume limit	업로드 재개 한도
+	No versions	버전 없음
+	Speedup enable	가속 사용
+	Speedup file patterns	가속할 파일 패턴
+	Speedup max disk	가속 최대 디스크
+	Speedup max memory	가속 최대 메모리
+	Check hash	해시 확인
+	Quirks	특수 처리
+	Tenant url	테넌트 URL
+	Tenant api version	테넌트 API 버전
+	Drive type	드라이브 종류
+	Access scopes	액세스 범위
+	Disable site permission	사이트 권한 사용 안 함
+	Expose onenote files	OneNote 파일 표시
+	Link scope	링크 범위
+	Link type	링크 종류
+	Link password	링크 암호
+	Av override	바이러스 경고 무시
+	Delta	델타
+	Metadata permissions	메타데이터의 권한
+	Hostname	호스트 이름
+	Device id	장치 ID
+	Use trash	휴지통 사용
+	No media link	미디어 링크 없음
+	Hash memory limit	해시 메모리 한도
+	Spoof ua	User-Agent 위장
+	Upload wait	업로드 후 대기
+	App folder	앱 폴더
+	Tpslimit	초당 요청 수
+	Tpslimit burst	연속 요청 수
+	List folder limit	폴더 목록 한도
+	List folder window	폴더 목록 시간 창
+	List folder burst	연속 폴더 목록 수
+	Box config file	Box 구성 파일
+	Config credentials	구성 자격 증명
+	Box sub type	Box 하위 유형
+	Commit retries	커밋 재시도
+	Owned by	소유자
+	Scope	범위
+	Service account file	서비스 계정 파일
+	Service account credentials	서비스 계정 자격 증명
+	Team drive	팀 드라이브
+	Auth owner only	내 파일만
+	Copy shortcut content	바로가기 내용 복사
+	Skip gdocs	Google Docs 건너뛰기
+	Show all gdocs	모든 Google Docs 표시
+	Skip checksum gphotos	Google 포토 체크섬 건너뛰기
+	Shared with me	공유 문서함
+	Starred only	별표 표시만
+	Formats	형식
+	Import formats	가져오기 형식
+	Allow import name change	가져올 때 이름 변경 허용
+	Use created date	만든 날짜 사용
+	Use shared date	공유 날짜 사용
+	Alternate export	대체 내보내기
+	Acknowledge abuse	악용 경고 확인
+	Keep revision forever	버전 영구 보관
+	Size as quota	크기를 할당량으로
+	V2 download min size	V2 다운로드 최소 크기
+	Pacer burst	연속 요청 수
+	Stop on upload limit	업로드 한도에서 중지
+	Stop on download limit	다운로드 한도에서 중지
+	Skip shortcuts	바로가기 건너뛰기
+	Skip dangling shortcuts	끊어진 바로가기 건너뛰기
+	Resource key	리소스 키
+	Fast list bug fix	빠른 목록 버그 수정
+	Metadata owner	메타데이터의 소유자
+	Metadata labels	메타데이터의 라벨
+	Metadata enforce expansive access	확장 액세스 규칙 적용
+	Project number	프로젝트 번호
+	User project	사용자 프로젝트
+	Anonymous	익명
+	Object acl	개체 ACL
+	Bucket policy only	버킷 정책만
+	Remote or path to alias.	별칭이 가리키는 원격 또는 경로입니다.
+	Description of the remote.	원격에 대한 설명입니다.
+	Hadoop name nodes and ports.	Hadoop NameNode와 포트입니다.
+	Hadoop user name.	Hadoop 사용자 이름입니다.
+	Kerberos service principal name for the namenode.	NameNode의 Kerberos 서비스 주체 이름입니다.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Kerberos 데이터 전송 보호: authentication|integrity|privacy.
+	The encoding for the backend.	백엔드의 인코딩입니다.
+	Disable UNC (long path names) conversion on Windows.	Windows에서 UNC(긴 경로 이름) 변환을 사용하지 않습니다.
+	Follow symlinks and copy the pointed to item.	심볼릭 링크를 따라가 가리키는 항목을 복사합니다.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	심볼릭 링크를 확장자가 ".rclonelink"인 일반 파일로 바꾸고, 그 반대도 합니다(로컬 백엔드).
+	Don't warn about skipped symlinks.	건너뛴 심볼릭 링크에 대해 경고하지 않습니다.
+	Don't warn about skipped pipes, sockets and device objects.	건너뛴 파이프, 소켓, 장치에 대해 경고하지 않습니다.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	링크의 Stat 크기를 0으로 보고 대신 내용을 읽습니다(더 이상 사용 안 함).
+	Apply unicode NFC normalization to paths and filenames.	경로와 파일 이름에 유니코드 NFC 정규화를 적용합니다.
+	Don't check to see if the files change during upload.	업로드 중 파일이 바뀌는지 확인하지 않습니다.
+	Don't cross filesystem boundaries (unix/macOS only).	파일 시스템 경계를 넘지 않습니다(Unix/macOS만).
+	Force the filesystem to report itself as case sensitive.	파일 시스템이 대소문자를 구분하는 것으로 보고하게 합니다.
+	Force the filesystem to report itself as case insensitive.	파일 시스템이 대소문자를 구분하지 않는 것으로 보고하게 합니다.
+	Disable reflink cloning for server-side copies.	서버 측 복사에서 reflink 복제를 사용하지 않습니다.
+	Disable preallocation of disk space for transferred files.	전송하는 파일의 디스크 공간 미리 할당을 사용하지 않습니다.
+	Disable sparse files for multi-thread downloads.	다중 스레드 다운로드에서 스파스 파일을 사용하지 않습니다.
+	Disable setting modtime.	수정 시간 설정을 사용하지 않습니다.
+	Restore the setuid, setgid and sticky bits from metadata.	메타데이터에서 setuid, setgid, sticky 비트를 복원합니다.
+	Make out-of-space errors fatal during transfers.	전송 중 공간 부족 오류를 치명적 오류로 처리합니다.
+	Set what kind of time is returned.	반환할 시간 종류를 설정합니다.
+	Comma separated list of supported checksum types.	지원하는 체크섬 종류 목록(쉼표로 구분)입니다.
+	Choose an authentication method.	인증 방법을 선택하세요.
+	Access grant.	액세스 권한 부여입니다.
+	Satellite address.	위성 주소입니다.
+	API key.	API 키입니다.
+	Encryption passphrase.	암호화 암호 구문입니다.
+	Cloudinary Environment Name	Cloudinary 환경 이름
+	Cloudinary API Key	Cloudinary API 키
+	Cloudinary API Secret	Cloudinary API 비밀
+	Specify the API endpoint for environments out of the US	미국 외 환경의 API 엔드포인트를 지정합니다
+	Upload Preset to select asset manipulation on upload	업로드 시 파일 처리 방식을 정하는 업로드 사전 설정
+	Wait N seconds for eventual consistency of the databases that support the backend operation	백엔드 작업을 지원하는 데이터베이스의 최종 일관성을 위해 N초 기다립니다
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary는 미디어 형식을 파일 속성으로 다루고 이름에서 제거합니다. 대부분의 파일 시스템과 다릅니다
+	Cloudinary supported media extensions	Cloudinary가 지원하는 미디어 확장자
+	The DOI or the doi.org URL.	DOI 또는 doi.org URL입니다.
+	DOI provider.	DOI 제공자입니다.
+	The URL of the DOI resolver API to use.	사용할 DOI 리졸버 API의 URL입니다.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	API 키입니다. https://dosya.dev/profile의 "API keys"에서 받으세요.
+	Your workspace ID.	작업 공간 ID입니다.
+	API base URL.	API 기본 URL입니다.
+	Concurrency for multipart uploads.	멀티파트 업로드의 동시성입니다.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	API 키입니다. https://1fichier.com/console/params.pl에서 받으세요.
+	If you want to download a shared folder, add this parameter.	공유 폴더를 다운로드하려면 이 매개변수를 추가하세요.
+	If you want to download a shared file that is password protected, add this parameter.	암호로 보호된 공유 파일을 다운로드하려면 이 매개변수를 추가하세요.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	암호로 보호된 공유 폴더의 파일을 나열하려면 이 매개변수를 추가하세요.
+	Set if you wish to use CDN download links.	CDN 다운로드 링크를 사용하려면 설정하세요.
+	URL of the Enterprise File Fabric to connect to.	연결할 Enterprise File Fabric의 URL입니다.
+	ID of the root folder.	루트 폴더의 ID입니다.
+	Permanent Authentication Token.	영구 인증 토큰입니다.
+	Session Token.	세션 토큰입니다.
+	Token expiry time.	토큰 만료 시간입니다.
+	Version read from the file fabric.	File Fabric에서 읽은 버전입니다.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	사이트 하위 도메인(예: mysite) 또는 사용자 지정 도메인(예: myfiles.customdomain.com)입니다.
+	The username used to authenticate with Files.com.	Files.com 인증에 사용할 사용자 이름입니다.
+	The password used to authenticate with Files.com.	Files.com 인증에 사용할 암호입니다.
+	The API key used to authenticate with Files.com.	Files.com 인증에 사용할 API 키입니다.
+	FTP host to connect to.	연결할 FTP 호스트입니다.
+	FTP username.	FTP 사용자 이름입니다.
+	FTP port number.	FTP 포트 번호입니다.
+	FTP password.	FTP 암호입니다.
+	Use Implicit FTPS (FTP over TLS).	암시적 FTPS(TLS를 통한 FTP)를 사용합니다.
+	Use Explicit FTPS (FTP over TLS).	명시적 FTPS(TLS를 통한 FTP)를 사용합니다.
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	FTP 동시 연결의 최대 수입니다. 0이면 무제한입니다.
+	Do not verify the TLS certificate of the server.	서버의 TLS 인증서를 확인하지 않습니다.
+	Disable using EPSV even if server advertises support.	서버가 지원해도 EPSV를 사용하지 않습니다.
+	Disable using MLSD even if server advertises support.	서버가 지원해도 MLSD를 사용하지 않습니다.
+	Disable using UTF-8 even if server advertises support.	서버가 지원해도 UTF-8을 사용하지 않습니다.
+	Use MDTM to set modification time (VsFtpd quirk)	MDTM으로 수정 시간을 설정합니다(VsFtpd 특수 처리)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	LIST -a로 숨김 파일과 폴더를 나열합니다. 이 경우 MLSD는 사용하지 않습니다.
+	Max time before closing idle connections.	유휴 연결을 닫기 전 최대 시간입니다.
+	Maximum time to wait for a response to close.	닫을 때 응답을 기다리는 최대 시간입니다.
+	Size of TLS session cache for all control and data connections.	모든 제어 및 데이터 연결의 TLS 세션 캐시 크기입니다.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	TLS 1.3을 사용하지 않습니다(TLS에 문제가 있는 FTP 서버용 우회)
+	Allow insecure TLS ciphers	안전하지 않은 TLS 암호를 허용합니다
+	Maximum time to wait for data connection closing status.	데이터 연결 종료 상태를 기다리는 최대 시간입니다.
+	Allow asking for FTP password when needed.	필요할 때 FTP 암호를 묻습니다.
+	Socks 5 proxy host.	SOCKS5 프록시 호스트입니다.
+	URL for HTTP CONNECT proxy	HTTP CONNECT 프록시의 URL
+	Don't check the upload is OK	업로드가 정상인지 확인하지 않습니다
+	URL of HTTP host to connect to.	연결할 HTTP 호스트의 URL입니다.
+	Set HTTP headers for all transactions.	모든 요청에 HTTP 헤더를 설정합니다.
+	Set this if the site doesn't end directories with /.	사이트가 디렉터리 끝에 /를 붙이지 않으면 설정하세요.
+	Don't use HEAD requests.	HEAD 요청을 사용하지 않습니다.
+	Set the reported file size for --http-no-head.	--http-no-head에 보고할 파일 크기를 설정합니다.
+	Set a default modification time for --http-no-head.	--http-no-head의 기본 수정 시간을 설정합니다.
+	Do not escape URL metacharacters in path names.	경로 이름의 URL 메타 문자를 이스케이프하지 않습니다.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io URL 엔드포인트는 [대시보드](https://imagekit.io/dashboard/developer/api-keys)에서 찾을 수 있습니다
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io 공개 키는 [대시보드](https://imagekit.io/dashboard/developer/api-keys)에서 찾을 수 있습니다
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io 개인 키는 [대시보드](https://imagekit.io/dashboard/developer/api-keys)에서 찾을 수 있습니다
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	대시보드 설정에서 `Restrict unsigned image URLs`를 구성했다면 true로 설정하세요.
+	Include old versions in directory listings.	디렉터리 목록에 이전 버전을 포함합니다.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	업로드한 파일에 붙일 태그(예: "tag1,tag2")입니다.
+	IAS3 Access Key.	IAS3 액세스 키입니다.
+	IAS3 Secret Key (password).	IAS3 비밀 키(암호)입니다.
+	IAS3 Endpoint.	IAS3 엔드포인트입니다.
+	Host of InternetArchive Frontend.	InternetArchive 프런트엔드의 호스트입니다.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	IA 항목에 설정할 메타데이터입니다. --metadata-set으로 설정하는 파일 단위 메타데이터와는 다릅니다.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	IA 항목에서 파생 작업을 실행할지 여부입니다. false이면 업로드 후 IA가 항목을 파생하지 않습니다.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	rclone이 계산한 MD5 체크섬으로 확인하도록 서버에 요청하지 않습니다.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	서버 처리 작업(특히 archive와 book_op)이 끝나기를 기다리는 시간 제한입니다.
+	Choose your storage provider.	스토리지 제공자를 선택하세요.
+	The Koofr API endpoint to use.	사용할 Koofr API 엔드포인트입니다.
+	Mount ID of the mount to use.	사용할 마운트의 ID입니다.
+	Does the backend support setting modification time.	백엔드가 수정 시간 설정을 지원하는지 여부입니다.
+	Your user name.	사용자 이름입니다.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	rclone용 암호입니다. https://app.koofr.net/app/admin/preferences/password에서 만드세요.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	rclone용 암호입니다. https://storage.rcs-rds.ro/app/admin/preferences/password에서 만드세요.
+	Your password for rclone (generate one at your service's settings page).	rclone용 암호입니다(서비스 설정 페이지에서 만드세요).
+	User name.	사용자 이름입니다.
+	Password.	암호입니다.
+	The 2FA code of your MEGA account if the account is set up with one	MEGA 계정에 설정된 경우의 2FA 코드
+	Session (internal use only)	세션(내부 전용)
+	Master key (internal use only)	마스터 키(내부 전용)
+	Output more debug from Mega.	Mega의 디버그 출력을 늘립니다.
+	Delete files permanently rather than putting them into the trash.	파일을 휴지통에 넣지 않고 영구 삭제합니다.
+	Use HTTPS for transfers.	전송에 HTTPS를 사용합니다.
+	API key for your pixeldrain account.	pixeldrain 계정의 API 키입니다.
+	Root of the filesystem to use.	사용할 파일 시스템의 루트입니다.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	연결할 API 엔드포인트입니다. 대부분의 경우 비워 두어도 됩니다
+	The username of your proton account	Proton 계정의 사용자 이름
+	The password of your proton account.	Proton 계정의 암호입니다.
+	The mailbox password of your two-password proton account.	암호가 두 개인 Proton 계정의 메일함 암호입니다.
+	The 2FA code	2FA 코드
+	The OTP secret key	OTP 비밀 키
+	Client uid key (internal use only)	클라이언트 UID 키(내부 전용)
+	Client access token key (internal use only)	클라이언트 액세스 토큰 키(내부 전용)
+	Client refresh token key (internal use only)	클라이언트 새로 고침 토큰 키(내부 전용)
+	Client salted key pass key (internal use only)	클라이언트 솔트 키 암호(내부 전용)
+	Return the file size before encryption	암호화 전 파일 크기를 반환합니다
+	The app version string 	앱 버전 문자열
+	Create a new revision when filename conflict is detected	파일 이름이 충돌하면 새 버전을 만듭니다
+	Caches the files and folders metadata to reduce API calls	API 호출을 줄이기 위해 파일과 폴더 메타데이터를 캐시합니다
+	URL of seafile host to connect to.	연결할 Seafile 호스트의 URL입니다.
+	User name (usually email address).	사용자 이름(보통 이메일 주소)입니다.
+	Two-factor authentication ('true' if the account has 2FA enabled).	2단계 인증(계정에서 2FA를 사용하면 "true")입니다.
+	Name of the library.	라이브러리 이름입니다.
+	Library password (for encrypted libraries only).	라이브러리 암호(암호화된 라이브러리만)입니다.
+	Should rclone create a library if it doesn't exist.	라이브러리가 없을 때 rclone이 만들지 여부입니다.
+	Authentication token.	인증 토큰입니다.
+	SSH host to connect to.	연결할 SSH 호스트입니다.
+	SSH username.	SSH 사용자 이름입니다.
+	SSH port number.	SSH 포트 번호입니다.
+	SSH password, leave blank to use ssh-agent.	SSH 암호입니다. 비워 두면 ssh-agent를 사용합니다.
+	Raw PEM-encoded private key.	PEM 형식의 개인 키(원본 그대로)입니다.
+	Path to PEM-encoded private key file.	PEM 형식 개인 키 파일의 경로입니다.
+	The passphrase to decrypt the PEM-encoded private key file.	PEM 개인 키 파일을 복호화할 암호 구문입니다.
+	SSH public certificate for public certificate based authentication.	인증서 기반 인증에 쓸 SSH 공개 인증서입니다.
+	Optional path to public key file.	공개 키 파일의 경로(선택)입니다.
+	Optional path to known_hosts file.	known_hosts 파일의 경로(선택)입니다.
+	Pin the server host key on first connection (Trust On First Use).	첫 연결 시 서버 호스트 키를 고정합니다(Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	이 원격의 고정된 호스트 키로, 서버를 확인하는 데 씁니다.
+	When set forces the usage of the ssh-agent.	설정하면 ssh-agent를 반드시 사용합니다.
+	Enable the use of insecure ciphers and key exchange methods.	안전하지 않은 암호화 방식과 키 교환 방법을 허용합니다.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	원격 파일 해시를 쓸 수 있는지 알아보려고 SSH 명령을 실행하지 않습니다.
+	Allow asking for SFTP password when needed.	필요할 때 SFTP 암호를 묻습니다.
+	Override path used by SSH shell commands.	SSH 셸 명령이 쓰는 경로를 재정의합니다.
+	Set the modified time on the remote if set.	설정하면 원격에서 수정 시간을 설정합니다.
+	The type of SSH shell on remote server, if any.	원격 서버의 SSH 셸 종류입니다(있는 경우).
+	The command used to read MD5 hashes.	MD5 해시를 읽는 명령입니다.
+	The command used to read SHA-1 hashes.	SHA-1 해시를 읽는 명령입니다.
+	The command used to read CRC-32 hashes.	CRC-32 해시를 읽는 명령입니다.
+	The command used to read SHA-256 hashes.	SHA-256 해시를 읽는 명령입니다.
+	The command used to read BLAKE3 hashes.	BLAKE3 해시를 읽는 명령입니다.
+	The command used to read XXH3 hashes.	XXH3 해시를 읽는 명령입니다.
+	The command used to read XXH128 hashes.	XXH128 해시를 읽는 명령입니다.
+	Set to skip any symlinks and any other non regular files.	심볼릭 링크와 기타 일반 파일이 아닌 것을 건너뛰려면 설정하세요.
+	Specifies the SSH2 subsystem on the remote host.	원격 호스트의 SSH2 하위 시스템을 지정합니다.
+	Specifies the path or command to run a sftp server on the remote host.	원격 호스트에서 SFTP 서버를 실행할 경로나 명령을 지정합니다.
+	If set use fstat instead of stat.	설정하면 stat 대신 fstat을 사용합니다.
+	If set don't use concurrent reads.	설정하면 동시 읽기를 사용하지 않습니다.
+	If set don't use concurrent writes.	설정하면 동시 쓰기를 사용하지 않습니다.
+	Set this to use multi-thread (multi-connection) uploads.	다중 스레드(다중 연결) 업로드를 사용하려면 설정하세요.
+	Upload and download chunk size.	업로드와 다운로드의 청크 크기입니다.
+	The maximum number of outstanding requests for one file	파일 하나에 대해 처리 중인 요청의 최대 수
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	SFTP 동시 연결의 최대 수입니다. 0이면 무제한입니다.
+	Environment variables to pass to sftp and commands	sftp와 명령에 전달할 환경 변수
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	세션 암호화에 쓸 암호화 방식 목록(공백 구분, 선호 순서)입니다.
+	Space separated list of key exchange algorithms, ordered by preference.	키 교환 알고리즘 목록(공백 구분, 선호 순서)입니다.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	MAC(메시지 인증 코드) 알고리즘 목록(공백 구분, 선호 순서)입니다.
+	Space separated list of host key algorithms, ordered by preference.	호스트 키 알고리즘 목록(공백 구분, 선호 순서)입니다.
+	Path and arguments to external ssh binary.	외부 ssh 프로그램의 경로와 인수입니다.
+	Set to enable server side copies using hardlinks.	하드 링크를 이용한 서버 측 복사를 사용하려면 설정하세요.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	Sia 데몬 API URL입니다(예: http://sia.daemon.host:9980).
+	Sia Daemon API Password.	Sia 데몬 API 암호입니다.
+	Siad User Agent	Siad User-Agent
+	SMB server hostname to connect to.	연결할 SMB 서버의 호스트 이름입니다.
+	SMB username.	SMB 사용자 이름입니다.
+	SMB port number.	SMB 포트 번호입니다.
+	SMB password.	SMB 암호입니다.
+	Domain name for NTLM authentication.	NTLM 인증용 도메인 이름입니다.
+	Service principal name.	서비스 주체 이름입니다.
+	Workstation name sent in NTLM authentication.	NTLM 인증에서 보내는 워크스테이션 이름입니다.
+	Use Kerberos authentication.	Kerberos 인증을 사용합니다.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	사용자가 접근하면 안 되는 특수 공유(예: print$)를 숨깁니다.
+	Whether the server is configured to be case-insensitive.	서버가 대소문자를 구분하지 않도록 구성되었는지 여부입니다.
+	Path to the Kerberos credential cache (krb5cc).	Kerberos 자격 증명 캐시(krb5cc)의 경로입니다.
+	The application token identifying the app. An app API key can be either found in the API	앱을 식별하는 애플리케이션 토큰입니다. 앱 API 키는 API에서 찾을 수 있습니다
+	The username of the principal to operate as.	작업에 사용할 주체의 사용자 이름입니다.
+	The password for the user.	사용자의 암호입니다.
+	If set, rclone will use this folder as the root folder for all operations. For example,	설정하면 rclone이 모든 작업에서 이 폴더를 루트로 사용합니다. 예:
+	The size of a single page for list commands. 1-500	목록 명령의 한 페이지 크기입니다. 1-500
+	Azure Storage Account Name.	Azure 스토리지 계정 이름입니다.
+	Read credentials from runtime (environment variables, CLI or MSI).	실행 중에 자격 증명을 읽습니다(환경 변수, CLI, MSI).
+	Storage Account Shared Key.	스토리지 계정 공유 키입니다.
+	SAS URL for container level access only.	컨테이너 수준 액세스 전용 SAS URL입니다.
+	Storage Connection String.	스토리지 연결 문자열입니다.
+	ID of the service principal's tenant. Also called its directory ID.	서비스 주체의 테넌트 ID로, 디렉터리 ID라고도 합니다.
+	The ID of the client in use.	사용 중인 클라이언트의 ID입니다.
+	One of the service principal's client secrets	서비스 주체의 클라이언트 비밀 중 하나
+	Path to a PEM or PKCS12 certificate file including the private key.	개인 키를 포함한 PEM 또는 PKCS12 인증서 파일의 경로입니다.
+	Password for the certificate file (optional).	인증서 파일의 암호(선택)입니다.
+	Send the certificate chain when using certificate auth.	인증서로 인증할 때 인증서 체인을 보냅니다.
+	User name (usually an email address)	사용자 이름(보통 이메일 주소)
+	The user's password	사용자의 암호
+	Path to file containing credentials for use with a service principal.	서비스 주체 자격 증명이 들어 있는 파일의 경로입니다.
+	Skip requesting Microsoft Entra instance metadata	Microsoft Entra 인스턴스 메타데이터 요청을 건너뜁니다
+	Use a managed service identity to authenticate (only works in Azure).	관리 서비스 ID로 인증합니다(Azure에서만 작동).
+	Object ID of the user-assigned MSI to use, if any.	사용자 할당 MSI의 개체 ID입니다(있는 경우).
+	Azure resource ID of the user-assigned MSI to use, if any.	사용자 할당 MSI의 Azure 리소스 ID입니다(있는 경우).
+	Uses local storage emulator if provided as 'true'.	"true"를 지정하면 로컬 스토리지 에뮬레이터를 사용합니다.
+	Use Azure CLI tool az for authentication	Azure CLI 도구 az로 인증합니다
+	Endpoint for the service.	서비스의 엔드포인트입니다.
+	Azure Files Share Name.	Azure Files 공유 이름입니다.
+	Upload chunk size.	업로드 청크 크기입니다.
+	Max size for streamed files.	스트리밍 파일의 최대 크기입니다.
+	Remote to encrypt/decrypt.	암호화/복호화할 원격입니다.
+	How to encrypt the filenames.	파일 이름을 암호화하는 방법입니다.
+	Option to either encrypt directory names or leave them intact.	디렉터리 이름을 암호화할지 그대로 둘지 선택합니다.
+	Password or pass phrase for encryption.	암호화용 암호 또는 암호 구문입니다.
+	Password or pass phrase for salt.	솔트용 암호 또는 암호 구문입니다.
+	Deprecated: use --server-side-across-configs instead.	더 이상 사용 안 함: 대신 --server-side-across-configs를 사용하세요.
+	For all files listed show how the names encrypt.	나열된 모든 파일에 대해 이름이 어떻게 암호화되는지 보여 줍니다.
+	Option to either encrypt file data or leave it unencrypted.	파일 데이터를 암호화할지 암호화하지 않고 둘지 선택합니다.
+	If set this will pass bad blocks through as all 0.	설정하면 불량 블록을 모두 0으로 통과시킵니다.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	설정하면 crypt가 복호화할 수 없는 파일 이름을 만났을 때 오류를 냅니다.
+	How to encode the encrypted filename to text string.	암호화된 파일 이름을 텍스트로 인코딩하는 방법입니다.
+	If this is set it will override the default suffix of ".bin".	설정하면 기본 접미사 ".bin"을 대체합니다.
+	Email of your Filen account	Filen 계정의 이메일
+	Password of your Filen account	Filen 계정의 암호
+	API Key for your Filen account	Filen 계정의 API 키
+	Concurrency for chunked uploads.	청크 업로드의 동시성입니다.
+	Master Keys (internal use only)	마스터 키(내부 전용)
+	Private RSA Key (internal use only)	RSA 개인 키(내부 전용)
+	Public RSA Key (internal use only)	RSA 공개 키(내부 전용)
+	Authentication Version (internal use only)	인증 버전(내부 전용)
+	UUID of Account Root Directory (internal use only)	계정 루트 디렉터리의 UUID(내부 전용)
+	API Access token	API 액세스 토큰
+	ID of the root folder	루트 폴더의 ID
+	Account ID	계정 ID
+	Number of items to list in each call	한 번의 호출로 나열할 항목 수
+	iCloud service to use.	사용할 iCloud 서비스입니다.
+	Apple ID.	Apple ID입니다.
+	Trust token for session authentication.	세션 인증용 신뢰 토큰입니다.
+	Session cookies.	세션 쿠키입니다.
+	Client ID for iCloud API access.	iCloud API 액세스용 클라이언트 ID입니다.
+	If set all writes will be discarded and reads will return an error	설정하면 모든 쓰기를 버리고 읽기는 오류를 반환합니다
+	Select between HTTP or HTTPS protocol.	HTTP와 HTTPS 중에서 선택합니다.
+	Domain+path of NetStorage host to connect to.	연결할 NetStorage 호스트의 도메인과 경로입니다.
+	Set the NetStorage account name	NetStorage 계정 이름을 설정합니다
+	Set the NetStorage account secret/G2O key for authentication.	인증용 NetStorage 계정 비밀/G2O 키를 설정합니다.
+	Get QingStor credentials from runtime.	실행 중에 QingStor 자격 증명을 가져옵니다.
+	QingStor Access Key ID.	QingStor 액세스 키 ID입니다.
+	QingStor Secret Access Key (password).	QingStor 비밀 액세스 키(암호)입니다.
+	Enter an endpoint URL to connection QingStor API.	QingStor API에 연결할 엔드포인트 URL을 입력하세요.
+	Zone to connect to.	연결할 영역입니다.
+	Number of connection retries.	연결 재시도 횟수입니다.
+	Cutoff for switching to chunked upload.	청크 업로드로 전환하는 임계값입니다.
+	Chunk size to use for uploading.	업로드에 쓸 청크 크기입니다.
+	URL of http host to connect to.	연결할 HTTP 호스트의 URL입니다.
+	Name of the WebDAV site/service/software you are using.	사용 중인 WebDAV 사이트/서비스/소프트웨어의 이름입니다.
+	Bearer token instead of user/pass (e.g. a Macaroon).	사용자/암호 대신 쓸 Bearer 토큰(예: Macaroon)입니다.
+	Command to run to get a bearer token.	Bearer 토큰을 얻으려고 실행할 명령입니다.
+	Minimum time to sleep between API calls.	API 호출 간 최소 대기 시간입니다.
+	Nextcloud upload chunk size.	Nextcloud 업로드 청크 크기입니다.
+	Exclude ownCloud shares	ownCloud 공유를 제외합니다
+	Exclude ownCloud mounted storages	ownCloud에 마운트된 스토리지를 제외합니다
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	TCP 연결을 직접 여는 대신 연결할 Unix 도메인 소켓의 경로
+	Preserve authentication on redirect.	리디렉션 시 인증을 유지합니다.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	청크 업로드로 전환하는 임계값(<= 256 MiB)(더 이상 사용 안 함).
+	Cutoff for switching to multipart copy.	멀티파트 복사로 전환하는 임계값입니다.
+	Concurrency for multipart copy.	멀티파트 복사의 동시성입니다.
+	Global concurrency limit for multipart copy chunks.	멀티파트 복사 청크의 전체 동시성 한도입니다.
+	Whether to use the Copy Blob API when copying to the same storage account.	같은 스토리지 계정으로 복사할 때 Copy Blob API를 사용할지 여부입니다.
+	Size of blob list.	Blob 목록의 크기입니다.
+	Use the Apache Arrow listing format.	Apache Arrow 목록 형식을 사용합니다.
+	Number of parallel shards to list a directory with.	디렉터리를 나열할 병렬 샤드 수입니다.
+	Access tier of blob: hot, cool, cold or archive.	Blob의 액세스 계층: hot, cool, cold, archive.
+	Delete archive tier blobs before overwriting.	덮어쓰기 전에 보관 계층 Blob을 삭제합니다.
+	Don't store MD5 checksum with object metadata.	개체 메타데이터에 MD5 체크섬을 저장하지 않습니다.
+	How often internal memory buffer pools will be flushed. (no longer used)	내부 메모리 버퍼 풀을 비우는 주기입니다(더 이상 사용 안 함).
+	Whether to use mmap buffers in internal memory pool. (no longer used)	내부 메모리 풀에서 mmap 버퍼를 사용할지 여부입니다(더 이상 사용 안 함).
+	Public access level of a container: blob or container.	컨테이너의 공개 액세스 수준: blob 또는 container.
+	Upload an empty object with a trailing slash when a new directory is created	새 디렉터리를 만들 때 끝에 슬래시가 붙은 빈 개체를 업로드합니다
+	Set if the storage account has a hierarchical namespace.	스토리지 계정에 계층적 네임스페이스가 있으면 설정하세요.
+	If set, don't attempt to check the container exists or create it.	설정하면 컨테이너가 있는지 확인하거나 만들지 않습니다.
+	If set, do not do HEAD before GET when getting objects.	설정하면 개체를 가져올 때 GET 전에 HEAD를 하지 않습니다.
+	Set to specify how to deal with snapshots on blob deletion.	Blob 삭제 시 스냅샷 처리 방법을 지정합니다.
+	If set this will decompress gzip encoded objects.	설정하면 gzip으로 인코딩된 개체의 압축을 풉니다.
+	Concurrency for multipart uploads and copies.	멀티파트 업로드와 복사의 동시성입니다.
+	Your FileLu Rclone key from My Account	"My Account"의 FileLu Rclone 키
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	청크 업로드로 전환하는 임계값입니다. 이보다 큰 파일은 chunk_size 청크로 업로드합니다.
+	Chunk size to use for uploading. Used for multipart uploads.	업로드에 쓸 청크 크기입니다. 멀티파트 업로드에 사용합니다.
+	Token from https://www.linkbox.to/admin/account	https://www.linkbox.to/admin/account의 토큰
+	Email for login	로그인용 이메일
+	Password for login	로그인용 암호
+	Web API login token - set automatically.	웹 API 로그인 토큰입니다(자동으로 설정됨).
+	Username.	사용자 이름입니다.
+	Files will be uploaded in chunks this size.	파일은 이 크기의 청크로 업로드됩니다.
+	Files and folders will be uploaded with this access permission (default private)	파일과 폴더는 이 액세스 권한으로 업로드됩니다(기본값: 비공개)
+	API key for accessing Quatrix account	Quatrix 계정에 액세스할 API 키
+	Host name of Quatrix account	Quatrix 계정의 호스트 이름
+	Wanted upload time for one chunk	청크 하나의 목표 업로드 시간
+	The minimal size for one chunk	청크 하나의 최소 크기
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	모든 청크의 최대 합계 크기입니다. 'transfers'*'minimal_chunk_size'보다 작으면 안 됩니다
+	Delete files permanently rather than putting them into the trash	파일을 휴지통에 넣지 않고 영구 삭제합니다
+	Skip project folders in operations	작업할 때 프로젝트 폴더를 건너뜁니다
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	드라이브 ID로, 드라이브 설정에서 확인할 수 있습니다. 드라이브마다 rclone 구성이 따로 있어야 합니다.
+	An API key for your account.	계정의 API 키입니다.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	멀티파트 업로드와 복사의 동시성으로, 같은 파일의 청크를 동시에 전송하는 수입니다.
+	Maximum amount of parts in a multipart upload.	멀티파트 업로드의 최대 파트 수입니다.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Shade FS 작업용 JWT 토큰입니다. 설정하지 마세요. rclone이 자동으로 설정합니다
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	JWT 토큰 만료 시간입니다. 설정하지 마세요. rclone이 자동으로 설정합니다
+	Account ID or Application Key ID.	계정 ID 또는 애플리케이션 키 ID입니다.
+	Application Key.	애플리케이션 키입니다.
+	A flag string for X-Bz-Test-Mode header for debugging.	디버그용 X-Bz-Test-Mode 헤더의 플래그 문자열입니다.
+	Show file versions as they were at the specified time.	지정한 시점의 파일 버전을 보여 줍니다.
+	Permanently delete files on remote removal, otherwise hide files.	원격에서 제거할 때 파일을 영구 삭제하고, 아니면 숨깁니다.
+	Disable checksums for large (> upload cutoff) files.	큰 파일(> 업로드 임계값)의 체크섬을 사용하지 않습니다.
+	Custom endpoint for downloads.	다운로드용 사용자 지정 엔드포인트입니다.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	공개 링크 권한 토큰이 만료되기까지의 시간으로, 초 또는 접미사 ms|s|m|h|d로 지정합니다.
+	Set the number of days deleted files should be kept when creating a bucket.	버킷을 만들 때 삭제된 파일을 보관할 일수를 설정합니다.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	SSE-C를 쓸 때 이 개체를 B2에 저장하는 서버 측 암호화 알고리즘입니다.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	SSE-C를 쓰려면 데이터를 암호화/복호화할 비밀 키를 UTF-8 호환 문자열로 제공할 수 있습니다
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	SSE-C를 쓰려면 데이터를 암호화/복호화할 비밀 키를 Base64 형식으로 제공할 수 있습니다
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	SSE-C를 쓸 때 비밀 키의 MD5 체크섬을 제공할 수 있습니다(선택).
+	Remote to cache.	캐시할 원격입니다.
+	The URL of the Plex server.	Plex 서버의 URL입니다.
+	The username of the Plex user.	Plex 사용자의 사용자 이름입니다.
+	The password of the Plex user.	Plex 사용자의 암호입니다.
+	The plex token for authentication - auto set normally.	인증용 Plex 토큰입니다(보통 자동으로 설정됨).
+	Skip all certificate verification when connecting to the Plex server.	Plex 서버에 연결할 때 모든 인증서 확인을 건너뜁니다.
+	The size of a chunk (partial file data).	청크(파일 데이터의 일부) 크기입니다.
+	How long to cache file structure information (directory listings, file size, times, etc.). 	파일 구조 정보(디렉터리 목록, 파일 크기, 시간 등)를 캐시하는 기간입니다.
+	The total size that the chunks can take up on the local disk.	청크가 로컬 디스크에서 차지할 수 있는 전체 크기입니다.
+	Directory to store file structure metadata DB.	파일 구조 메타데이터 DB를 저장할 디렉터리입니다.
+	Directory to cache chunk files.	청크 파일을 캐시할 디렉터리입니다.
+	Clear all the cached data for this remote on start.	시작 시 이 원격의 캐시 데이터를 모두 지웁니다.
+	How often should the cache perform cleanups of the chunk storage.	캐시가 청크 저장소를 정리하는 주기입니다.
+	How many times to retry a read from a cache storage.	캐시 저장소에서 읽기를 재시도하는 횟수입니다.
+	How many workers should run in parallel to download chunks.	청크를 병렬로 다운로드할 작업자 수입니다.
+	Disable the in-memory cache for storing chunks during streaming.	스트리밍 중 청크용 메모리 캐시를 사용하지 않습니다.
+	Limits the number of requests per second to the source FS (-1 to disable).	원본 파일 시스템에 대한 초당 요청 수를 제한합니다(-1이면 사용 안 함).
+	Cache file data on writes through the FS.	파일 시스템을 통한 쓰기 시 파일 데이터를 캐시합니다.
+	Directory to keep temporary files until they are uploaded.	업로드될 때까지 임시 파일을 둘 디렉터리입니다.
+	How long should files be stored in local cache before being uploaded.	업로드하기 전에 파일을 로컬 캐시에 보관하는 기간입니다.
+	How long to wait for the DB to be available - 0 is unlimited.	DB를 쓸 수 있을 때까지 기다리는 시간입니다. 0이면 무제한입니다.
+	Remote to chunk/unchunk.	청크로 나누고 합칠 원격입니다.
+	Files larger than chunk size will be split in chunks.	청크 크기보다 큰 파일은 청크로 나뉩니다.
+	String format of chunk file names.	청크 파일 이름의 형식 문자열입니다.
+	Minimum valid chunk number. Usually 0 or 1.	유효한 최소 청크 번호입니다. 보통 0 또는 1입니다.
+	Format of the metadata object or "none".	메타데이터 개체의 형식 또는 "none"입니다.
+	Choose how chunker handles hash sums.	chunker가 해시 합계를 처리하는 방법을 선택하세요.
+	Choose how chunker should handle files with missing or invalid chunks.	chunker가 청크가 빠졌거나 잘못된 파일을 처리하는 방법을 선택하세요.
+	Choose how chunker should handle temporary files during transactions.	chunker가 트랜잭션 중 임시 파일을 처리하는 방법을 선택하세요.
+	Upstreams for combining	결합할 업스트림
+	Remote to cache checksums for (e.g. myRemote:path).	체크섬을 캐시할 원격입니다(예: myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	체크섬을 캐시에 보관하는 최대 시간입니다(0 = 캐시 안 함, off = 영구 보관).
+	Auto-update checksum for files smaller than this size (disabled by default).	이 크기보다 작은 파일의 체크섬을 자동으로 업데이트합니다(기본값: 사용 안 함).
+	Choose your Auth Provider	인증 제공자를 선택하세요
+	Object storage namespace	개체 스토리지 네임스페이스
+	Specify compartment OCID, if you need to list buckets.	버킷을 나열해야 하면 구획 OCID를 지정하세요.
+	Object storage Region	개체 스토리지 리전
+	Endpoint for Object storage API.	개체 스토리지 API의 엔드포인트입니다.
+	Path to OCI config file	OCI 구성 파일의 경로
+	Profile name inside the oci config file	OCI 구성 파일 안의 프로필 이름
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	새 개체를 저장할 때 쓸 스토리지 클래스입니다. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	멀티파트 업로드의 최대 파트 수입니다.
+	Timeout for copy.	복사 시간 제한입니다.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	true이면 실패해도 업로드를 중단하지 않고, 업로드된 파트를 수동 복구용으로 남깁니다.
+	If true attempt to resume previously started multipart upload for the object.	true이면 개체의 이미 시작된 멀티파트 업로드를 재개하려고 시도합니다.
+	If set, don't attempt to check the bucket exists or create it.	설정하면 버킷이 있는지 확인하거나 만들지 않습니다.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	SSE-C를 쓰려면, 연결된 AES-256 암호화 키의 Base64 문자열이 든 파일
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	SSE-C를 쓰려면, 사용할 Base64 인코딩 256비트 암호화 키를 지정하는 선택 헤더로, 이 키로
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	SSE-C를 쓸 때 암호화 키의 Base64 인코딩 SHA256 해시를 지정하는 선택 헤더
+	if using your own master key in vault, this header specifies the	볼트에서 자체 마스터 키를 쓰는 경우 이 헤더는 다음을 지정합니다:
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	SSE-C를 쓸 때 암호화 알고리즘으로 "AES256"을 지정하는 선택 헤더입니다.
+	Choose your S3 provider.	S3 제공자를 선택하세요.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	실행 중에 AWS 자격 증명을 가져옵니다(환경 변수, 없으면 EC2/ECS 메타데이터).
+	AWS Access Key ID.	AWS 액세스 키 ID입니다.
+	AWS Secret Access Key (password).	AWS 비밀 액세스 키(암호)입니다.
+	Region to connect to.	연결할 리전입니다.
+	Endpoint for S3 API.	S3 API의 엔드포인트입니다.
+	Location constraint - must be set to match the Region.	위치 제약 - 리전과 일치해야 합니다.
+	Canned ACL used when creating buckets and storing or copying objects.	버킷을 만들고 개체를 저장하거나 복사할 때 쓸 미리 정의된 ACL입니다.
+	Canned ACL used when creating buckets.	버킷을 만들 때 쓸 미리 정의된 ACL입니다.
+	Enables requester pays option when interacting with S3 bucket.	S3 버킷을 다룰 때 요청자 지불 옵션을 사용합니다.
+	The server-side encryption algorithm used when storing this object in S3.	이 개체를 S3에 저장하는 서버 측 암호화 알고리즘입니다.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	SSE-C를 쓸 때 이 개체를 S3에 저장하는 서버 측 암호화 알고리즘입니다.
+	If using KMS ID you must provide the ARN of Key.	KMS ID를 쓰면 키의 ARN을 제공해야 합니다.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	SSE-C를 쓰려면 데이터를 암호화/복호화하는 비밀 키를 제공할 수 있습니다.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	SSE-C를 쓰면 데이터를 암호화/복호화할 비밀 키를 Base64 형식으로 제공해야 합니다.
+	The storage class to use when storing new objects in S3.	S3에 새 개체를 저장할 때 쓸 스토리지 클래스입니다.
+	Path to the shared credentials file.	공유 자격 증명 파일의 경로입니다.
+	Profile to use in the shared credentials file.	공유 자격 증명 파일에서 쓸 프로필입니다.
+	An AWS session token.	AWS 세션 토큰입니다.
+	ARN of the IAM role to assume.	맡을 IAM 역할의 ARN입니다.
+	Session name for assumed role.	맡은 역할의 세션 이름입니다.
+	Session duration for assumed role.	맡은 역할의 세션 기간입니다.
+	External ID for assumed role.	맡은 역할의 외부 ID입니다.
+	If true use path style access if false use virtual hosted style.	true이면 경로 방식, false이면 가상 호스트 방식으로 액세스합니다.
+	If true use v2 authentication.	true이면 V2 인증을 사용합니다.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	true이면 AWS S3 듀얼 스택 엔드포인트(IPv6 지원)를 사용합니다.
+	If true use the AWS S3 accelerated endpoint.	true이면 AWS S3 가속 엔드포인트를 사용합니다.
+	If true, enables arn region support for the service.	true이면 서비스의 ARN 리전 지원을 사용합니다.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	true이면 실패해도 업로드를 중단하지 않고, 업로드된 파트를 수동 복구용으로 S3에 남깁니다.
+	Size of listing chunk (response list for each ListObject S3 request).	목록 청크 크기(S3 ListObject 요청마다 받는 응답 목록)입니다.
+	Version of ListObjects to use: 1,2 or 0 for auto.	사용할 ListObjects 버전: 1, 2 또는 자동인 0.
+	Whether to url encode listings: true/false/unset	목록을 URL 인코딩할지 여부: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	설정하면 무결성 확인을 위해 업로드한 개체에 HEAD를 하지 않습니다.
+	Disable usage of http2 for S3 backends.	S3 백엔드에서 HTTP/2를 사용하지 않습니다.
+	Whether to use ETag in multipart uploads for verification	멀티파트 업로드 검증에 ETag를 사용할지 여부
+	Whether to use an unsigned payload in PutObject	PutObject에서 서명되지 않은 페이로드를 사용할지 여부
+	Whether to use a presigned request or PutObject for single part uploads	단일 파트 업로드에 미리 서명된 요청과 PutObject 중 무엇을 쓸지
+	If true use AWS S3 data integrity protections.	true이면 AWS S3 데이터 무결성 보호를 사용합니다.
+	Show deleted file markers when using versions.	버전을 쓸 때 삭제된 파일 표식을 보여 줍니다.
+	Set this if the backend might gzip objects.	백엔드가 개체를 gzip으로 압축할 수 있으면 설정하세요.
+	Whether to send `Accept-Encoding: gzip` header.	`Accept-Encoding: gzip` 헤더를 보낼지 여부입니다.
+	Suppress setting and reading of system metadata	시스템 메타데이터 설정과 읽기를 하지 않습니다
+	Endpoint for STS (deprecated).	STS 엔드포인트(더 이상 사용 안 함)입니다.
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	버킷 생성 시 rclone이 BucketAlreadyExists 오류를 보고해야 하면 설정하세요.
+	Set if rclone should use multipart uploads.	rclone이 멀티파트 업로드를 써야 하면 설정하세요.
+	Set if the backend returns object versions oldest first.	백엔드가 개체 버전을 오래된 것부터 반환하면 설정하세요.
+	Set if rclone should add x-id URL parameters.	rclone이 x-id URL 매개변수를 붙여야 하면 설정하세요.
+	Set if rclone should include Accept-Encoding as part of the signature.	rclone이 Accept-Encoding을 서명에 포함해야 하면 설정하세요.
+	Set to use AWS Directory Buckets	AWS Directory Buckets를 쓰려면 설정하세요
+	Set to debug the SDK	SDK를 디버그하려면 설정하세요
+	IBM API Key to be used to obtain IAM token	IAM 토큰을 얻는 데 쓸 IBM API 키
+	IBM service instance id	IBM 서비스 인스턴스 ID
+	IBM IAM Endpoint to use for authentication.	인증에 쓸 IBM IAM 엔드포인트입니다.
+	Object Lock mode to apply when uploading or copying objects.	개체를 업로드하거나 복사할 때 적용할 Object Lock 모드입니다.
+	Object Lock retention until date to apply when uploading or copying objects.	개체를 업로드하거나 복사할 때 적용할 Object Lock 보존 기한입니다.
+	Object Lock legal hold status to apply when uploading or copying objects.	개체를 업로드하거나 복사할 때 적용할 Object Lock 법적 보존 상태입니다.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	GOVERNANCE 모드로 잠긴 개체의 삭제나 수정을 허용합니다.
+	Enable Object Lock when creating new buckets.	새 버킷을 만들 때 Object Lock을 사용합니다.
+	Set Object Lock via separate API calls after upload.	업로드 후 별도 API 호출로 Object Lock을 설정합니다.
+	Whether the provider supports S3 Object Lock.	제공자가 S3 Object Lock을 지원하는지 여부입니다.
+	Sugarsync App ID.	SugarSync 앱 ID입니다.
+	Sugarsync Access Key ID.	SugarSync 액세스 키 ID입니다.
+	Sugarsync Private Access Key.	SugarSync 개인 액세스 키입니다.
+	Permanently delete files if true	true이면 파일을 영구 삭제합니다
+	Sugarsync refresh token.	SugarSync 새로 고침 토큰입니다.
+	Sugarsync authorization.	SugarSync 권한 부여입니다.
+	Sugarsync authorization expiry.	SugarSync 권한 만료입니다.
+	Sugarsync user.	SugarSync 사용자입니다.
+	Sugarsync root id.	SugarSync 루트 ID입니다.
+	Sugarsync deleted folder id.	SugarSync 삭제 폴더 ID입니다.
+	Get swift credentials from environment variables in standard OpenStack form.	표준 OpenStack 형식의 환경 변수에서 Swift 자격 증명을 가져옵니다.
+	User name to log in (OS_USERNAME).	로그인할 사용자 이름(OS_USERNAME)입니다.
+	API key or password (OS_PASSWORD).	API 키 또는 암호(OS_PASSWORD)입니다.
+	Authentication URL for server (OS_AUTH_URL).	서버의 인증 URL(OS_AUTH_URL)입니다.
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	로그인할 사용자 ID - 선택 - 대부분의 Swift는 사용자 이름을 쓰고 이것을 비워 둡니다(v3 인증)(OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	사용자 도메인 - 선택(v3 인증)(OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	테넌트 이름 - v1 인증에서는 선택, 그 밖에는 이것이나 tenant_id가 필요(OS_TENANT_NAME 또는 OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	테넌트 ID - v1 인증에서는 선택, 그 밖에는 이것이나 tenant가 필요(OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	테넌트 도메인 - 선택(v3 인증)(OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	리전 이름 - 선택(OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	스토리지 URL - 선택(OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	다른 인증에서 받은 인증 토큰 - 선택(OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	애플리케이션 자격 증명 ID(OS_APPLICATION_CREDENTIAL_ID)입니다.
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	애플리케이션 자격 증명 이름(OS_APPLICATION_CREDENTIAL_NAME)입니다.
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	애플리케이션 자격 증명 비밀(OS_APPLICATION_CREDENTIAL_SECRET)입니다.
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion - 선택 - 인증 URL에 버전이 없으면 1, 2, 3 중 하나로 설정(ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	서비스 카탈로그에서 고를 엔드포인트 종류(OS_ENDPOINT_TYPE)입니다.
+	If true avoid calling abort upload on a failure.	true이면 실패해도 업로드를 중단하지 않습니다.
+	The storage policy to use when creating a new container.	새 컨테이너를 만들 때 쓸 스토리지 정책입니다.
+	When paginating, always fetch unless we received an empty page.	페이지를 나눌 때 빈 페이지를 받을 때까지 계속 가져옵니다.
+	When paginating, fetch if the current page is within this percentage of the limit.	페이지를 나눌 때 현재 페이지가 한도의 이 비율 안이면 계속 가져옵니다.
+	Above this size files will be chunked.	이 크기를 넘는 파일은 청크로 나뉩니다.
+	Don't chunk files during streaming upload.	스트리밍 업로드 중에는 파일을 청크로 나누지 않습니다.
+	Disable support for static and dynamic large objects	정적 및 동적 대형 개체 지원을 사용하지 않습니다
+	Choose destination for large object segments	대형 개체 세그먼트의 대상을 선택하세요
+	List of space separated upstreams.	업스트림 목록(공백 구분)입니다.
+	Policy to choose upstream on ACTION category.	ACTION 범주에서 업스트림을 고르는 정책입니다.
+	Policy to choose upstream on CREATE category.	CREATE 범주에서 업스트림을 고르는 정책입니다.
+	Policy to choose upstream on SEARCH category.	SEARCH 범주에서 업스트림을 고르는 정책입니다.
+	Cache time of usage and free space (in seconds).	사용량과 여유 공간의 캐시 시간(초)입니다.
+	Minimum viable free space for lfs/eplfs policies.	lfs/eplfs 정책에 필요한 최소 여유 공간입니다.
+	Remote to compress.	압축할 원격입니다.
+	Compression mode.	압축 모드입니다.
+	GZIP (levels -2 to 9):	GZIP(수준 -2~9):
+	Some remotes don't allow the upload of files with unknown size.	일부 원격은 크기를 모르는 파일의 업로드를 허용하지 않습니다.
+	OAuth Client Id.	OAuth 클라이언트 ID입니다.
+	OAuth Client Secret.	OAuth 클라이언트 비밀입니다.
+	OAuth Access Token as a JSON blob.	JSON 형식의 OAuth 액세스 토큰입니다.
+	Auth server URL.	인증 서버 URL입니다.
+	Token server url.	토큰 서버 URL입니다.
+	Use client credentials OAuth flow.	클라이언트 자격 증명 OAuth 흐름을 사용합니다.
+	Upload chunk size (< 150Mi).	업로드 청크 크기(< 150Mi)입니다.
+	Impersonate this user when using a business account.	비즈니스 계정을 쓸 때 이 사용자로 가장합니다.
+	Team admin ID to use when performing actions as a team administrator.	팀 관리자로 작업할 때 쓸 팀 관리자 ID입니다.
+	Instructs rclone to work on individual shared files.	개별 공유 파일을 대상으로 작업하도록 rclone에 지시합니다.
+	Instructs rclone to work on shared folders.	공유 폴더를 대상으로 작업하도록 rclone에 지시합니다.
+	Instructs rclone to skip all shared folders.	모든 공유 폴더를 건너뛰도록 rclone에 지시합니다.
+	Instructs rclone to skip shared folders not owned by the current user.	현재 사용자가 소유하지 않은 공유 폴더를 건너뛰도록 rclone에 지시합니다.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	모든 경로의 루트로 쓸 다른 Dropbox 네임스페이스 ID를 지정합니다.
+	Comma separated list of preferred formats for exporting files	파일을 내보낼 때 선호하는 형식 목록(쉼표 구분)
+	Skip exportable files in all listings.	모든 목록에서 내보낼 수 있는 파일을 건너뜁니다.
+	Show all exportable files in listings.	목록에 내보낼 수 있는 파일을 모두 표시합니다.
+	Upload file batching sync|async|off.	파일 업로드 일괄 처리: sync|async|off.
+	Max number of files in upload batch.	업로드 배치 하나의 최대 파일 수입니다.
+	Max time to allow an idle upload batch before uploading.	유휴 업로드 배치를 업로드하기 전에 기다리는 최대 시간입니다.
+	Max time to wait for a batch to finish committing. (no longer used)	배치 커밋이 끝나기를 기다리는 최대 시간입니다(더 이상 사용 안 함).
+	Set to make the Google Photos backend read only.	Google 포토 백엔드를 읽기 전용으로 하려면 설정하세요.
+	Set to read the size of media items.	미디어 항목의 크기를 읽으려면 설정하세요.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	지정한 연도 이후에 업로드한 사진만 다운로드합니다.
+	Also view and download archived media.	보관된 미디어도 보고 다운로드합니다.
+	Use the gphotosdl proxy for downloading the full resolution images	전체 해상도 이미지를 다운로드할 때 gphotosdl 프록시를 사용합니다
+	Access permissions that rclone should use when requesting access from HiDrive.	HiDrive에 액세스를 요청할 때 rclone이 쓸 액세스 권한입니다.
+	User-level that rclone should use when requesting access from HiDrive.	HiDrive에 액세스를 요청할 때 rclone이 쓸 사용자 수준입니다.
+	The root/parent folder for all paths.	모든 경로의 루트/상위 폴더입니다.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	꼭 필요하지 않으면 디렉터리 안 개체 수를 가져오지 않습니다.
+	Chunksize for chunked uploads.	청크 업로드의 청크 크기입니다.
+	Cutoff/Threshold for chunked uploads.	청크 업로드의 임계값입니다.
+	Size of listing chunk 1-1000.	목록 청크 크기(1-1000)입니다.
+	Cutoff for switching to resumable upload.	재개 가능한 업로드로 전환하는 임계값입니다.
+	Email of your Internxt account.	Internxt 계정의 이메일입니다.
+	Mnemonic (internal use only)	니모닉(내부 전용)
+	Skip hash validation when downloading files.	파일을 다운로드할 때 해시 검증을 건너뜁니다.
+	Cutoff for switching to multipart upload.	멀티파트 업로드로 전환하는 임계값입니다.
+	Chunk size for multipart uploads.	멀티파트 업로드의 청크 크기입니다.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	이보다 큰 파일은 필요하면 MD5를 계산하려고 디스크에 캐시합니다.
+	Only show files that are in the trash.	휴지통에 있는 파일만 표시합니다.
+	Files bigger than this can be resumed if the upload fail's.	이보다 큰 파일은 업로드가 실패해도 재개할 수 있습니다.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	덮어쓰지 않고 파일을 삭제한 뒤 다시 만들어 서버 측 버전 관리를 피합니다.
+	The folder to use as root.	루트로 쓸 폴더입니다.
+	ID of the kDrive to use.	사용할 kDrive의 ID입니다.
+	Files above this size are uploaded in chunks of this size.	이 크기를 넘는 파일은 이 크기의 청크로 업로드됩니다.
+	The API endpoint to use.	사용할 API 엔드포인트입니다.
+	User name (usually email).	사용자 이름(보통 이메일)입니다.
+	Skip full upload if there is another file with same data hash.	같은 데이터 해시의 파일이 이미 있으면 전체 업로드를 건너뜁니다.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	가속(해시로 저장) 대상이 되는 파일 이름 패턴 목록(쉼표 구분)입니다.
+	This option allows you to disable speedup (put by hash) for large files.	큰 파일에 대한 가속(해시로 저장)을 끌 수 있는 옵션입니다.
+	Files larger than the size given below will always be hashed on disk.	아래에 지정한 크기보다 큰 파일은 항상 디스크에서 해시를 계산합니다.
+	What should copy do if file checksum is mismatched or invalid.	파일 체크섬이 맞지 않거나 잘못되었을 때 복사가 할 일입니다.
+	HTTP user agent used internally by client.	클라이언트가 내부적으로 쓰는 HTTP User-Agent입니다.
+	Comma separated list of internal maintenance flags.	내부 유지 관리 플래그 목록(쉼표 구분)입니다.
+	Choose national cloud region for OneDrive.	OneDrive의 국가별 클라우드 리전을 선택하세요.
+	The tenant URL for non-admin OneDrive access.	관리자가 아닌 OneDrive 액세스용 테넌트 URL입니다.
+	The SharePoint API version to use with tenant_url.	tenant_url과 함께 쓸 SharePoint API 버전입니다.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	파일 업로드 청크 크기 - 320k(327,680바이트)의 배수여야 합니다.
+	The ID of the drive to use.	사용할 드라이브의 ID입니다.
+	The type of the drive (personal | business | documentLibrary).	드라이브 종류(personal | business | documentLibrary)입니다.
+	Set scopes to be requested by rclone.	rclone이 요청할 범위를 설정합니다.
+	Disable the request for Sites.Read.All permission.	Sites.Read.All 권한 요청을 사용하지 않습니다.
+	Set to make OneNote files show up in directory listings.	OneNote 파일이 디렉터리 목록에 나타나게 하려면 설정하세요.
+	Size of listing chunk.	목록 청크 크기입니다.
+	Remove all versions on modifying operations.	수정 작업 시 모든 버전을 제거합니다.
+	Permanently delete files on removal.	제거할 때 파일을 영구 삭제합니다.
+	Set the scope of the links created by the link command.	link 명령으로 만드는 링크의 범위를 설정합니다.
+	Set the type of the links created by the link command.	link 명령으로 만드는 링크의 종류를 설정합니다.
+	Set the password for links created by the link command.	link 명령으로 만드는 링크의 암호를 설정합니다.
+	Specify the hash in use for the backend.	백엔드가 쓰는 해시를 지정합니다.
+	Allows download of files the server thinks has a virus.	서버가 바이러스가 있다고 판단한 파일의 다운로드를 허용합니다.
+	If set rclone will use delta listing to implement recursive listings.	설정하면 rclone이 재귀 목록에 델타 목록을 사용합니다.
+	Control whether permissions should be read or written in metadata.	메타데이터에서 권한을 읽거나 쓸지 제어합니다.
+	Fill in for rclone to use a non root folder as its starting point.	rclone이 루트가 아닌 폴더를 시작점으로 쓰게 하려면 입력하세요.
+	Hostname to connect to.	연결할 호스트 이름입니다.
+	Your pcloud username.	pCloud 사용자 이름입니다.
+	Your pcloud password.	pCloud 암호입니다.
+	Pikpak username.	PikPak 사용자 이름입니다.
+	Pikpak password.	PikPak 암호입니다.
+	Device ID used for authorization.	권한 부여에 쓰는 장치 ID입니다.
+	HTTP user agent for pikpak.	PikPak용 HTTP User-Agent입니다.
+	Send files to the trash instead of deleting permanently.	파일을 영구 삭제하지 않고 휴지통으로 보냅니다.
+	Use original file links instead of media links.	미디어 링크 대신 원본 파일 링크를 사용합니다.
+	Files bigger than this will be cached on disk to calculate hash if required.	이보다 큰 파일은 필요하면 해시를 계산하려고 디스크에 캐시합니다.
+	API Key.	API 키입니다.
+	Endpoint for API calls.	API 호출 엔드포인트입니다.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	User-Agent를 Yandex Disk 공식 클라이언트 버전으로 설정합니다. 업로드 성능에 도움이 될 수 있습니다.
+	Wait this long after an upload before setting the modification time.	업로드 후 수정 시간을 설정하기 전에 이만큼 기다립니다.
+	Use the application folder as the root.	애플리케이션 폴더를 루트로 사용합니다.
+	Zoho region to connect to.	연결할 Zoho 리전입니다.
+	Cutoff for switching to large file upload api (>= 10 MiB).	대용량 파일 업로드 API로 전환하는 임계값(>= 10 MiB)입니다.
+	Max number of API transactions per second.	초당 최대 API 트랜잭션 수입니다.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	--zoho-tpslimit에서 쉬지 않고 연속 허용할 API 호출 수입니다.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	--zoho-list-folder-window마다 "같은" 폴더를 나열할 최대 횟수입니다.
+	The window for --zoho-list-folder-limit.	--zoho-list-folder-limit의 시간 창입니다.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	--zoho-list-folder-limit이 속도를 조절하기 전까지 연속 허용할 같은 폴더 목록 수입니다.
+	Box App config.json location	Box 앱 config.json 위치
+	Box App config.json contents.	Box 앱 config.json 내용입니다.
+	Box App Primary Access Token	Box 앱 기본 액세스 토큰
+	Cutoff for switching to multipart upload (>= 50 MiB).	멀티파트 업로드로 전환하는 임계값(>= 50 MiB)입니다.
+	Max number of times to try committing a multipart file.	멀티파트 파일 커밋을 시도할 최대 횟수입니다.
+	Only show items owned by the login (email address) passed in.	지정한 로그인(이메일 주소)이 소유한 항목만 표시합니다.
+	Impersonate this user ID when using a service account.	서비스 계정을 쓸 때 이 사용자 ID로 가장합니다.
+	Remote to wrap to read archives from.	보관 파일을 읽으려고 감쌀 원격입니다.
+	Google Application Client Id	Google 애플리케이션 클라이언트 ID
+	Google Application Client Secret	Google 애플리케이션 클라이언트 비밀
+	Comma separated list of scopes that rclone should use when requesting access from drive.	드라이브에 액세스를 요청할 때 rclone이 쓸 범위 목록(쉼표 구분)입니다.
+	Service Account Credentials JSON file path.	서비스 계정 자격 증명 JSON 파일 경로입니다.
+	Service Account Credentials JSON blob.	JSON 형식의 서비스 계정 자격 증명입니다.
+	ID of the Shared Drive (Team Drive).	공유 드라이브(팀 드라이브)의 ID입니다.
+	Only consider files owned by the authenticated user.	인증된 사용자가 소유한 파일만 고려합니다.
+	Server side copy contents of shortcuts instead of the shortcut.	바로가기 대신 바로가기의 내용을 서버 측에서 복사합니다.
+	Skip google documents in all listings.	모든 목록에서 Google 문서를 건너뜁니다.
+	Show all Google Docs including non-exportable ones in listings.	내보낼 수 없는 것을 포함해 모든 Google 문서를 목록에 표시합니다.
+	Skip checksums on Google photos and videos only.	Google 사진과 동영상에서만 체크섬을 건너뜁니다.
+	Only show files that are shared with me.	나와 공유된 파일만 표시합니다.
+	Only show files that are starred.	별표 표시된 파일만 표시합니다.
+	Deprecated: See export_formats.	더 이상 사용 안 함: export_formats를 참고하세요.
+	Comma separated list of preferred formats for downloading Google docs.	Google 문서를 다운로드할 때 선호하는 형식 목록(쉼표 구분)입니다.
+	Comma separated list of preferred formats for uploading Google docs.	Google 문서를 업로드할 때 선호하는 형식 목록(쉼표 구분)입니다.
+	Allow the filetype to change when uploading Google docs.	Google 문서를 업로드할 때 파일 형식이 바뀌는 것을 허용합니다.
+	Use file created date instead of modified date.	수정 날짜 대신 파일을 만든 날짜를 사용합니다.
+	Use date file was shared instead of modified date.	수정 날짜 대신 파일을 공유한 날짜를 사용합니다.
+	Size of listing chunk 100-1000, 0 to disable.	목록 청크 크기(100-1000, 0이면 사용 안 함)입니다.
+	Impersonate this user when using a service account.	서비스 계정을 쓸 때 이 사용자로 가장합니다.
+	Deprecated: No longer needed.	더 이상 사용 안 함: 이제 필요하지 않습니다.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	cannotDownloadAbusiveFile을 반환하는 파일의 다운로드를 허용하려면 설정하세요.
+	Keep new head revision of each file forever.	각 파일의 새 최신 버전을 영구 보관합니다.
+	Show sizes as storage quota usage, not actual size.	크기를 실제 크기가 아닌 저장 용량 사용량으로 표시합니다.
+	If Object's are greater, use drive v2 API to download.	이보다 큰 개체는 드라이브 v2 API로 다운로드합니다.
+	Number of API calls to allow without sleeping.	쉬지 않고 허용할 API 호출 수입니다.
+	Disable drive using http2.	드라이브에서 HTTP/2를 사용하지 않습니다.
+	Make upload limit errors be fatal.	업로드 한도 오류를 치명적 오류로 처리합니다.
+	Make download limit errors be fatal.	다운로드 한도 오류를 치명적 오류로 처리합니다.
+	If set skip shortcut files.	설정하면 바로가기 파일을 건너뜁니다.
+	If set skip dangling shortcut files.	설정하면 끊어진 바로가기 파일을 건너뜁니다.
+	Resource key for accessing a link-shared file.	링크로 공유된 파일에 액세스하기 위한 리소스 키입니다.
+	Work around a bug in Google Drive listing.	Google 드라이브 목록의 버그를 우회합니다.
+	Control whether owner should be read or written in metadata.	메타데이터에서 소유자를 읽거나 쓸지 제어합니다.
+	Control whether labels should be read or written in metadata.	메타데이터에서 라벨을 읽거나 쓸지 제어합니다.
+	Whether the request should enforce expansive access rules.	요청이 확장 액세스 규칙을 적용해야 하는지 여부입니다.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	실행 중에 IAM 자격 증명을 가져옵니다(환경 변수, 없으면 인스턴스 메타데이터).
+	Project number.	프로젝트 번호입니다.
+	User project.	사용자 프로젝트입니다.
+	Short-lived access token.	단기 액세스 토큰입니다.
+	Access public buckets and objects without credentials.	자격 증명 없이 공개 버킷과 개체에 액세스합니다.
+	Access Control List for new objects.	새 개체의 액세스 제어 목록입니다.
+	Access Control List for new buckets.	새 버킷의 액세스 제어 목록입니다.
+	Access checks should use bucket-level IAM policies.	액세스 확인에 버킷 수준 IAM 정책을 사용해야 합니다.
+	Location for the newly created buckets.	새로 만드는 버킷의 위치입니다.
+	The storage class to use when storing objects in Google Cloud Storage.	Google Cloud Storage에 개체를 저장할 때 쓸 스토리지 클래스입니다.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	스토리지 API의 사용자 지정 엔드포인트입니다. 비워 두면 제공자 기본값을 씁니다.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	실행 중에 GCP IAM 자격 증명을 가져옵니다(환경 변수, 없으면 인스턴스 메타데이터).

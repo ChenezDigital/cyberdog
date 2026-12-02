@@ -1,0 +1,70 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "apps/*"]
+# In the public repository the skeleton is the git submodule skeleton/: a dependency, not a member.
+exclude = ["skeleton", "fuzz"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.95"
+
+[workspace.dependencies]
+cyberdog-rclone = { path = "crates/cyberdog-rclone" }
+# The app skeleton, with the GUI toolkit and the patched egui and winit in its libs/: the git submodule skeleton/.
+# (In the development repository it is the folder beside this one, and its export makes these paths the submodule's.)
+skeleton-ui = { path = "skeleton/crates/skeleton-ui" }
+# The same copy as the skeleton's: one GUI toolkit in the graph.
+gui = { path = "skeleton/libs/gui/crates/gui", default-features = false }
+egui = { version = "0.37", default-features = false }
+log = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "3", default-features = false, features = ["json", "rustls"] }
+# Fetching rclone when it is missing: the release zip, checked against its SHA256SUMS.
+sha2 = "0.11"
+# Signing in to Filen to get the API key its rclone back end needs: its password key is Argon2id (auth version 3) or
+# PBKDF2-HMAC-SHA512 (version 2).
+argon2 = { version = "0.6", default-features = false, features = ["alloc"] }
+pbkdf2 = { version = "0.13", default-features = false, features = ["hmac"] }
+hmac = "0.13"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+# The system keyring (Secret Service on Linux over pure-Rust D-Bus, Keychain, Credential Manager) for saved passwords.
+keyring = "4"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+
+
+# Every GUI dependency is in the skeleton's libs/ (see its README.md): the patched egui and winit the GUI
+# libraries need replace the crates.io releases. Cargo applies [patch] only from the root workspace, so every app
+# on the skeleton repeats this block verbatim.
+[patch.crates-io]
+ecolor = { path = "skeleton/libs/egui/crates/ecolor" }
+emath = { path = "skeleton/libs/egui/crates/emath" }
+epaint = { path = "skeleton/libs/egui/crates/epaint" }
+epaint_default_fonts = { path = "skeleton/libs/egui/crates/epaint_default_fonts" }
+egui = { path = "skeleton/libs/egui/crates/egui" }
+egui-winit = { path = "skeleton/libs/egui/crates/egui-winit" }
+egui-wgpu = { path = "skeleton/libs/egui/crates/egui-wgpu" }
+egui_glow = { path = "skeleton/libs/egui/crates/egui_glow" }
+eframe = { path = "skeleton/libs/egui/crates/eframe" }
+winit = { path = "skeleton/libs/winit" }

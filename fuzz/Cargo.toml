@@ -1,0 +1,43 @@
+# cargo-fuzz (libFuzzer) targets for what Cyberdog reads from people and from rclone. Run one with nightly Rust:
+#
+#   cargo install cargo-fuzz && cd fuzz && cargo +nightly fuzz run location
+#
+# The Fuzz workflow runs each target in [fuzz] targets in build-tools.toml: a minute on every change, ten weekly.
+[package]
+name = "cyberdog-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[package.metadata]
+cargo-fuzz = true
+
+# A workspace of its own: it builds with nightly Rust and a sanitizer, apart from the app.
+[workspace]
+
+[dependencies]
+cyberdog-rclone = { path = "../crates/cyberdog-rclone" }
+libfuzzer-sys = "0.4"
+serde_json = "1"
+
+[[bin]]
+name = "location"
+path = "fuzz_targets/location.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "sync_plan"
+path = "fuzz_targets/sync_plan.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "natural_order"
+path = "fuzz_targets/natural_order.rs"
+test = false
+doc = false
+bench = false

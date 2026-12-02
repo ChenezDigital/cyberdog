@@ -1,0 +1,44 @@
+# Maintainer: ChenezDigital <https://github.com/ChenezDigital>
+# The AUR package cyberdog-bin: the release's prebuilt program, with its icons and a menu entry. Rendered by
+# build-tools' render-packages.py from the published release (its version and checksums).
+pkgname=cyberdog-bin
+pkgver=@VERSION@
+pkgrel=1
+pkgdesc='Dual-pane file transfer for the local disk and cloud storage, driven by rclone'
+arch=('x86_64' 'aarch64')
+url='https://github.com/ChenezDigital/cyberdog'
+license=('MIT OR Apache-2.0')
+# The window is X11 (XWayland under Wayland), drawn with Vulkan or OpenGL, all loaded at start-up.
+depends=('gcc-libs' 'glibc' 'hicolor-icon-theme' 'libx11' 'libxcb' 'libxcursor' 'libxi' 'libxkbcommon-x11' 'rclone')
+optdepends=('vulkan-icd-loader: drawing with Vulkan'
+            'libglvnd: drawing with OpenGL')
+provides=('cyberdog')
+conflicts=('cyberdog')
+source_x86_64=("cyberdog-$pkgver-x86_64.tar.gz::$url/releases/download/v$pkgver/cyberdog-x86_64-unknown-linux-gnu.tar.gz")
+source_aarch64=("cyberdog-$pkgver-aarch64.tar.gz::$url/releases/download/v$pkgver/cyberdog-aarch64-unknown-linux-gnu.tar.gz")
+sha256sums_x86_64=('@SHA256_x86_64-unknown-linux-gnu.tar.gz@')
+sha256sums_aarch64=('@SHA256_aarch64-unknown-linux-gnu.tar.gz@')
+
+package() {
+  cd "cyberdog-$CARCH-unknown-linux-gnu"
+  install -Dm755 cyberdog "$pkgdir/usr/bin/cyberdog"
+  for size in 16 24 32 48 64 128 256 512; do
+    install -Dm644 "icons/cyberdog-$size.png" "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/cyberdog.png"
+  done
+  install -Dm644 icons/cyberdog.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/cyberdog.svg"
+  install -Dm644 /dev/stdin "$pkgdir/usr/share/applications/cyberdog.desktop" <<'DESKTOP'
+[Desktop Entry]
+Type=Application
+Name=Cyberdog
+GenericName=File Transfer
+Comment=Dual-pane file transfer for the local disk and cloud storage
+Exec=cyberdog %U
+Icon=cyberdog
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=sftp;ftp;webdav;s3;cloud;rclone;sync;backup;
+StartupWMClass=cyberdog
+DESKTOP
+  install -Dm644 LICENSE-MIT LICENSE-APACHE THIRD_PARTY_LICENSES.md -t "$pkgdir/usr/share/licenses/$pkgname"
+  install -Dm644 README.md -t "$pkgdir/usr/share/doc/$pkgname"
+}

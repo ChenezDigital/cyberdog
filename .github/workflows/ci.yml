@@ -1,0 +1,25 @@
+# Clippy, tests on every platform, the minimum Rust version and the install scripts: the shared CI workflow in
+# github.com/ChenezDigital/build-tools, set up by build-tools.toml.
+#
+# Disabled until the repository variable CYBERDOG_WORKFLOWS is set to "enabled"
+# (Settings › Secrets and variables › Actions › Variables).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    if: vars.CYBERDOG_WORKFLOWS == 'enabled'
+    uses: ChenezDigital/build-tools/.github/workflows/ci.yml@v1
+    permissions:
+      contents: read

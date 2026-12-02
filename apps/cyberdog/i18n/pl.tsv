@@ -1,0 +1,516 @@
+# Cyberdog's Polski catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Polski
+@msg	File	Plik
+@msg	Edit	Edycja
+@msg	View	Widok
+@msg	Go	Przejdź
+@msg	Transfer	Transfer
+@msg	Help	Pomoc
+@msg	Window	Okno
+@msg	Appearance	Wygląd
+@msg	New Connection…	Nowe połączenie…
+@msg	Change Password…	Zmień hasło…
+@msg	Delete Connection…	Usuń połączenie…
+@msg	Close Tab	Zamknij kartę
+@msg	Copy to Other Pane	Kopiuj do drugiego panelu
+@msg	Move to Other Pane	Przenieś do drugiego panelu
+@msg	Rename…	Zmień nazwę…
+@msg	New Folder…	Nowy folder…
+@msg	Delete…	Usuń…
+@msg	Select All	Zaznacz wszystko
+@msg	Preferences…	Preferencje…
+@msg	Refresh	Odśwież
+@msg	Show Hidden Files	Pokaż ukryte pliki
+@msg	Show Transfers	Pokaż transfery
+@msg	Parent Folder	Folder nadrzędny
+@msg	Home Folder	Folder domowy
+@msg	Switch Pane	Przełącz panel
+@msg	Swap Panes	Zamień panele
+@msg	Same Folder in Other Pane	Ten sam folder w drugim panelu
+@msg	Stop All Transfers	Zatrzymaj wszystkie transfery
+@msg	Clear Finished	Wyczyść zakończone
+@msg	Toolbar	Pasek narzędzi
+@msg	Status Bar	Pasek stanu
+@msg	Match System	Jak w systemie
+@msg	Light	Jasny
+@msg	Dark	Ciemny
+@msg	About	O programie
+@msg	About {app}	O programie {app}
+@msg	Quit {app}	Zakończ {app}
+@msg	Quit	Zakończ
+@msg	Exit	Zakończ
+@msg	Hide {app}	Ukryj {app}
+@msg	Hide Others	Ukryj pozostałe
+@msg	Minimize	Minimalizuj
+@msg	Settings…	Ustawienia…
+@msg	Settings	Ustawienia
+@msg	Language	Język
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Dwupanelowe przesyłanie plików dla dysku lokalnego i chmury, napędzane przez rclone
+@msg	Connect	Połącz
+@msg	Copy	Kopiuj
+@msg	Move	Przenieś
+@msg	Rename	Zmień nazwę
+@msg	New Folder	Nowy folder
+@msg	Delete	Usuń
+@msg	Transfers	Transfery
+@msgplural	{n} folder|{n} folders	{n} folder|{n} foldery|{n} folderów
+@msgplural	{n} file|{n} files	{n} plik|{n} pliki|{n} plików
+@msgplural	{n} item|{n} items	{n} element|{n} elementy|{n} elementów
+@msgplural	{n} connection|{n} connections	{n} połączenie|{n} połączenia|{n} połączeń
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	Zaznaczono {picked} z {total} · {size}
+@msg	Local ({drive})	Lokalny ({drive})
+@msg	Local	Lokalny
+@msg	Home	Folder domowy
+@msg	Drive	Dysk
+@msg	Path	Ścieżka
+@msg	Loading…	Wczytywanie…
+@msg	Cannot list this folder: {error}	Nie można wyświetlić tego folderu: {error}
+@msg	Name	Nazwa
+@msg	Type	Typ
+@msg	Size	Rozmiar
+@msg	Modified	Zmodyfikowano
+@msg	This folder is empty	Ten folder jest pusty
+@msg	Files	Pliki
+@msg	Folder	Folder
+@msg	+ Connection	+ Połączenie
+@msg	New connection…	Nowe połączenie…
+@msg	Open connection	Otwórz połączenie
+@msg	Location	Lokalizacja
+@msg	Waiting	Oczekuje
+@msg	{done} of {total}	{done} z {total}
+@msg	{time} left	pozostało {time}
+@msg	Done · {size}	Gotowe · {size}
+@msg	Failed: {error}	Niepowodzenie: {error}
+@msg	Stopped	Zatrzymano
+@msg	Transfers · {n} running	Transfery · trwające: {n}
+@msg	Stop	Zatrzymaj
+@msg	This connection needs rclone: {error}	To połączenie wymaga rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	Wymagane hasło: Plik › Zmień hasło…, aby je wpisać.
+@msg	rclone is still starting. Try again in a moment.	rclone wciąż się uruchamia. Spróbuj ponownie za chwilę.
+@msg	rclone is being installed. Try again once it is ready.	rclone jest instalowany. Spróbuj ponownie, gdy będzie gotowy.
+@msg	This needs rclone, which is not installed.	To wymaga rclone, który nie jest zainstalowany.
+@msg	Getting rclone…	Pobieranie rclone…
+@msg	Installing rclone with winget…	Instalowanie rclone przez winget…
+@msg	Select files to copy first.	Najpierw zaznacz pliki do skopiowania.
+@msg	Both panes show the same folder.	Oba panele pokazują ten sam folder.
+@msg	Password not saved ({error}); it will be asked next time.	Hasło nie zostało zapisane ({error}); zostanie zapytane następnym razem.
+@msg	Password not saved: {error}	Hasło nie zostało zapisane: {error}
+@msg	Installing rclone failed: {error}.	Instalacja rclone nie powiodła się: {error}.
+@msg	rclone is not installed.	rclone nie jest zainstalowany.
+@msg	Cannot read the rclone configuration: {error}	Nie można odczytać konfiguracji rclone: {error}
+@msg	Cannot read the rclone services: {error}	Nie można odczytać usług rclone: {error}
+@msg	Connection “{name}” created	Utworzono połączenie „{name}”
+@msg	Connection deleted	Usunięto połączenie
+@msg	“{name}” failed: {error}	„{name}” — niepowodzenie: {error}
+@msg	Moved “{name}”	Przeniesiono „{name}”
+@msg	Copied “{name}”	Skopiowano „{name}”
+@msg	Stop transfer	Zatrzymanie transferu
+@msg	{what}: done	{what}: gotowe
+@msg	{what} failed: {error}	{what} — niepowodzenie: {error}
+@msg	Create folder “{path}”	Utworzenie folderu „{path}”
+@msg	Delete “{path}”	Usunięcie „{path}”
+@msg	Delete {items}	Usunięcie: {items}
+@msg	Rename “{from}” to “{to}”	Zmiana nazwy „{from}” na „{to}”
+@msg	Starting…	Uruchamianie…
+@msg	Working…	Trwa praca…
+@msg	Restarting rclone…	Ponowne uruchamianie rclone…
+@msg	Updating rclone with winget…	Aktualizowanie rclone przez winget…
+@msg	Updating rclone…	Aktualizowanie rclone…
+@msg	Update this rclone where it was installed.	Zaktualizuj ten rclone tam, gdzie został zainstalowany.
+@msg	Uninstalling rclone with winget…	Odinstalowywanie rclone przez winget…
+@msg	Uninstalling rclone…	Odinstalowywanie rclone…
+@msg	Remove this rclone where it was installed.	Usuń ten rclone tam, gdzie został zainstalowany.
+@msg	Starting rclone…	Uruchamianie rclone…
+@msg	Cannot open {path}: {error}	Nie można otworzyć {path}: {error}
+@msg	Finding the current rclone release…	Wyszukiwanie bieżącej wersji rclone…
+@msg	Downloading rclone: {done} of {total}	Pobieranie rclone: {done} z {total}
+@msg	Downloading rclone: {done}	Pobieranie rclone: {done}
+@msg	Checking the rclone download…	Sprawdzanie pobranego rclone…
+@msg	Waiting for rclone to start…	Oczekiwanie na uruchomienie rclone…
+@msg	Open a connection in the active pane first.	Najpierw otwórz połączenie w aktywnym panelu.
+@msg	Select one item to rename.	Zaznacz jeden element, aby zmienić nazwę.
+@msg	rclone unavailable: {error}	rclone niedostępny: {error}
+@msg	rclone uninstalled; another copy of it is in use	odinstalowano rclone; używana jest inna kopia
+@msg	rclone {version} ready	rclone {version} gotowy
+@msg	the rclone program set in Preferences does not exist: {path}	program rclone ustawiony w Preferencjach nie istnieje: {path}
+@msg	rclone is not running	rclone nie działa
+@msg	cannot remove {path}: {error}	nie można usunąć {path}: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone nie jest zainstalowany (zainstaluj go ze strony https://rclone.org/downloads/ lub menedżerem pakietów)
+@msg	rclone daemon: {error}	usługa rclone: {error}
+@msg	cannot reach rclone: {error}	brak połączenia z rclone: {error}
+@msg	unexpected answer from rclone: {error}	nieoczekiwana odpowiedź rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	„{name}” przechowuje hasło w konfiguracji rclone.
+@msg	General	Ogólne
+@msg	Modules	Moduły
+@msg	The interface language and how the file panes behave.	Język interfejsu i działanie paneli plików.
+@msg	How Cyberdog looks.	Wygląd Cyberdoga.
+@msg	The programs Cyberdog works with.	Programy, z którymi współpracuje Cyberdog.
+@msg	Discard Changes	Odrzuć zmiany
+@msg	Keep Editing	Kontynuuj edycję
+@msg	Apply and Close	Zastosuj i zamknij
+@msg	Close	Zamknij
+@msg	Apply	Zastosuj
+@msg	Preferences	Preferencje
+@msg	Your changes are not applied.	Twoje zmiany nie zostały zastosowane.
+@msg	Search settings	Szukaj ustawień
+@msg	No setting matches.	Brak pasujących ustawień.
+@msg	Interface	Interfejs
+@msg	Automatic ({language})	Automatycznie ({language})
+@msg	Automatic follows the language of the operating system.	Automatycznie oznacza język systemu operacyjnego.
+@msg	File panes	Panele plików
+@msg	Hidden files	Ukryte pliki
+@msg	Show hidden files	Pokaż ukryte pliki
+@msg	Files whose names start with a dot, and files the system marks hidden.	Pliki, których nazwy zaczynają się od kropki, oraz pliki oznaczone przez system jako ukryte.
+@msg	Show the transfer queue	Pokaż kolejkę transferów
+@msg	Copies and moves with their progress, under the panes.	Kopiowanie i przenoszenie wraz z postępem, pod panelami.
+@msg	Theme	Motyw
+@msg	Match System follows the light or dark setting of the operating system.	„Jak w systemie” podąża za jasnym lub ciemnym ustawieniem systemu operacyjnego.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Łączy z chmurą i serwerami zdalnymi. Bez niego Cyberdog pokazuje tylko pliki lokalne.
+@msg	Status	Stan
+@msg	Program	Program
+@msg	Configuration file	Plik konfiguracji
+@msg	Empty: found automatically.	Puste: wyszukiwany automatycznie.
+@msg	Empty: rclone's own default.	Puste: domyślny plik rclone.
+@msg	In use: “{path}”	W użyciu: „{path}”
+@msg	Running · {version} · {connections}	Działa · {version} · {connections}
+@msg	Not installed	Nie zainstalowano
+@msg	Not running	Nie działa
+@msg	Uninstall rclone? Connections stay in the configuration file.	Odinstalować rclone? Połączenia pozostaną w pliku konfiguracji.
+@msg	Uninstall	Odinstaluj
+@msg	Cancel	Anuluj
+@msg	Install with winget	Zainstaluj przez winget
+@msg	Download from rclone.org	Pobierz z rclone.org
+@msg	Start	Uruchom
+@msg	Update	Aktualizuj
+@msg	Uninstall…	Odinstaluj…
+@msg	Automatic	Automatycznie
+@msg	Graphics	Grafika
+@msg	Takes effect when Cyberdog starts again.	Zadziała po ponownym uruchomieniu Cyberdoga.
+@msg	Open	Otwórz
+@msg	Create	Utwórz
+@msg	Create a folder in {path}	Utwórz folder w {path}
+@msg	Folder name	Nazwa folderu
+@msg	New name for “{name}”	Nowa nazwa dla „{name}”
+@msg	Delete the folder “{name}” and everything in it?	Usunąć folder „{name}” i całą jego zawartość?
+@msg	Delete “{name}”?	Usunąć „{name}”?
+@msg	Delete {items}? Folders are deleted with everything in them.	Usunąć: {items}? Foldery są usuwane wraz z całą zawartością.
+@msg	This cannot be undone.	Tej operacji nie można cofnąć.
+@msg	Delete Connection	Usuń połączenie
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	Usunąć połączenie „{name}” z konfiguracji rclone? Pliki na nim pozostaną nietknięte.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog instaluje go przez winget (Menedżer pakietów Windows), akceptując umowy pakietu rclone i źródła winget. Jeśli to się nie powiedzie, pobiera bieżącą wersję z rclone.org i sprawdza ją sumami kontrolnymi SHA256 wydania.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog pobiera bieżącą wersję z rclone.org i sprawdza ją sumami kontrolnymi SHA256 wydania.
+@msg	Install rclone	Zainstaluj rclone
+@msg	OK	OK
+@msg	Install it now?	Zainstalować teraz?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog używa rclone do każdego połączenia (SFTP, S3, Google Drive i pozostałych). Foldery lokalne działają bez niego.
+@msg	New Connection	Nowe połączenie
+@msg	Loading the list of services from rclone…	Wczytywanie listy usług z rclone…
+@msg	Service	Usługa
+@msg	Simple	Podstawowe
+@msg	Advanced	Zaawansowane
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Ta usługa loguje się przez przeglądarkę: kliknij Połącz. Jeśli to się nie uda, uruchom raz „rclone config” w terminalu; połączenie pojawi się tutaj.
+@msg	Nothing to set up: press Connect.	Nie ma nic do ustawienia: kliknij Połącz.
+@msg	URL	URL
+@msg	This service has no other settings.	Ta usługa nie ma innych ustawień.
+@msg	Save password in the system keyring	Zapisz hasło w pęku kluczy systemu
+@msg	Passwords and keys are stored in the system keyring.	Hasła i klucze są przechowywane w pęku kluczy systemu.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Hasła i klucze są przechowywane tylko w tej sesji i następnym razem zostaną zapytane ponownie.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Nadaj połączeniu nazwę z liter, cyfr, „-”, „_” lub „.”.
+@msg	A connection named “{name}” already exists.	Połączenie o nazwie „{name}” już istnieje.
+@msg	Pick a service.	Wybierz usługę.
+@msg	“{label}” is required.	Pole „{label}” jest wymagane.
+@msg	Password Needed	Wymagane hasło
+@msg	Enter the credentials for “{name}”.	Wprowadź dane logowania dla „{name}”.
+@msg	Save in the system keyring	Zapisz w pęku kluczy systemu
+@msg	Server	Serwer
+@msg	Port	Port
+@msg	Username	Nazwa użytkownika
+@msg	Password	Hasło
+@msg	SSH key file	Plik klucza SSH
+@msg	Explicit TLS (FTPES)	Jawny TLS (FTPES)
+@msg	Domain	Domena
+@msg	Vendor	Dostawca
+@msg	Provider	Dostawca
+@msg	Access key ID	Identyfikator klucza dostępu
+@msg	Secret access key	Tajny klucz dostępu
+@msg	Region	Region
+@msg	Endpoint	Punkt końcowy
+@msg	Key ID	Identyfikator klucza
+@msg	Application key	Klucz aplikacji
+@msg	Storage account	Konto magazynu
+@msg	Access key	Klucz dostępu
+@msg	Auth URL	URL uwierzytelniania
+@msg	API key / password	Klucz API / hasło
+@msg	Tenant	Dzierżawca
+	Cancel	Anuluj
+	OK	OK
+	Close	Zamknij
+	Columns	Kolumny
+	Search	Szukaj
+	Clear	Wyczyść
+	Apply	Zastosuj
+	Delete	Usuń
+	Yes	Tak
+	No	Nie
+@msg	Update Available	Dostępna aktualizacja
+@msg	Update Installed	Zainstalowano aktualizację
+@msg	Update Failed	Aktualizacja nie powiodła się
+@msg	Release Notes	Informacje o wydaniu
+@msg	Skip This Version	Pomiń tę wersję
+@msg	Later	Później
+@msg	Download and Install	Pobierz i zainstaluj
+@msg	Hide	Ukryj
+@msg	Restart Now	Uruchom ponownie
+@msg	Cyberdog {version} is available. You have {current}.	Dostępny jest Cyberdog {version}. Masz wersję {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Ta kopia jest aktualizowana przez inne narzędzie. Zaktualizuj ją poleceniem „{how}”.
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog pobiera ją z GitHuba, sprawdza i uruchamia się ponownie, gdy zechcesz.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Zainstalowano Cyberdog {version}. Uruchom ponownie Cyberdoga, aby zacząć z niego korzystać.
+@msg	The update could not be installed: {error}	Nie udało się zainstalować aktualizacji: {error}
+@msg	Downloading Cyberdog…	Pobieranie Cyberdoga…
+@msg	Downloading Cyberdog: {done} of {total}	Pobieranie Cyberdoga: {done} z {total}
+@msg	Downloading Cyberdog: {done}	Pobieranie Cyberdoga: {done}
+@msg	Checking the download…	Sprawdzanie pobranego pliku…
+@msg	Checking for updates…	Wyszukiwanie aktualizacji…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} to najnowsza wersja.
+@msg	Cannot check for updates: {error}	Nie można wyszukać aktualizacji: {error}
+@msg	no release of {repo} has been published yet	nie opublikowano jeszcze żadnej wersji {repo}
+@msg	GitHub API rate limit reached; try again later	osiągnięto limit API GitHuba; spróbuj ponownie później
+@msg	cannot reach GitHub: {error}	brak połączenia z GitHubem: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	niezgodna suma kontrolna {archive}; niczego nie zmieniono
+@msg	there is no prebuilt Cyberdog for this platform	brak gotowej wersji Cyberdoga dla tej platformy
+@msg	Updates	Aktualizacje
+@msg	Check for updates when Cyberdog starts	Szukaj aktualizacji przy uruchamianiu Cyberdoga
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Wersja {version}. Cyberdog szuka nowszego wydania na GitHubie.
+@msg	Check Now	Sprawdź teraz
+@msg	Preview	Podgląd
+@msg	Show in File Manager	Pokaż w menedżerze plików
+@msg	Open Folder in File Manager	Otwórz folder w menedżerze plików
+@msg	Copy Path	Kopiuj ścieżkę
+@msg	Properties…	Właściwości…
+@msg	Folder Properties…	Właściwości folderu…
+@msg	Properties	Właściwości
+@msg	Save	Zapisz
+@msg	Open in App	Otwórz w aplikacji
+@msg	Text	Tekst
+@msg	This file is not text. Open it in its app to see it.	Ten plik nie jest tekstowy. Otwórz go w jego aplikacji, aby go zobaczyć.
+@msg	Cannot read this file: {error}	Nie można odczytać tego pliku: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Wyświetlany jest tylko początek tego dużego pliku; nie można go tu edytować.
+@msg	Files on a connection are shown read-only.	Pliki w połączeniu są wyświetlane tylko do odczytu.
+@msg	Changed — Save writes it to the file.	Zmieniono — Zapisz zapisuje to w pliku.
+@msg	Created	Utworzono
+@msg	Accessed	Ostatni dostęp
+@msg	Link to	Dowiązanie do
+@msg	Permissions	Uprawnienia
+@msg	Owner	Właściciel
+@msg	Read-only	Tylko do odczytu
+@msg	Items	Elementy
+@msg	Counting…	Liczenie…
+@msg	Unknown	Nieznany
+@msg	Cannot count: {error}	Nie można policzyć: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} bajtów)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} bajtów) w {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Brak transferów. Przeciągnij pliki do drugiego panelu albo zaznacz je i naciśnij F6, aby skopiować.
+@msg	Remove from List	Usuń z listy
+@msg	Show in Folder	Pokaż w folderze
+@msg	Copy · {from} → {to}	Kopiowanie · {from} → {to}
+@msg	Move · {from} → {to}	Przenoszenie · {from} → {to}
+@msg	Started {time}	Rozpoczęto {time}
+@msg	{start} · took {duration}	{start} · trwało {duration}
+@msg	Select a file to open.	Zaznacz plik do otwarcia.
+@msg	Downloading “{name}” to open it…	Pobieranie „{name}” w celu otwarcia…
+@msg	Cannot open the file: {error}	Nie można otworzyć pliku: {error}
+@msg	Select one file to preview.	Zaznacz jeden plik do podglądu.
+@msg	Select a file to preview.	Zaznacz plik do podglądu.
+@msg	Only files on this computer can be shown in the file manager.	W menedżerze plików można pokazać tylko pliki z tego komputera.
+@msg	Path copied	Skopiowano ścieżkę
+@msg	Save “{name}”	Zapisz „{name}”
+@msg	Parent folder	Folder nadrzędny
+@msg	Home or root folder	Folder domowy lub główny
+@msg	Tabs	Karty
+@msg	Categories	Kategorie
+@msg	Category	Kategoria
+@msg	Check for Updates…	Sprawdź aktualizacje…
+@msg	Show Preview	Pokaż podgląd
+@msg	Cannot preview this file: {error}	Nie można wyświetlić podglądu: {error}
+@msg	This file is larger than {size}.	Ten plik jest większy niż {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Obraz ma {width} × {height}; podgląd pokazuje obrazy do {max_width} × {max_height}.
+@msg	Unknown image format	Nieznany format obrazu
+@msg	Grayscale	Skala szarości
+@msg	Grayscale with alpha	Skala szarości z alfą
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Indeksowany
+@msg	{n} bits per channel	{n} bitów na kanał
+@msg	Vector image	Obraz wektorowy
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Serwer nie podaje rozmiaru tego pliku, więc nie jest on pobierany do podglądu.
+@msg	Files on a connection are previewed up to {size}.	Pliki w połączeniu mają podgląd do {size}.
+@msg	Open With	Otwórz za pomocą
+@msg	Open With…	Otwórz za pomocą…
+@msg	No apps for this kind of file	Brak aplikacji dla tego rodzaju pliku
+@msg	{name} (default)	{name} (domyślna)
+@msg	{app} is no longer installed	{app} nie jest już zainstalowana
+@msg	Extract Here	Wypakuj tutaj
+@msg	Extract to Folder	Wypakuj do folderu
+@msg	Select an archive to extract.	Zaznacz archiwum do wypakowania.
+@msg	RAR archives can be read but not changed.	Archiwa RAR można czytać, ale nie zmieniać.
+@msg	Encrypted archives are not supported.	Zaszyfrowane archiwa nie są obsługiwane.
+@msg	Archives	Archiwa
+@msg	Open archives like folders	Otwieraj archiwa jak foldery
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	Pliki ZIP, TAR, 7z i RAR otwierają się w panelu, można je przeglądać i zmieniać jak folder. Wyłączone: otwierają się w aplikacji systemowej.
+@msg	Synchronize Folders…	Synchronizuj foldery…
+@msg	Synchronize Folders	Synchronizuj foldery
+@msg	Synchronize	Synchronizuj
+@msg	Swap Direction	Odwróć kierunek
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Ustawia cel tak samo jak źródło: kopiuje nowe i zmienione pliki oraz usuwa to, czego nie ma w źródle.
+@msg	Comparing the folders…	Porównywanie folderów…
+@msg	Cannot compare the folders: {error}	Nie można porównać folderów: {error}
+@msg	The folders are already the same.	Foldery są już takie same.
+@msgplural	{n} file to copy|{n} files to copy	{n} plik do skopiowania|{n} pliki do skopiowania|{n} plików do skopiowania
+@msgplural	{n} file to replace|{n} files to replace	{n} plik do zastąpienia|{n} pliki do zastąpienia|{n} plików do zastąpienia
+@msgplural	{n} file to delete|{n} files to delete	{n} plik do usunięcia|{n} pliki do usunięcia|{n} plików do usunięcia
+@msg	{n} unchanged	{n} bez zmian
+@msg	…and {n} more	…i jeszcze {n}
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	Nie udało się porównać {n} pliku.|Nie udało się porównać {n} plików.|Nie udało się porównać {n} plików.
+@msg	Files only in the destination are deleted. This cannot be undone.	Pliki istniejące tylko w celu zostaną usunięte. Tego nie można cofnąć.
+@msg	Sync · {from} → {to}	Synchronizacja · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Folderów w archiwach nie można synchronizować.
+@msg	The two folders are the same folder.	Oba foldery to ten sam folder.
+@msg	One folder is inside the other; they cannot be synchronized.	Jeden folder jest wewnątrz drugiego; nie można ich synchronizować.
+@msg	Dimensions	Wymiary
+@msg	Colors	Kolory
+@msg	{bits}-bit	{bits}-bitowy
+@msg	From	Z
+@msg	To	Do
+@msg	New folder	Nowy folder
+@msg	New name	Nowa nazwa
+@msg	In {path}	W {path}
+@msg	Enter a name.	Wpisz nazwę.
+@msg	“.” and “..” cannot be used as names.	„.” i „..” nie mogą być nazwami.
+@msg	A name cannot contain “/”.	Nazwa nie może zawierać „/”.
+@msg	The name is too long: most disks allow at most 255 bytes.	Nazwa jest za długa: większość dysków dopuszcza najwyżej 255 bajtów.
+@msg	“{name}” already exists here.	„{name}” już tu istnieje.
+@msg	Windows does not allow these characters in names: {chars}	Windows nie dopuszcza w nazwach tych znaków: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Nazwa zawiera niewidoczne znaki sterujące, których wiele aplikacji i Windows nie akceptuje.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows nie dopuszcza nazw kończących się kropką lub spacją.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	„{name}” to nazwa zastrzeżona w Windows; takiego pliku nie da się tam otworzyć.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Inny element tutaj różni się tylko wielkością liter; Windows i macOS traktują obie nazwy jako takie same.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Nazwy zaczynające się od kropki są ukryte w Linuksie i macOS.
+@msg	New Archive	Nowe archiwum
+@msg	New archive	Nowe archiwum
+@msg	Add to Archive	Dodaj do archiwum
+@msg	Archive	Archiwum
+@msg	Archive name	Nazwa archiwum
+@msg	With “{name}”	Z „{name}”
+@msg	With {items}	Z {items}
+@msg	End the name with an archive extension: {exts}	Zakończ nazwę rozszerzeniem archiwum: {exts}
+@msg	Create archive “{name}”	Utwórz archiwum „{name}”
+@msg	Creating “{name}”…	Tworzenie „{name}”…
+@msg	Select the files to add to an archive.	Zaznacz pliki do dodania do archiwum.
+@msg	New File…	Nowy plik…
+@msg	New File	Nowy plik
+@msg	New file	Nowy plik
+@msg	File name	Nazwa pliku
+@msg	Create file “{name}”	Utwórz plik „{name}”
+@msg	{format} archive	Archiwum {format}
+@msg	Undo	Cofnij
+@msg	Redo	Ponów
+@msg	Cut	Wytnij
+@msg	Paste	Wklej
+@msg	Find	Znajdź
+@msg	Replace	Zamień
+@msg	Replace with	Zamień na
+@msg	Replace All	Zamień wszystko
+@msg	Match case	Uwzględniaj wielkość liter
+@msg	Next	Dalej
+@msg	Go to Line	Przejdź do wiersza
+@msg	Line	Wiersz
+@msg	No such line	Nie ma takiego wiersza
+@msg	Not found	Nie znaleziono
+@msg	{n} replaced	Zamieniono: {n}
+@msg	{n} selected	Zaznaczono: {n}
+@msg	{n} selected ({lines} lines)	Zaznaczono: {n} (wierszy: {lines})
+@msg	Toggle Comment	Przełącz komentarz
+@msg	This file has no line comments	Ten plik nie ma komentarzy wierszowych
+@msg	Indent	Zwiększ wcięcie
+@msg	Outdent	Zmniejsz wcięcie
+@msg	Format Document	Formatuj dokument
+@msg	Nothing to format	Nie ma czego formatować
+@msg	Wrap Lines	Zawijaj wiersze
+@msg	Line Numbers	Numery wierszy
+@msg	Ln	Wiersz
+@msg	Col	Kol.
+@msg	lines	wierszy
+@msg	Spaces	Spacje
+@msg	with BOM	z BOM
+@msg	Unix, Linux and macOS	Unix, Linux i macOS
+@msg	Classic Mac	Klasyczny Mac
+@msg	Western Europe	Europa Zachodnia
+@msg	Central Europe	Europa Środkowa
+@msg	Romania	Rumunia
+@msg	South-Eastern Europe	Europa Południowo-Wschodnia
+@msg	Turkey	Turcja
+@msg	Greece	Grecja
+@msg	Russia	Rosja
+@msg	Ukraine	Ukraina
+@msg	Baltic	Bałtyk
+@msg	Nordic	Nordycki
+@msg	Celtic	Celtycki
+@msg	Arabic	Arabski
+@msg	Hebrew	Hebrajski
+@msg	Thailand	Tajlandia
+@msg	Vietnam	Wietnam
+@msg	China	Chiny
+@msg	Taiwan and Hong Kong	Tajwan i Hongkong
+@msg	Japan	Japonia
+@msg	Korea	Korea
+@msg	Unsaved changes	Niezapisane zmiany
+@msg	Synchronized “{name}”	Zsynchronizowano „{name}”
+@msg	The folder is deleted with everything in it. This cannot be undone.	Folder zostanie usunięty z całą zawartością. Tego nie można cofnąć.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Foldery zostaną usunięte z całą zawartością. Tego nie można cofnąć.
+@msg	Error	Błąd
+@msg	Information	Informacja
+@msg	Version {version}	Wersja {version}
+@msg	Authors	Autorzy
+@msg	License	Licencja
+@msg	Website	Strona internetowa
+@msg	Date and time	Data i godzina
+@msg	Custom…	Własny…
+@msg	Day.Month.Year	Dzień.Miesiąc.Rok
+@msg	Day/Month/Year	Dzień/Miesiąc/Rok
+@msg	Month/Day/Year, 12-hour	Miesiąc/Dzień/Rok, 12-godzinny
+@msg	Day, month name, year	Dzień, nazwa miesiąca, rok
+@msg	Pattern	Wzorzec
+@msg	This pattern cannot be read.	Nie można odczytać tego wzorca.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Wyświetla się jako „{sample}”. %d dzień, %m miesiąc, %Y rok, %H:%M godzina, %I i %p dla zegara 12-godzinnego.
+@msg	Automatic follows the region settings of the operating system.	Automatycznie oznacza ustawienia regionalne systemu operacyjnego.
+@msg	Edit the path	Edytuj ścieżkę
+@msg	Edit the search	Edytuj wyszukiwanie
+@msg	Common places	Częste miejsca
+@msg	Folders above	Foldery nadrzędne
+@msg	Folders in it	Foldery w nim
+@msg	Folders	Foldery
+@msg	No folders	Brak folderów
+@msg	Recent places	Ostatnie miejsca
+@msg	No recent places	Brak ostatnich miejsc
+@msg	Edit Path	Edytuj ścieżkę
+@msg	Desktop	Pulpit
+@msg	Documents	Dokumenty
+@msg	Downloads	Pobrane
+@msg	Pictures	Obrazy
+@msg	Music	Muzyka
+@msg	Videos	Wideo
+@msg	Search {place}	Szukaj w: {place}
+@msg	Searching…	Wyszukiwanie…
+@msg	Nothing found	Nic nie znaleziono
+@msg	In folder	W folderze
+@msg	Search does not look inside archives.	Wyszukiwanie nie zagląda do archiwów.
+@msg	Showing the first {count} items found.	Pokazano pierwsze znalezione elementy: {count}.
+@msgplural	{n} item found|{n} items found	Znaleziono {n} element|Znaleziono {n} elementy|Znaleziono {n} elementów
+@msg	All buckets	Wszystkie buckety
+@msg	Bucket	Bucket
+@msg	Open Cyberdog	Otwórz Cyberdog
+@msg	Check for updates	Sprawdź aktualizacje
+@msg	Keep running in the tray when the window is closed	Działaj dalej w zasobniku po zamknięciu okna
+@msg	Closing the window hides it; the tray icon opens it again.	Zamknięcie okna je ukrywa; ikona w zasobniku otwiera je ponownie.
+@msg	Done	Gotowe

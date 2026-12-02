@@ -1,0 +1,516 @@
+# Cyberdog's বাংলা catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	বাংলা
+@msg	File	ফাইল
+@msg	Edit	সম্পাদনা
+@msg	View	দেখুন
+@msg	Go	যান
+@msg	Transfer	স্থানান্তর
+@msg	Help	সহায়তা
+@msg	Window	উইন্ডো
+@msg	Appearance	চেহারা
+@msg	New Connection…	নতুন সংযোগ…
+@msg	Change Password…	পাসওয়ার্ড পরিবর্তন…
+@msg	Delete Connection…	সংযোগ মুছুন…
+@msg	Close Tab	ট্যাব বন্ধ করুন
+@msg	Copy to Other Pane	অন্য প্যানেলে কপি করুন
+@msg	Move to Other Pane	অন্য প্যানেলে সরান
+@msg	Rename…	নাম পরিবর্তন…
+@msg	New Folder…	নতুন ফোল্ডার…
+@msg	Delete…	মুছুন…
+@msg	Select All	সব নির্বাচন করুন
+@msg	Preferences…	পছন্দসমূহ…
+@msg	Refresh	রিফ্রেশ করুন
+@msg	Show Hidden Files	লুকানো ফাইল দেখান
+@msg	Show Transfers	স্থানান্তর দেখান
+@msg	Parent Folder	মূল ফোল্ডার
+@msg	Home Folder	হোম ফোল্ডার
+@msg	Switch Pane	প্যানেল বদলান
+@msg	Swap Panes	প্যানেল অদলবদল করুন
+@msg	Same Folder in Other Pane	অন্য প্যানেলে একই ফোল্ডার
+@msg	Stop All Transfers	সব স্থানান্তর থামান
+@msg	Clear Finished	সম্পন্নগুলো সরান
+@msg	Toolbar	টুলবার
+@msg	Status Bar	স্ট্যাটাস বার
+@msg	Match System	সিস্টেম অনুযায়ী
+@msg	Light	হালকা
+@msg	Dark	গাঢ়
+@msg	About	পরিচিতি
+@msg	About {app}	{app} সম্পর্কে
+@msg	Quit {app}	{app} বন্ধ করুন
+@msg	Quit	বন্ধ করুন
+@msg	Exit	প্রস্থান
+@msg	Hide {app}	{app} লুকান
+@msg	Hide Others	অন্যগুলো লুকান
+@msg	Minimize	ছোট করুন
+@msg	Settings…	সেটিংস…
+@msg	Settings	সেটিংস
+@msg	Language	ভাষা
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	লোকাল ডিস্ক ও ক্লাউড স্টোরেজের জন্য দুই-প্যানেলের ফাইল স্থানান্তর, rclone চালিত
+@msg	Connect	সংযুক্ত করুন
+@msg	Copy	কপি
+@msg	Move	সরান
+@msg	Rename	নাম পরিবর্তন
+@msg	New Folder	নতুন ফোল্ডার
+@msg	Delete	মুছুন
+@msg	Transfers	স্থানান্তর
+@msgplural	{n} folder|{n} folders	{n}টি ফোল্ডার|{n}টি ফোল্ডার
+@msgplural	{n} file|{n} files	{n}টি ফাইল|{n}টি ফাইল
+@msgplural	{n} item|{n} items	{n}টি আইটেম|{n}টি আইটেম
+@msgplural	{n} connection|{n} connections	{n}টি সংযোগ|{n}টি সংযোগ
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	{total}টির মধ্যে {picked}টি নির্বাচিত · {size}
+@msg	Local ({drive})	লোকাল ({drive})
+@msg	Local	লোকাল
+@msg	Home	হোম
+@msg	Drive	ড্রাইভ
+@msg	Path	পথ
+@msg	Loading…	লোড হচ্ছে…
+@msg	Cannot list this folder: {error}	এই ফোল্ডারটি দেখানো যাচ্ছে না: {error}
+@msg	Name	নাম
+@msg	Type	ধরন
+@msg	Size	আকার
+@msg	Modified	পরিবর্তিত
+@msg	This folder is empty	এই ফোল্ডারটি খালি
+@msg	Files	ফাইল
+@msg	Folder	ফোল্ডার
+@msg	+ Connection	+ সংযোগ
+@msg	New connection…	নতুন সংযোগ…
+@msg	Open connection	সংযোগ খুলুন
+@msg	Location	অবস্থান
+@msg	Waiting	অপেক্ষমাণ
+@msg	{done} of {total}	{total}-এর মধ্যে {done}
+@msg	{time} left	{time} বাকি
+@msg	Done · {size}	সম্পন্ন · {size}
+@msg	Failed: {error}	ব্যর্থ: {error}
+@msg	Stopped	থামানো হয়েছে
+@msg	Transfers · {n} running	স্থানান্তর · {n}টি চলছে
+@msg	Stop	থামান
+@msg	This connection needs rclone: {error}	এই সংযোগের জন্য rclone প্রয়োজন: {error}
+@msg	Password needed: File › Change Password… to enter it.	পাসওয়ার্ড প্রয়োজন: দিতে ফাইল › পাসওয়ার্ড পরিবর্তন… ব্যবহার করুন।
+@msg	rclone is still starting. Try again in a moment.	rclone এখনও চালু হচ্ছে। একটু পরে আবার চেষ্টা করুন।
+@msg	rclone is being installed. Try again once it is ready.	rclone ইনস্টল হচ্ছে। প্রস্তুত হলে আবার চেষ্টা করুন।
+@msg	This needs rclone, which is not installed.	এর জন্য rclone প্রয়োজন, যা ইনস্টল করা নেই।
+@msg	Getting rclone…	rclone আনা হচ্ছে…
+@msg	Installing rclone with winget…	winget দিয়ে rclone ইনস্টল হচ্ছে…
+@msg	Select files to copy first.	প্রথমে কপি করার ফাইল নির্বাচন করুন।
+@msg	Both panes show the same folder.	দুটি প্যানেলেই একই ফোল্ডার দেখাচ্ছে।
+@msg	Password not saved ({error}); it will be asked next time.	পাসওয়ার্ড সংরক্ষিত হয়নি ({error}); পরের বার আবার জিজ্ঞাসা করা হবে।
+@msg	Password not saved: {error}	পাসওয়ার্ড সংরক্ষিত হয়নি: {error}
+@msg	Installing rclone failed: {error}.	rclone ইনস্টল করা ব্যর্থ হয়েছে: {error}.
+@msg	rclone is not installed.	rclone ইনস্টল করা নেই।
+@msg	Cannot read the rclone configuration: {error}	rclone কনফিগারেশন পড়া যাচ্ছে না: {error}
+@msg	Cannot read the rclone services: {error}	rclone পরিষেবাগুলো পড়া যাচ্ছে না: {error}
+@msg	Connection “{name}” created	সংযোগ “{name}” তৈরি হয়েছে
+@msg	Connection deleted	সংযোগ মুছে ফেলা হয়েছে
+@msg	“{name}” failed: {error}	“{name}” ব্যর্থ: {error}
+@msg	Moved “{name}”	“{name}” সরানো হয়েছে
+@msg	Copied “{name}”	“{name}” কপি করা হয়েছে
+@msg	Stop transfer	স্থানান্তর থামানো
+@msg	{what}: done	{what}: সম্পন্ন
+@msg	{what} failed: {error}	{what} ব্যর্থ: {error}
+@msg	Create folder “{path}”	ফোল্ডার “{path}” তৈরি
+@msg	Delete “{path}”	“{path}” মোছা
+@msg	Delete {items}	{items} মোছা
+@msg	Rename “{from}” to “{to}”	“{from}”-এর নাম বদলে “{to}” করা
+@msg	Starting…	চালু হচ্ছে…
+@msg	Working…	কাজ চলছে…
+@msg	Restarting rclone…	rclone আবার চালু হচ্ছে…
+@msg	Updating rclone with winget…	winget দিয়ে rclone আপডেট হচ্ছে…
+@msg	Updating rclone…	rclone আপডেট হচ্ছে…
+@msg	Update this rclone where it was installed.	এই rclone যেখানে ইনস্টল করা হয়েছে সেখান থেকে আপডেট করুন।
+@msg	Uninstalling rclone with winget…	winget দিয়ে rclone আনইনস্টল হচ্ছে…
+@msg	Uninstalling rclone…	rclone আনইনস্টল হচ্ছে…
+@msg	Remove this rclone where it was installed.	এই rclone যেখানে ইনস্টল করা হয়েছে সেখান থেকে সরান।
+@msg	Starting rclone…	rclone চালু হচ্ছে…
+@msg	Cannot open {path}: {error}	{path} খোলা যাচ্ছে না: {error}
+@msg	Finding the current rclone release…	rclone-এর সর্বশেষ সংস্করণ খোঁজা হচ্ছে…
+@msg	Downloading rclone: {done} of {total}	rclone ডাউনলোড হচ্ছে: {total}-এর মধ্যে {done}
+@msg	Downloading rclone: {done}	rclone ডাউনলোড হচ্ছে: {done}
+@msg	Checking the rclone download…	rclone ডাউনলোড যাচাই হচ্ছে…
+@msg	Waiting for rclone to start…	rclone চালু হওয়ার অপেক্ষা…
+@msg	Open a connection in the active pane first.	প্রথমে সক্রিয় প্যানেলে একটি সংযোগ খুলুন।
+@msg	Select one item to rename.	নাম পরিবর্তনের জন্য একটি আইটেম নির্বাচন করুন।
+@msg	rclone unavailable: {error}	rclone উপলব্ধ নয়: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone আনইনস্টল হয়েছে; এর অন্য একটি কপি ব্যবহৃত হচ্ছে
+@msg	rclone {version} ready	rclone {version} প্রস্তুত
+@msg	the rclone program set in Preferences does not exist: {path}	পছন্দসমূহে নির্ধারিত rclone প্রোগ্রামটি নেই: {path}
+@msg	rclone is not running	rclone চলছে না
+@msg	cannot remove {path}: {error}	{path} সরানো যাচ্ছে না: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone ইনস্টল করা নেই (https://rclone.org/downloads/ থেকে বা আপনার প্যাকেজ ম্যানেজার দিয়ে ইনস্টল করুন)
+@msg	rclone daemon: {error}	rclone পরিষেবা: {error}
+@msg	cannot reach rclone: {error}	rclone-এ পৌঁছানো যাচ্ছে না: {error}
+@msg	unexpected answer from rclone: {error}	rclone থেকে অপ্রত্যাশিত উত্তর: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	“{name}” এর পাসওয়ার্ড rclone কনফিগারেশনে রাখে।
+@msg	General	সাধারণ
+@msg	Modules	মডিউল
+@msg	The interface language and how the file panes behave.	ইন্টারফেসের ভাষা এবং ফাইল প্যানেলের আচরণ।
+@msg	How Cyberdog looks.	Cyberdog দেখতে কেমন।
+@msg	The programs Cyberdog works with.	যেসব প্রোগ্রামের সঙ্গে Cyberdog কাজ করে।
+@msg	Discard Changes	পরিবর্তন বাতিল করুন
+@msg	Keep Editing	সম্পাদনা চালিয়ে যান
+@msg	Apply and Close	প্রয়োগ করে বন্ধ করুন
+@msg	Close	বন্ধ করুন
+@msg	Apply	প্রয়োগ করুন
+@msg	Preferences	পছন্দসমূহ
+@msg	Your changes are not applied.	আপনার পরিবর্তন প্রয়োগ করা হয়নি।
+@msg	Search settings	সেটিংস খুঁজুন
+@msg	No setting matches.	কোনো সেটিং মেলেনি।
+@msg	Interface	ইন্টারফেস
+@msg	Automatic ({language})	স্বয়ংক্রিয় ({language})
+@msg	Automatic follows the language of the operating system.	স্বয়ংক্রিয় অপারেটিং সিস্টেমের ভাষা অনুসরণ করে।
+@msg	File panes	ফাইল প্যানেল
+@msg	Hidden files	লুকানো ফাইল
+@msg	Show hidden files	লুকানো ফাইল দেখান
+@msg	Files whose names start with a dot, and files the system marks hidden.	যেসব ফাইলের নাম বিন্দু দিয়ে শুরু, এবং যেগুলো সিস্টেম লুকানো হিসেবে চিহ্নিত করে।
+@msg	Show the transfer queue	স্থানান্তরের সারি দেখান
+@msg	Copies and moves with their progress, under the panes.	কপি ও সরানোর কাজ তাদের অগ্রগতিসহ, প্যানেলের নিচে।
+@msg	Theme	থিম
+@msg	Match System follows the light or dark setting of the operating system.	“সিস্টেম অনুযায়ী” অপারেটিং সিস্টেমের হালকা বা গাঢ় সেটিং অনুসরণ করে।
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	ক্লাউড স্টোরেজ ও দূরবর্তী সার্ভারে সংযোগ করে। এটি ছাড়া Cyberdog কেবল লোকাল ফাইল দেখায়।
+@msg	Status	অবস্থা
+@msg	Program	প্রোগ্রাম
+@msg	Configuration file	কনফিগারেশন ফাইল
+@msg	Empty: found automatically.	খালি: স্বয়ংক্রিয়ভাবে খোঁজা হয়।
+@msg	Empty: rclone's own default.	খালি: rclone-এর ডিফল্ট।
+@msg	In use: “{path}”	ব্যবহৃত: “{path}”
+@msg	Running · {version} · {connections}	চলছে · {version} · {connections}
+@msg	Not installed	ইনস্টল করা নেই
+@msg	Not running	চলছে না
+@msg	Uninstall rclone? Connections stay in the configuration file.	rclone আনইনস্টল করবেন? সংযোগগুলো কনফিগারেশন ফাইলে থেকে যাবে।
+@msg	Uninstall	আনইনস্টল
+@msg	Cancel	বাতিল
+@msg	Install with winget	winget দিয়ে ইনস্টল করুন
+@msg	Download from rclone.org	rclone.org থেকে ডাউনলোড করুন
+@msg	Start	চালু করুন
+@msg	Update	আপডেট করুন
+@msg	Uninstall…	আনইনস্টল…
+@msg	Automatic	স্বয়ংক্রিয়
+@msg	Graphics	গ্রাফিক্স
+@msg	Takes effect when Cyberdog starts again.	Cyberdog আবার চালু হলে কার্যকর হয়।
+@msg	Open	খুলুন
+@msg	Create	তৈরি করুন
+@msg	Create a folder in {path}	{path}-এ একটি ফোল্ডার তৈরি করুন
+@msg	Folder name	ফোল্ডারের নাম
+@msg	New name for “{name}”	“{name}”-এর নতুন নাম
+@msg	Delete the folder “{name}” and everything in it?	ফোল্ডার “{name}” ও এর ভেতরের সবকিছু মুছবেন?
+@msg	Delete “{name}”?	“{name}” মুছবেন?
+@msg	Delete {items}? Folders are deleted with everything in them.	{items} মুছবেন? ফোল্ডারগুলো ভেতরের সবকিছুসহ মুছে যাবে।
+@msg	This cannot be undone.	এটি আর ফেরানো যাবে না।
+@msg	Delete Connection	সংযোগ মুছুন
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	rclone কনফিগারেশন থেকে সংযোগ “{name}” সরাবেন? এর ফাইলগুলোতে কোনো পরিবর্তন হবে না।
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog এটি winget (Windows প্যাকেজ ম্যানেজার) দিয়ে ইনস্টল করে, যা rclone প্যাকেজ ও winget উৎসের চুক্তি গ্রহণ করে। তা ব্যর্থ হলে এটি rclone.org থেকে সর্বশেষ রিলিজ ডাউনলোড করে এবং রিলিজের SHA256 চেকসাম দিয়ে যাচাই করে।
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog rclone.org থেকে সর্বশেষ রিলিজ ডাউনলোড করে এবং রিলিজের SHA256 চেকসাম দিয়ে যাচাই করে।
+@msg	Install rclone	rclone ইনস্টল করুন
+@msg	OK	ঠিক আছে
+@msg	Install it now?	এখনই ইনস্টল করবেন?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog প্রতিটি সংযোগে (SFTP, S3, Google Drive ইত্যাদি) rclone ব্যবহার করে। লোকাল ফোল্ডার এটি ছাড়াই কাজ করে।
+@msg	New Connection	নতুন সংযোগ
+@msg	Loading the list of services from rclone…	rclone থেকে পরিষেবার তালিকা লোড হচ্ছে…
+@msg	Service	পরিষেবা
+@msg	Simple	সাধারণ
+@msg	Advanced	উন্নত
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	এই পরিষেবা ওয়েব ব্রাউজারের মাধ্যমে সাইন ইন করে: সংযুক্ত করুন চাপুন। ব্যর্থ হলে টার্মিনালে একবার “rclone config” চালান; তারপর সংযোগটি এখানে দেখা যাবে।
+@msg	Nothing to set up: press Connect.	সেট করার কিছু নেই: সংযুক্ত করুন চাপুন।
+@msg	URL	URL
+@msg	This service has no other settings.	এই পরিষেবার অন্য কোনো সেটিং নেই।
+@msg	Save password in the system keyring	পাসওয়ার্ড সিস্টেম কীরিং-এ সংরক্ষণ করুন
+@msg	Passwords and keys are stored in the system keyring.	পাসওয়ার্ড ও কী সিস্টেম কীরিং-এ সংরক্ষিত হয়।
+@msg	Passwords and keys are kept for this session only and asked again next time.	পাসওয়ার্ড ও কী শুধু এই সেশনের জন্য রাখা হয় এবং পরের বার আবার জিজ্ঞাসা করা হবে।
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	সংযোগটির নাম অক্ষর, অঙ্ক, “-”, “_” বা “.” দিয়ে দিন।
+@msg	A connection named “{name}” already exists.	“{name}” নামের একটি সংযোগ আগে থেকেই আছে।
+@msg	Pick a service.	একটি পরিষেবা বেছে নিন।
+@msg	“{label}” is required.	“{label}” আবশ্যক।
+@msg	Password Needed	পাসওয়ার্ড প্রয়োজন
+@msg	Enter the credentials for “{name}”.	“{name}”-এর জন্য পরিচয়পত্র দিন।
+@msg	Save in the system keyring	সিস্টেম কীরিং-এ সংরক্ষণ করুন
+@msg	Server	সার্ভার
+@msg	Port	পোর্ট
+@msg	Username	ব্যবহারকারীর নাম
+@msg	Password	পাসওয়ার্ড
+@msg	SSH key file	SSH কী ফাইল
+@msg	Explicit TLS (FTPES)	স্পষ্ট TLS (FTPES)
+@msg	Domain	ডোমেইন
+@msg	Vendor	বিক্রেতা
+@msg	Provider	প্রদানকারী
+@msg	Access key ID	অ্যাক্সেস কী ID
+@msg	Secret access key	গোপন অ্যাক্সেস কী
+@msg	Region	অঞ্চল
+@msg	Endpoint	এন্ডপয়েন্ট
+@msg	Key ID	কী ID
+@msg	Application key	অ্যাপ্লিকেশন কী
+@msg	Storage account	স্টোরেজ অ্যাকাউন্ট
+@msg	Access key	অ্যাক্সেস কী
+@msg	Auth URL	প্রমাণীকরণ URL
+@msg	API key / password	API কী / পাসওয়ার্ড
+@msg	Tenant	টেন্যান্ট
+	Cancel	বাতিল
+	OK	ঠিক আছে
+	Close	বন্ধ করুন
+	Columns	কলাম
+	Search	খুঁজুন
+	Clear	মুছুন
+	Apply	প্রয়োগ করুন
+	Delete	মুছুন
+	Yes	হ্যাঁ
+	No	না
+@msg	Update Available	আপডেট উপলব্ধ
+@msg	Update Installed	আপডেট ইনস্টল হয়েছে
+@msg	Update Failed	আপডেট ব্যর্থ হয়েছে
+@msg	Release Notes	রিলিজ নোট
+@msg	Skip This Version	এই সংস্করণ বাদ দিন
+@msg	Later	পরে
+@msg	Download and Install	ডাউনলোড ও ইনস্টল করুন
+@msg	Hide	লুকান
+@msg	Restart Now	এখনই আবার চালু করুন
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} উপলব্ধ। আপনার কাছে {current} আছে।
+@msg	This copy is updated by another tool. Update it with “{how}”.	এই কপিটি অন্য একটি টুল দিয়ে আপডেট হয়। “{how}” দিয়ে আপডেট করুন।
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog এটি GitHub থেকে ডাউনলোড করে, যাচাই করে এবং আপনি প্রস্তুত হলে আবার চালু হয়।
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} ইনস্টল হয়েছে। ব্যবহার শুরু করতে Cyberdog আবার চালু করুন।
+@msg	The update could not be installed: {error}	আপডেট ইনস্টল করা যায়নি: {error}
+@msg	Downloading Cyberdog…	Cyberdog ডাউনলোড হচ্ছে…
+@msg	Downloading Cyberdog: {done} of {total}	Cyberdog ডাউনলোড হচ্ছে: {total}-এর মধ্যে {done}
+@msg	Downloading Cyberdog: {done}	Cyberdog ডাউনলোড হচ্ছে: {done}
+@msg	Checking the download…	ডাউনলোড যাচাই হচ্ছে…
+@msg	Checking for updates…	আপডেট খোঁজা হচ্ছে…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} সর্বশেষ সংস্করণ।
+@msg	Cannot check for updates: {error}	আপডেট খোঁজা যাচ্ছে না: {error}
+@msg	no release of {repo} has been published yet	{repo}-এর কোনো রিলিজ এখনও প্রকাশিত হয়নি
+@msg	GitHub API rate limit reached; try again later	GitHub API-এর সীমা পূর্ণ হয়েছে; পরে আবার চেষ্টা করুন
+@msg	cannot reach GitHub: {error}	GitHub-এ পৌঁছানো যাচ্ছে না: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	{archive}-এর চেকসাম মেলেনি; কিছুই পরিবর্তন করা হয়নি
+@msg	there is no prebuilt Cyberdog for this platform	এই প্ল্যাটফর্মের জন্য তৈরি Cyberdog নেই
+@msg	Updates	আপডেট
+@msg	Check for updates when Cyberdog starts	Cyberdog চালু হলে আপডেট খুঁজুন
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	সংস্করণ {version}। Cyberdog GitHub-এ নতুন রিলিজ খোঁজে।
+@msg	Check Now	এখনই খুঁজুন
+@msg	Preview	প্রিভিউ
+@msg	Show in File Manager	ফাইল ম্যানেজারে দেখান
+@msg	Open Folder in File Manager	ফোল্ডারটি ফাইল ম্যানেজারে খুলুন
+@msg	Copy Path	পাথ কপি করুন
+@msg	Properties…	বৈশিষ্ট্য…
+@msg	Folder Properties…	ফোল্ডারের বৈশিষ্ট্য…
+@msg	Properties	বৈশিষ্ট্য
+@msg	Save	সংরক্ষণ করুন
+@msg	Open in App	অ্যাপে খুলুন
+@msg	Text	লেখা
+@msg	This file is not text. Open it in its app to see it.	এই ফাইলটি লেখা নয়। দেখতে এটি এর অ্যাপে খুলুন।
+@msg	Cannot read this file: {error}	এই ফাইলটি পড়া যাচ্ছে না: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	এই বড় ফাইলের শুধু শুরুর অংশ দেখানো হচ্ছে; এখানে এটি সম্পাদনা করা যাবে না।
+@msg	Files on a connection are shown read-only.	সংযোগের ফাইলগুলো শুধু-পড়ার জন্য দেখানো হয়।
+@msg	Changed — Save writes it to the file.	পরিবর্তিত — সংরক্ষণ করুন এটি ফাইলে লেখে।
+@msg	Created	তৈরি হয়েছে
+@msg	Accessed	শেষ ব্যবহার
+@msg	Link to	লিঙ্কের লক্ষ্য
+@msg	Permissions	অনুমতি
+@msg	Owner	মালিক
+@msg	Read-only	শুধু-পড়ার জন্য
+@msg	Items	আইটেম
+@msg	Counting…	গণনা চলছে…
+@msg	Unknown	অজানা
+@msg	Cannot count: {error}	গণনা করা যাচ্ছে না: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} বাইট)
+@msg	{size} ({bytes} bytes) in {files}	{files}-এ {size} ({bytes} বাইট)
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	কোনো স্থানান্তর নেই। ফাইলগুলো অন্য প্যানেলে টেনে আনুন, অথবা নির্বাচন করে কপি করতে F6 চাপুন।
+@msg	Remove from List	তালিকা থেকে সরান
+@msg	Show in Folder	ফোল্ডারে দেখান
+@msg	Copy · {from} → {to}	কপি · {from} → {to}
+@msg	Move · {from} → {to}	সরানো · {from} → {to}
+@msg	Started {time}	শুরু {time}
+@msg	{start} · took {duration}	{start} · সময় লেগেছে {duration}
+@msg	Select a file to open.	খোলার জন্য একটি ফাইল নির্বাচন করুন।
+@msg	Downloading “{name}” to open it…	খোলার জন্য “{name}” ডাউনলোড হচ্ছে…
+@msg	Cannot open the file: {error}	ফাইলটি খোলা যাচ্ছে না: {error}
+@msg	Select one file to preview.	প্রিভিউয়ের জন্য একটি মাত্র ফাইল নির্বাচন করুন।
+@msg	Select a file to preview.	প্রিভিউয়ের জন্য একটি ফাইল নির্বাচন করুন।
+@msg	Only files on this computer can be shown in the file manager.	ফাইল ম্যানেজারে শুধু এই কম্পিউটারের ফাইল দেখানো যায়।
+@msg	Path copied	পাথ কপি হয়েছে
+@msg	Save “{name}”	“{name}” সংরক্ষণ করুন
+@msg	Parent folder	প্যারেন্ট ফোল্ডার
+@msg	Home or root folder	হোম বা রুট ফোল্ডার
+@msg	Tabs	ট্যাব
+@msg	Categories	বিভাগসমূহ
+@msg	Category	বিভাগ
+@msg	Check for Updates…	আপডেট আছে কি না দেখুন…
+@msg	Show Preview	প্রিভিউ দেখান
+@msg	Cannot preview this file: {error}	প্রিভিউ দেখানো যাচ্ছে না: {error}
+@msg	This file is larger than {size}.	এই ফাইলটি {size}-এর চেয়ে বড়।
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	ছবিটি {width} × {height}; প্রিভিউ {max_width} × {max_height} পর্যন্ত ছবি দেখায়।
+@msg	Unknown image format	অজানা ছবির ফরম্যাট
+@msg	Grayscale	গ্রেস্কেল
+@msg	Grayscale with alpha	আলফা সহ গ্রেস্কেল
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	ইনডেক্সড
+@msg	{n} bits per channel	প্রতি চ্যানেলে {n} বিট
+@msg	Vector image	ভেক্টর ছবি
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	সার্ভার এই ফাইলের আকার জানায় না, তাই প্রিভিউয়ের জন্য এটি ডাউনলোড করা হয় না।
+@msg	Files on a connection are previewed up to {size}.	সংযোগের ফাইলের প্রিভিউ {size} পর্যন্ত দেখানো হয়।
+@msg	Open With	এর সাথে খুলুন
+@msg	Open With…	এর সাথে খুলুন…
+@msg	No apps for this kind of file	এই ধরনের ফাইলের জন্য কোনো অ্যাপ নেই
+@msg	{name} (default)	{name} (ডিফল্ট)
+@msg	{app} is no longer installed	{app} আর ইনস্টল করা নেই
+@msg	Extract Here	এখানে এক্সট্র্যাক্ট করুন
+@msg	Extract to Folder	ফোল্ডারে এক্সট্র্যাক্ট করুন
+@msg	Select an archive to extract.	এক্সট্র্যাক্ট করার জন্য একটি আর্কাইভ নির্বাচন করুন।
+@msg	RAR archives can be read but not changed.	RAR আর্কাইভ পড়া যায়, কিন্তু পরিবর্তন করা যায় না।
+@msg	Encrypted archives are not supported.	এনক্রিপ্ট করা আর্কাইভ সমর্থিত নয়।
+@msg	Archives	আর্কাইভ
+@msg	Open archives like folders	আর্কাইভ ফোল্ডারের মতো খুলুন
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ZIP, TAR, 7z ও RAR ফাইল প্যানেলে খোলে, ফোল্ডারের মতো দেখা ও পরিবর্তন করা যায়। বন্ধ থাকলে সিস্টেমের অ্যাপে খোলে।
+@msg	Synchronize Folders…	ফোল্ডার সিঙ্ক করুন…
+@msg	Synchronize Folders	ফোল্ডার সিঙ্ক করুন
+@msg	Synchronize	সিঙ্ক করুন
+@msg	Swap Direction	দিক বদলান
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	গন্তব্যকে উৎসের মতো করে: নতুন বা পরিবর্তিত কপি করে এবং উৎসে যা নেই তা মুছে দেয়।
+@msg	Comparing the folders…	ফোল্ডার তুলনা করা হচ্ছে…
+@msg	Cannot compare the folders: {error}	ফোল্ডার তুলনা করা যায়নি: {error}
+@msg	The folders are already the same.	ফোল্ডারগুলো আগে থেকেই একই।
+@msgplural	{n} file to copy|{n} files to copy	কপি করার {n}টি ফাইল|কপি করার {n}টি ফাইল
+@msgplural	{n} file to replace|{n} files to replace	প্রতিস্থাপনের {n}টি ফাইল|প্রতিস্থাপনের {n}টি ফাইল
+@msgplural	{n} file to delete|{n} files to delete	মোছার {n}টি ফাইল|মোছার {n}টি ফাইল
+@msg	{n} unchanged	{n}টি অপরিবর্তিত
+@msg	…and {n} more	…এবং আরও {n}টি
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n}টি ফাইল তুলনা করা যায়নি।|{n}টি ফাইল তুলনা করা যায়নি।
+@msg	Files only in the destination are deleted. This cannot be undone.	যে ফাইল কেবল গন্তব্যে আছে সেগুলো মুছে ফেলা হবে। এটি ফেরানো যাবে না।
+@msg	Sync · {from} → {to}	সিঙ্ক · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	আর্কাইভের ভেতরের ফোল্ডার সিঙ্ক করা যায় না।
+@msg	The two folders are the same folder.	দুটি ফোল্ডার একই ফোল্ডার।
+@msg	One folder is inside the other; they cannot be synchronized.	একটি ফোল্ডার অন্যটির ভেতরে; সিঙ্ক করা যায় না।
+@msg	Dimensions	মাত্রা
+@msg	Colors	রং
+@msg	{bits}-bit	{bits}-বিট
+@msg	From	থেকে
+@msg	To	প্রতি
+@msg	New folder	নতুন ফোল্ডার
+@msg	New name	নতুন নাম
+@msg	In {path}	{path}-এ
+@msg	Enter a name.	একটি নাম লিখুন।
+@msg	“.” and “..” cannot be used as names.	“.” এবং “..” নাম হিসেবে ব্যবহার করা যায় না।
+@msg	A name cannot contain “/”.	নামে “/” থাকতে পারে না।
+@msg	The name is too long: most disks allow at most 255 bytes.	নামটি খুব লম্বা: বেশিরভাগ ডিস্কে সর্বোচ্চ 255 বাইট চলে।
+@msg	“{name}” already exists here.	“{name}” এখানে আগে থেকেই আছে।
+@msg	Windows does not allow these characters in names: {chars}	Windows নামে এই অক্ষরগুলো অনুমতি দেয় না: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	নামে অদৃশ্য নিয়ন্ত্রণ অক্ষর আছে, যা অনেক অ্যাপ ও Windows গ্রহণ করে না।
+@msg	Windows does not allow a name to end with a dot or a space.	Windows নামের শেষে বিন্দু বা স্পেস রাখতে দেয় না।
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	“{name}” Windows-এ সংরক্ষিত নাম; এমন ফাইল সেখানে খোলা যায় না।
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	এখানে আরেকটি আইটেম শুধু বড়-ছোট হাতের অক্ষরে আলাদা; Windows ও macOS দুটি নামকে একই ধরে।
+@msg	Names starting with a dot are hidden on Linux and macOS.	বিন্দু দিয়ে শুরু হওয়া নাম Linux ও macOS-এ লুকানো থাকে।
+@msg	New Archive	নতুন আর্কাইভ
+@msg	New archive	নতুন আর্কাইভ
+@msg	Add to Archive	আর্কাইভে যোগ করুন
+@msg	Archive	আর্কাইভ
+@msg	Archive name	আর্কাইভের নাম
+@msg	With “{name}”	“{name}” সহ
+@msg	With {items}	{items} সহ
+@msg	End the name with an archive extension: {exts}	নামের শেষে আর্কাইভ এক্সটেনশন দিন: {exts}
+@msg	Create archive “{name}”	আর্কাইভ “{name}” তৈরি করুন
+@msg	Creating “{name}”…	“{name}” তৈরি হচ্ছে…
+@msg	Select the files to add to an archive.	আর্কাইভে যোগ করার ফাইল নির্বাচন করুন।
+@msg	New File…	নতুন ফাইল…
+@msg	New File	নতুন ফাইল
+@msg	New file	নতুন ফাইল
+@msg	File name	ফাইলের নাম
+@msg	Create file “{name}”	ফাইল “{name}” তৈরি করুন
+@msg	{format} archive	{format} আর্কাইভ
+@msg	Undo	পূর্বাবস্থায় ফেরান
+@msg	Redo	আবার করুন
+@msg	Cut	কাটুন
+@msg	Paste	পেস্ট করুন
+@msg	Find	খুঁজুন
+@msg	Replace	প্রতিস্থাপন করুন
+@msg	Replace with	এটি দিয়ে প্রতিস্থাপন
+@msg	Replace All	সব প্রতিস্থাপন করুন
+@msg	Match case	বড়-ছোট হাতের অক্ষর মেলান
+@msg	Next	পরবর্তী
+@msg	Go to Line	লাইনে যান
+@msg	Line	লাইন
+@msg	No such line	এমন কোনো লাইন নেই
+@msg	Not found	পাওয়া যায়নি
+@msg	{n} replaced	{n}টি প্রতিস্থাপিত
+@msg	{n} selected	{n}টি নির্বাচিত
+@msg	{n} selected ({lines} lines)	{n}টি নির্বাচিত ({lines} লাইন)
+@msg	Toggle Comment	মন্তব্য টগল করুন
+@msg	This file has no line comments	এই ফাইলে লাইন মন্তব্য নেই
+@msg	Indent	ইন্ডেন্ট করুন
+@msg	Outdent	ইন্ডেন্ট কমান
+@msg	Format Document	ডকুমেন্ট ফরম্যাট করুন
+@msg	Nothing to format	ফরম্যাট করার কিছু নেই
+@msg	Wrap Lines	লাইন মোড়ান
+@msg	Line Numbers	লাইন নম্বর
+@msg	Ln	লাইন
+@msg	Col	কলাম
+@msg	lines	লাইন
+@msg	Spaces	স্পেস
+@msg	with BOM	BOM সহ
+@msg	Unix, Linux and macOS	Unix, Linux ও macOS
+@msg	Classic Mac	ক্লাসিক Mac
+@msg	Western Europe	পশ্চিম ইউরোপ
+@msg	Central Europe	মধ্য ইউরোপ
+@msg	Romania	রোমানিয়া
+@msg	South-Eastern Europe	দক্ষিণ-পূর্ব ইউরোপ
+@msg	Turkey	তুরস্ক
+@msg	Greece	গ্রিস
+@msg	Russia	রাশিয়া
+@msg	Ukraine	ইউক্রেন
+@msg	Baltic	বাল্টিক
+@msg	Nordic	নর্ডিক
+@msg	Celtic	কেল্টিক
+@msg	Arabic	আরবি
+@msg	Hebrew	হিব্রু
+@msg	Thailand	থাইল্যান্ড
+@msg	Vietnam	ভিয়েতনাম
+@msg	China	চীন
+@msg	Taiwan and Hong Kong	তাইওয়ান ও হংকং
+@msg	Japan	জাপান
+@msg	Korea	কোরিয়া
+@msg	Unsaved changes	অসংরক্ষিত পরিবর্তন
+@msg	Synchronized “{name}”	“{name}” সিঙ্ক হয়েছে
+@msg	The folder is deleted with everything in it. This cannot be undone.	ফোল্ডারটি ভেতরের সবকিছুসহ মুছে যাবে। এটি ফেরানো যাবে না।
+@msg	Folders are deleted with everything in them. This cannot be undone.	ফোল্ডারগুলো ভেতরের সবকিছুসহ মুছে যাবে। এটি ফেরানো যাবে না।
+@msg	Error	ত্রুটি
+@msg	Information	তথ্য
+@msg	Version {version}	সংস্করণ {version}
+@msg	Authors	লেখক
+@msg	License	লাইসেন্স
+@msg	Website	ওয়েবসাইট
+@msg	Date and time	তারিখ ও সময়
+@msg	Custom…	কাস্টম…
+@msg	Day.Month.Year	দিন.মাস.বছর
+@msg	Day/Month/Year	দিন/মাস/বছর
+@msg	Month/Day/Year, 12-hour	মাস/দিন/বছর, ১২-ঘণ্টা
+@msg	Day, month name, year	দিন, মাসের নাম, বছর
+@msg	Pattern	প্যাটার্ন
+@msg	This pattern cannot be read.	এই প্যাটার্নটি পড়া যাচ্ছে না।
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	“{sample}” হিসেবে দেখায়। %d দিন, %m মাস, %Y বছর, %H:%M সময়, ১২-ঘণ্টার জন্য %I ও %p।
+@msg	Automatic follows the region settings of the operating system.	স্বয়ংক্রিয় অপারেটিং সিস্টেমের অঞ্চল সেটিংস অনুসরণ করে।
+@msg	Edit the path	পাথ সম্পাদনা করুন
+@msg	Edit the search	অনুসন্ধান সম্পাদনা করুন
+@msg	Common places	সাধারণ জায়গা
+@msg	Folders above	উপরের ফোল্ডার
+@msg	Folders in it	এর ভেতরের ফোল্ডার
+@msg	Folders	ফোল্ডার
+@msg	No folders	কোনো ফোল্ডার নেই
+@msg	Recent places	সাম্প্রতিক জায়গা
+@msg	No recent places	কোনো সাম্প্রতিক জায়গা নেই
+@msg	Edit Path	পাথ সম্পাদনা
+@msg	Desktop	ডেস্কটপ
+@msg	Documents	ডকুমেন্টস
+@msg	Downloads	ডাউনলোড
+@msg	Pictures	ছবি
+@msg	Music	সংগীত
+@msg	Videos	ভিডিও
+@msg	Search {place}	{place}-এ খুঁজুন
+@msg	Searching…	খোঁজা হচ্ছে…
+@msg	Nothing found	কিছু পাওয়া যায়নি
+@msg	In folder	ফোল্ডারে
+@msg	Search does not look inside archives.	অনুসন্ধান আর্কাইভের ভেতরে দেখে না।
+@msg	Showing the first {count} items found.	পাওয়া প্রথম {count}টি আইটেম দেখানো হচ্ছে।
+@msgplural	{n} item found|{n} items found	{n}টি আইটেম পাওয়া গেছে|{n}টি আইটেম পাওয়া গেছে
+@msg	All buckets	সব বাকেট
+@msg	Bucket	বাকেট
+@msg	Open Cyberdog	Cyberdog খুলুন
+@msg	Check for updates	আপডেট খুঁজুন
+@msg	Keep running in the tray when the window is closed	উইন্ডো বন্ধ করলে ট্রেতে চালু রাখুন
+@msg	Closing the window hides it; the tray icon opens it again.	উইন্ডো বন্ধ করলে এটি লুকিয়ে যায়; ট্রে আইকন এটি আবার খোলে।
+@msg	Done	সম্পন্ন

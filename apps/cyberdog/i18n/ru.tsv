@@ -1,0 +1,516 @@
+# Cyberdog's Русский catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Русский
+@msg	File	Файл
+@msg	Edit	Правка
+@msg	View	Вид
+@msg	Go	Переход
+@msg	Transfer	Передача
+@msg	Help	Справка
+@msg	Window	Окно
+@msg	Appearance	Оформление
+@msg	New Connection…	Новое подключение…
+@msg	Change Password…	Изменить пароль…
+@msg	Delete Connection…	Удалить подключение…
+@msg	Close Tab	Закрыть вкладку
+@msg	Copy to Other Pane	Копировать в другую панель
+@msg	Move to Other Pane	Переместить в другую панель
+@msg	Rename…	Переименовать…
+@msg	New Folder…	Новая папка…
+@msg	Delete…	Удалить…
+@msg	Select All	Выделить всё
+@msg	Preferences…	Настройки…
+@msg	Refresh	Обновить
+@msg	Show Hidden Files	Показывать скрытые файлы
+@msg	Show Transfers	Показывать передачи
+@msg	Parent Folder	Родительская папка
+@msg	Home Folder	Домашняя папка
+@msg	Switch Pane	Сменить панель
+@msg	Swap Panes	Поменять панели местами
+@msg	Same Folder in Other Pane	Та же папка в другой панели
+@msg	Stop All Transfers	Остановить все передачи
+@msg	Clear Finished	Убрать завершённые
+@msg	Toolbar	Панель инструментов
+@msg	Status Bar	Строка состояния
+@msg	Match System	Как в системе
+@msg	Light	Светлая
+@msg	Dark	Тёмная
+@msg	About	О программе
+@msg	About {app}	О программе {app}
+@msg	Quit {app}	Завершить {app}
+@msg	Quit	Выход
+@msg	Exit	Выход
+@msg	Hide {app}	Скрыть {app}
+@msg	Hide Others	Скрыть остальные
+@msg	Minimize	Свернуть
+@msg	Settings…	Настройки…
+@msg	Settings	Настройки
+@msg	Language	Язык
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Двухпанельная передача файлов для локального диска и облачных хранилищ на основе rclone
+@msg	Connect	Подключить
+@msg	Copy	Копировать
+@msg	Move	Переместить
+@msg	Rename	Переименовать
+@msg	New Folder	Новая папка
+@msg	Delete	Удалить
+@msg	Transfers	Передачи
+@msgplural	{n} folder|{n} folders	{n} папка|{n} папки|{n} папок
+@msgplural	{n} file|{n} files	{n} файл|{n} файла|{n} файлов
+@msgplural	{n} item|{n} items	{n} элемент|{n} элемента|{n} элементов
+@msgplural	{n} connection|{n} connections	{n} подключение|{n} подключения|{n} подключений
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	Выбрано {picked} из {total} · {size}
+@msg	Local ({drive})	Локальный ({drive})
+@msg	Local	Локальный
+@msg	Home	Домашняя
+@msg	Drive	Диск
+@msg	Path	Путь
+@msg	Loading…	Загрузка…
+@msg	Cannot list this folder: {error}	Не удаётся показать эту папку: {error}
+@msg	Name	Имя
+@msg	Type	Тип
+@msg	Size	Размер
+@msg	Modified	Изменён
+@msg	This folder is empty	Эта папка пуста
+@msg	Files	Файлы
+@msg	Folder	Папка
+@msg	+ Connection	+ Подключение
+@msg	New connection…	Новое подключение…
+@msg	Open connection	Открыть подключение
+@msg	Location	Расположение
+@msg	Waiting	Ожидание
+@msg	{done} of {total}	{done} из {total}
+@msg	{time} left	осталось {time}
+@msg	Done · {size}	Готово · {size}
+@msg	Failed: {error}	Ошибка: {error}
+@msg	Stopped	Остановлено
+@msg	Transfers · {n} running	Передачи · выполняется: {n}
+@msg	Stop	Остановить
+@msg	This connection needs rclone: {error}	Для этого подключения нужен rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	Нужен пароль: введите его через Файл › Изменить пароль….
+@msg	rclone is still starting. Try again in a moment.	rclone ещё запускается. Повторите попытку через мгновение.
+@msg	rclone is being installed. Try again once it is ready.	rclone устанавливается. Повторите попытку, когда он будет готов.
+@msg	This needs rclone, which is not installed.	Для этого нужен rclone, но он не установлен.
+@msg	Getting rclone…	Получение rclone…
+@msg	Installing rclone with winget…	Установка rclone через winget…
+@msg	Select files to copy first.	Сначала выберите файлы для копирования.
+@msg	Both panes show the same folder.	Обе панели показывают одну и ту же папку.
+@msg	Password not saved ({error}); it will be asked next time.	Пароль не сохранён ({error}); он будет запрошен в следующий раз.
+@msg	Password not saved: {error}	Пароль не сохранён: {error}
+@msg	Installing rclone failed: {error}.	Не удалось установить rclone: {error}.
+@msg	rclone is not installed.	rclone не установлен.
+@msg	Cannot read the rclone configuration: {error}	Не удаётся прочитать конфигурацию rclone: {error}
+@msg	Cannot read the rclone services: {error}	Не удаётся прочитать список сервисов rclone: {error}
+@msg	Connection “{name}” created	Подключение «{name}» создано
+@msg	Connection deleted	Подключение удалено
+@msg	“{name}” failed: {error}	«{name}»: ошибка: {error}
+@msg	Moved “{name}”	«{name}» перемещён
+@msg	Copied “{name}”	«{name}» скопирован
+@msg	Stop transfer	Остановка передачи
+@msg	{what}: done	{what}: готово
+@msg	{what} failed: {error}	{what}: ошибка: {error}
+@msg	Create folder “{path}”	Создание папки «{path}»
+@msg	Delete “{path}”	Удаление «{path}»
+@msg	Delete {items}	Удаление: {items}
+@msg	Rename “{from}” to “{to}”	Переименование «{from}» в «{to}»
+@msg	Starting…	Запуск…
+@msg	Working…	Выполняется…
+@msg	Restarting rclone…	Перезапуск rclone…
+@msg	Updating rclone with winget…	Обновление rclone через winget…
+@msg	Updating rclone…	Обновление rclone…
+@msg	Update this rclone where it was installed.	Обновите этот rclone там, где он был установлен.
+@msg	Uninstalling rclone with winget…	Удаление rclone через winget…
+@msg	Uninstalling rclone…	Удаление rclone…
+@msg	Remove this rclone where it was installed.	Удалите этот rclone там, где он был установлен.
+@msg	Starting rclone…	Запуск rclone…
+@msg	Cannot open {path}: {error}	Не удаётся открыть {path}: {error}
+@msg	Finding the current rclone release…	Поиск текущей версии rclone…
+@msg	Downloading rclone: {done} of {total}	Загрузка rclone: {done} из {total}
+@msg	Downloading rclone: {done}	Загрузка rclone: {done}
+@msg	Checking the rclone download…	Проверка загрузки rclone…
+@msg	Waiting for rclone to start…	Ожидание запуска rclone…
+@msg	Open a connection in the active pane first.	Сначала откройте подключение в активной панели.
+@msg	Select one item to rename.	Выберите один элемент для переименования.
+@msg	rclone unavailable: {error}	rclone недоступен: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone удалён; используется другая его копия
+@msg	rclone {version} ready	rclone {version} готов
+@msg	the rclone program set in Preferences does not exist: {path}	программа rclone, указанная в настройках, не существует: {path}
+@msg	rclone is not running	rclone не запущен
+@msg	cannot remove {path}: {error}	не удаётся удалить {path}: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone не установлен (установите его с https://rclone.org/downloads/ или через менеджер пакетов)
+@msg	rclone daemon: {error}	служба rclone: {error}
+@msg	cannot reach rclone: {error}	нет связи с rclone: {error}
+@msg	unexpected answer from rclone: {error}	неожиданный ответ rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	«{name}» хранит пароль в конфигурации rclone.
+@msg	General	Общие
+@msg	Modules	Модули
+@msg	The interface language and how the file panes behave.	Язык интерфейса и поведение файловых панелей.
+@msg	How Cyberdog looks.	Внешний вид Cyberdog.
+@msg	The programs Cyberdog works with.	Программы, с которыми работает Cyberdog.
+@msg	Discard Changes	Отменить изменения
+@msg	Keep Editing	Продолжить
+@msg	Apply and Close	Применить и закрыть
+@msg	Close	Закрыть
+@msg	Apply	Применить
+@msg	Preferences	Настройки
+@msg	Your changes are not applied.	Изменения не применены.
+@msg	Search settings	Поиск настроек
+@msg	No setting matches.	Подходящих настроек нет.
+@msg	Interface	Интерфейс
+@msg	Automatic ({language})	Автоматически ({language})
+@msg	Automatic follows the language of the operating system.	«Автоматически» — язык операционной системы.
+@msg	File panes	Файловые панели
+@msg	Hidden files	Скрытые файлы
+@msg	Show hidden files	Показывать скрытые файлы
+@msg	Files whose names start with a dot, and files the system marks hidden.	Файлы, имена которых начинаются с точки, и файлы, отмеченные системой как скрытые.
+@msg	Show the transfer queue	Показывать очередь передач
+@msg	Copies and moves with their progress, under the panes.	Копирование и перемещение с ходом выполнения, под панелями.
+@msg	Theme	Тема
+@msg	Match System follows the light or dark setting of the operating system.	«Как в системе» следует светлой или тёмной теме операционной системы.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Подключается к облачным хранилищам и удалённым серверам. Без него Cyberdog показывает только локальные файлы.
+@msg	Status	Состояние
+@msg	Program	Программа
+@msg	Configuration file	Файл конфигурации
+@msg	Empty: found automatically.	Пусто: находится автоматически.
+@msg	Empty: rclone's own default.	Пусто: значение rclone по умолчанию.
+@msg	In use: “{path}”	Используется: «{path}»
+@msg	Running · {version} · {connections}	Работает · {version} · {connections}
+@msg	Not installed	Не установлен
+@msg	Not running	Не запущен
+@msg	Uninstall rclone? Connections stay in the configuration file.	Удалить rclone? Подключения останутся в файле конфигурации.
+@msg	Uninstall	Удалить
+@msg	Cancel	Отмена
+@msg	Install with winget	Установить через winget
+@msg	Download from rclone.org	Скачать с rclone.org
+@msg	Start	Запустить
+@msg	Update	Обновить
+@msg	Uninstall…	Удалить…
+@msg	Automatic	Автоматически
+@msg	Graphics	Графика
+@msg	Takes effect when Cyberdog starts again.	Вступит в силу при следующем запуске Cyberdog.
+@msg	Open	Открыть
+@msg	Create	Создать
+@msg	Create a folder in {path}	Создать папку в {path}
+@msg	Folder name	Имя папки
+@msg	New name for “{name}”	Новое имя для «{name}»
+@msg	Delete the folder “{name}” and everything in it?	Удалить папку «{name}» со всем содержимым?
+@msg	Delete “{name}”?	Удалить «{name}»?
+@msg	Delete {items}? Folders are deleted with everything in them.	Удалить: {items}? Папки удаляются со всем содержимым.
+@msg	This cannot be undone.	Это действие нельзя отменить.
+@msg	Delete Connection	Удалить подключение
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	Удалить подключение «{name}» из конфигурации rclone? Файлы на нём не затрагиваются.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog устанавливает его через winget (диспетчер пакетов Windows), принимая соглашения пакета rclone и источника winget. Если это не удастся, он скачает текущую версию с rclone.org и проверит её по контрольным суммам SHA256 этой версии.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog скачивает текущую версию с rclone.org и проверяет её по контрольным суммам SHA256 этой версии.
+@msg	Install rclone	Установить rclone
+@msg	OK	ОК
+@msg	Install it now?	Установить сейчас?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog использует rclone для каждого подключения (SFTP, S3, Google Drive и других). Локальные папки работают и без него.
+@msg	New Connection	Новое подключение
+@msg	Loading the list of services from rclone…	Загрузка списка сервисов из rclone…
+@msg	Service	Сервис
+@msg	Simple	Основные
+@msg	Advanced	Дополнительно
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Этот сервис входит через веб-браузер: нажмите «Подключить». Если не получится, один раз выполните «rclone config» в терминале; после этого подключение появится здесь.
+@msg	Nothing to set up: press Connect.	Настраивать нечего: нажмите «Подключить».
+@msg	URL	URL
+@msg	This service has no other settings.	У этого сервиса нет других настроек.
+@msg	Save password in the system keyring	Сохранить пароль в системной связке ключей
+@msg	Passwords and keys are stored in the system keyring.	Пароли и ключи хранятся в системной связке ключей.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Пароли и ключи хранятся только в этом сеансе и в следующий раз будут запрошены снова.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Дайте подключению имя из букв, цифр, «-», «_» или «.».
+@msg	A connection named “{name}” already exists.	Подключение с именем «{name}» уже существует.
+@msg	Pick a service.	Выберите сервис.
+@msg	“{label}” is required.	Поле «{label}» обязательно.
+@msg	Password Needed	Нужен пароль
+@msg	Enter the credentials for “{name}”.	Введите учётные данные для «{name}».
+@msg	Save in the system keyring	Сохранить в системной связке ключей
+@msg	Server	Сервер
+@msg	Port	Порт
+@msg	Username	Имя пользователя
+@msg	Password	Пароль
+@msg	SSH key file	Файл ключа SSH
+@msg	Explicit TLS (FTPES)	Явный TLS (FTPES)
+@msg	Domain	Домен
+@msg	Vendor	Поставщик
+@msg	Provider	Провайдер
+@msg	Access key ID	ID ключа доступа
+@msg	Secret access key	Секретный ключ доступа
+@msg	Region	Регион
+@msg	Endpoint	Конечная точка
+@msg	Key ID	ID ключа
+@msg	Application key	Ключ приложения
+@msg	Storage account	Учётная запись хранилища
+@msg	Access key	Ключ доступа
+@msg	Auth URL	URL аутентификации
+@msg	API key / password	Ключ API / пароль
+@msg	Tenant	Арендатор
+	Cancel	Отмена
+	OK	ОК
+	Close	Закрыть
+	Columns	Столбцы
+	Search	Поиск
+	Clear	Очистить
+	Apply	Применить
+	Delete	Удалить
+	Yes	Да
+	No	Нет
+@msg	Update Available	Доступно обновление
+@msg	Update Installed	Обновление установлено
+@msg	Update Failed	Не удалось обновить
+@msg	Release Notes	Примечания к выпуску
+@msg	Skip This Version	Пропустить эту версию
+@msg	Later	Позже
+@msg	Download and Install	Скачать и установить
+@msg	Hide	Скрыть
+@msg	Restart Now	Перезапустить
+@msg	Cyberdog {version} is available. You have {current}.	Доступен Cyberdog {version}. У вас версия {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Эту копию обновляет другой инструмент. Обновите её командой «{how}».
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog скачает её с GitHub, проверит и перезапустится, когда вы будете готовы.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} установлен. Перезапустите Cyberdog, чтобы начать им пользоваться.
+@msg	The update could not be installed: {error}	Не удалось установить обновление: {error}
+@msg	Downloading Cyberdog…	Загрузка Cyberdog…
+@msg	Downloading Cyberdog: {done} of {total}	Загрузка Cyberdog: {done} из {total}
+@msg	Downloading Cyberdog: {done}	Загрузка Cyberdog: {done}
+@msg	Checking the download…	Проверка загрузки…
+@msg	Checking for updates…	Поиск обновлений…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} — последняя версия.
+@msg	Cannot check for updates: {error}	Не удаётся проверить обновления: {error}
+@msg	no release of {repo} has been published yet	ни одной версии {repo} ещё не опубликовано
+@msg	GitHub API rate limit reached; try again later	достигнут лимит API GitHub; повторите попытку позже
+@msg	cannot reach GitHub: {error}	нет связи с GitHub: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	контрольная сумма {archive} не совпадает; ничего не изменено
+@msg	there is no prebuilt Cyberdog for this platform	для этой платформы нет готовой сборки Cyberdog
+@msg	Updates	Обновления
+@msg	Check for updates when Cyberdog starts	Проверять обновления при запуске Cyberdog
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Версия {version}. Cyberdog ищет более новый выпуск на GitHub.
+@msg	Check Now	Проверить сейчас
+@msg	Preview	Просмотр
+@msg	Show in File Manager	Показать в файловом менеджере
+@msg	Open Folder in File Manager	Открыть папку в файловом менеджере
+@msg	Copy Path	Копировать путь
+@msg	Properties…	Свойства…
+@msg	Folder Properties…	Свойства папки…
+@msg	Properties	Свойства
+@msg	Save	Сохранить
+@msg	Open in App	Открыть в приложении
+@msg	Text	Текст
+@msg	This file is not text. Open it in its app to see it.	Этот файл не текстовый. Откройте его в соответствующем приложении.
+@msg	Cannot read this file: {error}	Не удаётся прочитать файл: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Показано только начало этого большого файла; здесь его нельзя изменить.
+@msg	Files on a connection are shown read-only.	Файлы на подключении показываются только для чтения.
+@msg	Changed — Save writes it to the file.	Изменено — «Сохранить» запишет это в файл.
+@msg	Created	Создан
+@msg	Accessed	Последний доступ
+@msg	Link to	Ссылка на
+@msg	Permissions	Права доступа
+@msg	Owner	Владелец
+@msg	Read-only	Только чтение
+@msg	Items	Элементы
+@msg	Counting…	Подсчёт…
+@msg	Unknown	Неизвестно
+@msg	Cannot count: {error}	Не удаётся подсчитать: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} байт)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} байт) в {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Нет передач. Перетащите файлы в другую панель или выберите их и нажмите F6, чтобы скопировать.
+@msg	Remove from List	Убрать из списка
+@msg	Show in Folder	Показать в папке
+@msg	Copy · {from} → {to}	Копирование · {from} → {to}
+@msg	Move · {from} → {to}	Перемещение · {from} → {to}
+@msg	Started {time}	Начато {time}
+@msg	{start} · took {duration}	{start} · заняло {duration}
+@msg	Select a file to open.	Выберите файл, чтобы открыть его.
+@msg	Downloading “{name}” to open it…	Загрузка «{name}» для открытия…
+@msg	Cannot open the file: {error}	Не удаётся открыть файл: {error}
+@msg	Select one file to preview.	Выберите один файл для просмотра.
+@msg	Select a file to preview.	Выберите файл для просмотра.
+@msg	Only files on this computer can be shown in the file manager.	В файловом менеджере можно показать только файлы на этом компьютере.
+@msg	Path copied	Путь скопирован
+@msg	Save “{name}”	Сохранить «{name}»
+@msg	Parent folder	Родительская папка
+@msg	Home or root folder	Домашняя или корневая папка
+@msg	Tabs	Вкладки
+@msg	Categories	Категории
+@msg	Category	Категория
+@msg	Check for Updates…	Проверить обновления…
+@msg	Show Preview	Показать просмотр
+@msg	Cannot preview this file: {error}	Не удаётся показать: {error}
+@msg	This file is larger than {size}.	Этот файл больше {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Изображение {width} × {height}; просмотр показывает изображения до {max_width} × {max_height}.
+@msg	Unknown image format	Неизвестный формат изображения
+@msg	Grayscale	Оттенки серого
+@msg	Grayscale with alpha	Оттенки серого с альфа-каналом
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Индексированный
+@msg	{n} bits per channel	{n} бит на канал
+@msg	Vector image	Векторное изображение
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Сервер не сообщает размер этого файла, поэтому он не загружается для просмотра.
+@msg	Files on a connection are previewed up to {size}.	Файлы на подключении просматриваются до {size}.
+@msg	Open With	Открыть с помощью
+@msg	Open With…	Открыть с помощью…
+@msg	No apps for this kind of file	Нет приложений для этого типа файлов
+@msg	{name} (default)	{name} (по умолчанию)
+@msg	{app} is no longer installed	{app} больше не установлено
+@msg	Extract Here	Извлечь сюда
+@msg	Extract to Folder	Извлечь в папку
+@msg	Select an archive to extract.	Выберите архив для извлечения.
+@msg	RAR archives can be read but not changed.	Архивы RAR можно читать, но не изменять.
+@msg	Encrypted archives are not supported.	Зашифрованные архивы не поддерживаются.
+@msg	Archives	Архивы
+@msg	Open archives like folders	Открывать архивы как папки
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	Файлы ZIP, TAR, 7z и RAR открываются в панели, их можно просматривать и изменять как папку. Если выключено, они открываются в системном приложении.
+@msg	Synchronize Folders…	Синхронизировать папки…
+@msg	Synchronize Folders	Синхронизировать папки
+@msg	Synchronize	Синхронизировать
+@msg	Swap Direction	Поменять направление
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Делает назначение таким же, как источник: копирует новое и изменённое и удаляет то, чего нет в источнике.
+@msg	Comparing the folders…	Сравнение папок…
+@msg	Cannot compare the folders: {error}	Не удаётся сравнить папки: {error}
+@msg	The folders are already the same.	Папки уже одинаковы.
+@msgplural	{n} file to copy|{n} files to copy	{n} файл для копирования|{n} файла для копирования|{n} файлов для копирования
+@msgplural	{n} file to replace|{n} files to replace	{n} файл для замены|{n} файла для замены|{n} файлов для замены
+@msgplural	{n} file to delete|{n} files to delete	{n} файл для удаления|{n} файла для удаления|{n} файлов для удаления
+@msg	{n} unchanged	без изменений: {n}
+@msg	…and {n} more	…и ещё {n}
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	Не удалось сравнить {n} файл.|Не удалось сравнить {n} файла.|Не удалось сравнить {n} файлов.
+@msg	Files only in the destination are deleted. This cannot be undone.	Файлы, которые есть только в назначении, будут удалены. Это нельзя отменить.
+@msg	Sync · {from} → {to}	Синхронизация · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Папки внутри архивов нельзя синхронизировать.
+@msg	The two folders are the same folder.	Обе папки — одна и та же папка.
+@msg	One folder is inside the other; they cannot be synchronized.	Одна папка находится внутри другой; их нельзя синхронизировать.
+@msg	Dimensions	Размеры
+@msg	Colors	Цвета
+@msg	{bits}-bit	{bits} бит
+@msg	From	Откуда
+@msg	To	Куда
+@msg	New folder	Новая папка
+@msg	New name	Новое имя
+@msg	In {path}	В {path}
+@msg	Enter a name.	Введите имя.
+@msg	“.” and “..” cannot be used as names.	«.» и «..» нельзя использовать как имена.
+@msg	A name cannot contain “/”.	Имя не может содержать «/».
+@msg	The name is too long: most disks allow at most 255 bytes.	Имя слишком длинное: большинство дисков допускают не более 255 байт.
+@msg	“{name}” already exists here.	«{name}» здесь уже есть.
+@msg	Windows does not allow these characters in names: {chars}	Windows не допускает в именах эти символы: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Имя содержит невидимые управляющие символы, которые многие приложения и Windows не принимают.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows не допускает имён, оканчивающихся точкой или пробелом.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	«{name}» — зарезервированное имя в Windows; такой файл там не открыть.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Другой элемент здесь отличается только регистром букв; Windows и macOS считают эти имена одинаковыми.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Имена, начинающиеся с точки, скрыты в Linux и macOS.
+@msg	New Archive	Новый архив
+@msg	New archive	Новый архив
+@msg	Add to Archive	Добавить в архив
+@msg	Archive	Архив
+@msg	Archive name	Имя архива
+@msg	With “{name}”	С «{name}»
+@msg	With {items}	С {items}
+@msg	End the name with an archive extension: {exts}	Закончите имя расширением архива: {exts}
+@msg	Create archive “{name}”	Создать архив «{name}»
+@msg	Creating “{name}”…	Создание «{name}»…
+@msg	Select the files to add to an archive.	Выберите файлы для добавления в архив.
+@msg	New File…	Новый файл…
+@msg	New File	Новый файл
+@msg	New file	Новый файл
+@msg	File name	Имя файла
+@msg	Create file “{name}”	Создать файл «{name}»
+@msg	{format} archive	Архив {format}
+@msg	Undo	Отменить
+@msg	Redo	Повторить
+@msg	Cut	Вырезать
+@msg	Paste	Вставить
+@msg	Find	Найти
+@msg	Replace	Заменить
+@msg	Replace with	Заменить на
+@msg	Replace All	Заменить все
+@msg	Match case	Учитывать регистр
+@msg	Next	Далее
+@msg	Go to Line	Перейти к строке
+@msg	Line	Строка
+@msg	No such line	Нет такой строки
+@msg	Not found	Не найдено
+@msg	{n} replaced	Заменено: {n}
+@msg	{n} selected	Выделено: {n}
+@msg	{n} selected ({lines} lines)	Выделено: {n} (строк: {lines})
+@msg	Toggle Comment	Закомментировать/раскомментировать
+@msg	This file has no line comments	В этом файле нет строчных комментариев
+@msg	Indent	Увеличить отступ
+@msg	Outdent	Уменьшить отступ
+@msg	Format Document	Форматировать документ
+@msg	Nothing to format	Нечего форматировать
+@msg	Wrap Lines	Переносить строки
+@msg	Line Numbers	Номера строк
+@msg	Ln	Стр.
+@msg	Col	Стлб.
+@msg	lines	строк
+@msg	Spaces	Пробелы
+@msg	with BOM	с BOM
+@msg	Unix, Linux and macOS	Unix, Linux и macOS
+@msg	Classic Mac	Классический Mac
+@msg	Western Europe	Западная Европа
+@msg	Central Europe	Центральная Европа
+@msg	Romania	Румыния
+@msg	South-Eastern Europe	Юго-Восточная Европа
+@msg	Turkey	Турция
+@msg	Greece	Греция
+@msg	Russia	Россия
+@msg	Ukraine	Украина
+@msg	Baltic	Прибалтика
+@msg	Nordic	Северная Европа
+@msg	Celtic	Кельтский
+@msg	Arabic	Арабский
+@msg	Hebrew	Иврит
+@msg	Thailand	Таиланд
+@msg	Vietnam	Вьетнам
+@msg	China	Китай
+@msg	Taiwan and Hong Kong	Тайвань и Гонконг
+@msg	Japan	Япония
+@msg	Korea	Корея
+@msg	Unsaved changes	Несохранённые изменения
+@msg	Synchronized “{name}”	«{name}» синхронизировано
+@msg	The folder is deleted with everything in it. This cannot be undone.	Папка будет удалена со всем содержимым. Это нельзя отменить.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Папки будут удалены со всем содержимым. Это нельзя отменить.
+@msg	Error	Ошибка
+@msg	Information	Информация
+@msg	Version {version}	Версия {version}
+@msg	Authors	Авторы
+@msg	License	Лицензия
+@msg	Website	Веб-сайт
+@msg	Date and time	Дата и время
+@msg	Custom…	Свой…
+@msg	Day.Month.Year	День.Месяц.Год
+@msg	Day/Month/Year	День/Месяц/Год
+@msg	Month/Day/Year, 12-hour	Месяц/День/Год, 12-часовой
+@msg	Day, month name, year	День, название месяца, год
+@msg	Pattern	Шаблон
+@msg	This pattern cannot be read.	Этот шаблон не удаётся прочитать.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Выглядит так: «{sample}». %d день, %m месяц, %Y год, %H:%M время, %I и %p для 12-часового формата.
+@msg	Automatic follows the region settings of the operating system.	«Автоматически» следует региональным настройкам операционной системы.
+@msg	Edit the path	Изменить путь
+@msg	Edit the search	Изменить поиск
+@msg	Common places	Частые места
+@msg	Folders above	Папки выше
+@msg	Folders in it	Папки внутри
+@msg	Folders	Папки
+@msg	No folders	Нет папок
+@msg	Recent places	Недавние места
+@msg	No recent places	Нет недавних мест
+@msg	Edit Path	Изменить путь
+@msg	Desktop	Рабочий стол
+@msg	Documents	Документы
+@msg	Downloads	Загрузки
+@msg	Pictures	Изображения
+@msg	Music	Музыка
+@msg	Videos	Видео
+@msg	Search {place}	Поиск: {place}
+@msg	Searching…	Идёт поиск…
+@msg	Nothing found	Ничего не найдено
+@msg	In folder	В папке
+@msg	Search does not look inside archives.	Поиск не заглядывает внутрь архивов.
+@msg	Showing the first {count} items found.	Показаны первые {count} найденных элементов.
+@msgplural	{n} item found|{n} items found	Найден {n} элемент|Найдено {n} элемента|Найдено {n} элементов
+@msg	All buckets	Все бакеты
+@msg	Bucket	Бакет
+@msg	Open Cyberdog	Открыть Cyberdog
+@msg	Check for updates	Проверить обновления
+@msg	Keep running in the tray when the window is closed	Оставаться в трее при закрытии окна
+@msg	Closing the window hides it; the tray icon opens it again.	Закрытие окна скрывает его; значок в трее открывает его снова.
+@msg	Done	Готово

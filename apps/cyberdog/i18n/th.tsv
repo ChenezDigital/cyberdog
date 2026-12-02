@@ -1,0 +1,516 @@
+# Cyberdog's ไทย catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	ไทย
+@msg	File	ไฟล์
+@msg	Edit	แก้ไข
+@msg	View	มุมมอง
+@msg	Go	ไปที่
+@msg	Transfer	การถ่ายโอน
+@msg	Help	วิธีใช้
+@msg	Window	หน้าต่าง
+@msg	Appearance	ลักษณะที่ปรากฏ
+@msg	New Connection…	การเชื่อมต่อใหม่…
+@msg	Change Password…	เปลี่ยนรหัสผ่าน…
+@msg	Delete Connection…	ลบการเชื่อมต่อ…
+@msg	Close Tab	ปิดแท็บ
+@msg	Copy to Other Pane	คัดลอกไปยังอีกแผง
+@msg	Move to Other Pane	ย้ายไปยังอีกแผง
+@msg	Rename…	เปลี่ยนชื่อ…
+@msg	New Folder…	โฟลเดอร์ใหม่…
+@msg	Delete…	ลบ…
+@msg	Select All	เลือกทั้งหมด
+@msg	Preferences…	การตั้งค่า…
+@msg	Refresh	รีเฟรช
+@msg	Show Hidden Files	แสดงไฟล์ที่ซ่อน
+@msg	Show Transfers	แสดงการถ่ายโอน
+@msg	Parent Folder	โฟลเดอร์หลัก
+@msg	Home Folder	โฟลเดอร์บ้าน
+@msg	Switch Pane	สลับแผง
+@msg	Swap Panes	สลับตำแหน่งแผง
+@msg	Same Folder in Other Pane	โฟลเดอร์เดียวกันในอีกแผง
+@msg	Stop All Transfers	หยุดการถ่ายโอนทั้งหมด
+@msg	Clear Finished	ล้างรายการที่เสร็จแล้ว
+@msg	Toolbar	แถบเครื่องมือ
+@msg	Status Bar	แถบสถานะ
+@msg	Match System	ตามระบบ
+@msg	Light	สว่าง
+@msg	Dark	มืด
+@msg	About	เกี่ยวกับ
+@msg	About {app}	เกี่ยวกับ {app}
+@msg	Quit {app}	ออกจาก {app}
+@msg	Quit	ออก
+@msg	Exit	ออก
+@msg	Hide {app}	ซ่อน {app}
+@msg	Hide Others	ซ่อนแอปอื่น
+@msg	Minimize	ย่อ
+@msg	Settings…	การตั้งค่า…
+@msg	Settings	การตั้งค่า
+@msg	Language	ภาษา
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	การถ่ายโอนไฟล์แบบสองแผงสำหรับดิสก์ในเครื่องและที่เก็บข้อมูลบนคลาวด์ ขับเคลื่อนด้วย rclone
+@msg	Connect	เชื่อมต่อ
+@msg	Copy	คัดลอก
+@msg	Move	ย้าย
+@msg	Rename	เปลี่ยนชื่อ
+@msg	New Folder	โฟลเดอร์ใหม่
+@msg	Delete	ลบ
+@msg	Transfers	การถ่ายโอน
+@msgplural	{n} folder|{n} folders	{n} โฟลเดอร์
+@msgplural	{n} file|{n} files	{n} ไฟล์
+@msgplural	{n} item|{n} items	{n} รายการ
+@msgplural	{n} connection|{n} connections	{n} การเชื่อมต่อ
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	เลือก {picked} จาก {total} · {size}
+@msg	Local ({drive})	ในเครื่อง ({drive})
+@msg	Local	ในเครื่อง
+@msg	Home	บ้าน
+@msg	Drive	ไดรฟ์
+@msg	Path	เส้นทาง
+@msg	Loading…	กำลังโหลด…
+@msg	Cannot list this folder: {error}	ไม่สามารถแสดงโฟลเดอร์นี้: {error}
+@msg	Name	ชื่อ
+@msg	Type	ชนิด
+@msg	Size	ขนาด
+@msg	Modified	แก้ไขเมื่อ
+@msg	This folder is empty	โฟลเดอร์นี้ว่างเปล่า
+@msg	Files	ไฟล์
+@msg	Folder	โฟลเดอร์
+@msg	+ Connection	+ การเชื่อมต่อ
+@msg	New connection…	การเชื่อมต่อใหม่…
+@msg	Open connection	เปิดการเชื่อมต่อ
+@msg	Location	ตำแหน่ง
+@msg	Waiting	กำลังรอ
+@msg	{done} of {total}	{done} จาก {total}
+@msg	{time} left	เหลือ {time}
+@msg	Done · {size}	เสร็จแล้ว · {size}
+@msg	Failed: {error}	ล้มเหลว: {error}
+@msg	Stopped	หยุดแล้ว
+@msg	Transfers · {n} running	การถ่ายโอน · กำลังทำงาน {n}
+@msg	Stop	หยุด
+@msg	This connection needs rclone: {error}	การเชื่อมต่อนี้ต้องใช้ rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	ต้องใช้รหัสผ่าน: ไปที่ ไฟล์ › เปลี่ยนรหัสผ่าน… เพื่อป้อน
+@msg	rclone is still starting. Try again in a moment.	rclone ยังเริ่มทำงานไม่เสร็จ โปรดลองอีกครั้งในอีกสักครู่
+@msg	rclone is being installed. Try again once it is ready.	กำลังติดตั้ง rclone โปรดลองอีกครั้งเมื่อพร้อม
+@msg	This needs rclone, which is not installed.	ต้องใช้ rclone ซึ่งยังไม่ได้ติดตั้ง
+@msg	Getting rclone…	กำลังรับ rclone…
+@msg	Installing rclone with winget…	กำลังติดตั้ง rclone ด้วย winget…
+@msg	Select files to copy first.	โปรดเลือกไฟล์ที่จะคัดลอกก่อน
+@msg	Both panes show the same folder.	ทั้งสองแผงแสดงโฟลเดอร์เดียวกัน
+@msg	Password not saved ({error}); it will be asked next time.	ไม่ได้บันทึกรหัสผ่าน ({error}) จะถามอีกครั้งในครั้งหน้า
+@msg	Password not saved: {error}	ไม่ได้บันทึกรหัสผ่าน: {error}
+@msg	Installing rclone failed: {error}.	ติดตั้ง rclone ไม่สำเร็จ: {error}.
+@msg	rclone is not installed.	ยังไม่ได้ติดตั้ง rclone
+@msg	Cannot read the rclone configuration: {error}	ไม่สามารถอ่านการกำหนดค่า rclone: {error}
+@msg	Cannot read the rclone services: {error}	ไม่สามารถอ่านรายการบริการของ rclone: {error}
+@msg	Connection “{name}” created	สร้างการเชื่อมต่อ “{name}” แล้ว
+@msg	Connection deleted	ลบการเชื่อมต่อแล้ว
+@msg	“{name}” failed: {error}	“{name}” ล้มเหลว: {error}
+@msg	Moved “{name}”	ย้าย “{name}” แล้ว
+@msg	Copied “{name}”	คัดลอก “{name}” แล้ว
+@msg	Stop transfer	หยุดการถ่ายโอน
+@msg	{what}: done	{what}: เสร็จแล้ว
+@msg	{what} failed: {error}	{what} ล้มเหลว: {error}
+@msg	Create folder “{path}”	สร้างโฟลเดอร์ “{path}”
+@msg	Delete “{path}”	ลบ “{path}”
+@msg	Delete {items}	ลบ {items}
+@msg	Rename “{from}” to “{to}”	เปลี่ยนชื่อ “{from}” เป็น “{to}”
+@msg	Starting…	กำลังเริ่ม…
+@msg	Working…	กำลังทำงาน…
+@msg	Restarting rclone…	กำลังเริ่ม rclone ใหม่…
+@msg	Updating rclone with winget…	กำลังอัปเดต rclone ด้วย winget…
+@msg	Updating rclone…	กำลังอัปเดต rclone…
+@msg	Update this rclone where it was installed.	โปรดอัปเดต rclone นี้จากที่ที่ติดตั้งไว้
+@msg	Uninstalling rclone with winget…	กำลังถอนการติดตั้ง rclone ด้วย winget…
+@msg	Uninstalling rclone…	กำลังถอนการติดตั้ง rclone…
+@msg	Remove this rclone where it was installed.	โปรดเอา rclone นี้ออกจากที่ที่ติดตั้งไว้
+@msg	Starting rclone…	กำลังเริ่ม rclone…
+@msg	Cannot open {path}: {error}	ไม่สามารถเปิด {path}: {error}
+@msg	Finding the current rclone release…	กำลังค้นหา rclone รุ่นล่าสุด…
+@msg	Downloading rclone: {done} of {total}	กำลังดาวน์โหลด rclone: {done} จาก {total}
+@msg	Downloading rclone: {done}	กำลังดาวน์โหลด rclone: {done}
+@msg	Checking the rclone download…	กำลังตรวจสอบไฟล์ rclone ที่ดาวน์โหลด…
+@msg	Waiting for rclone to start…	กำลังรอให้ rclone เริ่มทำงาน…
+@msg	Open a connection in the active pane first.	โปรดเปิดการเชื่อมต่อในแผงที่ใช้งานอยู่ก่อน
+@msg	Select one item to rename.	โปรดเลือกหนึ่งรายการเพื่อเปลี่ยนชื่อ
+@msg	rclone unavailable: {error}	ใช้ rclone ไม่ได้: {error}
+@msg	rclone uninstalled; another copy of it is in use	ถอนการติดตั้ง rclone แล้ว กำลังใช้อีกชุดหนึ่งอยู่
+@msg	rclone {version} ready	rclone {version} พร้อมแล้ว
+@msg	the rclone program set in Preferences does not exist: {path}	ไม่พบโปรแกรม rclone ที่ตั้งไว้ในการตั้งค่า: {path}
+@msg	rclone is not running	rclone ไม่ได้ทำงาน
+@msg	cannot remove {path}: {error}	ไม่สามารถเอา {path} ออก: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	ยังไม่ได้ติดตั้ง rclone (ติดตั้งได้จาก https://rclone.org/downloads/ หรือตัวจัดการแพ็กเกจของคุณ)
+@msg	rclone daemon: {error}	บริการ rclone: {error}
+@msg	cannot reach rclone: {error}	ติดต่อ rclone ไม่ได้: {error}
+@msg	unexpected answer from rclone: {error}	คำตอบที่ไม่คาดคิดจาก rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	“{name}” เก็บรหัสผ่านไว้ในการกำหนดค่า rclone
+@msg	General	ทั่วไป
+@msg	Modules	โมดูล
+@msg	The interface language and how the file panes behave.	ภาษาของส่วนติดต่อและการทำงานของแผงไฟล์
+@msg	How Cyberdog looks.	รูปลักษณ์ของ Cyberdog
+@msg	The programs Cyberdog works with.	โปรแกรมที่ Cyberdog ทำงานร่วมด้วย
+@msg	Discard Changes	ละทิ้งการเปลี่ยนแปลง
+@msg	Keep Editing	แก้ไขต่อ
+@msg	Apply and Close	ใช้และปิด
+@msg	Close	ปิด
+@msg	Apply	ใช้
+@msg	Preferences	การตั้งค่า
+@msg	Your changes are not applied.	ยังไม่ได้ใช้การเปลี่ยนแปลงของคุณ
+@msg	Search settings	ค้นหาการตั้งค่า
+@msg	No setting matches.	ไม่มีการตั้งค่าที่ตรงกัน
+@msg	Interface	ส่วนติดต่อ
+@msg	Automatic ({language})	อัตโนมัติ ({language})
+@msg	Automatic follows the language of the operating system.	อัตโนมัติจะใช้ภาษาของระบบปฏิบัติการ
+@msg	File panes	แผงไฟล์
+@msg	Hidden files	ไฟล์ที่ซ่อน
+@msg	Show hidden files	แสดงไฟล์ที่ซ่อน
+@msg	Files whose names start with a dot, and files the system marks hidden.	ไฟล์ที่ชื่อขึ้นต้นด้วยจุด และไฟล์ที่ระบบทำเครื่องหมายว่าซ่อน
+@msg	Show the transfer queue	แสดงคิวการถ่ายโอน
+@msg	Copies and moves with their progress, under the panes.	การคัดลอกและการย้ายพร้อมความคืบหน้า ใต้แผง
+@msg	Theme	ธีม
+@msg	Match System follows the light or dark setting of the operating system.	“ตามระบบ” จะใช้การตั้งค่าสว่างหรือมืดของระบบปฏิบัติการ
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	เชื่อมต่อกับที่เก็บข้อมูลบนคลาวด์และเซิร์ฟเวอร์ระยะไกล หากไม่มี Cyberdog จะแสดงเฉพาะไฟล์ในเครื่อง
+@msg	Status	สถานะ
+@msg	Program	โปรแกรม
+@msg	Configuration file	ไฟล์การกำหนดค่า
+@msg	Empty: found automatically.	เว้นว่าง: ค้นหาโดยอัตโนมัติ
+@msg	Empty: rclone's own default.	เว้นว่าง: ค่าเริ่มต้นของ rclone
+@msg	In use: “{path}”	กำลังใช้: “{path}”
+@msg	Running · {version} · {connections}	กำลังทำงาน · {version} · {connections}
+@msg	Not installed	ไม่ได้ติดตั้ง
+@msg	Not running	ไม่ได้ทำงาน
+@msg	Uninstall rclone? Connections stay in the configuration file.	ถอนการติดตั้ง rclone หรือไม่ การเชื่อมต่อจะยังอยู่ในไฟล์การกำหนดค่า
+@msg	Uninstall	ถอนการติดตั้ง
+@msg	Cancel	ยกเลิก
+@msg	Install with winget	ติดตั้งด้วย winget
+@msg	Download from rclone.org	ดาวน์โหลดจาก rclone.org
+@msg	Start	เริ่ม
+@msg	Update	อัปเดต
+@msg	Uninstall…	ถอนการติดตั้ง…
+@msg	Automatic	อัตโนมัติ
+@msg	Graphics	กราฟิก
+@msg	Takes effect when Cyberdog starts again.	มีผลเมื่อเริ่ม Cyberdog ใหม่
+@msg	Open	เปิด
+@msg	Create	สร้าง
+@msg	Create a folder in {path}	สร้างโฟลเดอร์ใน {path}
+@msg	Folder name	ชื่อโฟลเดอร์
+@msg	New name for “{name}”	ชื่อใหม่สำหรับ “{name}”
+@msg	Delete the folder “{name}” and everything in it?	ลบโฟลเดอร์ “{name}” และทุกอย่างในนั้นหรือไม่
+@msg	Delete “{name}”?	ลบ “{name}” หรือไม่
+@msg	Delete {items}? Folders are deleted with everything in them.	ลบ {items} หรือไม่ โฟลเดอร์จะถูกลบพร้อมทุกอย่างในนั้น
+@msg	This cannot be undone.	การดำเนินการนี้ไม่สามารถเลิกทำได้
+@msg	Delete Connection	ลบการเชื่อมต่อ
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	เอาการเชื่อมต่อ “{name}” ออกจากการกำหนดค่า rclone หรือไม่ ไฟล์ในนั้นจะไม่ได้รับผลกระทบ
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog จะติดตั้งด้วย winget (ตัวจัดการแพ็กเกจของ Windows) ซึ่งยอมรับข้อตกลงของแพ็กเกจ rclone และแหล่ง winget หากไม่สำเร็จ จะดาวน์โหลดรุ่นล่าสุดจาก rclone.org แทนและตรวจสอบด้วยค่า SHA256 ของรุ่นนั้น
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog จะดาวน์โหลดรุ่นล่าสุดจาก rclone.org และตรวจสอบด้วยค่า SHA256 ของรุ่นนั้น
+@msg	Install rclone	ติดตั้ง rclone
+@msg	OK	ตกลง
+@msg	Install it now?	ติดตั้งตอนนี้หรือไม่
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog ใช้ rclone สำหรับทุกการเชื่อมต่อ (SFTP, S3, Google Drive และอื่นๆ) โฟลเดอร์ในเครื่องใช้งานได้โดยไม่ต้องมี rclone
+@msg	New Connection	การเชื่อมต่อใหม่
+@msg	Loading the list of services from rclone…	กำลังโหลดรายการบริการจาก rclone…
+@msg	Service	บริการ
+@msg	Simple	พื้นฐาน
+@msg	Advanced	ขั้นสูง
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	บริการนี้ลงชื่อเข้าใช้ผ่านเว็บเบราว์เซอร์: กดเชื่อมต่อ หากไม่สำเร็จ ให้เรียกใช้ “rclone config” ในเทอร์มินัลหนึ่งครั้ง แล้วการเชื่อมต่อจะปรากฏที่นี่
+@msg	Nothing to set up: press Connect.	ไม่ต้องตั้งค่าใดๆ: กดเชื่อมต่อ
+@msg	URL	URL
+@msg	This service has no other settings.	บริการนี้ไม่มีการตั้งค่าอื่น
+@msg	Save password in the system keyring	บันทึกรหัสผ่านในพวงกุญแจของระบบ
+@msg	Passwords and keys are stored in the system keyring.	รหัสผ่านและคีย์จะเก็บในพวงกุญแจของระบบ
+@msg	Passwords and keys are kept for this session only and asked again next time.	รหัสผ่านและคีย์จะเก็บไว้เฉพาะเซสชันนี้และจะถามอีกครั้งในครั้งหน้า
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	ตั้งชื่อการเชื่อมต่อด้วยตัวอักษร ตัวเลข “-” “_” หรือ “.”
+@msg	A connection named “{name}” already exists.	มีการเชื่อมต่อชื่อ “{name}” อยู่แล้ว
+@msg	Pick a service.	โปรดเลือกบริการ
+@msg	“{label}” is required.	ต้องระบุ “{label}”
+@msg	Password Needed	ต้องใช้รหัสผ่าน
+@msg	Enter the credentials for “{name}”.	ป้อนข้อมูลประจำตัวสำหรับ “{name}”
+@msg	Save in the system keyring	บันทึกในพวงกุญแจของระบบ
+@msg	Server	เซิร์ฟเวอร์
+@msg	Port	พอร์ต
+@msg	Username	ชื่อผู้ใช้
+@msg	Password	รหัสผ่าน
+@msg	SSH key file	ไฟล์คีย์ SSH
+@msg	Explicit TLS (FTPES)	TLS แบบชัดแจ้ง (FTPES)
+@msg	Domain	โดเมน
+@msg	Vendor	ผู้จำหน่าย
+@msg	Provider	ผู้ให้บริการ
+@msg	Access key ID	ID คีย์การเข้าถึง
+@msg	Secret access key	คีย์การเข้าถึงลับ
+@msg	Region	ภูมิภาค
+@msg	Endpoint	ปลายทาง
+@msg	Key ID	ID คีย์
+@msg	Application key	คีย์แอปพลิเคชัน
+@msg	Storage account	บัญชีที่เก็บข้อมูล
+@msg	Access key	คีย์การเข้าถึง
+@msg	Auth URL	URL การยืนยันตัวตน
+@msg	API key / password	คีย์ API / รหัสผ่าน
+@msg	Tenant	ผู้เช่า
+	Cancel	ยกเลิก
+	OK	ตกลง
+	Close	ปิด
+	Columns	คอลัมน์
+	Search	ค้นหา
+	Clear	ล้าง
+	Apply	ใช้
+	Delete	ลบ
+	Yes	ใช่
+	No	ไม่
+@msg	Update Available	มีอัปเดต
+@msg	Update Installed	ติดตั้งอัปเดตแล้ว
+@msg	Update Failed	อัปเดตไม่สำเร็จ
+@msg	Release Notes	บันทึกประจำรุ่น
+@msg	Skip This Version	ข้ามรุ่นนี้
+@msg	Later	ภายหลัง
+@msg	Download and Install	ดาวน์โหลดและติดตั้ง
+@msg	Hide	ซ่อน
+@msg	Restart Now	เริ่มใหม่ตอนนี้
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} พร้อมให้ใช้แล้ว คุณใช้รุ่น {current} อยู่
+@msg	This copy is updated by another tool. Update it with “{how}”.	สำเนานี้อัปเดตด้วยเครื่องมืออื่น อัปเดตด้วย “{how}”
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog จะดาวน์โหลดจาก GitHub ตรวจสอบ และเริ่มใหม่เมื่อคุณพร้อม
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	ติดตั้ง Cyberdog {version} แล้ว เริ่ม Cyberdog ใหม่เพื่อเริ่มใช้งาน
+@msg	The update could not be installed: {error}	ติดตั้งอัปเดตไม่ได้: {error}
+@msg	Downloading Cyberdog…	กำลังดาวน์โหลด Cyberdog…
+@msg	Downloading Cyberdog: {done} of {total}	กำลังดาวน์โหลด Cyberdog: {done} จาก {total}
+@msg	Downloading Cyberdog: {done}	กำลังดาวน์โหลด Cyberdog: {done}
+@msg	Checking the download…	กำลังตรวจสอบไฟล์ที่ดาวน์โหลด…
+@msg	Checking for updates…	กำลังตรวจหาอัปเดต…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} เป็นรุ่นล่าสุด
+@msg	Cannot check for updates: {error}	ตรวจหาอัปเดตไม่ได้: {error}
+@msg	no release of {repo} has been published yet	ยังไม่มีการเผยแพร่รุ่นใดของ {repo}
+@msg	GitHub API rate limit reached; try again later	ถึงขีดจำกัด API ของ GitHub แล้ว โปรดลองอีกครั้งภายหลัง
+@msg	cannot reach GitHub: {error}	ติดต่อ GitHub ไม่ได้: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	ค่าตรวจสอบของ {archive} ไม่ตรงกัน ไม่มีการเปลี่ยนแปลงใดๆ
+@msg	there is no prebuilt Cyberdog for this platform	ไม่มี Cyberdog สำเร็จรูปสำหรับแพลตฟอร์มนี้
+@msg	Updates	อัปเดต
+@msg	Check for updates when Cyberdog starts	ตรวจหาอัปเดตเมื่อ Cyberdog เริ่มทำงาน
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	รุ่น {version} Cyberdog จะค้นหารุ่นที่ใหม่กว่าบน GitHub
+@msg	Check Now	ตรวจหาตอนนี้
+@msg	Preview	แสดงตัวอย่าง
+@msg	Show in File Manager	แสดงในตัวจัดการไฟล์
+@msg	Open Folder in File Manager	เปิดโฟลเดอร์ในตัวจัดการไฟล์
+@msg	Copy Path	คัดลอกเส้นทาง
+@msg	Properties…	คุณสมบัติ…
+@msg	Folder Properties…	คุณสมบัติโฟลเดอร์…
+@msg	Properties	คุณสมบัติ
+@msg	Save	บันทึก
+@msg	Open in App	เปิดในแอป
+@msg	Text	ข้อความ
+@msg	This file is not text. Open it in its app to see it.	ไฟล์นี้ไม่ใช่ข้อความ โปรดเปิดในแอปของไฟล์เพื่อดู
+@msg	Cannot read this file: {error}	ไม่สามารถอ่านไฟล์นี้: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	แสดงเฉพาะส่วนต้นของไฟล์ขนาดใหญ่นี้ จึงแก้ไขที่นี่ไม่ได้
+@msg	Files on a connection are shown read-only.	ไฟล์บนการเชื่อมต่อแสดงแบบอ่านอย่างเดียว
+@msg	Changed — Save writes it to the file.	มีการเปลี่ยนแปลง — บันทึกจะเขียนลงไฟล์
+@msg	Created	สร้างเมื่อ
+@msg	Accessed	เข้าถึงล่าสุด
+@msg	Link to	ลิงก์ไปยัง
+@msg	Permissions	สิทธิ์
+@msg	Owner	เจ้าของ
+@msg	Read-only	อ่านอย่างเดียว
+@msg	Items	รายการ
+@msg	Counting…	กำลังนับ…
+@msg	Unknown	ไม่ทราบ
+@msg	Cannot count: {error}	ไม่สามารถนับ: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} ไบต์)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} ไบต์) ใน {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	ไม่มีการถ่ายโอน ลากไฟล์ไปยังอีกแผง หรือเลือกไฟล์แล้วกด F6 เพื่อคัดลอก
+@msg	Remove from List	นำออกจากรายการ
+@msg	Show in Folder	แสดงในโฟลเดอร์
+@msg	Copy · {from} → {to}	คัดลอก · {from} → {to}
+@msg	Move · {from} → {to}	ย้าย · {from} → {to}
+@msg	Started {time}	เริ่ม {time}
+@msg	{start} · took {duration}	{start} · ใช้เวลา {duration}
+@msg	Select a file to open.	โปรดเลือกไฟล์ที่จะเปิด
+@msg	Downloading “{name}” to open it…	กำลังดาวน์โหลด “{name}” เพื่อเปิด…
+@msg	Cannot open the file: {error}	ไม่สามารถเปิดไฟล์: {error}
+@msg	Select one file to preview.	โปรดเลือกไฟล์เดียวเพื่อแสดงตัวอย่าง
+@msg	Select a file to preview.	โปรดเลือกไฟล์เพื่อแสดงตัวอย่าง
+@msg	Only files on this computer can be shown in the file manager.	แสดงในตัวจัดการไฟล์ได้เฉพาะไฟล์บนคอมพิวเตอร์เครื่องนี้
+@msg	Path copied	คัดลอกเส้นทางแล้ว
+@msg	Save “{name}”	บันทึก “{name}”
+@msg	Parent folder	โฟลเดอร์หลัก
+@msg	Home or root folder	โฟลเดอร์บ้านหรือราก
+@msg	Tabs	แท็บ
+@msg	Categories	หมวดหมู่
+@msg	Category	หมวดหมู่
+@msg	Check for Updates…	ตรวจหาการอัปเดต…
+@msg	Show Preview	แสดงตัวอย่าง
+@msg	Cannot preview this file: {error}	ไม่สามารถแสดงตัวอย่าง: {error}
+@msg	This file is larger than {size}.	ไฟล์นี้ใหญ่กว่า {size}
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	รูปภาพขนาด {width} × {height} ตัวอย่างแสดงรูปภาพได้ไม่เกิน {max_width} × {max_height}
+@msg	Unknown image format	ไม่รู้จักรูปแบบรูปภาพ
+@msg	Grayscale	ระดับสีเทา
+@msg	Grayscale with alpha	ระดับสีเทาพร้อมอัลฟา
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	แบบดัชนี
+@msg	{n} bits per channel	{n} บิตต่อช่อง
+@msg	Vector image	ภาพเวกเตอร์
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	เซิร์ฟเวอร์ไม่แจ้งขนาดของไฟล์นี้ จึงไม่ดาวน์โหลดเพื่อแสดงตัวอย่าง
+@msg	Files on a connection are previewed up to {size}.	ไฟล์บนการเชื่อมต่อจะแสดงตัวอย่างได้ไม่เกิน {size}
+@msg	Open With	เปิดด้วย
+@msg	Open With…	เปิดด้วย…
+@msg	No apps for this kind of file	ไม่มีแอปสำหรับไฟล์ประเภทนี้
+@msg	{name} (default)	{name} (ค่าเริ่มต้น)
+@msg	{app} is no longer installed	{app} ไม่ได้ติดตั้งอยู่แล้ว
+@msg	Extract Here	แตกไฟล์ที่นี่
+@msg	Extract to Folder	แตกไฟล์ไปยังโฟลเดอร์
+@msg	Select an archive to extract.	โปรดเลือกไฟล์บีบอัดที่จะแตก
+@msg	RAR archives can be read but not changed.	ไฟล์ RAR อ่านได้แต่แก้ไขไม่ได้
+@msg	Encrypted archives are not supported.	ไม่รองรับไฟล์บีบอัดที่เข้ารหัส
+@msg	Archives	ไฟล์บีบอัด
+@msg	Open archives like folders	เปิดไฟล์บีบอัดเหมือนโฟลเดอร์
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ไฟล์ ZIP, TAR, 7z และ RAR จะเปิดในแผง เพื่อเรียกดูและแก้ไขได้เหมือนโฟลเดอร์ เมื่อปิด ไฟล์จะเปิดด้วยแอปของระบบ
+@msg	Synchronize Folders…	ซิงค์โฟลเดอร์…
+@msg	Synchronize Folders	ซิงค์โฟลเดอร์
+@msg	Synchronize	ซิงค์
+@msg	Swap Direction	สลับทิศทาง
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	ทำให้ปลายทางเหมือนต้นทาง: คัดลอกสิ่งที่ใหม่หรือเปลี่ยนแปลง และลบสิ่งที่ต้นทางไม่มี
+@msg	Comparing the folders…	กำลังเปรียบเทียบโฟลเดอร์…
+@msg	Cannot compare the folders: {error}	เปรียบเทียบโฟลเดอร์ไม่ได้: {error}
+@msg	The folders are already the same.	โฟลเดอร์เหมือนกันอยู่แล้ว
+@msgplural	{n} file to copy|{n} files to copy	ไฟล์ที่จะคัดลอก {n} ไฟล์
+@msgplural	{n} file to replace|{n} files to replace	ไฟล์ที่จะแทนที่ {n} ไฟล์
+@msgplural	{n} file to delete|{n} files to delete	ไฟล์ที่จะลบ {n} ไฟล์
+@msg	{n} unchanged	ไม่เปลี่ยนแปลง {n}
+@msg	…and {n} more	…และอีก {n}
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	เปรียบเทียบไม่ได้ {n} ไฟล์
+@msg	Files only in the destination are deleted. This cannot be undone.	ไฟล์ที่มีเฉพาะในปลายทางจะถูกลบ ไม่สามารถเลิกทำได้
+@msg	Sync · {from} → {to}	ซิงค์ · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	ซิงค์โฟลเดอร์ในไฟล์บีบอัดไม่ได้
+@msg	The two folders are the same folder.	ทั้งสองเป็นโฟลเดอร์เดียวกัน
+@msg	One folder is inside the other; they cannot be synchronized.	โฟลเดอร์หนึ่งอยู่ในอีกโฟลเดอร์ ซิงค์ไม่ได้
+@msg	Dimensions	ขนาดภาพ
+@msg	Colors	สี
+@msg	{bits}-bit	{bits} บิต
+@msg	From	จาก
+@msg	To	ไปยัง
+@msg	New folder	โฟลเดอร์ใหม่
+@msg	New name	ชื่อใหม่
+@msg	In {path}	ใน {path}
+@msg	Enter a name.	ป้อนชื่อ
+@msg	“.” and “..” cannot be used as names.	ใช้ “.” และ “..” เป็นชื่อไม่ได้
+@msg	A name cannot contain “/”.	ชื่อต้องไม่มี “/”
+@msg	The name is too long: most disks allow at most 255 bytes.	ชื่อยาวเกินไป: ดิสก์ส่วนใหญ่รับได้ไม่เกิน 255 ไบต์
+@msg	“{name}” already exists here.	มี “{name}” อยู่ที่นี่แล้ว
+@msg	Windows does not allow these characters in names: {chars}	Windows ไม่อนุญาตอักขระเหล่านี้ในชื่อ: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	ชื่อมีอักขระควบคุมที่มองไม่เห็น ซึ่งหลายแอปและ Windows ไม่รับ
+@msg	Windows does not allow a name to end with a dot or a space.	Windows ไม่อนุญาตให้ชื่อลงท้ายด้วยจุดหรือช่องว่าง
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	“{name}” เป็นชื่อสงวนใน Windows ไฟล์แบบนี้เปิดที่นั่นไม่ได้
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	มีรายการอื่นที่ต่างกันเพียงตัวพิมพ์ใหญ่และเล็ก Windows และ macOS ถือว่าเป็นชื่อเดียวกัน
+@msg	Names starting with a dot are hidden on Linux and macOS.	ชื่อที่ขึ้นต้นด้วยจุดจะถูกซ่อนใน Linux และ macOS
+@msg	New Archive	ไฟล์บีบอัดใหม่
+@msg	New archive	ไฟล์บีบอัดใหม่
+@msg	Add to Archive	เพิ่มลงในไฟล์บีบอัด
+@msg	Archive	ไฟล์บีบอัด
+@msg	Archive name	ชื่อไฟล์บีบอัด
+@msg	With “{name}”	พร้อม “{name}”
+@msg	With {items}	พร้อม {items}
+@msg	End the name with an archive extension: {exts}	ลงท้ายชื่อด้วยนามสกุลไฟล์บีบอัด: {exts}
+@msg	Create archive “{name}”	สร้างไฟล์บีบอัด “{name}”
+@msg	Creating “{name}”…	กำลังสร้าง “{name}”…
+@msg	Select the files to add to an archive.	เลือกไฟล์ที่จะเพิ่มลงในไฟล์บีบอัด
+@msg	New File…	ไฟล์ใหม่…
+@msg	New File	ไฟล์ใหม่
+@msg	New file	ไฟล์ใหม่
+@msg	File name	ชื่อไฟล์
+@msg	Create file “{name}”	สร้างไฟล์ “{name}”
+@msg	{format} archive	ไฟล์บีบอัด {format}
+@msg	Undo	เลิกทำ
+@msg	Redo	ทำซ้ำ
+@msg	Cut	ตัด
+@msg	Paste	วาง
+@msg	Find	ค้นหา
+@msg	Replace	แทนที่
+@msg	Replace with	แทนที่ด้วย
+@msg	Replace All	แทนที่ทั้งหมด
+@msg	Match case	ตรงตามตัวพิมพ์
+@msg	Next	ถัดไป
+@msg	Go to Line	ไปยังบรรทัด
+@msg	Line	บรรทัด
+@msg	No such line	ไม่มีบรรทัดนี้
+@msg	Not found	ไม่พบ
+@msg	{n} replaced	แทนที่แล้ว {n}
+@msg	{n} selected	เลือก {n}
+@msg	{n} selected ({lines} lines)	เลือก {n} ({lines} บรรทัด)
+@msg	Toggle Comment	สลับความคิดเห็น
+@msg	This file has no line comments	ไฟล์นี้ไม่มีความคิดเห็นแบบบรรทัด
+@msg	Indent	เพิ่มการเยื้อง
+@msg	Outdent	ลดการเยื้อง
+@msg	Format Document	จัดรูปแบบเอกสาร
+@msg	Nothing to format	ไม่มีอะไรให้จัดรูปแบบ
+@msg	Wrap Lines	ตัดบรรทัด
+@msg	Line Numbers	หมายเลขบรรทัด
+@msg	Ln	บรรทัด
+@msg	Col	คอลัมน์
+@msg	lines	บรรทัด
+@msg	Spaces	ช่องว่าง
+@msg	with BOM	พร้อม BOM
+@msg	Unix, Linux and macOS	Unix, Linux และ macOS
+@msg	Classic Mac	Mac รุ่นเก่า
+@msg	Western Europe	ยุโรปตะวันตก
+@msg	Central Europe	ยุโรปกลาง
+@msg	Romania	โรมาเนีย
+@msg	South-Eastern Europe	ยุโรปตะวันออกเฉียงใต้
+@msg	Turkey	ตุรกี
+@msg	Greece	กรีซ
+@msg	Russia	รัสเซีย
+@msg	Ukraine	ยูเครน
+@msg	Baltic	บอลติก
+@msg	Nordic	นอร์ดิก
+@msg	Celtic	เคลต์
+@msg	Arabic	อาหรับ
+@msg	Hebrew	ฮีบรู
+@msg	Thailand	ไทย
+@msg	Vietnam	เวียดนาม
+@msg	China	จีน
+@msg	Taiwan and Hong Kong	ไต้หวันและฮ่องกง
+@msg	Japan	ญี่ปุ่น
+@msg	Korea	เกาหลี
+@msg	Unsaved changes	การเปลี่ยนแปลงที่ยังไม่บันทึก
+@msg	Synchronized “{name}”	ซิงค์ “{name}” แล้ว
+@msg	The folder is deleted with everything in it. This cannot be undone.	โฟลเดอร์จะถูกลบพร้อมทุกอย่างข้างใน ไม่สามารถเลิกทำได้
+@msg	Folders are deleted with everything in them. This cannot be undone.	โฟลเดอร์จะถูกลบพร้อมทุกอย่างข้างใน ไม่สามารถเลิกทำได้
+@msg	Error	ข้อผิดพลาด
+@msg	Information	ข้อมูล
+@msg	Version {version}	เวอร์ชัน {version}
+@msg	Authors	ผู้พัฒนา
+@msg	License	สัญญาอนุญาต
+@msg	Website	เว็บไซต์
+@msg	Date and time	วันที่และเวลา
+@msg	Custom…	กำหนดเอง…
+@msg	Day.Month.Year	วัน.เดือน.ปี
+@msg	Day/Month/Year	วัน/เดือน/ปี
+@msg	Month/Day/Year, 12-hour	เดือน/วัน/ปี, 12 ชั่วโมง
+@msg	Day, month name, year	วัน, ชื่อเดือน, ปี
+@msg	Pattern	รูปแบบ
+@msg	This pattern cannot be read.	อ่านรูปแบบนี้ไม่ได้
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	แสดงเป็น “{sample}” %d วัน, %m เดือน, %Y ปี, %H:%M เวลา, %I และ %p สำหรับแบบ 12 ชั่วโมง
+@msg	Automatic follows the region settings of the operating system.	อัตโนมัติจะใช้การตั้งค่าภูมิภาคของระบบปฏิบัติการ
+@msg	Edit the path	แก้ไขเส้นทาง
+@msg	Edit the search	แก้ไขการค้นหา
+@msg	Common places	ตำแหน่งที่ใช้บ่อย
+@msg	Folders above	โฟลเดอร์ระดับบน
+@msg	Folders in it	โฟลเดอร์ภายใน
+@msg	Folders	โฟลเดอร์
+@msg	No folders	ไม่มีโฟลเดอร์
+@msg	Recent places	ตำแหน่งล่าสุด
+@msg	No recent places	ไม่มีตำแหน่งล่าสุด
+@msg	Edit Path	แก้ไขเส้นทาง
+@msg	Desktop	เดสก์ท็อป
+@msg	Documents	เอกสาร
+@msg	Downloads	ดาวน์โหลด
+@msg	Pictures	รูปภาพ
+@msg	Music	เพลง
+@msg	Videos	วิดีโอ
+@msg	Search {place}	ค้นหาใน {place}
+@msg	Searching…	กำลังค้นหา…
+@msg	Nothing found	ไม่พบสิ่งใด
+@msg	In folder	ในโฟลเดอร์
+@msg	Search does not look inside archives.	การค้นหาไม่ดูภายในไฟล์บีบอัด
+@msg	Showing the first {count} items found.	กำลังแสดง {count} รายการแรกที่พบ
+@msgplural	{n} item found|{n} items found	พบ {n} รายการ
+@msg	All buckets	บักเก็ตทั้งหมด
+@msg	Bucket	บักเก็ต
+@msg	Open Cyberdog	เปิด Cyberdog
+@msg	Check for updates	ตรวจหาการอัปเดต
+@msg	Keep running in the tray when the window is closed	ทำงานต่อในถาดระบบเมื่อปิดหน้าต่าง
+@msg	Closing the window hides it; the tray icon opens it again.	การปิดหน้าต่างจะซ่อนไว้ ไอคอนในถาดจะเปิดขึ้นมาอีกครั้ง
+@msg	Done	เสร็จแล้ว

@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Türkçe, for the New Connection dialog. Embedded after tr.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Uzak depo
+	Description	Açıklama
+	Namenode	NameNode
+	Service principal name	Hizmet asıl adı
+	Data transfer protection	Veri aktarımı koruması
+	Encoding	Kodlama
+	Nounc	UNC yok
+	Copy links	Bağlantıları kopyala
+	Links	Bağlantılar
+	Skip links	Bağlantıları atla
+	Skip specials	Özel dosyaları atla
+	Zero size links	Sıfır boyutlu bağlantılar
+	Unicode normalization	Unicode normalleştirme
+	No check updated	Değişiklikleri denetleme
+	One file system	Tek dosya sistemi
+	Case sensitive	Büyük/küçük harf duyarlı
+	Case insensitive	Büyük/küçük harf duyarsız
+	No clone	Klonlama
+	No preallocate	Önceden ayırma
+	No sparse	Seyrek dosya yok
+	No set modtime	Değiştirme zamanını ayarlama
+	Metadata restore special bits	Özel bitleri meta veriden geri yükle
+	Fatal if no space	Yer yoksa hata ver
+	Time type	Zaman türü
+	Hashes	Karmalar
+	Access grant	Erişim izni
+	Satellite address	Uydu adresi
+	Api key	API anahtarı
+	Passphrase	Parola ifadesi
+	Cloud name	Bulut adı
+	Api secret	API gizli anahtarı
+	Upload prefix	Yükleme öneki
+	Upload preset	Yükleme ön ayarı
+	Eventually consistent delay	Tutarlılık gecikmesi
+	Adjust media files extensions	Medya dosyası uzantılarını ayarla
+	Media extensions	Medya uzantıları
+	Doi	DOI
+	Doi resolver api url	DOI çözücü API URL’si
+	Workspace id	Çalışma alanı kimliği
+	Api url	API URL’si
+	Upload concurrency	Eşzamanlı yüklemeler
+	Shared folder	Paylaşılan klasör
+	File password	Dosya parolası
+	Folder password	Klasör parolası
+	Cdn	CDN
+	Url	URL
+	Root folder id	Kök klasör kimliği
+	Permanent token	Kalıcı belirteç
+	Token	Belirteç
+	Token expiry	Belirteç süresi
+	Version	Sürüm
+	Site	Site
+	Host	Ana bilgisayar
+	User	Kullanıcı
+	Pass	Parola
+	Tls	TLS
+	Explicit tls	Açık TLS
+	Concurrency	Eşzamanlılık
+	No check certificate	Sertifikayı denetleme
+	Disable epsv	EPSV’yi kapat
+	Disable mlsd	MLSD’yi kapat
+	Disable utf8	UTF-8’i kapat
+	Writing mdtm	MDTM yaz
+	Force list hidden	Gizli öğeleri listele
+	Idle timeout	Boşta zaman aşımı
+	Close timeout	Kapatma zaman aşımı
+	Tls cache size	TLS önbelleği boyutu
+	Disable tls13	TLS 1.3’ü kapat
+	Allow insecure tls ciphers	Güvensiz TLS şifrelerine izin ver
+	Shut timeout	Kapanış zaman aşımı
+	Ask password	Parola sor
+	Socks proxy	SOCKS proxy
+	Http proxy	HTTP proxy
+	No check upload	Yüklemeyi denetleme
+	Headers	Üstbilgiler
+	No slash	Eğik çizgi yok
+	No head	HEAD yok
+	No head size	HEAD olmadan boyut
+	No head time	HEAD olmadan zaman
+	No escape	Kaçış yok
+	Public key	Açık anahtar
+	Private key	Özel anahtar
+	Only signed	Yalnızca imzalı
+	Versions	Sürümler
+	Upload tags	Yükleme etiketleri
+	Access key id	Erişim anahtarı kimliği
+	Front endpoint	Ön uç uç noktası
+	Item metadata	Öğe meta verisi
+	Item derive	Öğeyi türet
+	Disable checksum	Sağlama toplamını kapat
+	Wait archive	Arşivlemeyi bekle
+	Mountid	Bağlama kimliği
+	Setmtime	Değiştirme zamanını ayarla
+	2fa	2FA
+	Session id	Oturum kimliği
+	Master key	Ana anahtar
+	Debug	Hata ayıklama
+	Hard delete	Kalıcı silme
+	Use https	HTTPS kullan
+	Mailbox password	Posta kutusu parolası
+	Otp secret key	OTP gizli anahtarı
+	Client uid	İstemci UID’si
+	Client access token	İstemci erişim belirteci
+	Client refresh token	İstemci yenileme belirteci
+	Client salted key pass	İstemci tuzlanmış anahtar parolası
+	Original file size	Özgün dosya boyutu
+	App version	Uygulama sürümü
+	Replace existing draft	Mevcut taslağı değiştir
+	Enable caching	Önbelleği aç
+	Library	Kitaplık
+	Library key	Kitaplık anahtarı
+	Create library	Kitaplık oluştur
+	Auth token	Kimlik doğrulama belirteci
+	Key pem	PEM anahtarı
+	Key file	Anahtar dosyası
+	Key file pass	Anahtar dosyası parolası
+	Pubkey	Açık anahtar
+	Pubkey file	Açık anahtar dosyası
+	Known hosts file	known_hosts dosyası
+	Pin host key	Ana bilgisayar anahtarını sabitle
+	Host keys	Ana bilgisayar anahtarları
+	Key use agent	Aracı ile anahtar
+	Use insecure cipher	Güvensiz şifre kullan
+	Disable hashcheck	Karma denetimini kapat
+	Path override	Yolu geçersiz kıl
+	Set modtime	Değiştirme zamanını ayarla
+	Shell type	Kabuk türü
+	Md5sum command	MD5 komutu
+	Sha1sum command	SHA-1 komutu
+	Crc32sum command	CRC-32 komutu
+	Sha256sum command	SHA-256 komutu
+	Blake3sum command	BLAKE3 komutu
+	Xxh3sum command	XXH3 komutu
+	Xxh128sum command	XXH128 komutu
+	Subsystem	Alt sistem
+	Server command	Sunucu komutu
+	Use fstat	fstat kullan
+	Disable concurrent reads	Eşzamanlı okumaları kapat
+	Disable concurrent writes	Eşzamanlı yazmaları kapat
+	Multithread upload	Çok iş parçacıklı yükleme
+	Chunk size	Parça boyutu
+	Connections	Bağlantılar
+	Set env	Ortam değişkenleri
+	Ciphers	Şifreler
+	Key exchange	Anahtar değişimi
+	Macs	MAC’ler
+	Host key algorithms	Ana bilgisayar anahtarı algoritmaları
+	Ssh	SSH
+	Copy is hardlink	Sabit bağlantı olarak kopyala
+	Api password	API parolası
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	İş istasyonu
+	Use kerberos	Kerberos kullan
+	Hide special share	Özel paylaşımları gizle
+	Kerberos ccache	Kerberos önbelleği
+	App token	Uygulama belirteci
+	Root folder slug	Kök klasör kısa adı
+	List page size	Liste sayfa boyutu
+	Account	Hesap
+	Env auth	Ortamdan kimlik doğrulama
+	Key	Anahtar
+	Sas url	SAS URL’si
+	Connection string	Bağlantı dizesi
+	Client id	İstemci kimliği
+	Client secret	İstemci gizli anahtarı
+	Client certificate path	İstemci sertifikası yolu
+	Client certificate password	İstemci sertifikası parolası
+	Client send certificate chain	Sertifika zincirini gönder
+	Service principal file	Hizmet sorumlusu dosyası
+	Disable instance discovery	Örnek bulmayı kapat
+	Use msi	MSI kullan
+	Msi object id	MSI nesne kimliği
+	Msi client id	MSI istemci kimliği
+	Msi mi res id	MSI kaynak kimliği
+	Use emulator	Öykünücü kullan
+	Use az	az kullan
+	Share name	Paylaşım adı
+	Max stream size	En büyük akış boyutu
+	Filename encryption	Dosya adı şifreleme
+	Directory name encryption	Dizin adı şifreleme
+	Password2	Parola 2
+	Server side across configs	Yapılandırmalar arası sunucu tarafında
+	Show mapping	Eşlemeyi göster
+	No data encryption	Veri şifreleme yok
+	Pass bad blocks	Bozuk blokları geçir
+	Strict names	Katı adlar
+	Filename encoding	Dosya adı kodlaması
+	Suffix	Sonek
+	Email	E-posta
+	Master keys	Ana anahtarlar
+	Auth version	Kimlik doğrulama sürümü
+	Base folder uuid	Temel klasör UUID’si
+	Access token	Erişim belirteci
+	Account id	Hesap kimliği
+	List chunk	Liste parçası
+	Apple id	Apple Kimliği
+	Trust token	Güven belirteci
+	Cookies	Çerezler
+	Discard	At
+	Protocol	Protokol
+	Secret	Gizli anahtar
+	Zone	Bölge
+	Connection retries	Bağlantı yeniden denemeleri
+	Upload cutoff	Yükleme eşiği
+	Bearer token	Bearer belirteci
+	Bearer token command	Bearer belirteci komutu
+	Pacer min sleep	Çağrılar arası en kısa bekleme
+	Nextcloud chunk size	Nextcloud parça boyutu
+	Owncloud exclude shares	ownCloud paylaşımlarını hariç tut
+	Owncloud exclude mounts	ownCloud bağlamalarını hariç tut
+	Unix socket	Unix soketi
+	Auth redirect	Yönlendirmede kimlik doğrulama
+	Copy cutoff	Kopyalama eşiği
+	Copy concurrency	Kopyalama eşzamanlılığı
+	Copy total concurrency	Toplam kopyalama eşzamanlılığı
+	Use copy blob	Copy Blob kullan
+	Use arrow list	Arrow listesi kullan
+	List parallelism	Liste paralelliği
+	Access tier	Erişim katmanı
+	Archive tier delete	Arşiv katmanını sil
+	Memory pool flush time	Bellek havuzu boşaltma aralığı
+	Memory pool use mmap	Bellek havuzunda mmap
+	Public access	Herkese açık erişim
+	Directory markers	Dizin işaretçileri
+	Hns	HNS
+	No check container	Kapsayıcıyı denetleme
+	No head object	Nesnelere HEAD yok
+	Delete snapshots	Anlık görüntüleri sil
+	Decompress	Sıkıştırmayı aç
+	Web token	Web belirteci
+	Access	Erişim
+	Effective upload time	Etkin yükleme süresi
+	Minimal chunk size	En küçük parça boyutu
+	Maximal summary chunk size	En büyük toplam parça boyutu
+	Skip project folders	Proje klasörlerini atla
+	Drive id	Sürücü kimliği
+	Max upload parts	En fazla yükleme parçası
+	Test mode	Test modu
+	Version at	O andaki sürüm
+	Download url	İndirme URL’si
+	Download auth duration	İndirme yetkisi süresi
+	Lifecycle	Yaşam döngüsü
+	Sse customer algorithm	SSE müşteri anahtarı algoritması
+	Sse customer key	SSE müşteri anahtarı
+	Sse customer key base64	SSE müşteri anahtarı (Base64)
+	Sse customer key md5	SSE müşteri anahtarı MD5’i
+	Plex url	Plex URL’si
+	Plex username	Plex kullanıcı adı
+	Plex password	Plex parolası
+	Plex token	Plex belirteci
+	Plex insecure	Plex güvensiz
+	Info age	Bilgi yaşı
+	Chunk total size	Toplam parça boyutu
+	Db path	Veritabanı yolu
+	Chunk path	Parça yolu
+	Db purge	Veritabanını temizle
+	Chunk clean interval	Parça temizleme aralığı
+	Read retries	Okuma yeniden denemeleri
+	Workers	Çalışanlar
+	Chunk no memory	Belleksiz parçalar
+	Rps	Saniye başına istek
+	Writes	Yazmalar
+	Tmp upload path	Geçici yükleme yolu
+	Tmp wait time	Geçici bekleme süresi
+	Db wait time	Veritabanı bekleme süresi
+	Name format	Ad biçimi
+	Start from	Başlangıç
+	Meta format	Meta veri biçimi
+	Hash type	Karma türü
+	Fail hard	Hatada dur
+	Transactions	İşlemler
+	Upstreams	Üst kaynaklar
+	Max age	En fazla yaş
+	Auto size	Otomatik boyut
+	Namespace	Ad alanı
+	Compartment	Compartment
+	Config file	Yapılandırma dosyası
+	Config profile	Yapılandırma profili
+	Storage tier	Depolama katmanı
+	Copy timeout	Kopyalama zaman aşımı
+	Leave parts on error	Hatada parçaları sakla
+	Attempt resume upload	Yüklemeyi sürdürmeyi dene
+	No check bucket	Bucket’ı denetleme
+	Sse customer key file	SSE müşteri anahtarı dosyası
+	Sse customer key sha256	SSE müşteri anahtarı SHA256’sı
+	Sse kms key id	SSE KMS anahtar kimliği
+	Location constraint	Konum kısıtı
+	Acl	ACL
+	Bucket acl	Bucket ACL’si
+	Requester pays	İsteyen öder
+	Server side encryption	Sunucu tarafı şifreleme
+	Storage class	Depolama sınıfı
+	Shared credentials file	Paylaşılan kimlik bilgileri dosyası
+	Profile	Profil
+	Session token	Oturum belirteci
+	Role arn	Rol ARN’si
+	Role session name	Rol oturum adı
+	Role session duration	Rol oturum süresi
+	Role external id	Rol dış kimliği
+	Force path style	Yol stilini zorla
+	V2 auth	V2 kimlik doğrulaması
+	Use dual stack	Çift yığın kullan
+	Use accelerate endpoint	Hızlandırılmış uç nokta kullan
+	Use arn region	ARN bölgesini kullan
+	List version	Liste sürümü
+	List url encode	Listeleri URL kodla
+	Disable http2	HTTP/2’yi kapat
+	Use multipart etag	Çok parçalı ETag kullan
+	Use unsigned payload	İmzasız yük kullan
+	Use presigned request	Önceden imzalı istek kullan
+	Use data integrity protections	Veri bütünlüğü korumasını kullan
+	Version deleted	Silinen sürümler
+	Might gzip	Belki gzip
+	Use accept encoding gzip	Accept-Encoding gzip kullan
+	No system metadata	Sistem meta verisi yok
+	Sts endpoint	STS uç noktası
+	Use already exists	“Zaten var” kullan
+	Use multipart uploads	Çok parçalı yükleme kullan
+	List versions oldest first	Önce en eski sürümler
+	Use x id	x-id kullan
+	Sign accept encoding	Accept-Encoding’i imzala
+	Directory bucket	Dizin bucket’ı
+	Sdk log mode	SDK günlük modu
+	Ibm api key	IBM API anahtarı
+	Ibm resource instance id	IBM kaynak örneği kimliği
+	Ibm iam endpoint	IBM IAM uç noktası
+	Object lock mode	Object Lock modu
+	Object lock retain until date	Object Lock: şu tarihe kadar sakla
+	Object lock legal hold status	Object Lock yasal tutma durumu
+	Bypass governance retention	Governance saklamayı atla
+	Bucket object lock enabled	Bucket Object Lock açık
+	Object lock set after upload	Yüklemeden sonra Object Lock ayarla
+	Object lock supported	Object Lock destekleniyor
+	App id	Uygulama kimliği
+	Private access key	Özel erişim anahtarı
+	Refresh token	Yenileme belirteci
+	Authorization	Yetkilendirme
+	Authorization expiry	Yetkilendirme süresi
+	Root id	Kök kimliği
+	Deleted id	Silinenler kimliği
+	Auth	Kimlik doğrulama
+	User id	Kullanıcı kimliği
+	Tenant id	Kiracı kimliği
+	Tenant domain	Kiracı etki alanı
+	Storage url	Depolama URL’si
+	Application credential id	Uygulama kimlik bilgisi kimliği
+	Application credential name	Uygulama kimlik bilgisi adı
+	Application credential secret	Uygulama kimlik bilgisi gizli anahtarı
+	Endpoint type	Uç nokta türü
+	Storage policy	Depolama ilkesi
+	Fetch until empty page	Boş sayfaya kadar getir
+	Partial page fetch threshold	Kısmi sayfa eşiği
+	No chunk	Bölme
+	No large objects	Büyük nesne yok
+	Use segments container	Parça kapsayıcısı kullan
+	Action policy	Eylem ilkesi
+	Create policy	Oluşturma ilkesi
+	Search policy	Arama ilkesi
+	Cache time	Önbellek süresi
+	Min free space	En az boş alan
+	Mode	Mod
+	Level	Düzey
+	Ram cache limit	RAM önbelleği sınırı
+	Auth url	Kimlik doğrulama URL’si
+	Token url	Belirteç URL’si
+	Client credentials	İstemci kimlik bilgileri
+	Impersonate	Kimliğine bürün
+	Impersonate admin	Yönetici kimliğine bürün
+	Shared files	Paylaşılan dosyalar
+	Shared folders	Paylaşılan klasörler
+	Skip shared folders	Paylaşılan klasörleri atla
+	Skip unowned folders	Başkasının klasörlerini atla
+	Root namespace	Kök ad alanı
+	Export formats	Dışa aktarma biçimleri
+	Skip exports	Dışa aktarmaları atla
+	Show all exports	Tüm dışa aktarmaları göster
+	Batch mode	Toplu iş modu
+	Batch size	Toplu iş boyutu
+	Batch timeout	Toplu iş zaman aşımı
+	Batch commit timeout	Toplu iş onay zaman aşımı
+	Read only	Salt okunur
+	Read size	Boyutu oku
+	Start year	Başlangıç yılı
+	Include archived	Arşivlenenleri dahil et
+	Proxy	Proxy
+	Scope access	Erişim kapsamı
+	Scope role	Rol kapsamı
+	Root prefix	Kök önek
+	Disable fetching member count	Üye sayısını alma
+	Mnemonic	Anımsatıcı ifade
+	Skip hash validation	Karma doğrulamasını atla
+	Md5 memory limit	MD5 için bellek sınırı
+	Trashed only	Yalnızca çöp kutusu
+	Upload resume limit	Yükleme sürdürme sınırı
+	No versions	Sürüm yok
+	Speedup enable	Hızlandırmayı aç
+	Speedup file patterns	Hızlandırma için dosya desenleri
+	Speedup max disk	Hızlandırma için en fazla disk
+	Speedup max memory	Hızlandırma için en fazla bellek
+	Check hash	Karmayı denetle
+	Quirks	Tuhaflıklar
+	Tenant url	Kiracı URL’si
+	Tenant api version	Kiracı API sürümü
+	Drive type	Sürücü türü
+	Access scopes	Erişim kapsamları
+	Disable site permission	Site iznini kapat
+	Expose onenote files	OneNote dosyalarını göster
+	Link scope	Bağlantı kapsamı
+	Link type	Bağlantı türü
+	Link password	Bağlantı parolası
+	Av override	Virüs uyarısını yok say
+	Delta	Delta
+	Metadata permissions	Meta veride izinler
+	Hostname	Ana bilgisayar adı
+	Device id	Cihaz kimliği
+	Use trash	Çöp kutusunu kullan
+	No media link	Medya bağlantısı yok
+	Hash memory limit	Karmalar için bellek sınırı
+	Spoof ua	User-Agent taklit et
+	Upload wait	Yüklemeden sonra bekleme
+	App folder	Uygulama klasörü
+	Tpslimit	Saniye başına istek
+	Tpslimit burst	Art arda istek
+	List folder limit	Klasör listeleme sınırı
+	List folder window	Klasör listeleme penceresi
+	List folder burst	Art arda klasör listeleme
+	Box config file	Box yapılandırma dosyası
+	Config credentials	Yapılandırma kimlik bilgileri
+	Box sub type	Box alt türü
+	Commit retries	Onay yeniden denemeleri
+	Owned by	Sahibi
+	Scope	Kapsam
+	Service account file	Hizmet hesabı dosyası
+	Service account credentials	Hizmet hesabı kimlik bilgileri
+	Team drive	Ekip sürücüsü
+	Auth owner only	Yalnızca kendi dosyaları
+	Copy shortcut content	Kısayol içeriğini kopyala
+	Skip gdocs	Google Docs’u atla
+	Show all gdocs	Tüm Google Docs’u göster
+	Skip checksum gphotos	Google Fotoğraflar sağlama toplamını atla
+	Shared with me	Benimle paylaşılanlar
+	Starred only	Yalnızca yıldızlılar
+	Formats	Biçimler
+	Import formats	İçe aktarma biçimleri
+	Allow import name change	İçe aktarmada ad değişikliğine izin ver
+	Use created date	Oluşturma tarihini kullan
+	Use shared date	Paylaşma tarihini kullan
+	Alternate export	Alternatif dışa aktarma
+	Acknowledge abuse	Kötüye kullanım uyarısını onayla
+	Keep revision forever	Sürümü süresiz sakla
+	Size as quota	Boyut olarak kota
+	V2 download min size	V2 indirme için en küçük boyut
+	Pacer burst	Art arda istek
+	Stop on upload limit	Yükleme sınırında dur
+	Stop on download limit	İndirme sınırında dur
+	Skip shortcuts	Kısayolları atla
+	Skip dangling shortcuts	Sahipsiz kısayolları atla
+	Resource key	Kaynak anahtarı
+	Fast list bug fix	Hızlı liste düzeltmesi
+	Metadata owner	Meta veride sahip
+	Metadata labels	Meta veride etiketler
+	Metadata enforce expansive access	Genişletilmiş erişim kurallarını uygula
+	Project number	Proje numarası
+	User project	Kullanıcı projesi
+	Anonymous	Anonim
+	Object acl	Nesne ACL’si
+	Bucket policy only	Yalnızca bucket ilkesi
+	Remote or path to alias.	Takma adın gösterdiği uzak depo veya yol.
+	Description of the remote.	Uzak deponun açıklaması.
+	Hadoop name nodes and ports.	Hadoop NameNode’ları ve bağlantı noktaları.
+	Hadoop user name.	Hadoop kullanıcı adı.
+	Kerberos service principal name for the namenode.	NameNode için Kerberos hizmet asıl adı.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Kerberos veri aktarımı koruması: authentication|integrity|privacy.
+	The encoding for the backend.	Arka uç için kodlama.
+	Disable UNC (long path names) conversion on Windows.	Windows’ta UNC (uzun yol adları) dönüştürmeyi kapat.
+	Follow symlinks and copy the pointed to item.	Sembolik bağlantıları izle ve gösterdikleri öğeyi kopyala.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Sembolik bağlantıları “.rclonelink” uzantılı normal dosyalara çevir ve geri al (yerel arka uç).
+	Don't warn about skipped symlinks.	Atlanan sembolik bağlantılar için uyarma.
+	Don't warn about skipped pipes, sockets and device objects.	Atlanan borular, soketler ve aygıtlar için uyarma.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Bağlantıların Stat boyutunu sıfır say (ve bunun yerine onları oku) (kullanımdan kalktı).
+	Apply unicode NFC normalization to paths and filenames.	Yollara ve dosya adlarına Unicode NFC normalleştirmesi uygula.
+	Don't check to see if the files change during upload.	Dosyaların yükleme sırasında değişip değişmediğini denetleme.
+	Don't cross filesystem boundaries (unix/macOS only).	Dosya sistemi sınırlarını aşma (yalnızca Unix/macOS).
+	Force the filesystem to report itself as case sensitive.	Dosya sistemini büyük/küçük harf duyarlı bildirmeye zorla.
+	Force the filesystem to report itself as case insensitive.	Dosya sistemini büyük/küçük harf duyarsız bildirmeye zorla.
+	Disable reflink cloning for server-side copies.	Sunucu tarafı kopyalamalarda reflink klonlamayı kapat.
+	Disable preallocation of disk space for transferred files.	Aktarılan dosyalar için disk alanını önceden ayırmayı kapat.
+	Disable sparse files for multi-thread downloads.	Çok iş parçacıklı indirmelerde seyrek dosyaları kapat.
+	Disable setting modtime.	Değiştirme zamanının ayarlanmasını kapat.
+	Restore the setuid, setgid and sticky bits from metadata.	setuid, setgid ve sticky bitlerini meta veriden geri yükle.
+	Make out-of-space errors fatal during transfers.	Aktarımlarda yer kalmadı hatalarını ölümcül say.
+	Set what kind of time is returned.	Döndürülen zaman türünü ayarla.
+	Comma separated list of supported checksum types.	Desteklenen sağlama toplamı türlerinin virgülle ayrılmış listesi.
+	Choose an authentication method.	Bir kimlik doğrulama yöntemi seçin.
+	Access grant.	Erişim izni.
+	Satellite address.	Uydu adresi.
+	API key.	API anahtarı.
+	Encryption passphrase.	Şifreleme parola ifadesi.
+	Cloudinary Environment Name	Cloudinary ortam adı
+	Cloudinary API Key	Cloudinary API anahtarı
+	Cloudinary API Secret	Cloudinary API gizli anahtarı
+	Specify the API endpoint for environments out of the US	ABD dışındaki ortamlar için API uç noktasını belirtin
+	Upload Preset to select asset manipulation on upload	Yüklemede dosyaların nasıl işleneceğini seçen yükleme ön ayarı
+	Wait N seconds for eventual consistency of the databases that support the backend operation	Arka uç işlemini destekleyen veritabanlarının sonunda tutarlı olması için N saniye bekle
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary medya biçimini dosya özniteliği olarak ele alır ve addan çıkarır; çoğu dosya sistemi böyle yapmaz
+	Cloudinary supported media extensions	Cloudinary’nin desteklediği medya uzantıları
+	The DOI or the doi.org URL.	DOI veya doi.org URL’si.
+	DOI provider.	DOI sağlayıcısı.
+	The URL of the DOI resolver API to use.	Kullanılacak DOI çözücü API’sinin URL’si.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	API anahtarınız; https://dosya.dev/profile adresinde “API keys” altından alın.
+	Your workspace ID.	Çalışma alanı kimliğiniz.
+	API base URL.	API temel URL’si.
+	Concurrency for multipart uploads.	Çok parçalı yüklemelerde eşzamanlılık.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	API anahtarınız; https://1fichier.com/console/params.pl adresinden alın.
+	If you want to download a shared folder, add this parameter.	Paylaşılan bir klasörü indirmek için bu parametreyi ekleyin.
+	If you want to download a shared file that is password protected, add this parameter.	Parola korumalı paylaşılan bir dosyayı indirmek için bu parametreyi ekleyin.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Parola korumalı paylaşılan bir klasördeki dosyaları listelemek için bu parametreyi ekleyin.
+	Set if you wish to use CDN download links.	CDN indirme bağlantılarını kullanmak için açın.
+	URL of the Enterprise File Fabric to connect to.	Bağlanılacak Enterprise File Fabric URL’si.
+	ID of the root folder.	Kök klasör kimliği.
+	Permanent Authentication Token.	Kalıcı kimlik doğrulama belirteci.
+	Session Token.	Oturum belirteci.
+	Token expiry time.	Belirtecin sona erme zamanı.
+	Version read from the file fabric.	File Fabric’ten okunan sürüm.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Alt alan adınız (ör. mysite) veya özel alan adınız (ör. myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	Files.com’da kimlik doğrulama için kullanıcı adı.
+	The password used to authenticate with Files.com.	Files.com’da kimlik doğrulama için parola.
+	The API key used to authenticate with Files.com.	Files.com’da kimlik doğrulama için API anahtarı.
+	FTP host to connect to.	Bağlanılacak FTP ana bilgisayarı.
+	FTP username.	FTP kullanıcı adı.
+	FTP port number.	FTP bağlantı noktası numarası.
+	FTP password.	FTP parolası.
+	Use Implicit FTPS (FTP over TLS).	Örtük FTPS kullan (TLS üzerinden FTP).
+	Use Explicit FTPS (FTP over TLS).	Açık FTPS kullan (TLS üzerinden FTP).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	En fazla eşzamanlı FTP bağlantısı, sınırsız için 0.
+	Do not verify the TLS certificate of the server.	Sunucunun TLS sertifikasını doğrulama.
+	Disable using EPSV even if server advertises support.	Sunucu desteklese bile EPSV kullanma.
+	Disable using MLSD even if server advertises support.	Sunucu desteklese bile MLSD kullanma.
+	Disable using UTF-8 even if server advertises support.	Sunucu desteklese bile UTF-8 kullanma.
+	Use MDTM to set modification time (VsFtpd quirk)	Değiştirme zamanını MDTM ile ayarla (VsFtpd tuhaflığı)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	Gizli dosya ve klasörleri listelemek için LIST -a kullan. Bu durumda MLSD kullanılmaz.
+	Max time before closing idle connections.	Boştaki bağlantılar kapatılmadan önceki en uzun süre.
+	Maximum time to wait for a response to close.	Kapatırken yanıt için en uzun bekleme süresi.
+	Size of TLS session cache for all control and data connections.	Tüm denetim ve veri bağlantıları için TLS oturum önbelleği boyutu.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	TLS 1.3’ü kapat (TLS’i hatalı FTP sunucuları için geçici çözüm)
+	Allow insecure TLS ciphers	Güvensiz TLS şifrelerine izin ver
+	Maximum time to wait for data connection closing status.	Veri bağlantısı kapanış durumu için en uzun bekleme süresi.
+	Allow asking for FTP password when needed.	Gerektiğinde FTP parolasını sor.
+	Socks 5 proxy host.	SOCKS5 proxy ana bilgisayarı.
+	URL for HTTP CONNECT proxy	HTTP CONNECT proxy URL’si
+	Don't check the upload is OK	Yüklemenin sorunsuz olduğunu denetleme
+	URL of HTTP host to connect to.	Bağlanılacak HTTP ana bilgisayarının URL’si.
+	Set HTTP headers for all transactions.	Tüm istekler için HTTP üstbilgilerini ayarla.
+	Set this if the site doesn't end directories with /.	Site dizinleri / ile bitirmiyorsa açın.
+	Don't use HEAD requests.	HEAD isteklerini kullanma.
+	Set the reported file size for --http-no-head.	--http-no-head için bildirilen dosya boyutunu ayarla.
+	Set a default modification time for --http-no-head.	--http-no-head için varsayılan değiştirme zamanını ayarla.
+	Do not escape URL metacharacters in path names.	Yol adlarındaki URL meta karakterlerini kaçışlama.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io URL uç noktanızı [panonuzda](https://imagekit.io/dashboard/developer/api-keys) bulabilirsiniz
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io açık anahtarınızı [panonuzda](https://imagekit.io/dashboard/developer/api-keys) bulabilirsiniz
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io özel anahtarınızı [panonuzda](https://imagekit.io/dashboard/developer/api-keys) bulabilirsiniz
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Pano ayarlarında `Restrict unsigned image URLs` yapılandırdıysanız bunu true yapın.
+	Include old versions in directory listings.	Dizin listelerine eski sürümleri dahil et.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Yüklenen dosyalara eklenecek etiketler, ör. “tag1,tag2”.
+	IAS3 Access Key.	IAS3 erişim anahtarı.
+	IAS3 Secret Key (password).	IAS3 gizli anahtarı (parola).
+	IAS3 Endpoint.	IAS3 uç noktası.
+	Host of InternetArchive Frontend.	InternetArchive ön ucunun ana bilgisayarı.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	IA öğesine ayarlanacak meta veri; --metadata-set ile ayarlanan dosya düzeyindeki meta veriden farklıdır.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	IA öğesinde türetmenin tetiklenip tetiklenmeyeceği. false ise IA yüklemeden sonra öğeyi türetmez.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	Sunucudan rclone’un hesapladığı MD5 sağlama toplamına göre denetim isteme.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Sunucudaki işlemlerin (özellikle archive ve book_op) bitmesini bekleme zaman aşımı.
+	Choose your storage provider.	Depolama sağlayıcınızı seçin.
+	The Koofr API endpoint to use.	Kullanılacak Koofr API uç noktası.
+	Mount ID of the mount to use.	Kullanılacak bağlamanın kimliği.
+	Does the backend support setting modification time.	Arka ucun değiştirme zamanını ayarlamayı destekleyip desteklemediği.
+	Your user name.	Kullanıcı adınız.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	rclone için parolanız; https://app.koofr.net/app/admin/preferences/password adresinden oluşturun.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	rclone için parolanız; https://storage.rcs-rds.ro/app/admin/preferences/password adresinden oluşturun.
+	Your password for rclone (generate one at your service's settings page).	rclone için parolanız (hizmetinizin ayarlar sayfasından oluşturun).
+	User name.	Kullanıcı adı.
+	Password.	Parola.
+	The 2FA code of your MEGA account if the account is set up with one	Hesap kullanıyorsa MEGA hesabınızın 2FA kodu
+	Session (internal use only)	Oturum (yalnızca iç kullanım)
+	Master key (internal use only)	Ana anahtar (yalnızca iç kullanım)
+	Output more debug from Mega.	Mega’dan daha fazla hata ayıklama çıktısı.
+	Delete files permanently rather than putting them into the trash.	Dosyaları çöp kutusuna taşımak yerine kalıcı olarak sil.
+	Use HTTPS for transfers.	Aktarımlarda HTTPS kullan.
+	API key for your pixeldrain account.	pixeldrain hesabınızın API anahtarı.
+	Root of the filesystem to use.	Kullanılacak dosya sisteminin kökü.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Bağlanılacak API uç noktası. Çoğu durumda boş bırakılabilir
+	The username of your proton account	Proton hesabınızın kullanıcı adı
+	The password of your proton account.	Proton hesabınızın parolası.
+	The mailbox password of your two-password proton account.	İki parolalı Proton hesabınızın posta kutusu parolası.
+	The 2FA code	2FA kodu
+	The OTP secret key	OTP gizli anahtarı
+	Client uid key (internal use only)	İstemci UID anahtarı (yalnızca iç kullanım)
+	Client access token key (internal use only)	İstemci erişim belirteci anahtarı (yalnızca iç kullanım)
+	Client refresh token key (internal use only)	İstemci yenileme belirteci anahtarı (yalnızca iç kullanım)
+	Client salted key pass key (internal use only)	İstemci tuzlanmış anahtar parolası (yalnızca iç kullanım)
+	Return the file size before encryption	Şifrelemeden önceki dosya boyutunu döndür
+	The app version string 	Uygulama sürüm dizesi
+	Create a new revision when filename conflict is detected	Dosya adı çakışmasında yeni bir revizyon oluştur
+	Caches the files and folders metadata to reduce API calls	API çağrılarını azaltmak için dosya ve klasör meta verisini önbelleğe al
+	URL of seafile host to connect to.	Bağlanılacak Seafile ana bilgisayarının URL’si.
+	User name (usually email address).	Kullanıcı adı (genellikle e-posta adresi).
+	Two-factor authentication ('true' if the account has 2FA enabled).	İki aşamalı kimlik doğrulama (hesapta 2FA açıksa “true”).
+	Name of the library.	Kitaplığın adı.
+	Library password (for encrypted libraries only).	Kitaplık parolası (yalnızca şifreli kitaplıklar için).
+	Should rclone create a library if it doesn't exist.	Kitaplık yoksa rclone’un oluşturup oluşturmayacağı.
+	Authentication token.	Kimlik doğrulama belirteci.
+	SSH host to connect to.	Bağlanılacak SSH ana bilgisayarı.
+	SSH username.	SSH kullanıcı adı.
+	SSH port number.	SSH bağlantı noktası numarası.
+	SSH password, leave blank to use ssh-agent.	SSH parolası; ssh-agent kullanmak için boş bırakın.
+	Raw PEM-encoded private key.	PEM biçiminde özel anahtar, olduğu gibi.
+	Path to PEM-encoded private key file.	PEM biçimindeki özel anahtar dosyasının yolu.
+	The passphrase to decrypt the PEM-encoded private key file.	PEM özel anahtar dosyasının şifresini çözmek için parola ifadesi.
+	SSH public certificate for public certificate based authentication.	Sertifikayla kimlik doğrulama için SSH açık sertifikası.
+	Optional path to public key file.	Açık anahtar dosyasının isteğe bağlı yolu.
+	Optional path to known_hosts file.	known_hosts dosyasının isteğe bağlı yolu.
+	Pin the server host key on first connection (Trust On First Use).	İlk bağlantıda sunucunun ana bilgisayar anahtarını sabitle (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Sunucuyu doğrulamak için bu uzak deponun sabitlenmiş ana bilgisayar anahtarları.
+	When set forces the usage of the ssh-agent.	Ayarlanırsa ssh-agent kullanımını zorlar.
+	Enable the use of insecure ciphers and key exchange methods.	Güvensiz şifrelere ve anahtar değişimi yöntemlerine izin ver.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Sunucuda dosya karması alınabildiğini anlamak için SSH komutları çalıştırma.
+	Allow asking for SFTP password when needed.	Gerektiğinde SFTP parolasını sor.
+	Override path used by SSH shell commands.	SSH kabuk komutlarının kullandığı yolu geçersiz kıl.
+	Set the modified time on the remote if set.	Ayarlanırsa uzak depoda değiştirme zamanını ayarla.
+	The type of SSH shell on remote server, if any.	Sunucudaki SSH kabuğunun türü, varsa.
+	The command used to read MD5 hashes.	MD5 karmalarını okuyan komut.
+	The command used to read SHA-1 hashes.	SHA-1 karmalarını okuyan komut.
+	The command used to read CRC-32 hashes.	CRC-32 karmalarını okuyan komut.
+	The command used to read SHA-256 hashes.	SHA-256 karmalarını okuyan komut.
+	The command used to read BLAKE3 hashes.	BLAKE3 karmalarını okuyan komut.
+	The command used to read XXH3 hashes.	XXH3 karmalarını okuyan komut.
+	The command used to read XXH128 hashes.	XXH128 karmalarını okuyan komut.
+	Set to skip any symlinks and any other non regular files.	Sembolik bağlantıları ve diğer normal olmayan dosyaları atlamak için açın.
+	Specifies the SSH2 subsystem on the remote host.	Uzak ana bilgisayardaki SSH2 alt sistemini belirtir.
+	Specifies the path or command to run a sftp server on the remote host.	Uzak ana bilgisayarda SFTP sunucusu çalıştıran yolu veya komutu belirtir.
+	If set use fstat instead of stat.	Ayarlanırsa stat yerine fstat kullan.
+	If set don't use concurrent reads.	Ayarlanırsa eşzamanlı okuma kullanma.
+	If set don't use concurrent writes.	Ayarlanırsa eşzamanlı yazma kullanma.
+	Set this to use multi-thread (multi-connection) uploads.	Çok iş parçacıklı (çok bağlantılı) yükleme için açın.
+	Upload and download chunk size.	Yükleme ve indirme parça boyutu.
+	The maximum number of outstanding requests for one file	Bir dosya için bekleyen en fazla istek sayısı
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	En fazla eşzamanlı SFTP bağlantısı, sınırsız için 0.
+	Environment variables to pass to sftp and commands	sftp’ye ve komutlara geçirilecek ortam değişkenleri
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Oturum şifrelemesinde kullanılacak şifrelerin boşlukla ayrılmış, öncelik sırasındaki listesi.
+	Space separated list of key exchange algorithms, ordered by preference.	Anahtar değişimi algoritmalarının boşlukla ayrılmış, öncelik sırasındaki listesi.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	MAC (ileti kimlik doğrulama kodu) algoritmalarının boşlukla ayrılmış, öncelik sırasındaki listesi.
+	Space separated list of host key algorithms, ordered by preference.	Ana bilgisayar anahtarı algoritmalarının boşlukla ayrılmış, öncelik sırasındaki listesi.
+	Path and arguments to external ssh binary.	Harici ssh programının yolu ve bağımsız değişkenleri.
+	Set to enable server side copies using hardlinks.	Sabit bağlantılarla sunucu tarafı kopyalama için açın.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	Sia arka plan programı API URL’si, ör. http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Sia arka plan programı API parolası.
+	Siad User Agent	Siad User-Agent
+	SMB server hostname to connect to.	Bağlanılacak SMB sunucusunun ana bilgisayar adı.
+	SMB username.	SMB kullanıcı adı.
+	SMB port number.	SMB bağlantı noktası numarası.
+	SMB password.	SMB parolası.
+	Domain name for NTLM authentication.	NTLM kimlik doğrulaması için etki alanı adı.
+	Service principal name.	Hizmet asıl adı.
+	Workstation name sent in NTLM authentication.	NTLM kimlik doğrulamasında gönderilen iş istasyonu adı.
+	Use Kerberos authentication.	Kerberos kimlik doğrulaması kullan.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Kullanıcıların erişmemesi gereken özel paylaşımları (ör. print$) gizle.
+	Whether the server is configured to be case-insensitive.	Sunucunun büyük/küçük harf duyarsız yapılandırılıp yapılandırılmadığı.
+	Path to the Kerberos credential cache (krb5cc).	Kerberos kimlik bilgisi önbelleğinin yolu (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Uygulamayı tanımlayan uygulama belirteci. Uygulamanın API anahtarı API’de bulunur
+	The username of the principal to operate as.	Adına işlem yapılacak asıl kullanıcının adı.
+	The password for the user.	Kullanıcının parolası.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Ayarlanırsa rclone tüm işlemlerde bu klasörü kök olarak kullanır. Örneğin
+	The size of a single page for list commands. 1-500	Listeleme komutlarında bir sayfanın boyutu. 1-500
+	Azure Storage Account Name.	Azure depolama hesabı adı.
+	Read credentials from runtime (environment variables, CLI or MSI).	Kimlik bilgilerini çalışma sırasında oku (ortam değişkenleri, CLI veya MSI).
+	Storage Account Shared Key.	Depolama hesabı paylaşılan anahtarı.
+	SAS URL for container level access only.	Yalnızca kapsayıcı düzeyinde erişim için SAS URL’si.
+	Storage Connection String.	Depolama bağlantı dizesi.
+	ID of the service principal's tenant. Also called its directory ID.	Hizmet sorumlusunun kiracı kimliği; dizin kimliği de denir.
+	The ID of the client in use.	Kullanılan istemcinin kimliği.
+	One of the service principal's client secrets	Hizmet sorumlusunun istemci gizli anahtarlarından biri
+	Path to a PEM or PKCS12 certificate file including the private key.	Özel anahtarı içeren PEM veya PKCS12 sertifika dosyasının yolu.
+	Password for the certificate file (optional).	Sertifika dosyasının parolası (isteğe bağlı).
+	Send the certificate chain when using certificate auth.	Sertifikayla kimlik doğrulamada sertifika zincirini gönder.
+	User name (usually an email address)	Kullanıcı adı (genellikle bir e-posta adresi)
+	The user's password	Kullanıcının parolası
+	Path to file containing credentials for use with a service principal.	Bir hizmet sorumlusunun kimlik bilgilerini içeren dosyanın yolu.
+	Skip requesting Microsoft Entra instance metadata	Microsoft Entra örnek meta verisini istemeyi atla
+	Use a managed service identity to authenticate (only works in Azure).	Yönetilen hizmet kimliğiyle kimlik doğrula (yalnızca Azure’da çalışır).
+	Object ID of the user-assigned MSI to use, if any.	Kullanıcı tarafından atanan MSI’nin nesne kimliği, varsa.
+	Azure resource ID of the user-assigned MSI to use, if any.	Kullanıcı tarafından atanan MSI’nin Azure kaynak kimliği, varsa.
+	Uses local storage emulator if provided as 'true'.	“true” verilirse yerel depolama öykünücüsünü kullanır.
+	Use Azure CLI tool az for authentication	Kimlik doğrulama için Azure CLI aracı az’ı kullan
+	Endpoint for the service.	Hizmetin uç noktası.
+	Azure Files Share Name.	Azure Files paylaşım adı.
+	Upload chunk size.	Yükleme parça boyutu.
+	Max size for streamed files.	Akışla aktarılan dosyalar için en büyük boyut.
+	Remote to encrypt/decrypt.	Şifrelenecek ve şifresi çözülecek uzak depo.
+	How to encrypt the filenames.	Dosya adlarının nasıl şifreleneceği.
+	Option to either encrypt directory names or leave them intact.	Dizin adlarının şifrelenip şifrelenmeyeceği.
+	Password or pass phrase for encryption.	Şifreleme için parola veya parola ifadesi.
+	Password or pass phrase for salt.	Tuz için parola veya parola ifadesi.
+	Deprecated: use --server-side-across-configs instead.	Kullanımdan kalktı: bunun yerine --server-side-across-configs kullanın.
+	For all files listed show how the names encrypt.	Listelenen tüm dosyalarda adların nasıl şifrelendiğini göster.
+	Option to either encrypt file data or leave it unencrypted.	Dosya verilerinin şifrelenip şifrelenmeyeceği.
+	If set this will pass bad blocks through as all 0.	Ayarlanırsa bozuk bloklar sıfırlarla geçirilir.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Ayarlanırsa crypt, şifresi çözülemeyen bir dosya adıyla karşılaşınca hata verir.
+	How to encode the encrypted filename to text string.	Şifrelenmiş dosya adının metne nasıl kodlanacağı.
+	If this is set it will override the default suffix of ".bin".	Ayarlanırsa varsayılan “.bin” sonekinin yerine geçer.
+	Email of your Filen account	Filen hesabınızın e-postası
+	Password of your Filen account	Filen hesabınızın parolası
+	API Key for your Filen account	Filen hesabınızın API anahtarı
+	Concurrency for chunked uploads.	Parçalı yüklemelerde eşzamanlılık.
+	Master Keys (internal use only)	Ana anahtarlar (yalnızca iç kullanım)
+	Private RSA Key (internal use only)	Özel RSA anahtarı (yalnızca iç kullanım)
+	Public RSA Key (internal use only)	Açık RSA anahtarı (yalnızca iç kullanım)
+	Authentication Version (internal use only)	Kimlik doğrulama sürümü (yalnızca iç kullanım)
+	UUID of Account Root Directory (internal use only)	Hesap kök dizininin UUID’si (yalnızca iç kullanım)
+	API Access token	API erişim belirteci
+	ID of the root folder	Kök klasör kimliği
+	Account ID	Hesap kimliği
+	Number of items to list in each call	Her çağrıda listelenecek öğe sayısı
+	iCloud service to use.	Kullanılacak iCloud hizmeti.
+	Apple ID.	Apple Kimliği.
+	Trust token for session authentication.	Oturum kimlik doğrulaması için güven belirteci.
+	Session cookies.	Oturum çerezleri.
+	Client ID for iCloud API access.	iCloud API erişimi için istemci kimliği.
+	If set all writes will be discarded and reads will return an error	Ayarlanırsa tüm yazmalar atılır ve okumalar hata döndürür
+	Select between HTTP or HTTPS protocol.	HTTP veya HTTPS arasında seç.
+	Domain+path of NetStorage host to connect to.	Bağlanılacak NetStorage ana bilgisayarının alan adı ve yolu.
+	Set the NetStorage account name	NetStorage hesap adını ayarla
+	Set the NetStorage account secret/G2O key for authentication.	Kimlik doğrulama için NetStorage hesabının gizli anahtarını / G2O anahtarını ayarla.
+	Get QingStor credentials from runtime.	QingStor kimlik bilgilerini çalışma sırasında al.
+	QingStor Access Key ID.	QingStor erişim anahtarı kimliği.
+	QingStor Secret Access Key (password).	QingStor gizli erişim anahtarı (parola).
+	Enter an endpoint URL to connection QingStor API.	QingStor API’sine bağlanmak için bir uç nokta URL’si girin.
+	Zone to connect to.	Bağlanılacak bölge.
+	Number of connection retries.	Bağlantı yeniden deneme sayısı.
+	Cutoff for switching to chunked upload.	Parçalı yüklemeye geçiş eşiği.
+	Chunk size to use for uploading.	Yüklemede kullanılacak parça boyutu.
+	URL of http host to connect to.	Bağlanılacak HTTP ana bilgisayarının URL’si.
+	Name of the WebDAV site/service/software you are using.	Kullandığınız WebDAV sitesinin, hizmetinin veya yazılımının adı.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Kullanıcı/parola yerine bearer belirteci (ör. bir Macaroon).
+	Command to run to get a bearer token.	Bearer belirteci almak için çalıştırılacak komut.
+	Minimum time to sleep between API calls.	API çağrıları arası en kısa bekleme.
+	Nextcloud upload chunk size.	Nextcloud yükleme parça boyutu.
+	Exclude ownCloud shares	ownCloud paylaşımlarını hariç tut
+	Exclude ownCloud mounted storages	ownCloud bağlı depolarını hariç tut
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Doğrudan TCP bağlantısı açmak yerine bağlanılacak Unix etki alanı soketinin yolu
+	Preserve authentication on redirect.	Yönlendirmede kimlik doğrulamayı koru.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Parçalı yüklemeye geçiş eşiği (<= 256 MiB) (kullanımdan kalktı).
+	Cutoff for switching to multipart copy.	Çok parçalı kopyalamaya geçiş eşiği.
+	Concurrency for multipart copy.	Çok parçalı kopyalamada eşzamanlılık.
+	Global concurrency limit for multipart copy chunks.	Çok parçalı kopyalama parçaları için genel eşzamanlılık sınırı.
+	Whether to use the Copy Blob API when copying to the same storage account.	Aynı depolama hesabına kopyalarken Copy Blob API’sinin kullanılıp kullanılmayacağı.
+	Size of blob list.	Blob listesinin boyutu.
+	Use the Apache Arrow listing format.	Apache Arrow listeleme biçimini kullan.
+	Number of parallel shards to list a directory with.	Bir dizinin kaç paralel parçayla listeleneceği.
+	Access tier of blob: hot, cool, cold or archive.	Blob erişim katmanı: hot, cool, cold veya archive.
+	Delete archive tier blobs before overwriting.	Üzerine yazmadan önce arşiv katmanındaki blob’ları sil.
+	Don't store MD5 checksum with object metadata.	MD5 sağlama toplamını nesne meta verisinde saklama.
+	How often internal memory buffer pools will be flushed. (no longer used)	İç bellek arabelleği havuzlarının ne sıklıkta boşaltılacağı. (artık kullanılmıyor)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	İç bellek havuzunda mmap arabelleklerinin kullanılıp kullanılmayacağı. (artık kullanılmıyor)
+	Public access level of a container: blob or container.	Bir kapsayıcının herkese açık erişim düzeyi: blob veya container.
+	Upload an empty object with a trailing slash when a new directory is created	Yeni dizin oluşturulduğunda sonu eğik çizgili boş bir nesne yükle
+	Set if the storage account has a hierarchical namespace.	Depolama hesabında hiyerarşik ad alanı varsa açın.
+	If set, don't attempt to check the container exists or create it.	Ayarlanırsa kapsayıcının varlığını denetleme veya oluşturmaya çalışma.
+	If set, do not do HEAD before GET when getting objects.	Ayarlanırsa nesneleri alırken GET’ten önce HEAD yapma.
+	Set to specify how to deal with snapshots on blob deletion.	Blob silinirken anlık görüntülerin nasıl ele alınacağını belirtmek için ayarlayın.
+	If set this will decompress gzip encoded objects.	Ayarlanırsa gzip ile kodlanmış nesnelerin sıkıştırması açılır.
+	Concurrency for multipart uploads and copies.	Çok parçalı yükleme ve kopyalamalarda eşzamanlılık.
+	Your FileLu Rclone key from My Account	“My Account” bölümündeki FileLu rclone anahtarınız
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Parçalı yüklemeye geçiş eşiği. Daha büyük dosyalar chunk_size boyutunda parçalarla yüklenir.
+	Chunk size to use for uploading. Used for multipart uploads.	Yüklemede kullanılacak parça boyutu. Çok parçalı yüklemelerde kullanılır.
+	Token from https://www.linkbox.to/admin/account	https://www.linkbox.to/admin/account adresinden belirteç
+	Email for login	Giriş için e-posta
+	Password for login	Giriş için parola
+	Web API login token - set automatically.	Web API giriş belirteci; otomatik ayarlanır.
+	Username.	Kullanıcı adı.
+	Files will be uploaded in chunks this size.	Dosyalar bu boyutta parçalarla yüklenir.
+	Files and folders will be uploaded with this access permission (default private)	Dosya ve klasörler bu erişim izniyle yüklenir (varsayılan özel)
+	API key for accessing Quatrix account	Quatrix hesabına erişim için API anahtarı
+	Host name of Quatrix account	Quatrix hesabının ana bilgisayar adı
+	Wanted upload time for one chunk	Bir parça için istenen yükleme süresi
+	The minimal size for one chunk	Bir parçanın en küçük boyutu
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	Tüm parçaların en büyük toplam boyutu. 'transfers'*'minimal_chunk_size' değerinden küçük olmamalı
+	Delete files permanently rather than putting them into the trash	Dosyaları çöp kutusuna taşımak yerine kalıcı olarak sil
+	Skip project folders in operations	İşlemlerde proje klasörlerini atla
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	Sürücünüzün kimliği; sürücü ayarlarında görünür. Her sürücü için ayrı bir rclone yapılandırması gerekir.
+	An API key for your account.	Hesabınız için bir API anahtarı.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Çok parçalı yükleme ve kopyalamalarda eşzamanlılık: aynı dosyanın aynı anda aktarılan parça sayısı.
+	Maximum amount of parts in a multipart upload.	Çok parçalı yüklemede en fazla parça sayısı.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Shade FS işlemleri için JWT belirteci. Ayarlamayın; rclone otomatik ayarlar
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	JWT belirtecinin sona erme zamanı. Ayarlamayın; rclone otomatik ayarlar
+	Account ID or Application Key ID.	Hesap kimliği veya uygulama anahtarı kimliği.
+	Application Key.	Uygulama anahtarı.
+	A flag string for X-Bz-Test-Mode header for debugging.	Hata ayıklama için X-Bz-Test-Mode üstbilgisine bayrak dizesi.
+	Show file versions as they were at the specified time.	Dosya sürümlerini belirtilen zamandaki hâlleriyle göster.
+	Permanently delete files on remote removal, otherwise hide files.	Uzak depodan kaldırılan dosyaları kalıcı olarak sil, aksi hâlde gizle.
+	Disable checksums for large (> upload cutoff) files.	Büyük dosyalarda (> yükleme eşiği) sağlama toplamlarını kapat.
+	Custom endpoint for downloads.	İndirmeler için özel uç nokta.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Herkese açık bağlantı yetkilendirme belirtecinin sona ermesine kalan süre, s olarak veya ms|s|m|h|d sonekiyle.
+	Set the number of days deleted files should be kept when creating a bucket.	Bucket oluştururken silinen dosyaların kaç gün saklanacağını ayarla.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	SSE-C kullanılıyorsa nesneyi B2’de saklarken kullanılan sunucu tarafı şifreleme algoritması.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	SSE-C için verilerinizi şifrelemek/şifresini çözmek üzere gizli anahtarı UTF-8 uyumlu bir dize olarak verebilirsiniz
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	SSE-C için verilerinizi şifrelemek/şifresini çözmek üzere gizli anahtarı Base64 biçiminde verebilirsiniz
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	SSE-C kullanılıyorsa gizli anahtarın MD5 sağlama toplamını verebilirsiniz (isteğe bağlı).
+	Remote to cache.	Önbelleğe alınacak uzak depo.
+	The URL of the Plex server.	Plex sunucusunun URL’si.
+	The username of the Plex user.	Plex kullanıcısının kullanıcı adı.
+	The password of the Plex user.	Plex kullanıcısının parolası.
+	The plex token for authentication - auto set normally.	Kimlik doğrulama için Plex belirteci; normalde otomatik ayarlanır.
+	Skip all certificate verification when connecting to the Plex server.	Plex sunucusuna bağlanırken tüm sertifika doğrulamalarını atla.
+	The size of a chunk (partial file data).	Bir parçanın boyutu (dosya verisinin bölümü).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Dosya yapısı bilgisinin (dizin listeleri, dosya boyutları, zamanlar vb.) ne kadar süre önbellekte tutulacağı.
+	The total size that the chunks can take up on the local disk.	Parçaların yerel diskte kaplayabileceği toplam boyut.
+	Directory to store file structure metadata DB.	Dosya yapısı meta veri veritabanının dizini.
+	Directory to cache chunk files.	Önbelleğe alınan parça dosyalarının dizini.
+	Clear all the cached data for this remote on start.	Başlangıçta bu uzak deponun tüm önbellek verilerini temizle.
+	How often should the cache perform cleanups of the chunk storage.	Önbelleğin parça deposunu ne sıklıkta temizleyeceği.
+	How many times to retry a read from a cache storage.	Önbellekten okumanın kaç kez yeniden deneneceği.
+	How many workers should run in parallel to download chunks.	Kaç çalışanın paralel olarak parça indireceği.
+	Disable the in-memory cache for storing chunks during streaming.	Akış sırasında parçalar için bellek içi önbelleği kapat.
+	Limits the number of requests per second to the source FS (-1 to disable).	Kaynak dosya sistemine saniye başına istek sayısını sınırlar (kapatmak için -1).
+	Cache file data on writes through the FS.	Dosya sistemi üzerinden yazarken dosya verisini önbelleğe al.
+	Directory to keep temporary files until they are uploaded.	Yüklenene kadar geçici dosyaların tutulacağı dizin.
+	How long should files be stored in local cache before being uploaded.	Dosyaların yüklenmeden önce yerel önbellekte ne kadar kalacağı.
+	How long to wait for the DB to be available - 0 is unlimited.	Veritabanının hazır olması için ne kadar bekleneceği; 0 sınırsızdır.
+	Remote to chunk/unchunk.	Dosyaları bölünüp birleştirilecek uzak depo.
+	Files larger than chunk size will be split in chunks.	Parça boyutundan büyük dosyalar parçalara bölünür.
+	String format of chunk file names.	Parça dosyası adlarının biçimi.
+	Minimum valid chunk number. Usually 0 or 1.	Geçerli en küçük parça numarası, genellikle 0 veya 1.
+	Format of the metadata object or "none".	Meta veri nesnesinin biçimi veya “none”.
+	Choose how chunker handles hash sums.	chunker’ın karma toplamlarını nasıl ele alacağını seçin.
+	Choose how chunker should handle files with missing or invalid chunks.	chunker’ın eksik veya geçersiz parçalı dosyaları nasıl ele alacağını seçin.
+	Choose how chunker should handle temporary files during transactions.	chunker’ın işlemler sırasında geçici dosyaları nasıl ele alacağını seçin.
+	Upstreams for combining	Birleştirilecek üst kaynaklar
+	Remote to cache checksums for (e.g. myRemote:path).	Sağlama toplamları önbelleğe alınacak uzak depo (ör. myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Sağlama toplamlarının önbellekte kalacağı en uzun süre (0 = önbellek yok, off = süresiz).
+	Auto-update checksum for files smaller than this size (disabled by default).	Bu boyuttan küçük dosyaların sağlama toplamını otomatik güncelle (varsayılan olarak kapalı).
+	Choose your Auth Provider	Kimlik doğrulama sağlayıcınızı seçin
+	Object storage namespace	Nesne depolama ad alanı
+	Specify compartment OCID, if you need to list buckets.	Bucket’ları listelemeniz gerekiyorsa compartment OCID’sini belirtin.
+	Object storage Region	Nesne depolama bölgesi
+	Endpoint for Object storage API.	Nesne depolama API uç noktası.
+	Path to OCI config file	OCI yapılandırma dosyasının yolu
+	Profile name inside the oci config file	OCI yapılandırma dosyasındaki profil adı
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	Yeni nesneler için depolama sınıfı. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Çok parçalı yüklemede en fazla parça sayısı.
+	Timeout for copy.	Kopyalama zaman aşımı.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	true ise hata durumunda yüklemeyi iptal etme ve yüklenen parçaları elle kurtarma için sakla.
+	If true attempt to resume previously started multipart upload for the object.	true ise nesnenin daha önce başlatılmış çok parçalı yüklemesini sürdürmeyi dene.
+	If set, don't attempt to check the bucket exists or create it.	Ayarlanırsa bucket’ın varlığını denetleme veya oluşturmaya çalışma.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	SSE-C için ilişkili AES-256 şifreleme anahtarının Base64 dizesini içeren bir dosya
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	SSE-C için kullanılacak Base64 kodlu 256 bitlik şifreleme anahtarını belirten isteğe bağlı üstbilgi
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	SSE-C kullanılıyorsa şifreleme anahtarının Base64 kodlu SHA256 karmasını belirten isteğe bağlı üstbilgi
+	if using your own master key in vault, this header specifies the	kasada kendi ana anahtarınızı kullanıyorsanız bu üstbilgi şunu belirtir:
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	SSE-C kullanılıyorsa şifreleme algoritması olarak “AES256”yı belirten isteğe bağlı üstbilgi.
+	Choose your S3 provider.	S3 sağlayıcınızı seçin.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	AWS kimlik bilgilerini çalışma sırasında al (ortam değişkenleri, yoksa EC2/ECS meta verisi).
+	AWS Access Key ID.	AWS erişim anahtarı kimliği.
+	AWS Secret Access Key (password).	AWS gizli erişim anahtarı (parola).
+	Region to connect to.	Bağlanılacak bölge.
+	Endpoint for S3 API.	S3 API uç noktası.
+	Location constraint - must be set to match the Region.	Konum kısıtı; bölgeyle eşleşmeli.
+	Canned ACL used when creating buckets and storing or copying objects.	Bucket oluştururken ve nesne saklarken veya kopyalarken kullanılan hazır ACL.
+	Canned ACL used when creating buckets.	Bucket oluştururken kullanılan hazır ACL.
+	Enables requester pays option when interacting with S3 bucket.	S3 bucket’ıyla çalışırken “isteyen öder” seçeneğini açar.
+	The server-side encryption algorithm used when storing this object in S3.	Nesneyi S3’te saklarken kullanılan sunucu tarafı şifreleme algoritması.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	SSE-C kullanılıyorsa nesneyi S3’te saklarken kullanılan sunucu tarafı şifreleme algoritması.
+	If using KMS ID you must provide the ARN of Key.	KMS kimliği kullanıyorsanız anahtarın ARN’sini vermelisiniz.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	SSE-C için verilerinizi şifreleyip şifresini çözen gizli anahtarı verebilirsiniz.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	SSE-C kullanılıyorsa verilerinizi şifrelemek/şifresini çözmek için gizli anahtarı Base64 biçiminde vermelisiniz.
+	The storage class to use when storing new objects in S3.	S3’te yeni nesneler için depolama sınıfı.
+	Path to the shared credentials file.	Paylaşılan kimlik bilgileri dosyasının yolu.
+	Profile to use in the shared credentials file.	Paylaşılan kimlik bilgileri dosyasında kullanılacak profil.
+	An AWS session token.	Bir AWS oturum belirteci.
+	ARN of the IAM role to assume.	Üstlenilecek IAM rolünün ARN’si.
+	Session name for assumed role.	Üstlenilen rolün oturum adı.
+	Session duration for assumed role.	Üstlenilen rolün oturum süresi.
+	External ID for assumed role.	Üstlenilen rolün dış kimliği.
+	If true use path style access if false use virtual hosted style.	true ise yol stili erişim, false ise sanal ana bilgisayar stili.
+	If true use v2 authentication.	true ise V2 kimlik doğrulaması kullan.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	true ise AWS S3 çift yığın uç noktasını kullan (IPv6 desteği).
+	If true use the AWS S3 accelerated endpoint.	true ise AWS S3 hızlandırılmış uç noktasını kullan.
+	If true, enables arn region support for the service.	true ise hizmet için ARN bölgesi desteğini açar.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	true ise hata durumunda yüklemeyi iptal etme ve yüklenen parçaları elle kurtarma için S3’te sakla.
+	Size of listing chunk (response list for each ListObject S3 request).	Liste parçasının boyutu (her ListObject S3 isteğinin yanıt listesi).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Kullanılacak ListObjects sürümü: 1, 2 veya otomatik için 0.
+	Whether to url encode listings: true/false/unset	Listelerin URL kodlanıp kodlanmayacağı: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Ayarlanırsa bütünlüğü denetlemek için yüklenen nesnelere HEAD yapma.
+	Disable usage of http2 for S3 backends.	S3 arka uçlarında HTTP/2 kullanma.
+	Whether to use ETag in multipart uploads for verification	Çok parçalı yüklemelerde doğrulama için ETag kullanılıp kullanılmayacağı
+	Whether to use an unsigned payload in PutObject	PutObject’te imzasız yük kullanılıp kullanılmayacağı
+	Whether to use a presigned request or PutObject for single part uploads	Tek parçalı yüklemelerde önceden imzalı istek mi PutObject mi kullanılacağı
+	If true use AWS S3 data integrity protections.	true ise AWS S3 veri bütünlüğü korumalarını kullan.
+	Show deleted file markers when using versions.	Sürümler kullanılırken silinen dosya işaretçilerini göster.
+	Set this if the backend might gzip objects.	Arka uç nesneleri gzip ile sıkıştırabiliyorsa açın.
+	Whether to send `Accept-Encoding: gzip` header.	`Accept-Encoding: gzip` üstbilgisinin gönderilip gönderilmeyeceği.
+	Suppress setting and reading of system metadata	Sistem meta verisinin ayarlanmasını ve okunmasını engelle
+	Endpoint for STS (deprecated).	STS uç noktası (kullanımdan kalktı).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	rclone bucket oluştururken BucketAlreadyExists hatalarını bildirecekse açın.
+	Set if rclone should use multipart uploads.	rclone çok parçalı yükleme kullanacaksa açın.
+	Set if the backend returns object versions oldest first.	Arka uç nesne sürümlerini en eskiden başlayarak döndürüyorsa açın.
+	Set if rclone should add x-id URL parameters.	rclone x-id URL parametresi ekleyecekse açın.
+	Set if rclone should include Accept-Encoding as part of the signature.	rclone imzaya Accept-Encoding’i dahil edecekse açın.
+	Set to use AWS Directory Buckets	AWS Directory Buckets kullanmak için açın
+	Set to debug the SDK	SDK’da hata ayıklamak için açın
+	IBM API Key to be used to obtain IAM token	IAM belirteci almak için kullanılacak IBM API anahtarı
+	IBM service instance id	IBM hizmet örneği kimliği
+	IBM IAM Endpoint to use for authentication.	Kimlik doğrulama için IBM IAM uç noktası.
+	Object Lock mode to apply when uploading or copying objects.	Nesne yüklerken veya kopyalarken uygulanacak Object Lock modu.
+	Object Lock retention until date to apply when uploading or copying objects.	Nesne yüklerken veya kopyalarken uygulanacak Object Lock saklama tarihi.
+	Object Lock legal hold status to apply when uploading or copying objects.	Nesne yüklerken veya kopyalarken uygulanacak Object Lock yasal tutma durumu.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	GOVERNANCE moduyla kilitlenmiş nesneleri silmeye veya değiştirmeye izin ver.
+	Enable Object Lock when creating new buckets.	Yeni bucket oluştururken Object Lock’u aç.
+	Set Object Lock via separate API calls after upload.	Yüklemeden sonra ayrı API çağrılarıyla Object Lock ayarla.
+	Whether the provider supports S3 Object Lock.	Sağlayıcının S3 Object Lock’u destekleyip desteklemediği.
+	Sugarsync App ID.	SugarSync uygulama kimliği.
+	Sugarsync Access Key ID.	SugarSync erişim anahtarı kimliği.
+	Sugarsync Private Access Key.	SugarSync özel erişim anahtarı.
+	Permanently delete files if true	true ise dosyaları kalıcı olarak sil
+	Sugarsync refresh token.	SugarSync yenileme belirteci.
+	Sugarsync authorization.	SugarSync yetkilendirmesi.
+	Sugarsync authorization expiry.	SugarSync yetkilendirme süresi.
+	Sugarsync user.	SugarSync kullanıcısı.
+	Sugarsync root id.	SugarSync kök kimliği.
+	Sugarsync deleted folder id.	SugarSync silinenler klasörü kimliği.
+	Get swift credentials from environment variables in standard OpenStack form.	Swift kimlik bilgilerini standart OpenStack biçimindeki ortam değişkenlerinden al.
+	User name to log in (OS_USERNAME).	Giriş için kullanıcı adı (OS_USERNAME).
+	API key or password (OS_PASSWORD).	API anahtarı veya parola (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	Sunucunun kimlik doğrulama URL’si (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	Giriş için kullanıcı kimliği; isteğe bağlı; çoğu Swift sistemi kullanıcı adını kullanır ve bunu boş bırakır (v3 auth) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Kullanıcı etki alanı; isteğe bağlı (v3 auth) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Kiracı adı; v1 auth için isteğe bağlı, aksi hâlde bu veya tenant_id gerekir (OS_TENANT_NAME veya OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	Kiracı kimliği; v1 auth için isteğe bağlı, aksi hâlde bu veya tenant gerekir (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Kiracı etki alanı; isteğe bağlı (v3 auth) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Bölge adı; isteğe bağlı (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	Depolama URL’si; isteğe bağlı (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Başka bir kimlik doğrulamadan alınan belirteç; isteğe bağlı (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	Uygulama kimlik bilgisi kimliği (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Uygulama kimlik bilgisi adı (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Uygulama kimlik bilgisi gizli anahtarı (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion; isteğe bağlı; kimlik doğrulama URL’nizde sürüm yoksa 1, 2 veya 3 yapın (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Hizmet kataloğundan seçilecek uç nokta türü (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	true ise hata durumunda yüklemeyi iptal etme.
+	The storage policy to use when creating a new container.	Yeni kapsayıcı oluştururken kullanılacak depolama ilkesi.
+	When paginating, always fetch unless we received an empty page.	Sayfalarken boş sayfa gelene kadar getirmeye devam et.
+	When paginating, fetch if the current page is within this percentage of the limit.	Sayfalarken geçerli sayfa sınırın bu yüzdesi içindeyse getirmeye devam et.
+	Above this size files will be chunked.	Bu boyutun üzerindeki dosyalar parçalara bölünür.
+	Don't chunk files during streaming upload.	Akışla yüklemede dosyaları bölme.
+	Disable support for static and dynamic large objects	Statik ve dinamik büyük nesne desteğini kapat
+	Choose destination for large object segments	Büyük nesne parçaları için hedefi seçin
+	List of space separated upstreams.	Boşlukla ayrılmış üst kaynak listesi.
+	Policy to choose upstream on ACTION category.	ACTION kategorisinde üst kaynak seçme ilkesi.
+	Policy to choose upstream on CREATE category.	CREATE kategorisinde üst kaynak seçme ilkesi.
+	Policy to choose upstream on SEARCH category.	SEARCH kategorisinde üst kaynak seçme ilkesi.
+	Cache time of usage and free space (in seconds).	Kullanılan ve boş alanın önbellek süresi (saniye).
+	Minimum viable free space for lfs/eplfs policies.	lfs/eplfs ilkeleri için gereken en az boş alan.
+	Remote to compress.	Sıkıştırılacak uzak depo.
+	Compression mode.	Sıkıştırma modu.
+	GZIP (levels -2 to 9):	GZIP (düzeyler -2 ile 9 arası):
+	Some remotes don't allow the upload of files with unknown size.	Bazı uzak depolar boyutu bilinmeyen dosyaların yüklenmesine izin vermez.
+	OAuth Client Id.	OAuth istemci kimliği.
+	OAuth Client Secret.	OAuth istemci gizli anahtarı.
+	OAuth Access Token as a JSON blob.	JSON blob olarak OAuth erişim belirteci.
+	Auth server URL.	Kimlik doğrulama sunucusu URL’si.
+	Token server url.	Belirteç sunucusu URL’si.
+	Use client credentials OAuth flow.	İstemci kimlik bilgileri OAuth akışını kullan.
+	Upload chunk size (< 150Mi).	Yükleme parça boyutu (< 150Mi).
+	Impersonate this user when using a business account.	İşletme hesabında bu kullanıcının kimliğine bürün.
+	Team admin ID to use when performing actions as a team administrator.	Ekip yöneticisi olarak işlem yaparken kullanılacak ekip yöneticisi kimliği.
+	Instructs rclone to work on individual shared files.	rclone’a tek tek paylaşılan dosyalarla çalışmasını söyler.
+	Instructs rclone to work on shared folders.	rclone’a paylaşılan klasörlerle çalışmasını söyler.
+	Instructs rclone to skip all shared folders.	rclone’a tüm paylaşılan klasörleri atlamasını söyler.
+	Instructs rclone to skip shared folders not owned by the current user.	rclone’a geçerli kullanıcıya ait olmayan paylaşılan klasörleri atlamasını söyler.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Tüm yolların kökü olarak başka bir Dropbox ad alanı kimliği belirtin.
+	Comma separated list of preferred formats for exporting files	Dosyaları dışa aktarmada tercih edilen biçimlerin virgülle ayrılmış listesi
+	Skip exportable files in all listings.	Dışa aktarılabilir dosyaları tüm listelerde atla.
+	Show all exportable files in listings.	Listelerde tüm dışa aktarılabilir dosyaları göster.
+	Upload file batching sync|async|off.	Toplu dosya yükleme: sync|async|off.
+	Max number of files in upload batch.	Bir yükleme toplu işindeki en fazla dosya sayısı.
+	Max time to allow an idle upload batch before uploading.	Boştaki bir yükleme toplu işinin yüklenmeden önce bekleyeceği en uzun süre.
+	Max time to wait for a batch to finish committing. (no longer used)	Bir toplu işin onaylanmasını beklemek için en uzun süre. (artık kullanılmıyor)
+	Set to make the Google Photos backend read only.	Google Fotoğraflar arka ucunu salt okunur yapmak için açın.
+	Set to read the size of media items.	Medya öğelerinin boyutunu okumak için açın.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Yalnızca belirtilen yıldan sonra yüklenen fotoğrafları indirir.
+	Also view and download archived media.	Arşivlenmiş medyayı da göster ve indir.
+	Use the gphotosdl proxy for downloading the full resolution images	Tam çözünürlüklü görüntüleri indirmek için gphotosdl proxy’sini kullan
+	Access permissions that rclone should use when requesting access from HiDrive.	rclone’un HiDrive’dan erişim isterken kullanacağı erişim izinleri.
+	User-level that rclone should use when requesting access from HiDrive.	rclone’un HiDrive’dan erişim isterken kullanacağı kullanıcı düzeyi.
+	The root/parent folder for all paths.	Tüm yollar için kök/üst klasör.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Kesinlikle gerekmedikçe dizinlerdeki nesne sayısını alma.
+	Chunksize for chunked uploads.	Parçalı yüklemeler için parça boyutu.
+	Cutoff/Threshold for chunked uploads.	Parçalı yüklemeler için eşik.
+	Size of listing chunk 1-1000.	Liste parçası boyutu, 1-1000.
+	Cutoff for switching to resumable upload.	Sürdürülebilir yüklemeye geçiş eşiği.
+	Email of your Internxt account.	Internxt hesabınızın e-postası.
+	Mnemonic (internal use only)	Anımsatıcı ifade (yalnızca iç kullanım)
+	Skip hash validation when downloading files.	İndirirken karma doğrulamasını atla.
+	Cutoff for switching to multipart upload.	Çok parçalı yüklemeye geçiş eşiği.
+	Chunk size for multipart uploads.	Çok parçalı yüklemeler için parça boyutu.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Bundan büyük dosyalar gerekirse MD5 hesaplamak için diskte önbelleğe alınır.
+	Only show files that are in the trash.	Yalnızca çöp kutusundaki dosyaları göster.
+	Files bigger than this can be resumed if the upload fail's.	Bundan büyük dosyaların yüklemesi başarısız olursa sürdürülebilir.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Dosyaların üzerine yazmak yerine silip yeniden oluşturarak sunucu tarafı sürümlemeden kaçın.
+	The folder to use as root.	Kök olarak kullanılacak klasör.
+	ID of the kDrive to use.	Kullanılacak kDrive’ın kimliği.
+	Files above this size are uploaded in chunks of this size.	Bu boyutun üzerindeki dosyalar bu boyutta parçalarla yüklenir.
+	The API endpoint to use.	Kullanılacak API uç noktası.
+	User name (usually email).	Kullanıcı adı (genellikle e-posta).
+	Skip full upload if there is another file with same data hash.	Aynı veri karmasına sahip başka bir dosya varsa tam yüklemeyi atla.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Hızlandırmaya (karmayla koyma) uygun dosya adı desenlerinin virgülle ayrılmış listesi.
+	This option allows you to disable speedup (put by hash) for large files.	Bu seçenek büyük dosyalar için hızlandırmayı (karmayla koyma) kapatmanızı sağlar.
+	Files larger than the size given below will always be hashed on disk.	Aşağıda verilen boyuttan büyük dosyaların karması her zaman diskte hesaplanır.
+	What should copy do if file checksum is mismatched or invalid.	Dosya sağlama toplamı uyuşmazsa veya geçersizse kopyalamanın ne yapacağı.
+	HTTP user agent used internally by client.	İstemcinin içeride kullandığı HTTP User-Agent.
+	Comma separated list of internal maintenance flags.	İç bakım bayraklarının virgülle ayrılmış listesi.
+	Choose national cloud region for OneDrive.	OneDrive için ulusal bulut bölgesini seçin.
+	The tenant URL for non-admin OneDrive access.	Yönetici olmayan OneDrive erişimi için kiracı URL’si.
+	The SharePoint API version to use with tenant_url.	tenant_url ile kullanılacak SharePoint API sürümü.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Dosya yüklemede parça boyutu; 320k’nın (327.680 bayt) katı olmalı.
+	The ID of the drive to use.	Kullanılacak sürücünün kimliği.
+	The type of the drive (personal | business | documentLibrary).	Sürücünün türü (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	rclone’un isteyeceği kapsamları ayarla.
+	Disable the request for Sites.Read.All permission.	Sites.Read.All izni isteğini kapat.
+	Set to make OneNote files show up in directory listings.	OneNote dosyalarının dizin listelerinde görünmesi için açın.
+	Size of listing chunk.	Liste parçasının boyutu.
+	Remove all versions on modifying operations.	Değiştiren işlemlerde tüm sürümleri kaldır.
+	Permanently delete files on removal.	Kaldırılan dosyaları kalıcı olarak sil.
+	Set the scope of the links created by the link command.	link komutunun oluşturduğu bağlantıların kapsamını ayarla.
+	Set the type of the links created by the link command.	link komutunun oluşturduğu bağlantıların türünü ayarla.
+	Set the password for links created by the link command.	link komutunun oluşturduğu bağlantıların parolasını ayarla.
+	Specify the hash in use for the backend.	Arka ucun kullandığı karmayı belirtin.
+	Allows download of files the server thinks has a virus.	Sunucunun virüslü saydığı dosyaların indirilmesine izin verir.
+	If set rclone will use delta listing to implement recursive listings.	Ayarlanırsa rclone özyinelemeli listeler için delta listelemeyi kullanır.
+	Control whether permissions should be read or written in metadata.	İzinlerin meta veride okunup yazılmayacağını denetler.
+	Fill in for rclone to use a non root folder as its starting point.	rclone’un kök dışında bir klasörden başlaması için doldurun.
+	Hostname to connect to.	Bağlanılacak ana bilgisayar adı.
+	Your pcloud username.	pCloud kullanıcı adınız.
+	Your pcloud password.	pCloud parolanız.
+	Pikpak username.	PikPak kullanıcı adı.
+	Pikpak password.	PikPak parolası.
+	Device ID used for authorization.	Yetkilendirme için kullanılan cihaz kimliği.
+	HTTP user agent for pikpak.	PikPak için HTTP User-Agent.
+	Send files to the trash instead of deleting permanently.	Dosyaları kalıcı silmek yerine çöp kutusuna gönder.
+	Use original file links instead of media links.	Medya bağlantıları yerine özgün dosya bağlantılarını kullan.
+	Files bigger than this will be cached on disk to calculate hash if required.	Bundan büyük dosyalar gerekirse karma hesaplamak için diskte önbelleğe alınır.
+	API Key.	API anahtarı.
+	Endpoint for API calls.	API çağrıları için uç nokta.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	User-Agent’ı Yandex Disk istemcisinin resmî bir sürümüne ayarla. Yükleme başarımına yardımcı olabilir.
+	Wait this long after an upload before setting the modification time.	Değiştirme zamanını ayarlamadan önce yüklemeden sonra bu kadar bekle.
+	Use the application folder as the root.	Uygulama klasörünü kök olarak kullan.
+	Zoho region to connect to.	Bağlanılacak Zoho bölgesi.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Büyük dosya yükleme API’sine geçiş eşiği (>= 10 MiB).
+	Max number of API transactions per second.	Saniye başına en fazla API işlemi.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	--zoho-tpslimit için beklemeden art arda izin verilen API çağrısı sayısı.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	--zoho-list-folder-window başına AYNI klasörün en fazla listelenme sayısı.
+	The window for --zoho-list-folder-limit.	--zoho-list-folder-limit için pencere.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	--zoho-list-folder-limit bunları yavaşlatmadan önce art arda izin verilen aynı klasör listeleri.
+	Box App config.json location	Box uygulaması config.json konumu
+	Box App config.json contents.	Box uygulaması config.json içeriği.
+	Box App Primary Access Token	Box uygulaması birincil erişim belirteci
+	Cutoff for switching to multipart upload (>= 50 MiB).	Çok parçalı yüklemeye geçiş eşiği (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Çok parçalı bir dosyayı onaylamak için en fazla deneme sayısı.
+	Only show items owned by the login (email address) passed in.	Yalnızca verilen girişe (e-posta adresi) ait öğeleri göster.
+	Impersonate this user ID when using a service account.	Hizmet hesabı kullanırken bu kullanıcı kimliğinin kimliğine bürün.
+	Remote to wrap to read archives from.	Arşivlerin okunacağı uzak depo.
+	Google Application Client Id	Google uygulaması istemci kimliği
+	Google Application Client Secret	Google uygulaması istemci gizli anahtarı
+	Comma separated list of scopes that rclone should use when requesting access from drive.	rclone’un Drive’dan erişim isterken kullanacağı kapsamların virgülle ayrılmış listesi.
+	Service Account Credentials JSON file path.	Hizmet hesabı kimlik bilgileri JSON dosyasının yolu.
+	Service Account Credentials JSON blob.	JSON blob olarak hizmet hesabı kimlik bilgileri.
+	ID of the Shared Drive (Team Drive).	Paylaşılan Drive’ın (Team Drive) kimliği.
+	Only consider files owned by the authenticated user.	Yalnızca kimliği doğrulanmış kullanıcıya ait dosyaları dikkate al.
+	Server side copy contents of shortcuts instead of the shortcut.	Sunucu tarafında kısayol yerine kısayolların içeriğini kopyala.
+	Skip google documents in all listings.	Google belgelerini tüm listelerde atla.
+	Show all Google Docs including non-exportable ones in listings.	Dışa aktarılamayanlar dahil tüm Google belgelerini listelerde göster.
+	Skip checksums on Google photos and videos only.	Sağlama toplamlarını yalnızca Google fotoğraf ve videolarında atla.
+	Only show files that are shared with me.	Yalnızca benimle paylaşılan dosyaları göster.
+	Only show files that are starred.	Yalnızca yıldızlı dosyaları göster.
+	Deprecated: See export_formats.	Kullanımdan kalktı: export_formats’a bakın.
+	Comma separated list of preferred formats for downloading Google docs.	Google belgelerini indirmede tercih edilen biçimlerin virgülle ayrılmış listesi.
+	Comma separated list of preferred formats for uploading Google docs.	Google belgelerini yüklemede tercih edilen biçimlerin virgülle ayrılmış listesi.
+	Allow the filetype to change when uploading Google docs.	Google belgeleri yüklenirken dosya türünün değişmesine izin ver.
+	Use file created date instead of modified date.	Değiştirme tarihi yerine dosyanın oluşturma tarihini kullan.
+	Use date file was shared instead of modified date.	Değiştirme tarihi yerine dosyanın paylaşıldığı tarihi kullan.
+	Size of listing chunk 100-1000, 0 to disable.	Liste parçası boyutu, 100-1000, kapatmak için 0.
+	Impersonate this user when using a service account.	Hizmet hesabı kullanırken bu kullanıcının kimliğine bürün.
+	Deprecated: No longer needed.	Kullanımdan kalktı: artık gerekmiyor.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	cannotDownloadAbusiveFile döndüren dosyaların indirilmesine izin vermek için açın.
+	Keep new head revision of each file forever.	Her dosyanın yeni ana revizyonunu süresiz sakla.
+	Show sizes as storage quota usage, not actual size.	Boyutları gerçek boyut yerine kota kullanımı olarak göster.
+	If Object's are greater, use drive v2 API to download.	Bundan büyük nesneleri Drive v2 API’siyle indir.
+	Number of API calls to allow without sleeping.	Beklemeden izin verilen API çağrısı sayısı.
+	Disable drive using http2.	Drive için HTTP/2’yi kapat.
+	Make upload limit errors be fatal.	Yükleme sınırı hatalarını ölümcül yap.
+	Make download limit errors be fatal.	İndirme sınırı hatalarını ölümcül yap.
+	If set skip shortcut files.	Ayarlanırsa kısayol dosyalarını atla.
+	If set skip dangling shortcut files.	Ayarlanırsa sahipsiz kısayol dosyalarını atla.
+	Resource key for accessing a link-shared file.	Bağlantıyla paylaşılan bir dosyaya erişim için kaynak anahtarı.
+	Work around a bug in Google Drive listing.	Google Drive listelemesindeki bir hatayı aş.
+	Control whether owner should be read or written in metadata.	Sahibin meta veride okunup yazılmayacağını denetler.
+	Control whether labels should be read or written in metadata.	Etiketlerin meta veride okunup yazılmayacağını denetler.
+	Whether the request should enforce expansive access rules.	İsteğin genişletilmiş erişim kurallarını uygulayıp uygulamayacağı.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	IAM kimlik bilgilerini çalışma sırasında al (ortam değişkenleri, yoksa örnek meta verisi).
+	Project number.	Proje numarası.
+	User project.	Kullanıcı projesi.
+	Short-lived access token.	Kısa ömürlü erişim belirteci.
+	Access public buckets and objects without credentials.	Herkese açık bucket’lara ve nesnelere kimlik bilgisi olmadan eriş.
+	Access Control List for new objects.	Yeni nesneler için erişim denetim listesi.
+	Access Control List for new buckets.	Yeni bucket’lar için erişim denetim listesi.
+	Access checks should use bucket-level IAM policies.	Erişim denetimleri bucket düzeyindeki IAM ilkelerini kullanmalı.
+	Location for the newly created buckets.	Yeni oluşturulan bucket’ların konumu.
+	The storage class to use when storing objects in Google Cloud Storage.	Google Cloud Storage’da nesneler için depolama sınıfı.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Depolama API’si için özel uç nokta. Sağlayıcının varsayılanı için boş bırakın.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	GCP IAM kimlik bilgilerini çalışma sırasında al (ortam değişkenleri, yoksa örnek meta verisi).

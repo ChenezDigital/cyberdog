@@ -1,0 +1,7 @@
+# flatpak-builder's work, when the manifest is built here.
+flatpak/.flatpak-builder/
+flatpak/build/
+flatpak/repo/
+*.flatpak
+# What build-tools' render-packages.py writes for a release.
+out/

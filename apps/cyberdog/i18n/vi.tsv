@@ -1,0 +1,516 @@
+# Cyberdog's Tiếng Việt catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Tiếng Việt
+@msg	File	Tệp
+@msg	Edit	Sửa
+@msg	View	Xem
+@msg	Go	Đi tới
+@msg	Transfer	Truyền
+@msg	Help	Trợ giúp
+@msg	Window	Cửa sổ
+@msg	Appearance	Giao diện
+@msg	New Connection…	Kết nối mới…
+@msg	Change Password…	Đổi mật khẩu…
+@msg	Delete Connection…	Xóa kết nối…
+@msg	Close Tab	Đóng thẻ
+@msg	Copy to Other Pane	Sao chép sang ngăn kia
+@msg	Move to Other Pane	Di chuyển sang ngăn kia
+@msg	Rename…	Đổi tên…
+@msg	New Folder…	Thư mục mới…
+@msg	Delete…	Xóa…
+@msg	Select All	Chọn tất cả
+@msg	Preferences…	Tùy chọn…
+@msg	Refresh	Làm mới
+@msg	Show Hidden Files	Hiện tệp ẩn
+@msg	Show Transfers	Hiện các lượt truyền
+@msg	Parent Folder	Thư mục cha
+@msg	Home Folder	Thư mục chính
+@msg	Switch Pane	Chuyển ngăn
+@msg	Swap Panes	Đổi chỗ hai ngăn
+@msg	Same Folder in Other Pane	Cùng thư mục ở ngăn kia
+@msg	Stop All Transfers	Dừng mọi lượt truyền
+@msg	Clear Finished	Xóa các lượt đã xong
+@msg	Toolbar	Thanh công cụ
+@msg	Status Bar	Thanh trạng thái
+@msg	Match System	Theo hệ thống
+@msg	Light	Sáng
+@msg	Dark	Tối
+@msg	About	Giới thiệu
+@msg	About {app}	Giới thiệu {app}
+@msg	Quit {app}	Thoát {app}
+@msg	Quit	Thoát
+@msg	Exit	Thoát
+@msg	Hide {app}	Ẩn {app}
+@msg	Hide Others	Ẩn ứng dụng khác
+@msg	Minimize	Thu nhỏ
+@msg	Settings…	Cài đặt…
+@msg	Settings	Cài đặt
+@msg	Language	Ngôn ngữ
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Truyền tệp hai ngăn cho ổ đĩa cục bộ và lưu trữ đám mây, dùng rclone
+@msg	Connect	Kết nối
+@msg	Copy	Sao chép
+@msg	Move	Di chuyển
+@msg	Rename	Đổi tên
+@msg	New Folder	Thư mục mới
+@msg	Delete	Xóa
+@msg	Transfers	Lượt truyền
+@msgplural	{n} folder|{n} folders	{n} thư mục
+@msgplural	{n} file|{n} files	{n} tệp
+@msgplural	{n} item|{n} items	{n} mục
+@msgplural	{n} connection|{n} connections	{n} kết nối
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	Đã chọn {picked}/{total} · {size}
+@msg	Local ({drive})	Cục bộ ({drive})
+@msg	Local	Cục bộ
+@msg	Home	Thư mục chính
+@msg	Drive	Ổ đĩa
+@msg	Path	Đường dẫn
+@msg	Loading…	Đang tải…
+@msg	Cannot list this folder: {error}	Không thể liệt kê thư mục này: {error}
+@msg	Name	Tên
+@msg	Type	Loại
+@msg	Size	Kích thước
+@msg	Modified	Ngày sửa
+@msg	This folder is empty	Thư mục này trống
+@msg	Files	Tệp
+@msg	Folder	Thư mục
+@msg	+ Connection	+ Kết nối
+@msg	New connection…	Kết nối mới…
+@msg	Open connection	Mở kết nối
+@msg	Location	Vị trí
+@msg	Waiting	Đang chờ
+@msg	{done} of {total}	{done}/{total}
+@msg	{time} left	còn {time}
+@msg	Done · {size}	Xong · {size}
+@msg	Failed: {error}	Thất bại: {error}
+@msg	Stopped	Đã dừng
+@msg	Transfers · {n} running	Lượt truyền · {n} đang chạy
+@msg	Stop	Dừng
+@msg	This connection needs rclone: {error}	Kết nối này cần rclone: {error}
+@msg	Password needed: File › Change Password… to enter it.	Cần mật khẩu: vào Tệp › Đổi mật khẩu… để nhập.
+@msg	rclone is still starting. Try again in a moment.	rclone vẫn đang khởi động. Hãy thử lại sau giây lát.
+@msg	rclone is being installed. Try again once it is ready.	rclone đang được cài đặt. Hãy thử lại khi đã sẵn sàng.
+@msg	This needs rclone, which is not installed.	Việc này cần rclone, nhưng rclone chưa được cài đặt.
+@msg	Getting rclone…	Đang lấy rclone…
+@msg	Installing rclone with winget…	Đang cài rclone bằng winget…
+@msg	Select files to copy first.	Hãy chọn tệp cần sao chép trước.
+@msg	Both panes show the same folder.	Cả hai ngăn đang hiển thị cùng một thư mục.
+@msg	Password not saved ({error}); it will be asked next time.	Chưa lưu mật khẩu ({error}); lần sau sẽ được hỏi lại.
+@msg	Password not saved: {error}	Chưa lưu mật khẩu: {error}
+@msg	Installing rclone failed: {error}.	Cài đặt rclone thất bại: {error}.
+@msg	rclone is not installed.	rclone chưa được cài đặt.
+@msg	Cannot read the rclone configuration: {error}	Không thể đọc cấu hình rclone: {error}
+@msg	Cannot read the rclone services: {error}	Không thể đọc danh sách dịch vụ rclone: {error}
+@msg	Connection “{name}” created	Đã tạo kết nối “{name}”
+@msg	Connection deleted	Đã xóa kết nối
+@msg	“{name}” failed: {error}	“{name}” thất bại: {error}
+@msg	Moved “{name}”	Đã di chuyển “{name}”
+@msg	Copied “{name}”	Đã sao chép “{name}”
+@msg	Stop transfer	Dừng lượt truyền
+@msg	{what}: done	{what}: xong
+@msg	{what} failed: {error}	{what} thất bại: {error}
+@msg	Create folder “{path}”	Tạo thư mục “{path}”
+@msg	Delete “{path}”	Xóa “{path}”
+@msg	Delete {items}	Xóa {items}
+@msg	Rename “{from}” to “{to}”	Đổi tên “{from}” thành “{to}”
+@msg	Starting…	Đang khởi động…
+@msg	Working…	Đang xử lý…
+@msg	Restarting rclone…	Đang khởi động lại rclone…
+@msg	Updating rclone with winget…	Đang cập nhật rclone bằng winget…
+@msg	Updating rclone…	Đang cập nhật rclone…
+@msg	Update this rclone where it was installed.	Hãy cập nhật rclone này ở nơi đã cài đặt nó.
+@msg	Uninstalling rclone with winget…	Đang gỡ rclone bằng winget…
+@msg	Uninstalling rclone…	Đang gỡ rclone…
+@msg	Remove this rclone where it was installed.	Hãy gỡ rclone này ở nơi đã cài đặt nó.
+@msg	Starting rclone…	Đang khởi động rclone…
+@msg	Cannot open {path}: {error}	Không thể mở {path}: {error}
+@msg	Finding the current rclone release…	Đang tìm phiên bản rclone mới nhất…
+@msg	Downloading rclone: {done} of {total}	Đang tải rclone: {done}/{total}
+@msg	Downloading rclone: {done}	Đang tải rclone: {done}
+@msg	Checking the rclone download…	Đang kiểm tra bản tải rclone…
+@msg	Waiting for rclone to start…	Đang chờ rclone khởi động…
+@msg	Open a connection in the active pane first.	Hãy mở một kết nối trong ngăn đang dùng trước.
+@msg	Select one item to rename.	Hãy chọn một mục để đổi tên.
+@msg	rclone unavailable: {error}	Không dùng được rclone: {error}
+@msg	rclone uninstalled; another copy of it is in use	Đã gỡ rclone; một bản khác đang được dùng
+@msg	rclone {version} ready	rclone {version} đã sẵn sàng
+@msg	the rclone program set in Preferences does not exist: {path}	chương trình rclone đặt trong Tùy chọn không tồn tại: {path}
+@msg	rclone is not running	rclone không chạy
+@msg	cannot remove {path}: {error}	không thể gỡ {path}: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone chưa được cài đặt (hãy cài từ https://rclone.org/downloads/ hoặc bằng trình quản lý gói)
+@msg	rclone daemon: {error}	dịch vụ rclone: {error}
+@msg	cannot reach rclone: {error}	không kết nối được với rclone: {error}
+@msg	unexpected answer from rclone: {error}	phản hồi không mong đợi từ rclone: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	“{name}” lưu mật khẩu trong cấu hình rclone.
+@msg	General	Chung
+@msg	Modules	Mô-đun
+@msg	The interface language and how the file panes behave.	Ngôn ngữ giao diện và cách các ngăn tệp hoạt động.
+@msg	How Cyberdog looks.	Giao diện của Cyberdog.
+@msg	The programs Cyberdog works with.	Các chương trình Cyberdog làm việc cùng.
+@msg	Discard Changes	Bỏ thay đổi
+@msg	Keep Editing	Tiếp tục sửa
+@msg	Apply and Close	Áp dụng và đóng
+@msg	Close	Đóng
+@msg	Apply	Áp dụng
+@msg	Preferences	Tùy chọn
+@msg	Your changes are not applied.	Các thay đổi của bạn chưa được áp dụng.
+@msg	Search settings	Tìm cài đặt
+@msg	No setting matches.	Không có cài đặt nào khớp.
+@msg	Interface	Giao diện
+@msg	Automatic ({language})	Tự động ({language})
+@msg	Automatic follows the language of the operating system.	Tự động theo ngôn ngữ của hệ điều hành.
+@msg	File panes	Ngăn tệp
+@msg	Hidden files	Tệp ẩn
+@msg	Show hidden files	Hiện tệp ẩn
+@msg	Files whose names start with a dot, and files the system marks hidden.	Các tệp có tên bắt đầu bằng dấu chấm và các tệp được hệ thống đánh dấu là ẩn.
+@msg	Show the transfer queue	Hiện hàng đợi truyền
+@msg	Copies and moves with their progress, under the panes.	Các thao tác sao chép và di chuyển cùng tiến độ, bên dưới các ngăn.
+@msg	Theme	Chủ đề
+@msg	Match System follows the light or dark setting of the operating system.	“Theo hệ thống” dùng chế độ sáng hoặc tối của hệ điều hành.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Kết nối với lưu trữ đám mây và máy chủ từ xa. Không có nó, Cyberdog chỉ hiển thị tệp cục bộ.
+@msg	Status	Trạng thái
+@msg	Program	Chương trình
+@msg	Configuration file	Tệp cấu hình
+@msg	Empty: found automatically.	Để trống: tự động tìm.
+@msg	Empty: rclone's own default.	Để trống: mặc định của rclone.
+@msg	In use: “{path}”	Đang dùng: “{path}”
+@msg	Running · {version} · {connections}	Đang chạy · {version} · {connections}
+@msg	Not installed	Chưa cài đặt
+@msg	Not running	Không chạy
+@msg	Uninstall rclone? Connections stay in the configuration file.	Gỡ rclone? Các kết nối vẫn còn trong tệp cấu hình.
+@msg	Uninstall	Gỡ cài đặt
+@msg	Cancel	Hủy
+@msg	Install with winget	Cài bằng winget
+@msg	Download from rclone.org	Tải từ rclone.org
+@msg	Start	Khởi động
+@msg	Update	Cập nhật
+@msg	Uninstall…	Gỡ cài đặt…
+@msg	Automatic	Tự động
+@msg	Graphics	Đồ họa
+@msg	Takes effect when Cyberdog starts again.	Có hiệu lực khi Cyberdog khởi động lại.
+@msg	Open	Mở
+@msg	Create	Tạo
+@msg	Create a folder in {path}	Tạo thư mục trong {path}
+@msg	Folder name	Tên thư mục
+@msg	New name for “{name}”	Tên mới cho “{name}”
+@msg	Delete the folder “{name}” and everything in it?	Xóa thư mục “{name}” và mọi thứ bên trong?
+@msg	Delete “{name}”?	Xóa “{name}”?
+@msg	Delete {items}? Folders are deleted with everything in them.	Xóa {items}? Thư mục sẽ bị xóa cùng mọi thứ bên trong.
+@msg	This cannot be undone.	Không thể hoàn tác thao tác này.
+@msg	Delete Connection	Xóa kết nối
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	Gỡ kết nối “{name}” khỏi cấu hình rclone? Các tệp trên đó không bị ảnh hưởng.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog cài đặt bằng winget (Trình quản lý gói Windows) và chấp nhận các thỏa thuận của gói rclone và nguồn winget. Nếu không được, nó sẽ tải phiên bản mới nhất từ rclone.org và kiểm tra bằng mã băm SHA256 của phiên bản đó.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog tải phiên bản mới nhất từ rclone.org và kiểm tra bằng mã băm SHA256 của phiên bản đó.
+@msg	Install rclone	Cài rclone
+@msg	OK	OK
+@msg	Install it now?	Cài đặt ngay?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog dùng rclone cho mọi kết nối (SFTP, S3, Google Drive và các dịch vụ khác). Thư mục cục bộ vẫn hoạt động khi không có nó.
+@msg	New Connection	Kết nối mới
+@msg	Loading the list of services from rclone…	Đang tải danh sách dịch vụ từ rclone…
+@msg	Service	Dịch vụ
+@msg	Simple	Cơ bản
+@msg	Advanced	Nâng cao
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Dịch vụ này đăng nhập qua trình duyệt web: nhấn Kết nối. Nếu không được, hãy chạy “rclone config” một lần trong terminal; sau đó kết nối sẽ hiện ở đây.
+@msg	Nothing to set up: press Connect.	Không cần thiết lập gì: nhấn Kết nối.
+@msg	URL	URL
+@msg	This service has no other settings.	Dịch vụ này không có cài đặt nào khác.
+@msg	Save password in the system keyring	Lưu mật khẩu vào chuỗi khóa hệ thống
+@msg	Passwords and keys are stored in the system keyring.	Mật khẩu và khóa được lưu trong chuỗi khóa hệ thống.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Mật khẩu và khóa chỉ được giữ trong phiên này và sẽ được hỏi lại lần sau.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Hãy đặt tên kết nối bằng chữ cái, chữ số, “-”, “_” hoặc “.”.
+@msg	A connection named “{name}” already exists.	Đã có kết nối tên “{name}”.
+@msg	Pick a service.	Hãy chọn một dịch vụ.
+@msg	“{label}” is required.	Cần nhập “{label}”.
+@msg	Password Needed	Cần mật khẩu
+@msg	Enter the credentials for “{name}”.	Nhập thông tin đăng nhập cho “{name}”.
+@msg	Save in the system keyring	Lưu vào chuỗi khóa hệ thống
+@msg	Server	Máy chủ
+@msg	Port	Cổng
+@msg	Username	Tên người dùng
+@msg	Password	Mật khẩu
+@msg	SSH key file	Tệp khóa SSH
+@msg	Explicit TLS (FTPES)	TLS tường minh (FTPES)
+@msg	Domain	Miền
+@msg	Vendor	Nhà cung cấp
+@msg	Provider	Nhà cung cấp
+@msg	Access key ID	ID khóa truy cập
+@msg	Secret access key	Khóa truy cập bí mật
+@msg	Region	Vùng
+@msg	Endpoint	Điểm cuối
+@msg	Key ID	ID khóa
+@msg	Application key	Khóa ứng dụng
+@msg	Storage account	Tài khoản lưu trữ
+@msg	Access key	Khóa truy cập
+@msg	Auth URL	URL xác thực
+@msg	API key / password	Khóa API / mật khẩu
+@msg	Tenant	Đối tượng thuê
+	Cancel	Hủy
+	OK	OK
+	Close	Đóng
+	Columns	Cột
+	Search	Tìm kiếm
+	Clear	Xóa
+	Apply	Áp dụng
+	Delete	Xóa
+	Yes	Có
+	No	Không
+@msg	Update Available	Có bản cập nhật
+@msg	Update Installed	Đã cài bản cập nhật
+@msg	Update Failed	Cập nhật thất bại
+@msg	Release Notes	Ghi chú phát hành
+@msg	Skip This Version	Bỏ qua phiên bản này
+@msg	Later	Để sau
+@msg	Download and Install	Tải về và cài đặt
+@msg	Hide	Ẩn
+@msg	Restart Now	Khởi động lại ngay
+@msg	Cyberdog {version} is available. You have {current}.	Đã có Cyberdog {version}. Bạn đang dùng {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Bản này được một công cụ khác cập nhật. Hãy cập nhật bằng “{how}”.
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog tải bản mới từ GitHub, kiểm tra và khởi động lại khi bạn sẵn sàng.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Đã cài Cyberdog {version}. Hãy khởi động lại Cyberdog để bắt đầu dùng.
+@msg	The update could not be installed: {error}	Không thể cài bản cập nhật: {error}
+@msg	Downloading Cyberdog…	Đang tải Cyberdog…
+@msg	Downloading Cyberdog: {done} of {total}	Đang tải Cyberdog: {done}/{total}
+@msg	Downloading Cyberdog: {done}	Đang tải Cyberdog: {done}
+@msg	Checking the download…	Đang kiểm tra bản tải về…
+@msg	Checking for updates…	Đang kiểm tra cập nhật…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} là phiên bản mới nhất.
+@msg	Cannot check for updates: {error}	Không thể kiểm tra cập nhật: {error}
+@msg	no release of {repo} has been published yet	chưa có phiên bản nào của {repo} được phát hành
+@msg	GitHub API rate limit reached; try again later	đã đạt giới hạn API của GitHub; hãy thử lại sau
+@msg	cannot reach GitHub: {error}	không kết nối được GitHub: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	mã băm của {archive} không khớp; không có gì thay đổi
+@msg	there is no prebuilt Cyberdog for this platform	không có bản Cyberdog dựng sẵn cho nền tảng này
+@msg	Updates	Cập nhật
+@msg	Check for updates when Cyberdog starts	Kiểm tra cập nhật khi Cyberdog khởi động
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Phiên bản {version}. Cyberdog tìm phiên bản mới hơn trên GitHub.
+@msg	Check Now	Kiểm tra ngay
+@msg	Preview	Xem trước
+@msg	Show in File Manager	Hiện trong trình quản lý tệp
+@msg	Open Folder in File Manager	Mở thư mục trong trình quản lý tệp
+@msg	Copy Path	Sao chép đường dẫn
+@msg	Properties…	Thuộc tính…
+@msg	Folder Properties…	Thuộc tính thư mục…
+@msg	Properties	Thuộc tính
+@msg	Save	Lưu
+@msg	Open in App	Mở trong ứng dụng
+@msg	Text	Văn bản
+@msg	This file is not text. Open it in its app to see it.	Tệp này không phải văn bản. Hãy mở bằng ứng dụng của nó để xem.
+@msg	Cannot read this file: {error}	Không thể đọc tệp này: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Chỉ hiện phần đầu của tệp lớn này; không thể sửa tại đây.
+@msg	Files on a connection are shown read-only.	Tệp trên kết nối chỉ được hiện ở chế độ chỉ đọc.
+@msg	Changed — Save writes it to the file.	Đã thay đổi — Lưu sẽ ghi vào tệp.
+@msg	Created	Ngày tạo
+@msg	Accessed	Truy cập lần cuối
+@msg	Link to	Liên kết tới
+@msg	Permissions	Quyền
+@msg	Owner	Chủ sở hữu
+@msg	Read-only	Chỉ đọc
+@msg	Items	Mục
+@msg	Counting…	Đang đếm…
+@msg	Unknown	Không rõ
+@msg	Cannot count: {error}	Không thể đếm: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} byte)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} byte) trong {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Không có lượt truyền. Kéo tệp sang ngăn kia, hoặc chọn rồi nhấn F6 để sao chép.
+@msg	Remove from List	Xóa khỏi danh sách
+@msg	Show in Folder	Hiện trong thư mục
+@msg	Copy · {from} → {to}	Sao chép · {from} → {to}
+@msg	Move · {from} → {to}	Di chuyển · {from} → {to}
+@msg	Started {time}	Bắt đầu {time}
+@msg	{start} · took {duration}	{start} · mất {duration}
+@msg	Select a file to open.	Hãy chọn một tệp để mở.
+@msg	Downloading “{name}” to open it…	Đang tải “{name}” xuống để mở…
+@msg	Cannot open the file: {error}	Không thể mở tệp: {error}
+@msg	Select one file to preview.	Hãy chọn một tệp duy nhất để xem trước.
+@msg	Select a file to preview.	Hãy chọn một tệp để xem trước.
+@msg	Only files on this computer can be shown in the file manager.	Chỉ có thể hiện tệp trên máy này trong trình quản lý tệp.
+@msg	Path copied	Đã sao chép đường dẫn
+@msg	Save “{name}”	Lưu “{name}”
+@msg	Parent folder	Thư mục cha
+@msg	Home or root folder	Thư mục nhà hoặc gốc
+@msg	Tabs	Thẻ
+@msg	Categories	Danh mục
+@msg	Category	Danh mục
+@msg	Check for Updates…	Kiểm tra bản cập nhật…
+@msg	Show Preview	Hiện xem trước
+@msg	Cannot preview this file: {error}	Không thể xem trước: {error}
+@msg	This file is larger than {size}.	Tệp này lớn hơn {size}.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Ảnh có kích thước {width} × {height}; xem trước chỉ hiện ảnh tới {max_width} × {max_height}.
+@msg	Unknown image format	Định dạng ảnh không rõ
+@msg	Grayscale	Thang xám
+@msg	Grayscale with alpha	Thang xám có alpha
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Bảng màu
+@msg	{n} bits per channel	{n} bit mỗi kênh
+@msg	Vector image	Ảnh vector
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Máy chủ không cho biết kích thước tệp này nên tệp không được tải xuống để xem trước.
+@msg	Files on a connection are previewed up to {size}.	Tệp trên kết nối được xem trước tới {size}.
+@msg	Open With	Mở bằng
+@msg	Open With…	Mở bằng…
+@msg	No apps for this kind of file	Không có ứng dụng cho loại tệp này
+@msg	{name} (default)	{name} (mặc định)
+@msg	{app} is no longer installed	{app} không còn được cài đặt
+@msg	Extract Here	Giải nén tại đây
+@msg	Extract to Folder	Giải nén vào thư mục
+@msg	Select an archive to extract.	Hãy chọn một tệp nén để giải nén.
+@msg	RAR archives can be read but not changed.	Tệp RAR chỉ đọc được, không sửa được.
+@msg	Encrypted archives are not supported.	Không hỗ trợ tệp nén được mã hóa.
+@msg	Archives	Tệp nén
+@msg	Open archives like folders	Mở tệp nén như thư mục
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	Tệp ZIP, TAR, 7z và RAR mở trong ngăn để duyệt và thay đổi như một thư mục. Khi tắt, chúng mở bằng ứng dụng của hệ thống.
+@msg	Synchronize Folders…	Đồng bộ thư mục…
+@msg	Synchronize Folders	Đồng bộ thư mục
+@msg	Synchronize	Đồng bộ
+@msg	Swap Direction	Đảo chiều
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Làm đích giống nguồn: sao chép mục mới hoặc đã đổi và xóa những gì nguồn không có.
+@msg	Comparing the folders…	Đang so sánh thư mục…
+@msg	Cannot compare the folders: {error}	Không thể so sánh thư mục: {error}
+@msg	The folders are already the same.	Các thư mục đã giống nhau.
+@msgplural	{n} file to copy|{n} files to copy	{n} tệp cần sao chép
+@msgplural	{n} file to replace|{n} files to replace	{n} tệp cần thay thế
+@msgplural	{n} file to delete|{n} files to delete	{n} tệp cần xóa
+@msg	{n} unchanged	{n} không đổi
+@msg	…and {n} more	…và {n} mục khác
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	Không so sánh được {n} tệp.
+@msg	Files only in the destination are deleted. This cannot be undone.	Các tệp chỉ có ở đích sẽ bị xóa. Không thể hoàn tác.
+@msg	Sync · {from} → {to}	Đồng bộ · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Không thể đồng bộ thư mục bên trong tệp nén.
+@msg	The two folders are the same folder.	Hai thư mục là cùng một thư mục.
+@msg	One folder is inside the other; they cannot be synchronized.	Một thư mục nằm trong thư mục kia; không thể đồng bộ.
+@msg	Dimensions	Kích thước
+@msg	Colors	Màu
+@msg	{bits}-bit	{bits} bit
+@msg	From	Từ
+@msg	To	Đến
+@msg	New folder	Thư mục mới
+@msg	New name	Tên mới
+@msg	In {path}	Trong {path}
+@msg	Enter a name.	Hãy nhập tên.
+@msg	“.” and “..” cannot be used as names.	Không thể dùng “.” và “..” làm tên.
+@msg	A name cannot contain “/”.	Tên không được chứa “/”.
+@msg	The name is too long: most disks allow at most 255 bytes.	Tên quá dài: hầu hết ổ đĩa chỉ cho phép tối đa 255 byte.
+@msg	“{name}” already exists here.	“{name}” đã có ở đây.
+@msg	Windows does not allow these characters in names: {chars}	Windows không cho phép các ký tự này trong tên: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Tên chứa ký tự điều khiển ẩn mà nhiều ứng dụng và Windows từ chối.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows không cho phép tên kết thúc bằng dấu chấm hoặc khoảng trắng.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	“{name}” là tên dành riêng trên Windows; tệp như vậy không mở được ở đó.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Một mục khác ở đây chỉ khác chữ hoa và chữ thường; Windows và macOS coi hai tên là một.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Tên bắt đầu bằng dấu chấm bị ẩn trên Linux và macOS.
+@msg	New Archive	Tệp nén mới
+@msg	New archive	Tệp nén mới
+@msg	Add to Archive	Thêm vào tệp nén
+@msg	Archive	Tệp nén
+@msg	Archive name	Tên tệp nén
+@msg	With “{name}”	Gồm “{name}”
+@msg	With {items}	Gồm {items}
+@msg	End the name with an archive extension: {exts}	Hãy kết thúc tên bằng phần mở rộng tệp nén: {exts}
+@msg	Create archive “{name}”	Tạo tệp nén “{name}”
+@msg	Creating “{name}”…	Đang tạo “{name}”…
+@msg	Select the files to add to an archive.	Hãy chọn các tệp để thêm vào tệp nén.
+@msg	New File…	Tệp mới…
+@msg	New File	Tệp mới
+@msg	New file	Tệp mới
+@msg	File name	Tên tệp
+@msg	Create file “{name}”	Tạo tệp “{name}”
+@msg	{format} archive	Tệp nén {format}
+@msg	Undo	Hoàn tác
+@msg	Redo	Làm lại
+@msg	Cut	Cắt
+@msg	Paste	Dán
+@msg	Find	Tìm
+@msg	Replace	Thay thế
+@msg	Replace with	Thay bằng
+@msg	Replace All	Thay tất cả
+@msg	Match case	Phân biệt hoa thường
+@msg	Next	Tiếp
+@msg	Go to Line	Đến dòng
+@msg	Line	Dòng
+@msg	No such line	Không có dòng đó
+@msg	Not found	Không tìm thấy
+@msg	{n} replaced	Đã thay {n}
+@msg	{n} selected	Đã chọn {n}
+@msg	{n} selected ({lines} lines)	Đã chọn {n} ({lines} dòng)
+@msg	Toggle Comment	Bật/tắt chú thích
+@msg	This file has no line comments	Tệp này không có chú thích dòng
+@msg	Indent	Thụt lề
+@msg	Outdent	Giảm thụt lề
+@msg	Format Document	Định dạng tài liệu
+@msg	Nothing to format	Không có gì để định dạng
+@msg	Wrap Lines	Ngắt dòng
+@msg	Line Numbers	Số dòng
+@msg	Ln	Dòng
+@msg	Col	Cột
+@msg	lines	dòng
+@msg	Spaces	Dấu cách
+@msg	with BOM	có BOM
+@msg	Unix, Linux and macOS	Unix, Linux và macOS
+@msg	Classic Mac	Mac cổ điển
+@msg	Western Europe	Tây Âu
+@msg	Central Europe	Trung Âu
+@msg	Romania	Romania
+@msg	South-Eastern Europe	Đông Nam Âu
+@msg	Turkey	Thổ Nhĩ Kỳ
+@msg	Greece	Hy Lạp
+@msg	Russia	Nga
+@msg	Ukraine	Ukraina
+@msg	Baltic	Baltic
+@msg	Nordic	Bắc Âu
+@msg	Celtic	Celt
+@msg	Arabic	Tiếng Ả Rập
+@msg	Hebrew	Tiếng Do Thái
+@msg	Thailand	Thái Lan
+@msg	Vietnam	Việt Nam
+@msg	China	Trung Quốc
+@msg	Taiwan and Hong Kong	Đài Loan và Hồng Kông
+@msg	Japan	Nhật Bản
+@msg	Korea	Hàn Quốc
+@msg	Unsaved changes	Thay đổi chưa lưu
+@msg	Synchronized “{name}”	Đã đồng bộ “{name}”
+@msg	The folder is deleted with everything in it. This cannot be undone.	Thư mục sẽ bị xóa cùng mọi thứ bên trong. Không thể hoàn tác.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Các thư mục sẽ bị xóa cùng mọi thứ bên trong. Không thể hoàn tác.
+@msg	Error	Lỗi
+@msg	Information	Thông tin
+@msg	Version {version}	Phiên bản {version}
+@msg	Authors	Tác giả
+@msg	License	Giấy phép
+@msg	Website	Trang web
+@msg	Date and time	Ngày và giờ
+@msg	Custom…	Tùy chỉnh…
+@msg	Day.Month.Year	Ngày.Tháng.Năm
+@msg	Day/Month/Year	Ngày/Tháng/Năm
+@msg	Month/Day/Year, 12-hour	Tháng/Ngày/Năm, 12 giờ
+@msg	Day, month name, year	Ngày, tên tháng, năm
+@msg	Pattern	Mẫu
+@msg	This pattern cannot be read.	Không đọc được mẫu này.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	Hiển thị là “{sample}”. %d ngày, %m tháng, %Y năm, %H:%M giờ, %I và %p cho dạng 12 giờ.
+@msg	Automatic follows the region settings of the operating system.	Tự động theo cài đặt vùng của hệ điều hành.
+@msg	Edit the path	Sửa đường dẫn
+@msg	Edit the search	Sửa tìm kiếm
+@msg	Common places	Vị trí thường dùng
+@msg	Folders above	Thư mục cấp trên
+@msg	Folders in it	Thư mục bên trong
+@msg	Folders	Thư mục
+@msg	No folders	Không có thư mục
+@msg	Recent places	Vị trí gần đây
+@msg	No recent places	Không có vị trí gần đây
+@msg	Edit Path	Sửa đường dẫn
+@msg	Desktop	Màn hình nền
+@msg	Documents	Tài liệu
+@msg	Downloads	Tải xuống
+@msg	Pictures	Hình ảnh
+@msg	Music	Nhạc
+@msg	Videos	Video
+@msg	Search {place}	Tìm trong {place}
+@msg	Searching…	Đang tìm…
+@msg	Nothing found	Không tìm thấy gì
+@msg	In folder	Trong thư mục
+@msg	Search does not look inside archives.	Tìm kiếm không xem bên trong tệp nén.
+@msg	Showing the first {count} items found.	Đang hiển thị {count} mục tìm thấy đầu tiên.
+@msgplural	{n} item found|{n} items found	Tìm thấy {n} mục
+@msg	All buckets	Tất cả bucket
+@msg	Bucket	Bucket
+@msg	Open Cyberdog	Mở Cyberdog
+@msg	Check for updates	Kiểm tra cập nhật
+@msg	Keep running in the tray when the window is closed	Tiếp tục chạy ở khay hệ thống khi đóng cửa sổ
+@msg	Closing the window hides it; the tray icon opens it again.	Đóng cửa sổ sẽ ẩn nó; biểu tượng ở khay mở lại cửa sổ.
+@msg	Done	Xong

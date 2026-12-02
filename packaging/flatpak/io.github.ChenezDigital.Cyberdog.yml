@@ -1,0 +1,74 @@
+# Cyberdog as a Flatpak. Built without network access, as Flathub builds: the crates come from cargo-sources.json
+# (made from Cargo.lock by cargo-sources.py) and rclone from its release archive, both checked by checksum.
+# The release workflow builds it for its .flatpak bundles; Flathub's copy of this file takes the tagged repository in
+# place of the `dir` source (render-packages.py writes it). The `dir` source needs the skeleton submodule checked out.
+#
+#   flatpak-builder --user --force-clean --repo=repo build packaging/flatpak/io.github.ChenezDigital.Cyberdog.yml
+id: io.github.ChenezDigital.Cyberdog
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: cyberdog
+finish-args:
+  # rclone reaches the storage services.
+  - --share=network
+  - --share=ipc
+  # The window is X11 (XWayland on a Wayland desktop), drawn by the GPU.
+  - --socket=x11
+  - --device=dri
+  # A file manager: the whole file system, as the folders a user opens and copies between can be anywhere.
+  - --filesystem=host
+  # Connection passwords in the system keyring (Secret Service: GNOME Keyring, KeePassXC; and KWallet).
+  - --talk-name=org.freedesktop.secrets
+  - --talk-name=org.kde.kwalletd5
+  - --talk-name=org.kde.kwalletd6
+  # The tray icon the window can close to (it takes no bus name in a sandbox).
+  - --talk-name=org.kde.StatusNotifierWatcher
+build-options:
+  append-path: /usr/lib/sdk/rust-stable/bin
+  env:
+    CARGO_HOME: /run/build/cyberdog/cargo
+    CARGO_NET_OFFLINE: 'true'
+modules:
+  # rclone in the sandbox, which cannot see the one on the system. The launcher points it at the system's rclone.conf.
+  - name: rclone
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 rclone /app/bin/rclone
+      # rclone's README carries its licence (MIT).
+      - install -Dm644 README.txt /app/share/licenses/io.github.ChenezDigital.Cyberdog/rclone-README.txt
+    sources:
+      - type: archive
+        only-arches: [x86_64]
+        url: https://downloads.rclone.org/v1.76.0/rclone-v1.76.0-linux-amd64.zip
+        sha256: b00f00b3266c3764413afe599d3ec316f6f43b3e0ea8a0bc1d186d2133e46df7
+      - type: archive
+        only-arches: [aarch64]
+        url: https://downloads.rclone.org/v1.76.0/rclone-v1.76.0-linux-arm64.zip
+        sha256: ee169016675e23a69d77240565133ff7dbc9b33d16fa8f7053d4af39f1eaeb78
+
+  - name: cyberdog
+    buildsystem: simple
+    build-commands:
+      - cargo build --offline --release --locked -p cyberdog
+      - install -Dm755 target/release/cyberdog /app/libexec/cyberdog
+      - install -Dm755 packaging/flatpak/cyberdog.sh /app/bin/cyberdog
+      - install -Dm644 packaging/flatpak/io.github.ChenezDigital.Cyberdog.desktop -t /app/share/applications
+      - install -Dm644 packaging/flatpak/io.github.ChenezDigital.Cyberdog.metainfo.xml -t /app/share/metainfo
+      - for s in 16 24 32 48 64 128 256 512; do install -Dm644 assets/icon/png/cyberdog-$s.png /app/share/icons/hicolor/${s}x${s}/apps/io.github.ChenezDigital.Cyberdog.png; done
+      - install -Dm644 assets/icon/cyberdog.svg /app/share/icons/hicolor/scalable/apps/io.github.ChenezDigital.Cyberdog.svg
+      - install -Dm644 LICENSE-MIT LICENSE-APACHE THIRD_PARTY_LICENSES.md -t /app/share/licenses/io.github.ChenezDigital.Cyberdog
+    sources:
+      - type: dir
+        path: ../..
+        skip:
+          - .git
+          - target
+          - skeleton/target
+          - skeleton/libs/gui/target
+          - packaging/flatpak/.flatpak-builder
+          - packaging/flatpak/build
+          - packaging/flatpak/repo
+      - cargo-sources.json

@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Nederlands, for the New Connection dialog. Embedded after nl.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Remote
+	Description	Beschrijving
+	Namenode	NameNode
+	Service principal name	Service-principalnaam
+	Data transfer protection	Beveiliging van gegevensoverdracht
+	Encoding	Codering
+	Nounc	Geen UNC
+	Copy links	Koppelingen kopiëren
+	Links	Koppelingen
+	Skip links	Koppelingen overslaan
+	Skip specials	Speciale bestanden overslaan
+	Zero size links	Koppelingen met grootte nul
+	Unicode normalization	Unicode-normalisatie
+	No check updated	Wijzigingen niet controleren
+	One file system	Eén bestandssysteem
+	Case sensitive	Hoofdlettergevoelig
+	Case insensitive	Niet hoofdlettergevoelig
+	No clone	Niet klonen
+	No preallocate	Niet vooraf toewijzen
+	No sparse	Geen sparse-bestanden
+	No set modtime	Wijzigingstijd niet instellen
+	Metadata restore special bits	Speciale bits uit metadata herstellen
+	Fatal if no space	Fataal bij te weinig ruimte
+	Time type	Tijdtype
+	Hashes	Hashes
+	Access grant	Toegangsverlening
+	Satellite address	Satellietadres
+	Api key	API-sleutel
+	Passphrase	Wachtzin
+	Cloud name	Cloudnaam
+	Api secret	API-geheim
+	Upload prefix	Uploadvoorvoegsel
+	Upload preset	Uploadvoorinstelling
+	Eventually consistent delay	Vertraging voor consistentie
+	Adjust media files extensions	Extensies van mediabestanden aanpassen
+	Media extensions	Media-extensies
+	Doi	DOI
+	Doi resolver api url	API-URL van de DOI-resolver
+	Workspace id	Werkruimte-ID
+	Api url	API-URL
+	Upload concurrency	Gelijktijdige uploads
+	Shared folder	Gedeelde map
+	File password	Bestandswachtwoord
+	Folder password	Mapwachtwoord
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID van de hoofdmap
+	Permanent token	Permanent token
+	Token	Token
+	Token expiry	Verloop van het token
+	Version	Versie
+	Site	Site
+	Host	Host
+	User	Gebruiker
+	Pass	Wachtwoord
+	Tls	TLS
+	Explicit tls	Expliciete TLS
+	Concurrency	Gelijktijdigheid
+	No check certificate	Certificaat niet controleren
+	Disable epsv	EPSV uitschakelen
+	Disable mlsd	MLSD uitschakelen
+	Disable utf8	UTF-8 uitschakelen
+	Writing mdtm	MDTM schrijven
+	Force list hidden	Verborgen items weergeven
+	Idle timeout	Time-out bij inactiviteit
+	Close timeout	Time-out bij sluiten
+	Tls cache size	Grootte van TLS-cache
+	Disable tls13	TLS 1.3 uitschakelen
+	Allow insecure tls ciphers	Onveilige TLS-cijfers toestaan
+	Shut timeout	Time-out bij afsluiten
+	Ask password	Om wachtwoord vragen
+	Socks proxy	SOCKS-proxy
+	Http proxy	HTTP-proxy
+	No check upload	Upload niet controleren
+	Headers	Headers
+	No slash	Geen schuine streep
+	No head	Geen HEAD
+	No head size	Grootte zonder HEAD
+	No head time	Tijd zonder HEAD
+	No escape	Niet escapen
+	Public key	Openbare sleutel
+	Private key	Privésleutel
+	Only signed	Alleen ondertekend
+	Versions	Versies
+	Upload tags	Uploadtags
+	Access key id	Toegangssleutel-ID
+	Front endpoint	Frontend-eindpunt
+	Item metadata	Metadata van item
+	Item derive	Item afleiden
+	Disable checksum	Controlesom uitschakelen
+	Wait archive	Wachten op archivering
+	Mountid	Koppelpunt-ID
+	Setmtime	Wijzigingstijd instellen
+	2fa	2FA
+	Session id	Sessie-ID
+	Master key	Hoofdsleutel
+	Debug	Foutopsporing
+	Hard delete	Definitief verwijderen
+	Use https	HTTPS gebruiken
+	Mailbox password	Wachtwoord van mailbox
+	Otp secret key	OTP-geheime sleutel
+	Client uid	Client-UID
+	Client access token	Toegangstoken van client
+	Client refresh token	Vernieuwingstoken van client
+	Client salted key pass	Gezouten sleutelwachtwoord van client
+	Original file size	Oorspronkelijke bestandsgrootte
+	App version	App-versie
+	Replace existing draft	Bestaand concept vervangen
+	Enable caching	Cache inschakelen
+	Library	Bibliotheek
+	Library key	Bibliotheeksleutel
+	Create library	Bibliotheek aanmaken
+	Auth token	Authenticatietoken
+	Key pem	PEM-sleutel
+	Key file	Sleutelbestand
+	Key file pass	Wachtwoord van sleutelbestand
+	Pubkey	Openbare sleutel
+	Pubkey file	Bestand met openbare sleutel
+	Known hosts file	known_hosts-bestand
+	Pin host key	Hostsleutel vastzetten
+	Host keys	Hostsleutels
+	Key use agent	Sleutel via agent
+	Use insecure cipher	Onveilig cijfer gebruiken
+	Disable hashcheck	Hashcontrole uitschakelen
+	Path override	Pad overschrijven
+	Set modtime	Wijzigingstijd instellen
+	Shell type	Shelltype
+	Md5sum command	MD5-opdracht
+	Sha1sum command	SHA-1-opdracht
+	Crc32sum command	CRC-32-opdracht
+	Sha256sum command	SHA-256-opdracht
+	Blake3sum command	BLAKE3-opdracht
+	Xxh3sum command	XXH3-opdracht
+	Xxh128sum command	XXH128-opdracht
+	Subsystem	Subsysteem
+	Server command	Serveropdracht
+	Use fstat	fstat gebruiken
+	Disable concurrent reads	Gelijktijdig lezen uitschakelen
+	Disable concurrent writes	Gelijktijdig schrijven uitschakelen
+	Multithread upload	Upload met meerdere threads
+	Chunk size	Blokgrootte
+	Connections	Verbindingen
+	Set env	Omgevingsvariabelen
+	Ciphers	Cijfers
+	Key exchange	Sleuteluitwisseling
+	Macs	MAC's
+	Host key algorithms	Hostsleutelalgoritmen
+	Ssh	SSH
+	Copy is hardlink	Kopiëren als harde koppeling
+	Api password	API-wachtwoord
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	Werkstation
+	Use kerberos	Kerberos gebruiken
+	Hide special share	Speciale shares verbergen
+	Kerberos ccache	Kerberos-cache
+	App token	App-token
+	Root folder slug	Slug van de hoofdmap
+	List page size	Paginagrootte van lijsten
+	Account	Account
+	Env auth	Authenticatie via omgeving
+	Key	Sleutel
+	Sas url	SAS-URL
+	Connection string	Verbindingsreeks
+	Client id	Client-ID
+	Client secret	Clientgeheim
+	Client certificate path	Pad naar clientcertificaat
+	Client certificate password	Wachtwoord van clientcertificaat
+	Client send certificate chain	Certificaatketen meesturen
+	Service principal file	Bestand van service-principal
+	Disable instance discovery	Instantiedetectie uitschakelen
+	Use msi	MSI gebruiken
+	Msi object id	MSI-object-ID
+	Msi client id	MSI-client-ID
+	Msi mi res id	MSI-resource-ID
+	Use emulator	Emulator gebruiken
+	Use az	az gebruiken
+	Share name	Sharenaam
+	Max stream size	Maximale streamgrootte
+	Filename encryption	Versleuteling van bestandsnamen
+	Directory name encryption	Versleuteling van mapnamen
+	Password2	Wachtwoord 2
+	Server side across configs	Serverzijdig over configuraties heen
+	Show mapping	Toewijzing tonen
+	No data encryption	Geen gegevensversleuteling
+	Pass bad blocks	Slechte blokken doorlaten
+	Strict names	Strikte namen
+	Filename encoding	Codering van bestandsnamen
+	Suffix	Achtervoegsel
+	Email	E-mail
+	Master keys	Hoofdsleutels
+	Auth version	Authenticatieversie
+	Base folder uuid	UUID van basismap
+	Access token	Toegangstoken
+	Account id	Account-ID
+	List chunk	Lijstblok
+	Apple id	Apple ID
+	Trust token	Vertrouwenstoken
+	Cookies	Cookies
+	Discard	Verwerpen
+	Protocol	Protocol
+	Secret	Geheim
+	Zone	Zone
+	Connection retries	Verbindingspogingen
+	Upload cutoff	Uploaddrempel
+	Bearer token	Bearer-token
+	Bearer token command	Opdracht voor bearer-token
+	Pacer min sleep	Minimale pauze tussen aanroepen
+	Nextcloud chunk size	Blokgrootte voor Nextcloud
+	Owncloud exclude shares	ownCloud-shares uitsluiten
+	Owncloud exclude mounts	ownCloud-koppelingen uitsluiten
+	Unix socket	Unix-socket
+	Auth redirect	Authenticatie bij omleiding
+	Copy cutoff	Kopieerdrempel
+	Copy concurrency	Gelijktijdigheid bij kopiëren
+	Copy total concurrency	Totale gelijktijdigheid bij kopiëren
+	Use copy blob	Copy Blob gebruiken
+	Use arrow list	Arrow-lijsten gebruiken
+	List parallelism	Parallelle lijsten
+	Access tier	Toegangslaag
+	Archive tier delete	Archieflaag verwijderen
+	Memory pool flush time	Leeginterval van geheugenpool
+	Memory pool use mmap	mmap in geheugenpool
+	Public access	Openbare toegang
+	Directory markers	Mapmarkeringen
+	Hns	HNS
+	No check container	Container niet controleren
+	No head object	Geen HEAD op objecten
+	Delete snapshots	Momentopnamen verwijderen
+	Decompress	Uitpakken
+	Web token	Webtoken
+	Access	Toegang
+	Effective upload time	Effectieve uploadtijd
+	Minimal chunk size	Minimale blokgrootte
+	Maximal summary chunk size	Maximale totale blokgrootte
+	Skip project folders	Projectmappen overslaan
+	Drive id	Schijf-ID
+	Max upload parts	Maximum aantal uploaddelen
+	Test mode	Testmodus
+	Version at	Versie op tijdstip
+	Download url	Download-URL
+	Download auth duration	Duur van downloadautorisatie
+	Lifecycle	Levenscyclus
+	Sse customer algorithm	SSE-klantsleutelalgoritme
+	Sse customer key	SSE-klantsleutel
+	Sse customer key base64	SSE-klantsleutel (Base64)
+	Sse customer key md5	MD5 van SSE-klantsleutel
+	Plex url	Plex-URL
+	Plex username	Plex-gebruikersnaam
+	Plex password	Plex-wachtwoord
+	Plex token	Plex-token
+	Plex insecure	Plex onveilig
+	Info age	Leeftijd van informatie
+	Chunk total size	Totale grootte van blokken
+	Db path	Databasepad
+	Chunk path	Blokpad
+	Db purge	Database leegmaken
+	Chunk clean interval	Opruiminterval van blokken
+	Read retries	Leespogingen
+	Workers	Workers
+	Chunk no memory	Blokken zonder geheugen
+	Rps	Verzoeken per seconde
+	Writes	Schrijfacties
+	Tmp upload path	Tijdelijk uploadpad
+	Tmp wait time	Tijdelijke wachttijd
+	Db wait time	Wachttijd voor database
+	Name format	Naamindeling
+	Start from	Beginnen bij
+	Meta format	Metadata-indeling
+	Hash type	Hashtype
+	Fail hard	Hard falen
+	Transactions	Transacties
+	Upstreams	Upstreams
+	Max age	Maximale leeftijd
+	Auto size	Automatische grootte
+	Namespace	Naamruimte
+	Compartment	Compartment
+	Config file	Configuratiebestand
+	Config profile	Configuratieprofiel
+	Storage tier	Opslaglaag
+	Copy timeout	Time-out bij kopiëren
+	Leave parts on error	Delen bewaren bij fout
+	Attempt resume upload	Upload proberen te hervatten
+	No check bucket	Bucket niet controleren
+	Sse customer key file	Bestand met SSE-klantsleutel
+	Sse customer key sha256	SHA256 van SSE-klantsleutel
+	Sse kms key id	SSE-KMS-sleutel-ID
+	Location constraint	Locatiebeperking
+	Acl	ACL
+	Bucket acl	Bucket-ACL
+	Requester pays	Aanvrager betaalt
+	Server side encryption	Versleuteling aan serverzijde
+	Storage class	Opslagklasse
+	Shared credentials file	Bestand met gedeelde inloggegevens
+	Profile	Profiel
+	Session token	Sessietoken
+	Role arn	Rol-ARN
+	Role session name	Sessienaam van rol
+	Role session duration	Sessieduur van rol
+	Role external id	Externe ID van rol
+	Force path style	Padstijl afdwingen
+	V2 auth	V2-authenticatie
+	Use dual stack	Dual-stack gebruiken
+	Use accelerate endpoint	Versneld eindpunt gebruiken
+	Use arn region	ARN-regio gebruiken
+	List version	Lijstversie
+	List url encode	Lijsten URL-coderen
+	Disable http2	HTTP/2 uitschakelen
+	Use multipart etag	Multipart-ETag gebruiken
+	Use unsigned payload	Niet-ondertekende payload gebruiken
+	Use presigned request	Vooraf ondertekend verzoek gebruiken
+	Use data integrity protections	Bescherming van gegevensintegriteit gebruiken
+	Version deleted	Verwijderde versies
+	Might gzip	Mogelijk gzip
+	Use accept encoding gzip	Accept-Encoding gzip gebruiken
+	No system metadata	Geen systeemmetadata
+	Sts endpoint	STS-eindpunt
+	Use already exists	„Bestaat al” gebruiken
+	Use multipart uploads	Multipart-uploads gebruiken
+	List versions oldest first	Oudste versies eerst
+	Use x id	x-id gebruiken
+	Sign accept encoding	Accept-Encoding ondertekenen
+	Directory bucket	Directory-bucket
+	Sdk log mode	SDK-logmodus
+	Ibm api key	IBM-API-sleutel
+	Ibm resource instance id	ID van IBM-resource-instantie
+	Ibm iam endpoint	IBM IAM-eindpunt
+	Object lock mode	Object Lock-modus
+	Object lock retain until date	Object Lock bewaren tot
+	Object lock legal hold status	Juridische bewaarstatus van Object Lock
+	Bypass governance retention	Governance-bewaring omzeilen
+	Bucket object lock enabled	Object Lock van bucket ingeschakeld
+	Object lock set after upload	Object Lock na upload instellen
+	Object lock supported	Object Lock ondersteund
+	App id	App-ID
+	Private access key	Privétoegangssleutel
+	Refresh token	Vernieuwingstoken
+	Authorization	Autorisatie
+	Authorization expiry	Verloop van autorisatie
+	Root id	Hoofd-ID
+	Deleted id	ID voor verwijderde items
+	Auth	Authenticatie
+	User id	Gebruikers-ID
+	Tenant id	Tenant-ID
+	Tenant domain	Tenantdomein
+	Storage url	Opslag-URL
+	Application credential id	ID van toepassingsreferentie
+	Application credential name	Naam van toepassingsreferentie
+	Application credential secret	Geheim van toepassingsreferentie
+	Endpoint type	Eindpunttype
+	Storage policy	Opslagbeleid
+	Fetch until empty page	Ophalen tot lege pagina
+	Partial page fetch threshold	Drempel voor gedeeltelijke pagina
+	No chunk	Niet opdelen
+	No large objects	Geen grote objecten
+	Use segments container	Segmentcontainer gebruiken
+	Action policy	Beleid voor acties
+	Create policy	Beleid voor aanmaken
+	Search policy	Beleid voor zoeken
+	Cache time	Cacheduur
+	Min free space	Minimale vrije ruimte
+	Mode	Modus
+	Level	Niveau
+	Ram cache limit	Limiet van RAM-cache
+	Auth url	Authenticatie-URL
+	Token url	Token-URL
+	Client credentials	Clientreferenties
+	Impersonate	Imiteren
+	Impersonate admin	Beheerder imiteren
+	Shared files	Gedeelde bestanden
+	Shared folders	Gedeelde mappen
+	Skip shared folders	Gedeelde mappen overslaan
+	Skip unowned folders	Mappen van anderen overslaan
+	Root namespace	Hoofdnaamruimte
+	Export formats	Exportindelingen
+	Skip exports	Exports overslaan
+	Show all exports	Alle exports tonen
+	Batch mode	Batchmodus
+	Batch size	Batchgrootte
+	Batch timeout	Time-out van batch
+	Batch commit timeout	Time-out van batch-commit
+	Read only	Alleen-lezen
+	Read size	Grootte lezen
+	Start year	Beginjaar
+	Include archived	Gearchiveerde meenemen
+	Proxy	Proxy
+	Scope access	Toegangsbereik
+	Scope role	Rolbereik
+	Root prefix	Hoofdvoorvoegsel
+	Disable fetching member count	Aantal leden niet ophalen
+	Mnemonic	Ezelsbruggetje
+	Skip hash validation	Hashvalidatie overslaan
+	Md5 memory limit	Geheugenlimiet voor MD5
+	Trashed only	Alleen prullenbak
+	Upload resume limit	Limiet voor hervatten van upload
+	No versions	Geen versies
+	Speedup enable	Versnelling inschakelen
+	Speedup file patterns	Bestandspatronen voor versnelling
+	Speedup max disk	Max. schijf voor versnelling
+	Speedup max memory	Max. geheugen voor versnelling
+	Check hash	Hash controleren
+	Quirks	Eigenaardigheden
+	Tenant url	Tenant-URL
+	Tenant api version	API-versie van tenant
+	Drive type	Schijftype
+	Access scopes	Toegangsbereiken
+	Disable site permission	Sitemachtiging uitschakelen
+	Expose onenote files	OneNote-bestanden tonen
+	Link scope	Bereik van koppeling
+	Link type	Type koppeling
+	Link password	Wachtwoord van koppeling
+	Av override	Viruswaarschuwing negeren
+	Delta	Delta
+	Metadata permissions	Machtigingen in metadata
+	Hostname	Hostnaam
+	Device id	Apparaat-ID
+	Use trash	Prullenbak gebruiken
+	No media link	Geen mediakoppelingen
+	Hash memory limit	Geheugenlimiet voor hashes
+	Spoof ua	User-Agent vervalsen
+	Upload wait	Wachten na upload
+	App folder	App-map
+	Tpslimit	Verzoeken per seconde
+	Tpslimit burst	Verzoeken achter elkaar
+	List folder limit	Limiet voor maplijsten
+	List folder window	Venster voor maplijsten
+	List folder burst	Maplijsten achter elkaar
+	Box config file	Box-configuratiebestand
+	Config credentials	Configuratiereferenties
+	Box sub type	Box-subtype
+	Commit retries	Commit-pogingen
+	Owned by	Eigendom van
+	Scope	Bereik
+	Service account file	Bestand van serviceaccount
+	Service account credentials	Referenties van serviceaccount
+	Team drive	Teamschijf
+	Auth owner only	Alleen eigen bestanden
+	Copy shortcut content	Inhoud van snelkoppelingen kopiëren
+	Skip gdocs	Google Docs overslaan
+	Show all gdocs	Alle Google Docs tonen
+	Skip checksum gphotos	Controlesom van Google Foto's overslaan
+	Shared with me	Gedeeld met mij
+	Starred only	Alleen met ster
+	Formats	Indelingen
+	Import formats	Importindelingen
+	Allow import name change	Naamwijziging bij import toestaan
+	Use created date	Aanmaakdatum gebruiken
+	Use shared date	Deeldatum gebruiken
+	Alternate export	Alternatieve export
+	Acknowledge abuse	Misbruikwaarschuwing bevestigen
+	Keep revision forever	Revisie altijd bewaren
+	Size as quota	Grootte als quotum
+	V2 download min size	Min. grootte voor V2-download
+	Pacer burst	Verzoeken achter elkaar
+	Stop on upload limit	Stoppen bij uploadlimiet
+	Stop on download limit	Stoppen bij downloadlimiet
+	Skip shortcuts	Snelkoppelingen overslaan
+	Skip dangling shortcuts	Verweesde snelkoppelingen overslaan
+	Resource key	Resourcesleutel
+	Fast list bug fix	Correctie voor snelle lijsten
+	Metadata owner	Eigenaar in metadata
+	Metadata labels	Labels in metadata
+	Metadata enforce expansive access	Uitgebreide toegangsregels afdwingen
+	Project number	Projectnummer
+	User project	Gebruikersproject
+	Anonymous	Anoniem
+	Object acl	Object-ACL
+	Bucket policy only	Alleen bucketbeleid
+	Remote or path to alias.	Remote of pad waarnaar de alias verwijst.
+	Description of the remote.	Beschrijving van de remote.
+	Hadoop name nodes and ports.	Hadoop-NameNodes en poorten.
+	Hadoop user name.	Hadoop-gebruikersnaam.
+	Kerberos service principal name for the namenode.	Kerberos-service-principalnaam voor de NameNode.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Kerberos-beveiliging van gegevensoverdracht: authentication|integrity|privacy.
+	The encoding for the backend.	De codering voor de backend.
+	Disable UNC (long path names) conversion on Windows.	UNC-conversie (lange padnamen) op Windows uitschakelen.
+	Follow symlinks and copy the pointed to item.	Symbolische koppelingen volgen en het doel kopiëren.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Symbolische koppelingen omzetten in gewone bestanden met de extensie „.rclonelink” en terug (lokale backend).
+	Don't warn about skipped symlinks.	Niet waarschuwen voor overgeslagen symbolische koppelingen.
+	Don't warn about skipped pipes, sockets and device objects.	Niet waarschuwen voor overgeslagen pipes, sockets en apparaten.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Aannemen dat de Stat-grootte van koppelingen nul is (en ze in plaats daarvan lezen) (verouderd).
+	Apply unicode NFC normalization to paths and filenames.	Unicode-NFC-normalisatie toepassen op paden en bestandsnamen.
+	Don't check to see if the files change during upload.	Niet controleren of bestanden tijdens de upload veranderen.
+	Don't cross filesystem boundaries (unix/macOS only).	Geen grenzen van bestandssystemen overschrijden (alleen Unix/macOS).
+	Force the filesystem to report itself as case sensitive.	Het bestandssysteem dwingen zich als hoofdlettergevoelig te melden.
+	Force the filesystem to report itself as case insensitive.	Het bestandssysteem dwingen zich als niet hoofdlettergevoelig te melden.
+	Disable reflink cloning for server-side copies.	Reflink-klonen uitschakelen bij kopieën aan serverzijde.
+	Disable preallocation of disk space for transferred files.	Vooraf toewijzen van schijfruimte voor overgedragen bestanden uitschakelen.
+	Disable sparse files for multi-thread downloads.	Sparse-bestanden uitschakelen bij downloads met meerdere threads.
+	Disable setting modtime.	Instellen van de wijzigingstijd uitschakelen.
+	Restore the setuid, setgid and sticky bits from metadata.	De bits setuid, setgid en sticky herstellen uit de metadata.
+	Make out-of-space errors fatal during transfers.	Fouten door te weinig ruimte tijdens overdrachten fataal maken.
+	Set what kind of time is returned.	Instellen welk soort tijd wordt teruggegeven.
+	Comma separated list of supported checksum types.	Kommagescheiden lijst van ondersteunde controlesomtypen.
+	Choose an authentication method.	Kies een authenticatiemethode.
+	Access grant.	Toegangsverlening.
+	Satellite address.	Satellietadres.
+	API key.	API-sleutel.
+	Encryption passphrase.	Wachtzin voor versleuteling.
+	Cloudinary Environment Name	Naam van de Cloudinary-omgeving
+	Cloudinary API Key	Cloudinary-API-sleutel
+	Cloudinary API Secret	Cloudinary-API-geheim
+	Specify the API endpoint for environments out of the US	Geef het API-eindpunt op voor omgevingen buiten de VS
+	Upload Preset to select asset manipulation on upload	Uploadvoorinstelling die bepaalt hoe bestanden bij het uploaden worden bewerkt
+	Wait N seconds for eventual consistency of the databases that support the backend operation	N seconden wachten op uiteindelijke consistentie van de databases achter de backendbewerking
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary behandelt mediaformaten als bestandskenmerk en haalt ze uit de naam, anders dan de meeste bestandssystemen
+	Cloudinary supported media extensions	Media-extensies die Cloudinary ondersteunt
+	The DOI or the doi.org URL.	De DOI of de doi.org-URL.
+	DOI provider.	DOI-aanbieder.
+	The URL of the DOI resolver API to use.	De URL van de DOI-resolver-API die wordt gebruikt.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	Uw API-sleutel; haal die op via https://dosya.dev/profile onder „API keys”.
+	Your workspace ID.	Uw werkruimte-ID.
+	API base URL.	Basis-URL van de API.
+	Concurrency for multipart uploads.	Gelijktijdigheid bij multipart-uploads.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	Uw API-sleutel; haal die op via https://1fichier.com/console/params.pl.
+	If you want to download a shared folder, add this parameter.	Voeg deze parameter toe om een gedeelde map te downloaden.
+	If you want to download a shared file that is password protected, add this parameter.	Voeg deze parameter toe om een met wachtwoord beveiligd gedeeld bestand te downloaden.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Voeg deze parameter toe om de bestanden in een met wachtwoord beveiligde gedeelde map weer te geven.
+	Set if you wish to use CDN download links.	Inschakelen om CDN-downloadkoppelingen te gebruiken.
+	URL of the Enterprise File Fabric to connect to.	URL van de Enterprise File Fabric waarmee wordt verbonden.
+	ID of the root folder.	ID van de hoofdmap.
+	Permanent Authentication Token.	Permanent authenticatietoken.
+	Session Token.	Sessietoken.
+	Token expiry time.	Verlooptijd van het token.
+	Version read from the file fabric.	Versie gelezen uit de File Fabric.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Uw subdomein (bijv. mysite) of eigen domein (bijv. myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	De gebruikersnaam voor aanmelden bij Files.com.
+	The password used to authenticate with Files.com.	Het wachtwoord voor aanmelden bij Files.com.
+	The API key used to authenticate with Files.com.	De API-sleutel voor aanmelden bij Files.com.
+	FTP host to connect to.	FTP-host waarmee wordt verbonden.
+	FTP username.	FTP-gebruikersnaam.
+	FTP port number.	FTP-poortnummer.
+	FTP password.	FTP-wachtwoord.
+	Use Implicit FTPS (FTP over TLS).	Impliciete FTPS gebruiken (FTP via TLS).
+	Use Explicit FTPS (FTP over TLS).	Expliciete FTPS gebruiken (FTP via TLS).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	Maximum aantal gelijktijdige FTP-verbindingen, 0 voor onbeperkt.
+	Do not verify the TLS certificate of the server.	Het TLS-certificaat van de server niet controleren.
+	Disable using EPSV even if server advertises support.	EPSV niet gebruiken, ook al biedt de server het aan.
+	Disable using MLSD even if server advertises support.	MLSD niet gebruiken, ook al biedt de server het aan.
+	Disable using UTF-8 even if server advertises support.	UTF-8 niet gebruiken, ook al biedt de server het aan.
+	Use MDTM to set modification time (VsFtpd quirk)	MDTM gebruiken om de wijzigingstijd in te stellen (eigenaardigheid van VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	LIST -a gebruiken om verborgen bestanden en mappen weer te geven. Daarmee wordt MLSD niet meer gebruikt.
+	Max time before closing idle connections.	Maximale tijd voordat inactieve verbindingen worden gesloten.
+	Maximum time to wait for a response to close.	Maximale wachttijd op een antwoord bij het sluiten.
+	Size of TLS session cache for all control and data connections.	Grootte van de TLS-sessiecache voor alle besturings- en gegevensverbindingen.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	TLS 1.3 uitschakelen (oplossing voor FTP-servers met gebrekkige TLS)
+	Allow insecure TLS ciphers	Onveilige TLS-cijfers toestaan
+	Maximum time to wait for data connection closing status.	Maximale wachttijd op de status bij het sluiten van de gegevensverbinding.
+	Allow asking for FTP password when needed.	Om het FTP-wachtwoord vragen wanneer dat nodig is.
+	Socks 5 proxy host.	Host van de SOCKS5-proxy.
+	URL for HTTP CONNECT proxy	URL van een HTTP CONNECT-proxy
+	Don't check the upload is OK	Niet controleren of de upload goed is gegaan
+	URL of HTTP host to connect to.	URL van de HTTP-host waarmee wordt verbonden.
+	Set HTTP headers for all transactions.	HTTP-headers instellen voor alle verzoeken.
+	Set this if the site doesn't end directories with /.	Inschakelen als de site mappen niet met / afsluit.
+	Don't use HEAD requests.	Geen HEAD-verzoeken gebruiken.
+	Set the reported file size for --http-no-head.	De opgegeven bestandsgrootte instellen voor --http-no-head.
+	Set a default modification time for --http-no-head.	Een standaardwijzigingstijd instellen voor --http-no-head.
+	Do not escape URL metacharacters in path names.	URL-metatekens in padnamen niet escapen.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Uw ImageKit.io-URL-eindpunt vindt u in uw [dashboard](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Uw openbare ImageKit.io-sleutel vindt u in uw [dashboard](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Uw ImageKit.io-privésleutel vindt u in uw [dashboard](https://imagekit.io/dashboard/developer/api-keys)
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Als u `Restrict unsigned image URLs` in de dashboardinstellingen hebt ingesteld, zet dit dan op true.
+	Include old versions in directory listings.	Oude versies meenemen in maplijsten.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Tags voor de geüploade bestanden, bijv. „tag1,tag2”.
+	IAS3 Access Key.	IAS3-toegangssleutel.
+	IAS3 Secret Key (password).	IAS3-geheime sleutel (wachtwoord).
+	IAS3 Endpoint.	IAS3-eindpunt.
+	Host of InternetArchive Frontend.	Host van de InternetArchive-frontend.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	Metadata voor het IA-item; anders dan de metadata per bestand die u met --metadata-set instelt.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	Of afleiding van het IA-item wordt gestart. Bij false leidt IA het item na de upload niet af.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	De server niet laten controleren tegen de MD5-controlesom die rclone berekent.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Time-out voor het wachten op verwerking door de server (met name archive en book_op).
+	Choose your storage provider.	Kies uw opslagaanbieder.
+	The Koofr API endpoint to use.	Het Koofr-API-eindpunt dat wordt gebruikt.
+	Mount ID of the mount to use.	Koppelpunt-ID van het koppelpunt dat wordt gebruikt.
+	Does the backend support setting modification time.	Of de backend het instellen van de wijzigingstijd ondersteunt.
+	Your user name.	Uw gebruikersnaam.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	Uw wachtwoord voor rclone; maak er een aan via https://app.koofr.net/app/admin/preferences/password.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	Uw wachtwoord voor rclone; maak er een aan via https://storage.rcs-rds.ro/app/admin/preferences/password.
+	Your password for rclone (generate one at your service's settings page).	Uw wachtwoord voor rclone (maak er een aan op de instellingenpagina van uw dienst).
+	User name.	Gebruikersnaam.
+	Password.	Wachtwoord.
+	The 2FA code of your MEGA account if the account is set up with one	De 2FA-code van uw MEGA-account, als het account er een gebruikt
+	Session (internal use only)	Sessie (alleen intern gebruik)
+	Master key (internal use only)	Hoofdsleutel (alleen intern gebruik)
+	Output more debug from Mega.	Meer foutopsporingsuitvoer van Mega.
+	Delete files permanently rather than putting them into the trash.	Bestanden definitief verwijderen in plaats van ze naar de prullenbak te verplaatsen.
+	Use HTTPS for transfers.	HTTPS gebruiken voor overdrachten.
+	API key for your pixeldrain account.	API-sleutel van uw pixeldrain-account.
+	Root of the filesystem to use.	Hoofdmap van het bestandssysteem dat wordt gebruikt.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Het API-eindpunt waarmee wordt verbonden. In de overgrote meerderheid van de gevallen kunt u dit leeg
+	The username of your proton account	De gebruikersnaam van uw Proton-account
+	The password of your proton account.	Het wachtwoord van uw Proton-account.
+	The mailbox password of your two-password proton account.	Het mailboxwachtwoord van uw Proton-account met twee wachtwoorden.
+	The 2FA code	De 2FA-code
+	The OTP secret key	De OTP-geheime sleutel
+	Client uid key (internal use only)	Client-UID-sleutel (alleen intern gebruik)
+	Client access token key (internal use only)	Sleutel van client-toegangstoken (alleen intern gebruik)
+	Client refresh token key (internal use only)	Sleutel van client-vernieuwingstoken (alleen intern gebruik)
+	Client salted key pass key (internal use only)	Gezouten sleutelwachtwoord van client (alleen intern gebruik)
+	Return the file size before encryption	De bestandsgrootte vóór versleuteling teruggeven
+	The app version string 	De versietekenreeks van de app
+	Create a new revision when filename conflict is detected	Een nieuwe revisie maken bij een conflict in bestandsnamen
+	Caches the files and folders metadata to reduce API calls	Metadata van bestanden en mappen cachen om API-aanroepen te beperken
+	URL of seafile host to connect to.	URL van de Seafile-host waarmee wordt verbonden.
+	User name (usually email address).	Gebruikersnaam (meestal het e-mailadres).
+	Two-factor authentication ('true' if the account has 2FA enabled).	Tweestapsverificatie („true” als het account 2FA gebruikt).
+	Name of the library.	Naam van de bibliotheek.
+	Library password (for encrypted libraries only).	Bibliotheekwachtwoord (alleen voor versleutelde bibliotheken).
+	Should rclone create a library if it doesn't exist.	Of rclone de bibliotheek moet aanmaken als die niet bestaat.
+	Authentication token.	Authenticatietoken.
+	SSH host to connect to.	SSH-host waarmee wordt verbonden.
+	SSH username.	SSH-gebruikersnaam.
+	SSH port number.	SSH-poortnummer.
+	SSH password, leave blank to use ssh-agent.	SSH-wachtwoord; leeg laten om ssh-agent te gebruiken.
+	Raw PEM-encoded private key.	Privésleutel in PEM-indeling, ongewijzigd.
+	Path to PEM-encoded private key file.	Pad naar het bestand met de privésleutel in PEM-indeling.
+	The passphrase to decrypt the PEM-encoded private key file.	De wachtzin om het PEM-bestand met de privésleutel te ontsleutelen.
+	SSH public certificate for public certificate based authentication.	Openbaar SSH-certificaat voor authenticatie op basis van certificaten.
+	Optional path to public key file.	Optioneel pad naar het bestand met de openbare sleutel.
+	Optional path to known_hosts file.	Optioneel pad naar het known_hosts-bestand.
+	Pin the server host key on first connection (Trust On First Use).	De hostsleutel van de server vastzetten bij de eerste verbinding (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Vastgezette hostsleutels van deze remote, waarmee de server wordt gecontroleerd.
+	When set forces the usage of the ssh-agent.	Indien ingesteld wordt ssh-agent verplicht gebruikt.
+	Enable the use of insecure ciphers and key exchange methods.	Onveilige cijfers en methoden voor sleuteluitwisseling toestaan.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Geen SSH-opdrachten uitvoeren om te bepalen of hashes van bestanden op de server beschikbaar zijn.
+	Allow asking for SFTP password when needed.	Om het SFTP-wachtwoord vragen wanneer dat nodig is.
+	Override path used by SSH shell commands.	Het pad overschrijven dat SSH-shellopdrachten gebruiken.
+	Set the modified time on the remote if set.	Indien ingesteld de wijzigingstijd op de remote instellen.
+	The type of SSH shell on remote server, if any.	Het type SSH-shell op de server, als die er is.
+	The command used to read MD5 hashes.	De opdracht om MD5-hashes te lezen.
+	The command used to read SHA-1 hashes.	De opdracht om SHA-1-hashes te lezen.
+	The command used to read CRC-32 hashes.	De opdracht om CRC-32-hashes te lezen.
+	The command used to read SHA-256 hashes.	De opdracht om SHA-256-hashes te lezen.
+	The command used to read BLAKE3 hashes.	De opdracht om BLAKE3-hashes te lezen.
+	The command used to read XXH3 hashes.	De opdracht om XXH3-hashes te lezen.
+	The command used to read XXH128 hashes.	De opdracht om XXH128-hashes te lezen.
+	Set to skip any symlinks and any other non regular files.	Inschakelen om symbolische koppelingen en andere niet-gewone bestanden over te slaan.
+	Specifies the SSH2 subsystem on the remote host.	Geeft het SSH2-subsysteem op de externe host op.
+	Specifies the path or command to run a sftp server on the remote host.	Geeft het pad of de opdracht op waarmee een SFTP-server op de externe host start.
+	If set use fstat instead of stat.	Indien ingesteld fstat gebruiken in plaats van stat.
+	If set don't use concurrent reads.	Indien ingesteld niet gelijktijdig lezen.
+	If set don't use concurrent writes.	Indien ingesteld niet gelijktijdig schrijven.
+	Set this to use multi-thread (multi-connection) uploads.	Inschakelen om met meerdere threads (meerdere verbindingen) te uploaden.
+	Upload and download chunk size.	Blokgrootte voor uploads en downloads.
+	The maximum number of outstanding requests for one file	Het maximum aantal openstaande verzoeken voor één bestand
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	Maximum aantal gelijktijdige SFTP-verbindingen, 0 voor onbeperkt.
+	Environment variables to pass to sftp and commands	Omgevingsvariabelen die aan sftp en opdrachten worden doorgegeven
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Door spaties gescheiden lijst van cijfers voor sessieversleuteling, op volgorde van voorkeur.
+	Space separated list of key exchange algorithms, ordered by preference.	Door spaties gescheiden lijst van algoritmen voor sleuteluitwisseling, op volgorde van voorkeur.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	Door spaties gescheiden lijst van MAC-algoritmen (berichtauthenticatiecode), op volgorde van voorkeur.
+	Space separated list of host key algorithms, ordered by preference.	Door spaties gescheiden lijst van hostsleutelalgoritmen, op volgorde van voorkeur.
+	Path and arguments to external ssh binary.	Pad en argumenten van het externe ssh-programma.
+	Set to enable server side copies using hardlinks.	Inschakelen voor kopieën aan serverzijde via harde koppelingen.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL van de Sia-daemon-API, zoals http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Wachtwoord van de Sia-daemon-API.
+	Siad User Agent	Siad-User-Agent
+	SMB server hostname to connect to.	Hostnaam van de SMB-server waarmee wordt verbonden.
+	SMB username.	SMB-gebruikersnaam.
+	SMB port number.	SMB-poortnummer.
+	SMB password.	SMB-wachtwoord.
+	Domain name for NTLM authentication.	Domeinnaam voor NTLM-authenticatie.
+	Service principal name.	Service-principalnaam.
+	Workstation name sent in NTLM authentication.	Werkstationnaam die bij NTLM-authenticatie wordt meegestuurd.
+	Use Kerberos authentication.	Kerberos-authenticatie gebruiken.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Speciale shares (bijv. print$) verbergen waartoe gebruikers geen toegang horen te hebben.
+	Whether the server is configured to be case-insensitive.	Of de server is ingesteld als niet hoofdlettergevoelig.
+	Path to the Kerberos credential cache (krb5cc).	Pad naar de Kerberos-referentiecache (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Het toepassingstoken dat de app identificeert. Een API-sleutel van de app staat in de API
+	The username of the principal to operate as.	De gebruikersnaam van de principal waaronder wordt gewerkt.
+	The password for the user.	Het wachtwoord van de gebruiker.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Indien ingesteld gebruikt rclone deze map als hoofdmap voor alle bewerkingen. Bijvoorbeeld,
+	The size of a single page for list commands. 1-500	De grootte van één pagina bij lijstopdrachten. 1-500
+	Azure Storage Account Name.	Naam van het Azure-opslagaccount.
+	Read credentials from runtime (environment variables, CLI or MSI).	Referenties tijdens uitvoering lezen (omgevingsvariabelen, CLI of MSI).
+	Storage Account Shared Key.	Gedeelde sleutel van het opslagaccount.
+	SAS URL for container level access only.	SAS-URL voor toegang op containerniveau.
+	Storage Connection String.	Verbindingsreeks van de opslag.
+	ID of the service principal's tenant. Also called its directory ID.	ID van de tenant van de service-principal, ook wel de directory-ID.
+	The ID of the client in use.	De ID van de gebruikte client.
+	One of the service principal's client secrets	Een van de clientgeheimen van de service-principal
+	Path to a PEM or PKCS12 certificate file including the private key.	Pad naar een PEM- of PKCS12-certificaatbestand met de privésleutel.
+	Password for the certificate file (optional).	Wachtwoord van het certificaatbestand (optioneel).
+	Send the certificate chain when using certificate auth.	De certificaatketen meesturen bij authenticatie met een certificaat.
+	User name (usually an email address)	Gebruikersnaam (meestal een e-mailadres)
+	The user's password	Het wachtwoord van de gebruiker
+	Path to file containing credentials for use with a service principal.	Pad naar het bestand met de referenties van een service-principal.
+	Skip requesting Microsoft Entra instance metadata	Het opvragen van instantiemetadata van Microsoft Entra overslaan
+	Use a managed service identity to authenticate (only works in Azure).	Aanmelden met een beheerde service-identiteit (werkt alleen in Azure).
+	Object ID of the user-assigned MSI to use, if any.	Object-ID van de door de gebruiker toegewezen MSI, indien gebruikt.
+	Azure resource ID of the user-assigned MSI to use, if any.	Azure-resource-ID van de door de gebruiker toegewezen MSI, indien gebruikt.
+	Uses local storage emulator if provided as 'true'.	Gebruikt de lokale opslagemulator als „true” is opgegeven.
+	Use Azure CLI tool az for authentication	Het Azure CLI-programma az gebruiken voor authenticatie
+	Endpoint for the service.	Eindpunt van de dienst.
+	Azure Files Share Name.	Sharenaam van Azure Files.
+	Upload chunk size.	Blokgrootte voor uploads.
+	Max size for streamed files.	Maximale grootte van gestreamde bestanden.
+	Remote to encrypt/decrypt.	Remote die wordt versleuteld en ontsleuteld.
+	How to encrypt the filenames.	Hoe bestandsnamen worden versleuteld.
+	Option to either encrypt directory names or leave them intact.	Mapnamen versleutelen of ongewijzigd laten.
+	Password or pass phrase for encryption.	Wachtwoord of wachtzin voor versleuteling.
+	Password or pass phrase for salt.	Wachtwoord of wachtzin voor de salt.
+	Deprecated: use --server-side-across-configs instead.	Verouderd: gebruik in plaats daarvan --server-side-across-configs.
+	For all files listed show how the names encrypt.	Voor alle weergegeven bestanden tonen hoe de namen worden versleuteld.
+	Option to either encrypt file data or leave it unencrypted.	Bestandsgegevens versleutelen of onversleuteld laten.
+	If set this will pass bad blocks through as all 0.	Indien ingesteld worden slechte blokken als nullen doorgegeven.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Indien ingesteld geeft crypt een fout bij een bestandsnaam die niet te ontsleutelen is.
+	How to encode the encrypted filename to text string.	Hoe de versleutelde bestandsnaam als tekst wordt gecodeerd.
+	If this is set it will override the default suffix of ".bin".	Indien ingesteld vervangt dit het standaardachtervoegsel „.bin”.
+	Email of your Filen account	E-mail van uw Filen-account
+	Password of your Filen account	Wachtwoord van uw Filen-account
+	API Key for your Filen account	API-sleutel van uw Filen-account
+	Concurrency for chunked uploads.	Gelijktijdigheid bij opgedeelde uploads.
+	Master Keys (internal use only)	Hoofdsleutels (alleen intern gebruik)
+	Private RSA Key (internal use only)	Privé-RSA-sleutel (alleen intern gebruik)
+	Public RSA Key (internal use only)	Openbare RSA-sleutel (alleen intern gebruik)
+	Authentication Version (internal use only)	Authenticatieversie (alleen intern gebruik)
+	UUID of Account Root Directory (internal use only)	UUID van de hoofdmap van het account (alleen intern gebruik)
+	API Access token	API-toegangstoken
+	ID of the root folder	ID van de hoofdmap
+	Account ID	Account-ID
+	Number of items to list in each call	Aantal items per lijstaanroep
+	iCloud service to use.	iCloud-dienst die wordt gebruikt.
+	Apple ID.	Apple ID.
+	Trust token for session authentication.	Vertrouwenstoken voor sessie-authenticatie.
+	Session cookies.	Sessiecookies.
+	Client ID for iCloud API access.	Client-ID voor toegang tot de iCloud-API.
+	If set all writes will be discarded and reads will return an error	Indien ingesteld worden alle schrijfacties verworpen en geven leesacties een fout
+	Select between HTTP or HTTPS protocol.	Kiezen tussen HTTP en HTTPS.
+	Domain+path of NetStorage host to connect to.	Domein en pad van de NetStorage-host waarmee wordt verbonden.
+	Set the NetStorage account name	De naam van het NetStorage-account instellen
+	Set the NetStorage account secret/G2O key for authentication.	Het geheim of de G2O-sleutel van het NetStorage-account voor authenticatie instellen.
+	Get QingStor credentials from runtime.	QingStor-referenties tijdens uitvoering ophalen.
+	QingStor Access Key ID.	QingStor-toegangssleutel-ID.
+	QingStor Secret Access Key (password).	Geheime QingStor-toegangssleutel (wachtwoord).
+	Enter an endpoint URL to connection QingStor API.	Voer een eindpunt-URL in voor verbinding met de QingStor-API.
+	Zone to connect to.	Zone waarmee wordt verbonden.
+	Number of connection retries.	Aantal verbindingspogingen.
+	Cutoff for switching to chunked upload.	Drempel waarboven in blokken wordt geüpload.
+	Chunk size to use for uploading.	Blokgrootte voor uploads.
+	URL of http host to connect to.	URL van de HTTP-host waarmee wordt verbonden.
+	Name of the WebDAV site/service/software you are using.	Naam van de WebDAV-site, -dienst of -software die u gebruikt.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Bearer-token in plaats van gebruiker/wachtwoord (bijv. een Macaroon).
+	Command to run to get a bearer token.	Opdracht die een bearer-token oplevert.
+	Minimum time to sleep between API calls.	Minimale pauze tussen API-aanroepen.
+	Nextcloud upload chunk size.	Blokgrootte voor uploads naar Nextcloud.
+	Exclude ownCloud shares	ownCloud-shares uitsluiten
+	Exclude ownCloud mounted storages	Gekoppelde ownCloud-opslag uitsluiten
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Pad naar een Unix-domeinsocket om via te verbinden, in plaats van direct een TCP-verbinding te openen
+	Preserve authentication on redirect.	Authenticatie behouden bij omleiding.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Drempel waarboven in blokken wordt geüpload (<= 256 MiB) (verouderd).
+	Cutoff for switching to multipart copy.	Drempel waarboven in delen wordt gekopieerd.
+	Concurrency for multipart copy.	Gelijktijdigheid bij multipart-kopiëren.
+	Global concurrency limit for multipart copy chunks.	Globale limiet voor gelijktijdige blokken bij multipart-kopiëren.
+	Whether to use the Copy Blob API when copying to the same storage account.	Of de Copy Blob-API wordt gebruikt bij kopiëren binnen hetzelfde opslagaccount.
+	Size of blob list.	Grootte van de bloblijst.
+	Use the Apache Arrow listing format.	De lijstindeling Apache Arrow gebruiken.
+	Number of parallel shards to list a directory with.	Aantal parallelle delen waarmee een map wordt weergegeven.
+	Access tier of blob: hot, cool, cold or archive.	Toegangslaag van de blob: hot, cool, cold of archive.
+	Delete archive tier blobs before overwriting.	Blobs in de archieflaag verwijderen voordat ze worden overschreven.
+	Don't store MD5 checksum with object metadata.	Geen MD5-controlesom opslaan in de objectmetadata.
+	How often internal memory buffer pools will be flushed. (no longer used)	Hoe vaak interne geheugenbuffers worden geleegd. (niet meer gebruikt)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	Of mmap-buffers in de interne geheugenpool worden gebruikt. (niet meer gebruikt)
+	Public access level of a container: blob or container.	Niveau van openbare toegang tot een container: blob of container.
+	Upload an empty object with a trailing slash when a new directory is created	Een leeg object met afsluitende schuine streep uploaden wanneer een nieuwe map wordt gemaakt
+	Set if the storage account has a hierarchical namespace.	Inschakelen als het opslagaccount een hiërarchische naamruimte heeft.
+	If set, don't attempt to check the container exists or create it.	Indien ingesteld niet controleren of de container bestaat en hem niet aanmaken.
+	If set, do not do HEAD before GET when getting objects.	Indien ingesteld geen HEAD vóór GET bij het ophalen van objecten.
+	Set to specify how to deal with snapshots on blob deletion.	Instellen hoe met momentopnamen wordt omgegaan bij het verwijderen van een blob.
+	If set this will decompress gzip encoded objects.	Indien ingesteld worden gzip-gecodeerde objecten uitgepakt.
+	Concurrency for multipart uploads and copies.	Gelijktijdigheid bij multipart-uploads en -kopieën.
+	Your FileLu Rclone key from My Account	Uw FileLu-sleutel voor rclone uit „My Account”
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Drempel waarboven in blokken wordt geüpload. Grotere bestanden worden geüpload in blokken van chunk_size.
+	Chunk size to use for uploading. Used for multipart uploads.	Blokgrootte voor uploads. Gebruikt voor multipart-uploads.
+	Token from https://www.linkbox.to/admin/account	Token van https://www.linkbox.to/admin/account
+	Email for login	E-mail voor aanmelden
+	Password for login	Wachtwoord voor aanmelden
+	Web API login token - set automatically.	Aanmeldtoken van de web-API, wordt automatisch ingesteld.
+	Username.	Gebruikersnaam.
+	Files will be uploaded in chunks this size.	Bestanden worden geüpload in blokken van deze grootte.
+	Files and folders will be uploaded with this access permission (default private)	Bestanden en mappen worden geüpload met deze toegangsmachtiging (standaard privé)
+	API key for accessing Quatrix account	API-sleutel voor toegang tot het Quatrix-account
+	Host name of Quatrix account	Hostnaam van het Quatrix-account
+	Wanted upload time for one chunk	Gewenste uploadtijd voor één blok
+	The minimal size for one chunk	De minimale grootte van één blok
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	De maximale totale grootte van alle blokken. Mag niet kleiner zijn dan 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	Bestanden definitief verwijderen in plaats van ze naar de prullenbak te verplaatsen
+	Skip project folders in operations	Projectmappen overslaan bij bewerkingen
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	De ID van uw schijf, te zien in de schijfinstellingen. Per schijf is een eigen rclone-configuratie nodig.
+	An API key for your account.	Een API-sleutel voor uw account.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Gelijktijdigheid bij multipart-uploads en -kopieën: het aantal blokken van hetzelfde bestand dat tegelijk wordt overgedragen.
+	Maximum amount of parts in a multipart upload.	Maximum aantal delen in een multipart-upload.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	JWT-token voor Shade FS-bewerkingen. Niet instellen: rclone stelt het automatisch in
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	Verlooptijd van het JWT-token. Niet instellen: rclone stelt dit automatisch in
+	Account ID or Application Key ID.	Account-ID of ID van de toepassingssleutel.
+	Application Key.	Toepassingssleutel.
+	A flag string for X-Bz-Test-Mode header for debugging.	Een vlaggentekenreeks voor de header X-Bz-Test-Mode, voor foutopsporing.
+	Show file versions as they were at the specified time.	Bestandsversies tonen zoals ze waren op het opgegeven tijdstip.
+	Permanently delete files on remote removal, otherwise hide files.	Bestanden bij verwijderen van de remote definitief wissen, anders verbergen.
+	Disable checksums for large (> upload cutoff) files.	Controlesommen uitschakelen voor grote bestanden (> uploaddrempel).
+	Custom endpoint for downloads.	Eigen eindpunt voor downloads.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Tijd tot het autorisatietoken van openbare koppelingen verloopt, in s of met achtervoegsel ms|s|m|h|d.
+	Set the number of days deleted files should be kept when creating a bucket.	Het aantal dagen instellen dat verwijderde bestanden bewaard blijven bij het aanmaken van een bucket.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	Bij SSE-C het versleutelingsalgoritme aan serverzijde waarmee dit object in B2 wordt opgeslagen.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	Voor SSE-C kunt u de geheime sleutel als UTF-8-compatibele tekenreeks opgeven om uw gegevens te versleutelen en ontsleutelen
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	Voor SSE-C kunt u de geheime sleutel in Base64-indeling opgeven om uw gegevens te versleutelen en ontsleutelen
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	Bij SSE-C kunt u de MD5-controlesom van de geheime sleutel opgeven (optioneel).
+	Remote to cache.	Remote die wordt gecachet.
+	The URL of the Plex server.	De URL van de Plex-server.
+	The username of the Plex user.	De gebruikersnaam van de Plex-gebruiker.
+	The password of the Plex user.	Het wachtwoord van de Plex-gebruiker.
+	The plex token for authentication - auto set normally.	Het Plex-token voor authenticatie, meestal automatisch ingesteld.
+	Skip all certificate verification when connecting to the Plex server.	Alle certificaatcontroles overslaan bij verbinding met de Plex-server.
+	The size of a chunk (partial file data).	De grootte van een blok (deel van de bestandsgegevens).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Hoe lang informatie over de bestandsstructuur (maplijsten, groottes, tijden enz.) in de cache blijft.
+	The total size that the chunks can take up on the local disk.	De totale grootte die de blokken op de lokale schijf mogen innemen.
+	Directory to store file structure metadata DB.	Map voor de database met metadata van de bestandsstructuur.
+	Directory to cache chunk files.	Map voor gecachete blokbestanden.
+	Clear all the cached data for this remote on start.	Bij het starten alle gecachete gegevens van deze remote wissen.
+	How often should the cache perform cleanups of the chunk storage.	Hoe vaak de cache de blokopslag opruimt.
+	How many times to retry a read from a cache storage.	Hoe vaak een leesactie uit de cache opnieuw wordt geprobeerd.
+	How many workers should run in parallel to download chunks.	Hoeveel workers tegelijk blokken downloaden.
+	Disable the in-memory cache for storing chunks during streaming.	De geheugencache voor blokken tijdens streamen uitschakelen.
+	Limits the number of requests per second to the source FS (-1 to disable).	Beperkt het aantal verzoeken per seconde naar het bronbestandssysteem (-1 om uit te schakelen).
+	Cache file data on writes through the FS.	Bestandsgegevens cachen bij schrijven via het bestandssysteem.
+	Directory to keep temporary files until they are uploaded.	Map voor tijdelijke bestanden tot ze zijn geüpload.
+	How long should files be stored in local cache before being uploaded.	Hoe lang bestanden in de lokale cache blijven voordat ze worden geüpload.
+	How long to wait for the DB to be available - 0 is unlimited.	Hoe lang op beschikbaarheid van de database wordt gewacht; 0 is onbeperkt.
+	Remote to chunk/unchunk.	Remote waarvan bestanden worden opgedeeld en samengevoegd.
+	Files larger than chunk size will be split in chunks.	Bestanden groter dan de blokgrootte worden in blokken opgedeeld.
+	String format of chunk file names.	Indeling van de namen van blokbestanden.
+	Minimum valid chunk number. Usually 0 or 1.	Kleinste geldige bloknummer, meestal 0 of 1.
+	Format of the metadata object or "none".	Indeling van het metadata-object of „none”.
+	Choose how chunker handles hash sums.	Kies hoe chunker met hashsommen omgaat.
+	Choose how chunker should handle files with missing or invalid chunks.	Kies hoe chunker omgaat met bestanden met ontbrekende of ongeldige blokken.
+	Choose how chunker should handle temporary files during transactions.	Kies hoe chunker tijdens transacties met tijdelijke bestanden omgaat.
+	Upstreams for combining	Upstreams die worden gecombineerd
+	Remote to cache checksums for (e.g. myRemote:path).	Remote waarvoor controlesommen worden gecachet (bijv. myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Maximale tijd dat controlesommen in de cache blijven (0 = geen cache, off = voor altijd).
+	Auto-update checksum for files smaller than this size (disabled by default).	Controlesom automatisch bijwerken voor bestanden kleiner dan deze grootte (standaard uit).
+	Choose your Auth Provider	Kies uw authenticatieaanbieder
+	Object storage namespace	Naamruimte van de objectopslag
+	Specify compartment OCID, if you need to list buckets.	Geef de compartment-OCID op als u buckets moet weergeven.
+	Object storage Region	Regio van de objectopslag
+	Endpoint for Object storage API.	Eindpunt van de objectopslag-API.
+	Path to OCI config file	Pad naar het OCI-configuratiebestand
+	Profile name inside the oci config file	Profielnaam in het OCI-configuratiebestand
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	De opslagklasse voor nieuwe objecten. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Maximum aantal delen in een multipart-upload.
+	Timeout for copy.	Time-out bij kopiëren.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	Bij true de upload bij een fout niet afbreken en alle geüploade delen bewaren voor handmatig herstel.
+	If true attempt to resume previously started multipart upload for the object.	Bij true proberen een eerder gestarte multipart-upload van het object te hervatten.
+	If set, don't attempt to check the bucket exists or create it.	Indien ingesteld niet controleren of de bucket bestaat en hem niet aanmaken.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	Voor SSE-C een bestand met de Base64-gecodeerde tekenreeks van de bijbehorende AES-256-sleutel
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	Voor SSE-C de optionele header met de Base64-gecodeerde 256-bits sleutel waarmee
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	Bij SSE-C de optionele header met de Base64-gecodeerde SHA256-hash van de sleutel
+	if using your own master key in vault, this header specifies the	als u uw eigen hoofdsleutel in de kluis gebruikt, geeft deze header de
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	Bij SSE-C de optionele header die „AES256” als versleutelingsalgoritme opgeeft.
+	Choose your S3 provider.	Kies uw S3-aanbieder.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	AWS-referenties tijdens uitvoering ophalen (omgevingsvariabelen of EC2/ECS-metadata als die ontbreken).
+	AWS Access Key ID.	AWS-toegangssleutel-ID.
+	AWS Secret Access Key (password).	Geheime AWS-toegangssleutel (wachtwoord).
+	Region to connect to.	Regio waarmee wordt verbonden.
+	Endpoint for S3 API.	Eindpunt van de S3-API.
+	Location constraint - must be set to match the Region.	Locatiebeperking; moet bij de regio passen.
+	Canned ACL used when creating buckets and storing or copying objects.	Standaard-ACL bij het aanmaken van buckets en het opslaan of kopiëren van objecten.
+	Canned ACL used when creating buckets.	Standaard-ACL bij het aanmaken van buckets.
+	Enables requester pays option when interacting with S3 bucket.	Schakelt „aanvrager betaalt” in bij gebruik van de S3-bucket.
+	The server-side encryption algorithm used when storing this object in S3.	Het versleutelingsalgoritme aan serverzijde waarmee dit object in S3 wordt opgeslagen.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	Bij SSE-C het versleutelingsalgoritme aan serverzijde waarmee dit object in S3 wordt opgeslagen.
+	If using KMS ID you must provide the ARN of Key.	Bij een KMS-ID moet u de ARN van de sleutel opgeven.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	Voor SSE-C kunt u de geheime sleutel opgeven waarmee uw gegevens worden versleuteld en ontsleuteld.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	Bij SSE-C moet u de geheime sleutel in Base64-indeling opgeven om uw gegevens te versleutelen en ontsleutelen.
+	The storage class to use when storing new objects in S3.	De opslagklasse voor nieuwe objecten in S3.
+	Path to the shared credentials file.	Pad naar het bestand met gedeelde inloggegevens.
+	Profile to use in the shared credentials file.	Profiel in het bestand met gedeelde inloggegevens.
+	An AWS session token.	Een AWS-sessietoken.
+	ARN of the IAM role to assume.	ARN van de IAM-rol die wordt aangenomen.
+	Session name for assumed role.	Sessienaam van de aangenomen rol.
+	Session duration for assumed role.	Sessieduur van de aangenomen rol.
+	External ID for assumed role.	Externe ID van de aangenomen rol.
+	If true use path style access if false use virtual hosted style.	Bij true toegang in padstijl, bij false in virtuele-hoststijl.
+	If true use v2 authentication.	Bij true V2-authenticatie gebruiken.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	Bij true het dual-stack-eindpunt van AWS S3 gebruiken (IPv6).
+	If true use the AWS S3 accelerated endpoint.	Bij true het versnelde eindpunt van AWS S3 gebruiken.
+	If true, enables arn region support for the service.	Bij true wordt de ARN-regio voor de dienst ondersteund.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	Bij true de upload bij een fout niet afbreken en alle geüploade delen in S3 bewaren voor handmatig herstel.
+	Size of listing chunk (response list for each ListObject S3 request).	Grootte van het lijstblok (antwoordlijst per ListObject-verzoek aan S3).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Versie van ListObjects: 1, 2 of 0 voor automatisch.
+	Whether to url encode listings: true/false/unset	Of lijsten URL-gecodeerd worden: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Indien ingesteld geen HEAD op geüploade objecten om de integriteit te controleren.
+	Disable usage of http2 for S3 backends.	HTTP/2 niet gebruiken voor S3-backends.
+	Whether to use ETag in multipart uploads for verification	Of de ETag bij multipart-uploads ter controle wordt gebruikt
+	Whether to use an unsigned payload in PutObject	Of een niet-ondertekende payload in PutObject wordt gebruikt
+	Whether to use a presigned request or PutObject for single part uploads	Of een vooraf ondertekend verzoek of PutObject wordt gebruikt voor uploads in één deel
+	If true use AWS S3 data integrity protections.	Bij true de bescherming van gegevensintegriteit van AWS S3 gebruiken.
+	Show deleted file markers when using versions.	Markeringen van verwijderde bestanden tonen bij gebruik van versies.
+	Set this if the backend might gzip objects.	Inschakelen als de backend objecten mogelijk met gzip comprimeert.
+	Whether to send `Accept-Encoding: gzip` header.	Of de header `Accept-Encoding: gzip` wordt verzonden.
+	Suppress setting and reading of system metadata	Instellen en lezen van systeemmetadata onderdrukken
+	Endpoint for STS (deprecated).	Eindpunt voor STS (verouderd).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	Inschakelen als rclone BucketAlreadyExists-fouten bij het aanmaken van buckets moet melden.
+	Set if rclone should use multipart uploads.	Inschakelen als rclone multipart-uploads moet gebruiken.
+	Set if the backend returns object versions oldest first.	Inschakelen als de backend objectversies met de oudste eerst teruggeeft.
+	Set if rclone should add x-id URL parameters.	Inschakelen als rclone de URL-parameter x-id moet toevoegen.
+	Set if rclone should include Accept-Encoding as part of the signature.	Inschakelen als rclone Accept-Encoding in de handtekening moet opnemen.
+	Set to use AWS Directory Buckets	Inschakelen om AWS Directory Buckets te gebruiken
+	Set to debug the SDK	Inschakelen om de SDK te debuggen
+	IBM API Key to be used to obtain IAM token	IBM-API-sleutel waarmee een IAM-token wordt verkregen
+	IBM service instance id	ID van de IBM-service-instantie
+	IBM IAM Endpoint to use for authentication.	IBM IAM-eindpunt voor authenticatie.
+	Object Lock mode to apply when uploading or copying objects.	Object Lock-modus bij het uploaden of kopiëren van objecten.
+	Object Lock retention until date to apply when uploading or copying objects.	Object Lock-bewaardatum bij het uploaden of kopiëren van objecten.
+	Object Lock legal hold status to apply when uploading or copying objects.	Juridische bewaarstatus van Object Lock bij het uploaden of kopiëren van objecten.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	Verwijderen of wijzigen toestaan van objecten die in GOVERNANCE-modus zijn vergrendeld.
+	Enable Object Lock when creating new buckets.	Object Lock inschakelen bij het aanmaken van nieuwe buckets.
+	Set Object Lock via separate API calls after upload.	Object Lock na de upload instellen met aparte API-aanroepen.
+	Whether the provider supports S3 Object Lock.	Of de aanbieder S3 Object Lock ondersteunt.
+	Sugarsync App ID.	SugarSync-app-ID.
+	Sugarsync Access Key ID.	SugarSync-toegangssleutel-ID.
+	Sugarsync Private Access Key.	Privétoegangssleutel van SugarSync.
+	Permanently delete files if true	Bij true bestanden definitief verwijderen
+	Sugarsync refresh token.	Vernieuwingstoken van SugarSync.
+	Sugarsync authorization.	Autorisatie van SugarSync.
+	Sugarsync authorization expiry.	Verloop van de SugarSync-autorisatie.
+	Sugarsync user.	SugarSync-gebruiker.
+	Sugarsync root id.	Hoofd-ID van SugarSync.
+	Sugarsync deleted folder id.	ID van de SugarSync-map voor verwijderde items.
+	Get swift credentials from environment variables in standard OpenStack form.	Swift-referenties ophalen uit omgevingsvariabelen in de gebruikelijke OpenStack-vorm.
+	User name to log in (OS_USERNAME).	Gebruikersnaam om aan te melden (OS_USERNAME).
+	API key or password (OS_PASSWORD).	API-sleutel of wachtwoord (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	Authenticatie-URL van de server (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	Gebruikers-ID om aan te melden; optioneel; de meeste Swift-systemen gebruiken de naam en laten dit leeg (v3-auth) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Gebruikersdomein; optioneel (v3-auth) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Tenantnaam; optioneel bij v1-auth, anders is dit of tenant_id vereist (OS_TENANT_NAME of OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	Tenant-ID; optioneel bij v1-auth, anders is dit of tenant vereist (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Tenantdomein; optioneel (v3-auth) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Regionaam; optioneel (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	Opslag-URL; optioneel (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Authenticatietoken van een andere aanmelding; optioneel (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID van toepassingsreferentie (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Naam van toepassingsreferentie (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Geheim van toepassingsreferentie (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion; optioneel; zet op 1, 2 of 3 als uw authenticatie-URL geen versie bevat (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Eindpunttype uit de dienstencatalogus (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	Bij true de upload bij een fout niet afbreken.
+	The storage policy to use when creating a new container.	Het opslagbeleid bij het aanmaken van een nieuwe container.
+	When paginating, always fetch unless we received an empty page.	Bij paginering altijd doorgaan tot er een lege pagina komt.
+	When paginating, fetch if the current page is within this percentage of the limit.	Bij paginering doorgaan als de huidige pagina binnen dit percentage van de limiet valt.
+	Above this size files will be chunked.	Bestanden boven deze grootte worden opgedeeld.
+	Don't chunk files during streaming upload.	Bestanden niet opdelen bij gestreamde uploads.
+	Disable support for static and dynamic large objects	Ondersteuning voor statische en dynamische grote objecten uitschakelen
+	Choose destination for large object segments	Kies de bestemming voor segmenten van grote objecten
+	List of space separated upstreams.	Door spaties gescheiden lijst van upstreams.
+	Policy to choose upstream on ACTION category.	Beleid voor het kiezen van een upstream bij de categorie ACTION.
+	Policy to choose upstream on CREATE category.	Beleid voor het kiezen van een upstream bij de categorie CREATE.
+	Policy to choose upstream on SEARCH category.	Beleid voor het kiezen van een upstream bij de categorie SEARCH.
+	Cache time of usage and free space (in seconds).	Cacheduur van gebruikte en vrije ruimte (in seconden).
+	Minimum viable free space for lfs/eplfs policies.	Minimaal benodigde vrije ruimte voor de beleidsregels lfs/eplfs.
+	Remote to compress.	Remote die wordt gecomprimeerd.
+	Compression mode.	Compressiemodus.
+	GZIP (levels -2 to 9):	GZIP (niveaus -2 tot 9):
+	Some remotes don't allow the upload of files with unknown size.	Sommige remotes staan geen upload toe van bestanden met onbekende grootte.
+	OAuth Client Id.	OAuth-client-ID.
+	OAuth Client Secret.	OAuth-clientgeheim.
+	OAuth Access Token as a JSON blob.	OAuth-toegangstoken als JSON-blok.
+	Auth server URL.	URL van de authenticatieserver.
+	Token server url.	URL van de tokenserver.
+	Use client credentials OAuth flow.	De OAuth-stroom met clientreferenties gebruiken.
+	Upload chunk size (< 150Mi).	Blokgrootte voor uploads (< 150Mi).
+	Impersonate this user when using a business account.	Deze gebruiker imiteren bij een zakelijk account.
+	Team admin ID to use when performing actions as a team administrator.	ID van de teambeheerder voor acties als teambeheerder.
+	Instructs rclone to work on individual shared files.	Laat rclone met losse gedeelde bestanden werken.
+	Instructs rclone to work on shared folders.	Laat rclone met gedeelde mappen werken.
+	Instructs rclone to skip all shared folders.	Laat rclone alle gedeelde mappen overslaan.
+	Instructs rclone to skip shared folders not owned by the current user.	Laat rclone gedeelde mappen overslaan die niet van de huidige gebruiker zijn.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Geef een andere Dropbox-naamruimte-ID op als basis voor alle paden.
+	Comma separated list of preferred formats for exporting files	Kommagescheiden lijst van voorkeursindelingen voor het exporteren van bestanden
+	Skip exportable files in all listings.	Exporteerbare bestanden in alle lijsten overslaan.
+	Show all exportable files in listings.	Alle exporteerbare bestanden in lijsten tonen.
+	Upload file batching sync|async|off.	Uploaden in batches: sync|async|off.
+	Max number of files in upload batch.	Maximum aantal bestanden in een uploadbatch.
+	Max time to allow an idle upload batch before uploading.	Maximale tijd dat een inactieve uploadbatch wacht voordat hij wordt geüpload.
+	Max time to wait for a batch to finish committing. (no longer used)	Maximale wachttijd tot een batch is vastgelegd. (niet meer gebruikt)
+	Set to make the Google Photos backend read only.	Inschakelen om de Google Foto's-backend alleen-lezen te maken.
+	Set to read the size of media items.	Inschakelen om de grootte van media-items te lezen.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Downloadt alleen foto's die na het opgegeven jaar zijn geüpload.
+	Also view and download archived media.	Ook gearchiveerde media bekijken en downloaden.
+	Use the gphotosdl proxy for downloading the full resolution images	De gphotosdl-proxy gebruiken om afbeeldingen op volledige resolutie te downloaden
+	Access permissions that rclone should use when requesting access from HiDrive.	Toegangsmachtigingen die rclone bij HiDrive aanvraagt.
+	User-level that rclone should use when requesting access from HiDrive.	Gebruikersniveau dat rclone bij HiDrive aanvraagt.
+	The root/parent folder for all paths.	De hoofd- of bovenliggende map voor alle paden.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Het aantal objecten in mappen alleen ophalen als het echt nodig is.
+	Chunksize for chunked uploads.	Blokgrootte voor opgedeelde uploads.
+	Cutoff/Threshold for chunked uploads.	Drempel voor opgedeelde uploads.
+	Size of listing chunk 1-1000.	Grootte van het lijstblok, 1-1000.
+	Cutoff for switching to resumable upload.	Drempel waarboven een hervatbare upload wordt gebruikt.
+	Email of your Internxt account.	E-mail van uw Internxt-account.
+	Mnemonic (internal use only)	Ezelsbruggetje (alleen intern gebruik)
+	Skip hash validation when downloading files.	Hashvalidatie overslaan bij downloaden.
+	Cutoff for switching to multipart upload.	Drempel waarboven in delen wordt geüpload.
+	Chunk size for multipart uploads.	Blokgrootte voor multipart-uploads.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Grotere bestanden worden op schijf gecachet om zo nodig de MD5 te berekenen.
+	Only show files that are in the trash.	Alleen bestanden in de prullenbak tonen.
+	Files bigger than this can be resumed if the upload fail's.	Uploads van grotere bestanden kunnen na een fout worden hervat.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Versiebeheer op de server vermijden door bestanden te verwijderen en opnieuw te maken in plaats van ze te overschrijven.
+	The folder to use as root.	De map die als hoofdmap dient.
+	ID of the kDrive to use.	ID van de kDrive die wordt gebruikt.
+	Files above this size are uploaded in chunks of this size.	Bestanden boven deze grootte worden in blokken van deze grootte geüpload.
+	The API endpoint to use.	Het API-eindpunt dat wordt gebruikt.
+	User name (usually email).	Gebruikersnaam (meestal e-mail).
+	Skip full upload if there is another file with same data hash.	Volledige upload overslaan als er al een bestand met dezelfde datahash is.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Kommagescheiden lijst van bestandsnaampatronen die in aanmerking komen voor versnelling (opslaan via hash).
+	This option allows you to disable speedup (put by hash) for large files.	Met deze optie schakelt u versnelling (opslaan via hash) uit voor grote bestanden.
+	Files larger than the size given below will always be hashed on disk.	Bestanden groter dan de hieronder opgegeven grootte worden altijd op schijf gehasht.
+	What should copy do if file checksum is mismatched or invalid.	Wat kopiëren moet doen als de controlesom niet klopt of ongeldig is.
+	HTTP user agent used internally by client.	HTTP-User-Agent die de client intern gebruikt.
+	Comma separated list of internal maintenance flags.	Kommagescheiden lijst van interne onderhoudsvlaggen.
+	Choose national cloud region for OneDrive.	Kies de nationale cloudregio voor OneDrive.
+	The tenant URL for non-admin OneDrive access.	De tenant-URL voor OneDrive-toegang zonder beheerdersrechten.
+	The SharePoint API version to use with tenant_url.	De SharePoint-API-versie die met tenant_url wordt gebruikt.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Blokgrootte voor uploads; moet een veelvoud van 320k (327.680 bytes) zijn.
+	The ID of the drive to use.	De ID van de schijf die wordt gebruikt.
+	The type of the drive (personal | business | documentLibrary).	Het type schijf (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	De bereiken instellen die rclone aanvraagt.
+	Disable the request for Sites.Read.All permission.	Het aanvragen van de machtiging Sites.Read.All uitschakelen.
+	Set to make OneNote files show up in directory listings.	Inschakelen om OneNote-bestanden in maplijsten te tonen.
+	Size of listing chunk.	Grootte van het lijstblok.
+	Remove all versions on modifying operations.	Bij wijzigende bewerkingen alle versies verwijderen.
+	Permanently delete files on removal.	Bestanden bij verwijderen definitief wissen.
+	Set the scope of the links created by the link command.	Het bereik instellen van koppelingen die de opdracht link maakt.
+	Set the type of the links created by the link command.	Het type instellen van koppelingen die de opdracht link maakt.
+	Set the password for links created by the link command.	Het wachtwoord instellen voor koppelingen die de opdracht link maakt.
+	Specify the hash in use for the backend.	De hash opgeven die de backend gebruikt.
+	Allows download of files the server thinks has a virus.	Staat downloaden toe van bestanden die volgens de server een virus bevatten.
+	If set rclone will use delta listing to implement recursive listings.	Indien ingesteld gebruikt rclone delta-lijsten voor recursieve lijsten.
+	Control whether permissions should be read or written in metadata.	Bepaalt of machtigingen in metadata worden gelezen of geschreven.
+	Fill in for rclone to use a non root folder as its starting point.	Invullen om rclone een andere map dan de hoofdmap als startpunt te laten gebruiken.
+	Hostname to connect to.	Hostnaam waarmee wordt verbonden.
+	Your pcloud username.	Uw pCloud-gebruikersnaam.
+	Your pcloud password.	Uw pCloud-wachtwoord.
+	Pikpak username.	PikPak-gebruikersnaam.
+	Pikpak password.	PikPak-wachtwoord.
+	Device ID used for authorization.	Apparaat-ID voor autorisatie.
+	HTTP user agent for pikpak.	HTTP-User-Agent voor PikPak.
+	Send files to the trash instead of deleting permanently.	Bestanden naar de prullenbak verplaatsen in plaats van ze definitief te verwijderen.
+	Use original file links instead of media links.	Koppelingen naar originele bestanden gebruiken in plaats van mediakoppelingen.
+	Files bigger than this will be cached on disk to calculate hash if required.	Grotere bestanden worden op schijf gecachet om zo nodig de hash te berekenen.
+	API Key.	API-sleutel.
+	Endpoint for API calls.	Eindpunt voor API-aanroepen.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	De User-Agent van een officiële versie van de Yandex Disk-client gebruiken. Kan uploads versnellen.
+	Wait this long after an upload before setting the modification time.	Zo lang na een upload wachten voordat de wijzigingstijd wordt ingesteld.
+	Use the application folder as the root.	De toepassingsmap als hoofdmap gebruiken.
+	Zoho region to connect to.	Zoho-regio waarmee wordt verbonden.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Drempel waarboven de API voor grote bestanden wordt gebruikt (>= 10 MiB).
+	Max number of API transactions per second.	Maximum aantal API-transacties per seconde.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	Aantal API-aanroepen dat zonder pauze achter elkaar mag, voor --zoho-tpslimit.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	Maximum aantal lijsten van DEZELFDE map per --zoho-list-folder-window.
+	The window for --zoho-list-folder-limit.	Het venster voor --zoho-list-folder-limit.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	Lijsten van dezelfde map die achter elkaar mogen voordat --zoho-list-folder-limit ze afremt.
+	Box App config.json location	Locatie van config.json van de Box-app
+	Box App config.json contents.	Inhoud van config.json van de Box-app.
+	Box App Primary Access Token	Primair toegangstoken van de Box-app
+	Cutoff for switching to multipart upload (>= 50 MiB).	Drempel waarboven in delen wordt geüpload (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Maximum aantal pogingen om een multipart-bestand vast te leggen.
+	Only show items owned by the login (email address) passed in.	Alleen items tonen die eigendom zijn van de opgegeven aanmelding (e-mailadres).
+	Impersonate this user ID when using a service account.	Deze gebruikers-ID imiteren bij een serviceaccount.
+	Remote to wrap to read archives from.	Remote waaruit archieven worden gelezen.
+	Google Application Client Id	Client-ID van de Google-toepassing
+	Google Application Client Secret	Clientgeheim van de Google-toepassing
+	Comma separated list of scopes that rclone should use when requesting access from drive.	Kommagescheiden lijst van bereiken die rclone bij Drive aanvraagt.
+	Service Account Credentials JSON file path.	Pad naar het JSON-bestand met referenties van het serviceaccount.
+	Service Account Credentials JSON blob.	Referenties van het serviceaccount als JSON-blok.
+	ID of the Shared Drive (Team Drive).	ID van de gedeelde Drive (Team Drive).
+	Only consider files owned by the authenticated user.	Alleen bestanden van de aangemelde gebruiker meenemen.
+	Server side copy contents of shortcuts instead of the shortcut.	Aan serverzijde de inhoud van snelkoppelingen kopiëren in plaats van de snelkoppeling.
+	Skip google documents in all listings.	Google-documenten in alle lijsten overslaan.
+	Show all Google Docs including non-exportable ones in listings.	Alle Google-documenten in lijsten tonen, ook niet-exporteerbare.
+	Skip checksums on Google photos and videos only.	Controlesommen alleen bij Google-foto's en -video's overslaan.
+	Only show files that are shared with me.	Alleen bestanden tonen die met mij zijn gedeeld.
+	Only show files that are starred.	Alleen bestanden met ster tonen.
+	Deprecated: See export_formats.	Verouderd: zie export_formats.
+	Comma separated list of preferred formats for downloading Google docs.	Kommagescheiden lijst van voorkeursindelingen voor het downloaden van Google-documenten.
+	Comma separated list of preferred formats for uploading Google docs.	Kommagescheiden lijst van voorkeursindelingen voor het uploaden van Google-documenten.
+	Allow the filetype to change when uploading Google docs.	Toestaan dat het bestandstype verandert bij het uploaden van Google-documenten.
+	Use file created date instead of modified date.	De aanmaakdatum gebruiken in plaats van de wijzigingsdatum.
+	Use date file was shared instead of modified date.	De deeldatum gebruiken in plaats van de wijzigingsdatum.
+	Size of listing chunk 100-1000, 0 to disable.	Grootte van het lijstblok, 100-1000, 0 om uit te schakelen.
+	Impersonate this user when using a service account.	Deze gebruiker imiteren bij een serviceaccount.
+	Deprecated: No longer needed.	Verouderd: niet meer nodig.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	Inschakelen om bestanden te downloaden die cannotDownloadAbusiveFile teruggeven.
+	Keep new head revision of each file forever.	De nieuwe hoofdrevisie van elk bestand voor altijd bewaren.
+	Show sizes as storage quota usage, not actual size.	Groottes tonen als quotumgebruik, niet de werkelijke grootte.
+	If Object's are greater, use drive v2 API to download.	Grotere objecten downloaden met de Drive-API v2.
+	Number of API calls to allow without sleeping.	Aantal API-aanroepen dat zonder pauze mag.
+	Disable drive using http2.	HTTP/2 voor Drive uitschakelen.
+	Make upload limit errors be fatal.	Fouten door uploadlimieten fataal maken.
+	Make download limit errors be fatal.	Fouten door downloadlimieten fataal maken.
+	If set skip shortcut files.	Indien ingesteld snelkoppelingsbestanden overslaan.
+	If set skip dangling shortcut files.	Indien ingesteld verweesde snelkoppelingen overslaan.
+	Resource key for accessing a link-shared file.	Resourcesleutel voor toegang tot een via koppeling gedeeld bestand.
+	Work around a bug in Google Drive listing.	Een fout in Google Drive-lijsten omzeilen.
+	Control whether owner should be read or written in metadata.	Bepaalt of de eigenaar in metadata wordt gelezen of geschreven.
+	Control whether labels should be read or written in metadata.	Bepaalt of labels in metadata worden gelezen of geschreven.
+	Whether the request should enforce expansive access rules.	Of het verzoek uitgebreide toegangsregels moet afdwingen.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	IAM-referenties tijdens uitvoering ophalen (omgevingsvariabelen of instantiemetadata als die ontbreken).
+	Project number.	Projectnummer.
+	User project.	Gebruikersproject.
+	Short-lived access token.	Kortlevend toegangstoken.
+	Access public buckets and objects without credentials.	Openbare buckets en objecten zonder referenties benaderen.
+	Access Control List for new objects.	Toegangsbeheerlijst voor nieuwe objecten.
+	Access Control List for new buckets.	Toegangsbeheerlijst voor nieuwe buckets.
+	Access checks should use bucket-level IAM policies.	Toegangscontroles moeten IAM-beleid op bucketniveau gebruiken.
+	Location for the newly created buckets.	Locatie voor nieuw aangemaakte buckets.
+	The storage class to use when storing objects in Google Cloud Storage.	De opslagklasse voor objecten in Google Cloud Storage.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Eigen eindpunt voor de opslag-API. Leeg laten voor de standaard van de aanbieder.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	GCP IAM-referenties tijdens uitvoering ophalen (omgevingsvariabelen of instantiemetadata als die ontbreken).

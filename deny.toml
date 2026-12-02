@@ -1,0 +1,66 @@
+# cargo-deny policy: https://embarkstudios.github.io/cargo-deny/
+# Run locally from this folder with `cargo deny check` (the Security workflow does the same).
+
+[graph]
+targets = [
+    "x86_64-unknown-linux-gnu",
+    "aarch64-unknown-linux-gnu",
+    "x86_64-apple-darwin",
+    "aarch64-apple-darwin",
+    "x86_64-pc-windows-msvc",
+    "aarch64-pc-windows-msvc",
+]
+all-features = true
+
+[advisories]
+# Fail on vulnerabilities, unmaintained crates in the direct tree, yanked versions and unsound code.
+unmaintained = "workspace"
+yanked = "deny"
+# Review these when osv-scanner.toml's entries expire (2027-06-01): that file lists the same advisories, with reasons.
+ignore = [
+    # chrono: marked unmaintained (no fix exists; jiff or time would replace it). It is used for local time
+    # conversion and display in Cyberdog and the skeleton's gui-i18n, and via zip's timestamps.
+    { id = "RUSTSEC-2026-0543", reason = "unmaintained, no known vulnerability; replacing it with jiff is planned" },
+]
+
+[licenses]
+confidence-threshold = 0.9
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    # File-level copyleft, fine for a binary that does not modify the crate (option-ext via dirs).
+    "MPL-2.0",
+    "Unicode-3.0",
+    "Zlib",
+    # egui's default fonts.
+    "OFL-1.1",
+    "Ubuntu-font-1.0",
+    # webpki-roots' certificate data.
+    "CDLA-Permissive-2.0",
+    # clipboard-win and error-code (via arboard, the clipboard on Windows).
+    "BSL-1.0",
+    # ksni (via tray-icon, the tray icon on Linux).
+    "Unlicense",
+    # libbz2-rs-sys (bzip2 archives): bzip2's own permissive license.
+    "bzip2-1.0.6",
+    # ppmd-rust (7z archives): CC0-1.0 OR MIT-0, used under MIT-0.
+    "MIT-0",
+]
+
+[licenses.private]
+ignore = true
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

@@ -1,0 +1,27 @@
+pkgbase = cyberdog-bin
+	pkgdesc = Dual-pane file transfer for the local disk and cloud storage, driven by rclone
+	pkgver = @VERSION@
+	pkgrel = 1
+	url = https://github.com/ChenezDigital/cyberdog
+	arch = x86_64
+	arch = aarch64
+	license = MIT OR Apache-2.0
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libx11
+	depends = libxcb
+	depends = libxcursor
+	depends = libxi
+	depends = libxkbcommon-x11
+	depends = rclone
+	optdepends = vulkan-icd-loader: drawing with Vulkan
+	optdepends = libglvnd: drawing with OpenGL
+	provides = cyberdog
+	conflicts = cyberdog
+	source_x86_64 = cyberdog-@VERSION@-x86_64.tar.gz::https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = @SHA256_x86_64-unknown-linux-gnu.tar.gz@
+	source_aarch64 = cyberdog-@VERSION@-aarch64.tar.gz::https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = @SHA256_aarch64-unknown-linux-gnu.tar.gz@
+
+pkgname = cyberdog-bin

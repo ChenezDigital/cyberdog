@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What software centres (Flathub, GNOME Software, Discover) show of Cyberdog. Each release adds a <release> at the
+     top of <releases>; the release workflow refuses a tag without one. -->
+<component type="desktop-application">
+  <id>io.github.ChenezDigital.Cyberdog</id>
+  <name>Cyberdog</name>
+  <summary>Dual-pane file transfer for the local disk and cloud storage</summary>
+  <developer id="io.github.chenezdigital">
+    <name>Cyberdog contributors</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <description>
+    <p>
+      Cyberdog copies files between your computer and remote storage in two side-by-side panes. It reaches every
+      service rclone supports: SFTP, FTP, WebDAV, SMB, S3, Backblaze B2, Google Drive, OneDrive, Dropbox, Azure and
+      about 60 more.
+    </p>
+    <ul>
+      <li>Two panes with tabs: your disks, then one tab per connection</li>
+      <li>Copies and moves run in the background, with progress, speed and time remaining</li>
+      <li>Archives open like folders; text files open in the built-in editor</li>
+      <li>Synchronize Folders, with a dry run before anything changes</li>
+      <li>Connections are rclone remotes, shared with the rclone command line</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.ChenezDigital.Cyberdog.desktop</launchable>
+  <url type="homepage">https://github.com/ChenezDigital/cyberdog</url>
+  <url type="bugtracker">https://github.com/ChenezDigital/cyberdog/issues</url>
+  <url type="vcs-browser">https://github.com/ChenezDigital/cyberdog</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A local folder beside a connection, with the transfer queue and the preview</caption>
+      <image>https://raw.githubusercontent.com/ChenezDigital/cyberdog/main/docs/screenshots/main.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Dark mode</caption>
+      <image>https://raw.githubusercontent.com/ChenezDigital/cyberdog/main/docs/screenshots/main-dark.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Synchronize Folders lists every change before it is made</caption>
+      <image>https://raw.githubusercontent.com/ChenezDigital/cyberdog/main/docs/screenshots/sync.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="0.1.0" date="2026-12-01">
+      <description>
+        <p>First version.</p>
+      </description>
+    </release>
+  </releases>
+</component>

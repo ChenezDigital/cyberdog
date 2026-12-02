@@ -1,0 +1,516 @@
+# Cyberdog's हिन्दी catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	हिन्दी
+@msg	File	फ़ाइल
+@msg	Edit	संपादन
+@msg	View	दृश्य
+@msg	Go	जाएँ
+@msg	Transfer	स्थानांतरण
+@msg	Help	सहायता
+@msg	Window	विंडो
+@msg	Appearance	रूप
+@msg	New Connection…	नया कनेक्शन…
+@msg	Change Password…	पासवर्ड बदलें…
+@msg	Delete Connection…	कनेक्शन हटाएँ…
+@msg	Close Tab	टैब बंद करें
+@msg	Copy to Other Pane	दूसरे पैनल में कॉपी करें
+@msg	Move to Other Pane	दूसरे पैनल में ले जाएँ
+@msg	Rename…	नाम बदलें…
+@msg	New Folder…	नया फ़ोल्डर…
+@msg	Delete…	हटाएँ…
+@msg	Select All	सभी चुनें
+@msg	Preferences…	प्राथमिकताएँ…
+@msg	Refresh	रीफ़्रेश करें
+@msg	Show Hidden Files	छिपी फ़ाइलें दिखाएँ
+@msg	Show Transfers	स्थानांतरण दिखाएँ
+@msg	Parent Folder	मूल फ़ोल्डर
+@msg	Home Folder	होम फ़ोल्डर
+@msg	Switch Pane	पैनल बदलें
+@msg	Swap Panes	पैनल अदला-बदली करें
+@msg	Same Folder in Other Pane	दूसरे पैनल में वही फ़ोल्डर
+@msg	Stop All Transfers	सभी स्थानांतरण रोकें
+@msg	Clear Finished	पूरे हुए हटाएँ
+@msg	Toolbar	टूलबार
+@msg	Status Bar	स्टेटस बार
+@msg	Match System	सिस्टम के अनुसार
+@msg	Light	हल्का
+@msg	Dark	गहरा
+@msg	About	परिचय
+@msg	About {app}	{app} के बारे में
+@msg	Quit {app}	{app} बंद करें
+@msg	Quit	बंद करें
+@msg	Exit	बाहर निकलें
+@msg	Hide {app}	{app} छिपाएँ
+@msg	Hide Others	अन्य छिपाएँ
+@msg	Minimize	छोटा करें
+@msg	Settings…	सेटिंग्स…
+@msg	Settings	सेटिंग्स
+@msg	Language	भाषा
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	लोकल डिस्क और क्लाउड स्टोरेज के लिए दो-पैनल फ़ाइल स्थानांतरण, rclone द्वारा संचालित
+@msg	Connect	कनेक्ट करें
+@msg	Copy	कॉपी करें
+@msg	Move	ले जाएँ
+@msg	Rename	नाम बदलें
+@msg	New Folder	नया फ़ोल्डर
+@msg	Delete	हटाएँ
+@msg	Transfers	स्थानांतरण
+@msgplural	{n} folder|{n} folders	{n} फ़ोल्डर|{n} फ़ोल्डर
+@msgplural	{n} file|{n} files	{n} फ़ाइल|{n} फ़ाइलें
+@msgplural	{n} item|{n} items	{n} आइटम|{n} आइटम
+@msgplural	{n} connection|{n} connections	{n} कनेक्शन|{n} कनेक्शन
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	{total} में से {picked} चुने गए · {size}
+@msg	Local ({drive})	लोकल ({drive})
+@msg	Local	लोकल
+@msg	Home	होम
+@msg	Drive	ड्राइव
+@msg	Path	पथ
+@msg	Loading…	लोड हो रहा है…
+@msg	Cannot list this folder: {error}	यह फ़ोल्डर नहीं दिखाया जा सकता: {error}
+@msg	Name	नाम
+@msg	Type	प्रकार
+@msg	Size	आकार
+@msg	Modified	संशोधित
+@msg	This folder is empty	यह फ़ोल्डर खाली है
+@msg	Files	फ़ाइलें
+@msg	Folder	फ़ोल्डर
+@msg	+ Connection	+ कनेक्शन
+@msg	New connection…	नया कनेक्शन…
+@msg	Open connection	कनेक्शन खोलें
+@msg	Location	स्थान
+@msg	Waiting	प्रतीक्षा में
+@msg	{done} of {total}	{total} में से {done}
+@msg	{time} left	{time} शेष
+@msg	Done · {size}	पूरा हुआ · {size}
+@msg	Failed: {error}	विफल: {error}
+@msg	Stopped	रोका गया
+@msg	Transfers · {n} running	स्थानांतरण · {n} चल रहे हैं
+@msg	Stop	रोकें
+@msg	This connection needs rclone: {error}	इस कनेक्शन के लिए rclone चाहिए: {error}
+@msg	Password needed: File › Change Password… to enter it.	पासवर्ड चाहिए: इसे दर्ज करने के लिए फ़ाइल › पासवर्ड बदलें… चुनें।
+@msg	rclone is still starting. Try again in a moment.	rclone अभी शुरू हो रहा है। थोड़ी देर में फिर से प्रयास करें।
+@msg	rclone is being installed. Try again once it is ready.	rclone इंस्टॉल हो रहा है। तैयार होने पर फिर से प्रयास करें।
+@msg	This needs rclone, which is not installed.	इसके लिए rclone चाहिए, जो इंस्टॉल नहीं है।
+@msg	Getting rclone…	rclone प्राप्त किया जा रहा है…
+@msg	Installing rclone with winget…	winget से rclone इंस्टॉल हो रहा है…
+@msg	Select files to copy first.	पहले कॉपी करने के लिए फ़ाइलें चुनें।
+@msg	Both panes show the same folder.	दोनों पैनल एक ही फ़ोल्डर दिखा रहे हैं।
+@msg	Password not saved ({error}); it will be asked next time.	पासवर्ड सहेजा नहीं गया ({error}); अगली बार फिर पूछा जाएगा।
+@msg	Password not saved: {error}	पासवर्ड सहेजा नहीं गया: {error}
+@msg	Installing rclone failed: {error}.	rclone इंस्टॉल करना विफल रहा: {error}.
+@msg	rclone is not installed.	rclone इंस्टॉल नहीं है।
+@msg	Cannot read the rclone configuration: {error}	rclone कॉन्फ़िगरेशन पढ़ा नहीं जा सकता: {error}
+@msg	Cannot read the rclone services: {error}	rclone सेवाएँ पढ़ी नहीं जा सकतीं: {error}
+@msg	Connection “{name}” created	कनेक्शन “{name}” बनाया गया
+@msg	Connection deleted	कनेक्शन हटाया गया
+@msg	“{name}” failed: {error}	“{name}” विफल: {error}
+@msg	Moved “{name}”	“{name}” ले जाया गया
+@msg	Copied “{name}”	“{name}” कॉपी किया गया
+@msg	Stop transfer	स्थानांतरण रोकना
+@msg	{what}: done	{what}: पूरा हुआ
+@msg	{what} failed: {error}	{what} विफल: {error}
+@msg	Create folder “{path}”	फ़ोल्डर “{path}” बनाना
+@msg	Delete “{path}”	“{path}” हटाना
+@msg	Delete {items}	{items} हटाना
+@msg	Rename “{from}” to “{to}”	“{from}” का नाम बदलकर “{to}” करना
+@msg	Starting…	शुरू हो रहा है…
+@msg	Working…	काम जारी है…
+@msg	Restarting rclone…	rclone फिर से शुरू हो रहा है…
+@msg	Updating rclone with winget…	winget से rclone अपडेट हो रहा है…
+@msg	Updating rclone…	rclone अपडेट हो रहा है…
+@msg	Update this rclone where it was installed.	इस rclone को वहीं अपडेट करें जहाँ इसे इंस्टॉल किया गया था।
+@msg	Uninstalling rclone with winget…	winget से rclone अनइंस्टॉल हो रहा है…
+@msg	Uninstalling rclone…	rclone अनइंस्टॉल हो रहा है…
+@msg	Remove this rclone where it was installed.	इस rclone को वहीं से हटाएँ जहाँ इसे इंस्टॉल किया गया था।
+@msg	Starting rclone…	rclone शुरू हो रहा है…
+@msg	Cannot open {path}: {error}	{path} नहीं खोला जा सकता: {error}
+@msg	Finding the current rclone release…	rclone का नवीनतम संस्करण खोजा जा रहा है…
+@msg	Downloading rclone: {done} of {total}	rclone डाउनलोड हो रहा है: {total} में से {done}
+@msg	Downloading rclone: {done}	rclone डाउनलोड हो रहा है: {done}
+@msg	Checking the rclone download…	rclone डाउनलोड की जाँच हो रही है…
+@msg	Waiting for rclone to start…	rclone के शुरू होने की प्रतीक्षा है…
+@msg	Open a connection in the active pane first.	पहले सक्रिय पैनल में कोई कनेक्शन खोलें।
+@msg	Select one item to rename.	नाम बदलने के लिए एक आइटम चुनें।
+@msg	rclone unavailable: {error}	rclone उपलब्ध नहीं: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone अनइंस्टॉल हुआ; इसकी दूसरी प्रति उपयोग में है
+@msg	rclone {version} ready	rclone {version} तैयार है
+@msg	the rclone program set in Preferences does not exist: {path}	प्राथमिकताओं में सेट किया गया rclone प्रोग्राम मौजूद नहीं है: {path}
+@msg	rclone is not running	rclone नहीं चल रहा है
+@msg	cannot remove {path}: {error}	{path} हटाया नहीं जा सकता: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone इंस्टॉल नहीं है (इसे https://rclone.org/downloads/ से या अपने पैकेज मैनेजर से इंस्टॉल करें)
+@msg	rclone daemon: {error}	rclone सेवा: {error}
+@msg	cannot reach rclone: {error}	rclone तक नहीं पहुँचा जा सका: {error}
+@msg	unexpected answer from rclone: {error}	rclone से अप्रत्याशित उत्तर: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	“{name}” अपना पासवर्ड rclone कॉन्फ़िगरेशन में रखता है।
+@msg	General	सामान्य
+@msg	Modules	मॉड्यूल
+@msg	The interface language and how the file panes behave.	इंटरफ़ेस की भाषा और फ़ाइल पैनलों का व्यवहार।
+@msg	How Cyberdog looks.	Cyberdog कैसा दिखता है।
+@msg	The programs Cyberdog works with.	वे प्रोग्राम जिनके साथ Cyberdog काम करता है।
+@msg	Discard Changes	परिवर्तन छोड़ें
+@msg	Keep Editing	संपादन जारी रखें
+@msg	Apply and Close	लागू करें और बंद करें
+@msg	Close	बंद करें
+@msg	Apply	लागू करें
+@msg	Preferences	प्राथमिकताएँ
+@msg	Your changes are not applied.	आपके परिवर्तन लागू नहीं हुए हैं।
+@msg	Search settings	सेटिंग्स खोजें
+@msg	No setting matches.	कोई सेटिंग मेल नहीं खाती।
+@msg	Interface	इंटरफ़ेस
+@msg	Automatic ({language})	स्वचालित ({language})
+@msg	Automatic follows the language of the operating system.	स्वचालित, ऑपरेटिंग सिस्टम की भाषा का पालन करता है।
+@msg	File panes	फ़ाइल पैनल
+@msg	Hidden files	छिपी फ़ाइलें
+@msg	Show hidden files	छिपी फ़ाइलें दिखाएँ
+@msg	Files whose names start with a dot, and files the system marks hidden.	वे फ़ाइलें जिनके नाम बिंदु से शुरू होते हैं, और जिन्हें सिस्टम छिपा हुआ चिह्नित करता है।
+@msg	Show the transfer queue	स्थानांतरण कतार दिखाएँ
+@msg	Copies and moves with their progress, under the panes.	कॉपी और स्थानांतरण, उनकी प्रगति के साथ, पैनलों के नीचे।
+@msg	Theme	थीम
+@msg	Match System follows the light or dark setting of the operating system.	“सिस्टम के अनुसार” ऑपरेटिंग सिस्टम की हल्की या गहरी सेटिंग का पालन करता है।
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	क्लाउड स्टोरेज और रिमोट सर्वर से जोड़ता है। इसके बिना Cyberdog केवल लोकल फ़ाइलें दिखाता है।
+@msg	Status	स्थिति
+@msg	Program	प्रोग्राम
+@msg	Configuration file	कॉन्फ़िगरेशन फ़ाइल
+@msg	Empty: found automatically.	खाली: अपने-आप खोजा जाता है।
+@msg	Empty: rclone's own default.	खाली: rclone का डिफ़ॉल्ट।
+@msg	In use: “{path}”	उपयोग में: “{path}”
+@msg	Running · {version} · {connections}	चल रहा है · {version} · {connections}
+@msg	Not installed	इंस्टॉल नहीं
+@msg	Not running	नहीं चल रहा
+@msg	Uninstall rclone? Connections stay in the configuration file.	rclone अनइंस्टॉल करें? कनेक्शन कॉन्फ़िगरेशन फ़ाइल में बने रहेंगे।
+@msg	Uninstall	अनइंस्टॉल करें
+@msg	Cancel	रद्द करें
+@msg	Install with winget	winget से इंस्टॉल करें
+@msg	Download from rclone.org	rclone.org से डाउनलोड करें
+@msg	Start	शुरू करें
+@msg	Update	अपडेट करें
+@msg	Uninstall…	अनइंस्टॉल करें…
+@msg	Automatic	स्वचालित
+@msg	Graphics	ग्राफ़िक्स
+@msg	Takes effect when Cyberdog starts again.	Cyberdog के फिर से शुरू होने पर लागू होता है।
+@msg	Open	खोलें
+@msg	Create	बनाएँ
+@msg	Create a folder in {path}	{path} में फ़ोल्डर बनाएँ
+@msg	Folder name	फ़ोल्डर का नाम
+@msg	New name for “{name}”	“{name}” के लिए नया नाम
+@msg	Delete the folder “{name}” and everything in it?	फ़ोल्डर “{name}” और उसमें मौजूद सब कुछ हटाएँ?
+@msg	Delete “{name}”?	“{name}” हटाएँ?
+@msg	Delete {items}? Folders are deleted with everything in them.	{items} हटाएँ? फ़ोल्डर उनमें मौजूद सब कुछ के साथ हटाए जाते हैं।
+@msg	This cannot be undone.	इसे पूर्ववत नहीं किया जा सकता।
+@msg	Delete Connection	कनेक्शन हटाएँ
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	rclone कॉन्फ़िगरेशन से कनेक्शन “{name}” हटाएँ? उस पर मौजूद फ़ाइलों पर कोई असर नहीं होगा।
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog इसे winget (Windows पैकेज मैनेजर) से इंस्टॉल करता है, जो rclone पैकेज और winget स्रोत के अनुबंध स्वीकार करता है। यदि यह विफल हो, तो यह rclone.org से नवीनतम रिलीज़ डाउनलोड करता है और रिलीज़ के SHA256 चेकसम से उसकी जाँच करता है।
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog rclone.org से नवीनतम रिलीज़ डाउनलोड करता है और रिलीज़ के SHA256 चेकसम से उसकी जाँच करता है।
+@msg	Install rclone	rclone इंस्टॉल करें
+@msg	OK	ठीक है
+@msg	Install it now?	अभी इंस्टॉल करें?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog हर कनेक्शन (SFTP, S3, Google Drive आदि) के लिए rclone का उपयोग करता है। लोकल फ़ोल्डर इसके बिना भी काम करते हैं।
+@msg	New Connection	नया कनेक्शन
+@msg	Loading the list of services from rclone…	rclone से सेवाओं की सूची लोड हो रही है…
+@msg	Service	सेवा
+@msg	Simple	सरल
+@msg	Advanced	उन्नत
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	यह सेवा वेब ब्राउज़र से साइन इन करती है: कनेक्ट करें दबाएँ। यदि यह विफल हो, तो टर्मिनल में एक बार “rclone config” चलाएँ; फिर कनेक्शन यहाँ दिखेगा।
+@msg	Nothing to set up: press Connect.	सेट करने के लिए कुछ नहीं: कनेक्ट करें दबाएँ।
+@msg	URL	URL
+@msg	This service has no other settings.	इस सेवा की कोई अन्य सेटिंग नहीं है।
+@msg	Save password in the system keyring	पासवर्ड को सिस्टम कीरिंग में सहेजें
+@msg	Passwords and keys are stored in the system keyring.	पासवर्ड और कुंजियाँ सिस्टम कीरिंग में सहेजी जाती हैं।
+@msg	Passwords and keys are kept for this session only and asked again next time.	पासवर्ड और कुंजियाँ केवल इस सत्र के लिए रखी जाती हैं और अगली बार फिर पूछी जाएँगी।
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	कनेक्शन को अक्षरों, अंकों, “-”, “_” या “.” से बना नाम दें।
+@msg	A connection named “{name}” already exists.	“{name}” नाम का कनेक्शन पहले से मौजूद है।
+@msg	Pick a service.	कोई सेवा चुनें।
+@msg	“{label}” is required.	“{label}” आवश्यक है।
+@msg	Password Needed	पासवर्ड आवश्यक
+@msg	Enter the credentials for “{name}”.	“{name}” के लिए क्रेडेंशियल दर्ज करें।
+@msg	Save in the system keyring	सिस्टम कीरिंग में सहेजें
+@msg	Server	सर्वर
+@msg	Port	पोर्ट
+@msg	Username	उपयोगकर्ता नाम
+@msg	Password	पासवर्ड
+@msg	SSH key file	SSH कुंजी फ़ाइल
+@msg	Explicit TLS (FTPES)	स्पष्ट TLS (FTPES)
+@msg	Domain	डोमेन
+@msg	Vendor	विक्रेता
+@msg	Provider	प्रदाता
+@msg	Access key ID	एक्सेस कुंजी ID
+@msg	Secret access key	गुप्त एक्सेस कुंजी
+@msg	Region	क्षेत्र
+@msg	Endpoint	एंडपॉइंट
+@msg	Key ID	कुंजी ID
+@msg	Application key	ऐप्लिकेशन कुंजी
+@msg	Storage account	स्टोरेज खाता
+@msg	Access key	एक्सेस कुंजी
+@msg	Auth URL	प्रमाणीकरण URL
+@msg	API key / password	API कुंजी / पासवर्ड
+@msg	Tenant	टेनेंट
+	Cancel	रद्द करें
+	OK	ठीक है
+	Close	बंद करें
+	Columns	कॉलम
+	Search	खोजें
+	Clear	साफ़ करें
+	Apply	लागू करें
+	Delete	हटाएँ
+	Yes	हाँ
+	No	नहीं
+@msg	Update Available	अपडेट उपलब्ध है
+@msg	Update Installed	अपडेट इंस्टॉल हो गया
+@msg	Update Failed	अपडेट विफल रहा
+@msg	Release Notes	रिलीज़ नोट्स
+@msg	Skip This Version	यह संस्करण छोड़ें
+@msg	Later	बाद में
+@msg	Download and Install	डाउनलोड और इंस्टॉल करें
+@msg	Hide	छिपाएँ
+@msg	Restart Now	अभी फिर से शुरू करें
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} उपलब्ध है। आपके पास {current} है।
+@msg	This copy is updated by another tool. Update it with “{how}”.	यह प्रति किसी अन्य टूल से अपडेट होती है। इसे “{how}” से अपडेट करें।
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog इसे GitHub से डाउनलोड करता है, जाँचता है और आपके तैयार होने पर फिर से शुरू होता है।
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} इंस्टॉल हो गया है। इसका उपयोग शुरू करने के लिए Cyberdog फिर से शुरू करें।
+@msg	The update could not be installed: {error}	अपडेट इंस्टॉल नहीं हो सका: {error}
+@msg	Downloading Cyberdog…	Cyberdog डाउनलोड हो रहा है…
+@msg	Downloading Cyberdog: {done} of {total}	Cyberdog डाउनलोड हो रहा है: {total} में से {done}
+@msg	Downloading Cyberdog: {done}	Cyberdog डाउनलोड हो रहा है: {done}
+@msg	Checking the download…	डाउनलोड की जाँच हो रही है…
+@msg	Checking for updates…	अपडेट खोजे जा रहे हैं…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} नवीनतम संस्करण है।
+@msg	Cannot check for updates: {error}	अपडेट नहीं खोजे जा सके: {error}
+@msg	no release of {repo} has been published yet	{repo} का अभी तक कोई रिलीज़ प्रकाशित नहीं हुआ है
+@msg	GitHub API rate limit reached; try again later	GitHub API की सीमा पूरी हो गई; बाद में फिर से प्रयास करें
+@msg	cannot reach GitHub: {error}	GitHub तक नहीं पहुँचा जा सका: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	{archive} का चेकसम मेल नहीं खाता; कुछ भी नहीं बदला गया
+@msg	there is no prebuilt Cyberdog for this platform	इस प्लेटफ़ॉर्म के लिए तैयार Cyberdog उपलब्ध नहीं है
+@msg	Updates	अपडेट
+@msg	Check for updates when Cyberdog starts	Cyberdog शुरू होने पर अपडेट खोजें
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	संस्करण {version}। Cyberdog GitHub पर नया रिलीज़ खोजता है।
+@msg	Check Now	अभी खोजें
+@msg	Preview	पूर्वावलोकन
+@msg	Show in File Manager	फ़ाइल प्रबंधक में दिखाएँ
+@msg	Open Folder in File Manager	फ़ोल्डर को फ़ाइल प्रबंधक में खोलें
+@msg	Copy Path	पथ कॉपी करें
+@msg	Properties…	गुण…
+@msg	Folder Properties…	फ़ोल्डर के गुण…
+@msg	Properties	गुण
+@msg	Save	सहेजें
+@msg	Open in App	ऐप में खोलें
+@msg	Text	पाठ
+@msg	This file is not text. Open it in its app to see it.	यह फ़ाइल पाठ नहीं है। देखने के लिए इसे इसके ऐप में खोलें।
+@msg	Cannot read this file: {error}	यह फ़ाइल पढ़ी नहीं जा सकती: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	इस बड़ी फ़ाइल का केवल शुरुआती भाग दिखाया गया है; इसे यहाँ संपादित नहीं किया जा सकता।
+@msg	Files on a connection are shown read-only.	कनेक्शन पर की फ़ाइलें केवल-पढ़ने के लिए दिखाई जाती हैं।
+@msg	Changed — Save writes it to the file.	बदला गया — सहेजें इसे फ़ाइल में लिखता है।
+@msg	Created	बनाया गया
+@msg	Accessed	अंतिम उपयोग
+@msg	Link to	लिंक का लक्ष्य
+@msg	Permissions	अनुमतियाँ
+@msg	Owner	स्वामी
+@msg	Read-only	केवल-पढ़ने के लिए
+@msg	Items	आइटम
+@msg	Counting…	गिनती हो रही है…
+@msg	Unknown	अज्ञात
+@msg	Cannot count: {error}	गिनती नहीं हो सकी: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} बाइट)
+@msg	{size} ({bytes} bytes) in {files}	{files} में {size} ({bytes} बाइट)
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	कोई स्थानांतरण नहीं। फ़ाइलों को दूसरे पैनल में खींचें, या उन्हें चुनकर कॉपी करने के लिए F6 दबाएँ।
+@msg	Remove from List	सूची से हटाएँ
+@msg	Show in Folder	फ़ोल्डर में दिखाएँ
+@msg	Copy · {from} → {to}	कॉपी · {from} → {to}
+@msg	Move · {from} → {to}	स्थानांतरित · {from} → {to}
+@msg	Started {time}	शुरू {time}
+@msg	{start} · took {duration}	{start} · {duration} लगा
+@msg	Select a file to open.	खोलने के लिए एक फ़ाइल चुनें।
+@msg	Downloading “{name}” to open it…	“{name}” खोलने के लिए डाउनलोड हो रही है…
+@msg	Cannot open the file: {error}	फ़ाइल नहीं खोली जा सकती: {error}
+@msg	Select one file to preview.	पूर्वावलोकन के लिए एक ही फ़ाइल चुनें।
+@msg	Select a file to preview.	पूर्वावलोकन के लिए एक फ़ाइल चुनें।
+@msg	Only files on this computer can be shown in the file manager.	फ़ाइल प्रबंधक में केवल इस कंप्यूटर की फ़ाइलें दिखाई जा सकती हैं।
+@msg	Path copied	पथ कॉपी किया गया
+@msg	Save “{name}”	“{name}” सहेजें
+@msg	Parent folder	मूल फ़ोल्डर
+@msg	Home or root folder	होम या रूट फ़ोल्डर
+@msg	Tabs	टैब
+@msg	Categories	श्रेणियाँ
+@msg	Category	श्रेणी
+@msg	Check for Updates…	अपडेट की जाँच करें…
+@msg	Show Preview	पूर्वावलोकन दिखाएँ
+@msg	Cannot preview this file: {error}	पूर्वावलोकन नहीं हो सका: {error}
+@msg	This file is larger than {size}.	यह फ़ाइल {size} से बड़ी है।
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	चित्र {width} × {height} का है; पूर्वावलोकन {max_width} × {max_height} तक के चित्र दिखाता है।
+@msg	Unknown image format	अज्ञात चित्र प्रारूप
+@msg	Grayscale	ग्रेस्केल
+@msg	Grayscale with alpha	अल्फ़ा सहित ग्रेस्केल
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	अनुक्रमित
+@msg	{n} bits per channel	प्रति चैनल {n} बिट
+@msg	Vector image	वेक्टर चित्र
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	सर्वर इस फ़ाइल का आकार नहीं बताता, इसलिए इसे पूर्वावलोकन के लिए डाउनलोड नहीं किया जाता।
+@msg	Files on a connection are previewed up to {size}.	कनेक्शन पर की फ़ाइलों का पूर्वावलोकन {size} तक होता है।
+@msg	Open With	इसके साथ खोलें
+@msg	Open With…	इसके साथ खोलें…
+@msg	No apps for this kind of file	इस प्रकार की फ़ाइल के लिए कोई ऐप नहीं
+@msg	{name} (default)	{name} (डिफ़ॉल्ट)
+@msg	{app} is no longer installed	{app} अब इंस्टॉल नहीं है
+@msg	Extract Here	यहाँ निकालें
+@msg	Extract to Folder	फ़ोल्डर में निकालें
+@msg	Select an archive to extract.	निकालने के लिए एक आर्काइव चुनें।
+@msg	RAR archives can be read but not changed.	RAR आर्काइव पढ़े जा सकते हैं, बदले नहीं जा सकते।
+@msg	Encrypted archives are not supported.	एन्क्रिप्टेड आर्काइव समर्थित नहीं हैं।
+@msg	Archives	आर्काइव
+@msg	Open archives like folders	आर्काइव को फ़ोल्डर की तरह खोलें
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ZIP, TAR, 7z और RAR फ़ाइलें पैनल में खुलती हैं, जिन्हें फ़ोल्डर की तरह देखा और बदला जा सकता है। बंद होने पर वे सिस्टम के ऐप में खुलती हैं।
+@msg	Synchronize Folders…	फ़ोल्डर सिंक करें…
+@msg	Synchronize Folders	फ़ोल्डर सिंक करें
+@msg	Synchronize	सिंक करें
+@msg	Swap Direction	दिशा बदलें
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	गंतव्य को स्रोत जैसा बनाता है: नया या बदला हुआ कॉपी करता है और जो स्रोत में नहीं है उसे हटाता है।
+@msg	Comparing the folders…	फ़ोल्डरों की तुलना हो रही है…
+@msg	Cannot compare the folders: {error}	फ़ोल्डरों की तुलना नहीं हो सकी: {error}
+@msg	The folders are already the same.	फ़ोल्डर पहले से एक जैसे हैं।
+@msgplural	{n} file to copy|{n} files to copy	कॉपी करने के लिए {n} फ़ाइल|कॉपी करने के लिए {n} फ़ाइलें
+@msgplural	{n} file to replace|{n} files to replace	बदलने के लिए {n} फ़ाइल|बदलने के लिए {n} फ़ाइलें
+@msgplural	{n} file to delete|{n} files to delete	हटाने के लिए {n} फ़ाइल|हटाने के लिए {n} फ़ाइलें
+@msg	{n} unchanged	{n} अपरिवर्तित
+@msg	…and {n} more	…और {n} अधिक
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} फ़ाइल की तुलना नहीं हो सकी।|{n} फ़ाइलों की तुलना नहीं हो सकी।
+@msg	Files only in the destination are deleted. This cannot be undone.	जो फ़ाइलें केवल गंतव्य में हैं, वे हटा दी जाएँगी। इसे पूर्ववत नहीं किया जा सकता।
+@msg	Sync · {from} → {to}	सिंक · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	आर्काइव के अंदर के फ़ोल्डर सिंक नहीं किए जा सकते।
+@msg	The two folders are the same folder.	दोनों फ़ोल्डर एक ही फ़ोल्डर हैं।
+@msg	One folder is inside the other; they cannot be synchronized.	एक फ़ोल्डर दूसरे के अंदर है; उन्हें सिंक नहीं किया जा सकता।
+@msg	Dimensions	आयाम
+@msg	Colors	रंग
+@msg	{bits}-bit	{bits}-बिट
+@msg	From	से
+@msg	To	को
+@msg	New folder	नया फ़ोल्डर
+@msg	New name	नया नाम
+@msg	In {path}	{path} में
+@msg	Enter a name.	नाम दर्ज करें।
+@msg	“.” and “..” cannot be used as names.	“.” और “..” को नाम के रूप में इस्तेमाल नहीं किया जा सकता।
+@msg	A name cannot contain “/”.	नाम में “/” नहीं हो सकता।
+@msg	The name is too long: most disks allow at most 255 bytes.	नाम बहुत लंबा है: ज़्यादातर डिस्क अधिकतम 255 बाइट की अनुमति देती हैं।
+@msg	“{name}” already exists here.	“{name}” यहाँ पहले से मौजूद है।
+@msg	Windows does not allow these characters in names: {chars}	Windows नामों में ये वर्ण नहीं देता: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	नाम में अदृश्य नियंत्रण वर्ण हैं, जिन्हें कई ऐप और Windows नहीं मानते।
+@msg	Windows does not allow a name to end with a dot or a space.	Windows किसी नाम को बिंदु या स्पेस पर खत्म नहीं होने देता।
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	“{name}” Windows में आरक्षित नाम है; ऐसी फ़ाइल वहाँ नहीं खुलती।
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	यहाँ एक और आइटम केवल बड़े-छोटे अक्षरों में अलग है; Windows और macOS दोनों नामों को एक मानते हैं।
+@msg	Names starting with a dot are hidden on Linux and macOS.	बिंदु से शुरू होने वाले नाम Linux और macOS में छिपे रहते हैं।
+@msg	New Archive	नया आर्काइव
+@msg	New archive	नया आर्काइव
+@msg	Add to Archive	आर्काइव में जोड़ें
+@msg	Archive	आर्काइव
+@msg	Archive name	आर्काइव का नाम
+@msg	With “{name}”	“{name}” के साथ
+@msg	With {items}	{items} के साथ
+@msg	End the name with an archive extension: {exts}	नाम को आर्काइव एक्सटेंशन से खत्म करें: {exts}
+@msg	Create archive “{name}”	आर्काइव “{name}” बनाएँ
+@msg	Creating “{name}”…	“{name}” बन रहा है…
+@msg	Select the files to add to an archive.	आर्काइव में जोड़ने के लिए फ़ाइलें चुनें।
+@msg	New File…	नई फ़ाइल…
+@msg	New File	नई फ़ाइल
+@msg	New file	नई फ़ाइल
+@msg	File name	फ़ाइल का नाम
+@msg	Create file “{name}”	फ़ाइल “{name}” बनाएँ
+@msg	{format} archive	{format} आर्काइव
+@msg	Undo	पूर्ववत करें
+@msg	Redo	फिर से करें
+@msg	Cut	काटें
+@msg	Paste	चिपकाएँ
+@msg	Find	खोजें
+@msg	Replace	बदलें
+@msg	Replace with	इससे बदलें
+@msg	Replace All	सभी बदलें
+@msg	Match case	अक्षर का आकार मिलाएँ
+@msg	Next	अगला
+@msg	Go to Line	पंक्ति पर जाएँ
+@msg	Line	पंक्ति
+@msg	No such line	ऐसी कोई पंक्ति नहीं
+@msg	Not found	नहीं मिला
+@msg	{n} replaced	{n} बदले गए
+@msg	{n} selected	{n} चयनित
+@msg	{n} selected ({lines} lines)	{n} चयनित ({lines} पंक्तियाँ)
+@msg	Toggle Comment	टिप्पणी टॉगल करें
+@msg	This file has no line comments	इस फ़ाइल में पंक्ति टिप्पणियाँ नहीं हैं
+@msg	Indent	इंडेंट करें
+@msg	Outdent	इंडेंट घटाएँ
+@msg	Format Document	दस्तावेज़ फ़ॉर्मेट करें
+@msg	Nothing to format	फ़ॉर्मेट करने को कुछ नहीं
+@msg	Wrap Lines	पंक्तियाँ लपेटें
+@msg	Line Numbers	पंक्ति संख्या
+@msg	Ln	पंक्ति
+@msg	Col	स्तंभ
+@msg	lines	पंक्तियाँ
+@msg	Spaces	स्पेस
+@msg	with BOM	BOM सहित
+@msg	Unix, Linux and macOS	Unix, Linux और macOS
+@msg	Classic Mac	क्लासिक Mac
+@msg	Western Europe	पश्चिमी यूरोप
+@msg	Central Europe	मध्य यूरोप
+@msg	Romania	रोमानिया
+@msg	South-Eastern Europe	दक्षिण-पूर्वी यूरोप
+@msg	Turkey	तुर्की
+@msg	Greece	यूनान
+@msg	Russia	रूस
+@msg	Ukraine	यूक्रेन
+@msg	Baltic	बाल्टिक
+@msg	Nordic	नॉर्डिक
+@msg	Celtic	केल्टिक
+@msg	Arabic	अरबी
+@msg	Hebrew	हिब्रू
+@msg	Thailand	थाईलैंड
+@msg	Vietnam	वियतनाम
+@msg	China	चीन
+@msg	Taiwan and Hong Kong	ताइवान और हांगकांग
+@msg	Japan	जापान
+@msg	Korea	कोरिया
+@msg	Unsaved changes	बिना सहेजे बदलाव
+@msg	Synchronized “{name}”	“{name}” सिंक हुआ
+@msg	The folder is deleted with everything in it. This cannot be undone.	फ़ोल्डर अपनी पूरी सामग्री के साथ हटा दिया जाएगा। इसे पूर्ववत नहीं किया जा सकता।
+@msg	Folders are deleted with everything in them. This cannot be undone.	फ़ोल्डर अपनी पूरी सामग्री के साथ हटा दिए जाएँगे। इसे पूर्ववत नहीं किया जा सकता।
+@msg	Error	त्रुटि
+@msg	Information	जानकारी
+@msg	Version {version}	संस्करण {version}
+@msg	Authors	लेखक
+@msg	License	लाइसेंस
+@msg	Website	वेबसाइट
+@msg	Date and time	दिनांक और समय
+@msg	Custom…	कस्टम…
+@msg	Day.Month.Year	दिन.महीना.वर्ष
+@msg	Day/Month/Year	दिन/महीना/वर्ष
+@msg	Month/Day/Year, 12-hour	महीना/दिन/वर्ष, 12-घंटे
+@msg	Day, month name, year	दिन, महीने का नाम, वर्ष
+@msg	Pattern	पैटर्न
+@msg	This pattern cannot be read.	यह पैटर्न पढ़ा नहीं जा सकता।
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	“{sample}” के रूप में दिखता है। %d दिन, %m महीना, %Y वर्ष, %H:%M समय, 12-घंटे के लिए %I और %p।
+@msg	Automatic follows the region settings of the operating system.	स्वचालित ऑपरेटिंग सिस्टम की क्षेत्र सेटिंग का पालन करता है।
+@msg	Edit the path	पथ संपादित करें
+@msg	Edit the search	खोज संपादित करें
+@msg	Common places	सामान्य स्थान
+@msg	Folders above	ऊपर के फ़ोल्डर
+@msg	Folders in it	इसके अंदर के फ़ोल्डर
+@msg	Folders	फ़ोल्डर
+@msg	No folders	कोई फ़ोल्डर नहीं
+@msg	Recent places	हाल के स्थान
+@msg	No recent places	कोई हाल का स्थान नहीं
+@msg	Edit Path	पथ संपादित करें
+@msg	Desktop	डेस्कटॉप
+@msg	Documents	दस्तावेज़
+@msg	Downloads	डाउनलोड
+@msg	Pictures	चित्र
+@msg	Music	संगीत
+@msg	Videos	वीडियो
+@msg	Search {place}	{place} में खोजें
+@msg	Searching…	खोज जारी है…
+@msg	Nothing found	कुछ नहीं मिला
+@msg	In folder	फ़ोल्डर में
+@msg	Search does not look inside archives.	खोज आर्काइव के अंदर नहीं देखती।
+@msg	Showing the first {count} items found.	मिले पहले {count} आइटम दिखाए जा रहे हैं।
+@msgplural	{n} item found|{n} items found	{n} आइटम मिला|{n} आइटम मिले
+@msg	All buckets	सभी बकेट
+@msg	Bucket	बकेट
+@msg	Open Cyberdog	Cyberdog खोलें
+@msg	Check for updates	अपडेट जाँचें
+@msg	Keep running in the tray when the window is closed	विंडो बंद होने पर ट्रे में चलता रहे
+@msg	Closing the window hides it; the tray icon opens it again.	विंडो बंद करने पर वह छिप जाती है; ट्रे आइकन उसे फिर खोलता है।
+@msg	Done	पूरा

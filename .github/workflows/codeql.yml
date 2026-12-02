@@ -1,0 +1,29 @@
+# CodeQL analysis of the code and the workflows: the shared workflow in github.com/ChenezDigital/build-tools.
+#
+# Disabled until the repository variable CYBERDOG_WORKFLOWS is set to "enabled"
+# (Settings › Secrets and variables › Actions › Variables).
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "41 3 * * 3"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  codeql:
+    if: vars.CYBERDOG_WORKFLOWS == 'enabled'
+    uses: ChenezDigital/build-tools/.github/workflows/codeql.yml@v1
+    permissions:
+      actions: read
+      contents: read
+      packages: read
+      security-events: write

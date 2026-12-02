@@ -1,0 +1,1120 @@
+# rclone's option labels and help in हिन्दी, for the New Connection dialog. Embedded after hi.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	रिमोट
+	Description	विवरण
+	Namenode	NameNode
+	Service principal name	सेवा प्रधान नाम
+	Data transfer protection	डेटा स्थानांतरण सुरक्षा
+	Encoding	एन्कोडिंग
+	Nounc	UNC नहीं
+	Copy links	लिंक कॉपी करें
+	Links	लिंक
+	Skip links	लिंक छोड़ें
+	Skip specials	विशेष फ़ाइलें छोड़ें
+	Zero size links	शून्य आकार वाले लिंक
+	Unicode normalization	यूनिकोड सामान्यीकरण
+	No check updated	बदलाव जाँचें नहीं
+	One file system	एक फ़ाइल सिस्टम
+	Case sensitive	केस-संवेदी
+	Case insensitive	केस-असंवेदी
+	No clone	क्लोन न करें
+	No preallocate	पहले से आवंटित न करें
+	No sparse	विरल फ़ाइलें नहीं
+	No set modtime	संशोधन समय सेट न करें
+	Metadata restore special bits	मेटाडेटा से विशेष बिट बहाल करें
+	Fatal if no space	जगह न होने पर विफल करें
+	Time type	समय का प्रकार
+	Hashes	हैश
+	Access grant	पहुँच अनुमति
+	Satellite address	सैटेलाइट पता
+	Api key	API कुंजी
+	Passphrase	पासफ़्रेज़
+	Cloud name	क्लाउड का नाम
+	Api secret	API रहस्य
+	Upload prefix	अपलोड उपसर्ग
+	Upload preset	अपलोड प्रीसेट
+	Eventually consistent delay	संगति विलंब
+	Adjust media files extensions	मीडिया फ़ाइल एक्सटेंशन समायोजित करें
+	Media extensions	मीडिया एक्सटेंशन
+	Doi	DOI
+	Doi resolver api url	DOI रिज़ॉल्वर API URL
+	Workspace id	कार्यक्षेत्र ID
+	Api url	API URL
+	Upload concurrency	समवर्ती अपलोड
+	Shared folder	साझा फ़ोल्डर
+	File password	फ़ाइल पासवर्ड
+	Folder password	फ़ोल्डर पासवर्ड
+	Cdn	CDN
+	Url	URL
+	Root folder id	रूट फ़ोल्डर ID
+	Permanent token	स्थायी टोकन
+	Token	टोकन
+	Token expiry	टोकन की समाप्ति
+	Version	संस्करण
+	Site	साइट
+	Host	होस्ट
+	User	उपयोगकर्ता
+	Pass	पासवर्ड
+	Tls	TLS
+	Explicit tls	स्पष्ट TLS
+	Concurrency	समवर्तिता
+	No check certificate	प्रमाणपत्र न जाँचें
+	Disable epsv	EPSV बंद करें
+	Disable mlsd	MLSD बंद करें
+	Disable utf8	UTF-8 बंद करें
+	Writing mdtm	MDTM लिखें
+	Force list hidden	छिपे आइटम सूचीबद्ध करें
+	Idle timeout	निष्क्रिय टाइमआउट
+	Close timeout	बंद करने का टाइमआउट
+	Tls cache size	TLS कैश आकार
+	Disable tls13	TLS 1.3 बंद करें
+	Allow insecure tls ciphers	असुरक्षित TLS सिफ़र की अनुमति दें
+	Shut timeout	शटडाउन टाइमआउट
+	Ask password	पासवर्ड पूछें
+	Socks proxy	SOCKS प्रॉक्सी
+	Http proxy	HTTP प्रॉक्सी
+	No check upload	अपलोड जाँचें नहीं
+	Headers	हेडर
+	No slash	स्लैश नहीं
+	No head	HEAD नहीं
+	No head size	HEAD बिना आकार
+	No head time	HEAD बिना समय
+	No escape	एस्केप न करें
+	Public key	सार्वजनिक कुंजी
+	Private key	निजी कुंजी
+	Only signed	केवल हस्ताक्षरित
+	Versions	संस्करण
+	Upload tags	अपलोड टैग
+	Access key id	पहुँच कुंजी ID
+	Front endpoint	फ़्रंटएंड एंडपॉइंट
+	Item metadata	आइटम मेटाडेटा
+	Item derive	आइटम व्युत्पन्न करें
+	Disable checksum	चेकसम बंद करें
+	Wait archive	संग्रहण की प्रतीक्षा करें
+	Mountid	माउंट ID
+	Setmtime	संशोधन समय सेट करें
+	2fa	2FA
+	Session id	सत्र ID
+	Master key	मास्टर कुंजी
+	Debug	डीबग
+	Hard delete	स्थायी रूप से हटाएँ
+	Use https	HTTPS उपयोग करें
+	Mailbox password	मेलबॉक्स पासवर्ड
+	Otp secret key	OTP गुप्त कुंजी
+	Client uid	क्लाइंट UID
+	Client access token	क्लाइंट पहुँच टोकन
+	Client refresh token	क्लाइंट रीफ़्रेश टोकन
+	Client salted key pass	क्लाइंट साल्टेड कुंजी पासवर्ड
+	Original file size	मूल फ़ाइल आकार
+	App version	ऐप संस्करण
+	Replace existing draft	मौजूदा ड्राफ़्ट बदलें
+	Enable caching	कैश चालू करें
+	Library	लाइब्रेरी
+	Library key	लाइब्रेरी कुंजी
+	Create library	लाइब्रेरी बनाएँ
+	Auth token	प्रमाणीकरण टोकन
+	Key pem	PEM कुंजी
+	Key file	कुंजी फ़ाइल
+	Key file pass	कुंजी फ़ाइल पासवर्ड
+	Pubkey	सार्वजनिक कुंजी
+	Pubkey file	सार्वजनिक कुंजी फ़ाइल
+	Known hosts file	known_hosts फ़ाइल
+	Pin host key	होस्ट कुंजी पिन करें
+	Host keys	होस्ट कुंजियाँ
+	Key use agent	एजेंट से कुंजी
+	Use insecure cipher	असुरक्षित सिफ़र उपयोग करें
+	Disable hashcheck	हैश जाँच बंद करें
+	Path override	पाथ ओवरराइड करें
+	Set modtime	संशोधन समय सेट करें
+	Shell type	शेल प्रकार
+	Md5sum command	MD5 कमांड
+	Sha1sum command	SHA-1 कमांड
+	Crc32sum command	CRC-32 कमांड
+	Sha256sum command	SHA-256 कमांड
+	Blake3sum command	BLAKE3 कमांड
+	Xxh3sum command	XXH3 कमांड
+	Xxh128sum command	XXH128 कमांड
+	Subsystem	सबसिस्टम
+	Server command	सर्वर कमांड
+	Use fstat	fstat उपयोग करें
+	Disable concurrent reads	समवर्ती पठन बंद करें
+	Disable concurrent writes	समवर्ती लेखन बंद करें
+	Multithread upload	मल्टी-थ्रेड अपलोड
+	Chunk size	चंक आकार
+	Connections	कनेक्शन
+	Set env	पर्यावरण चर
+	Ciphers	सिफ़र
+	Key exchange	कुंजी विनिमय
+	Macs	MAC
+	Host key algorithms	होस्ट कुंजी एल्गोरिदम
+	Ssh	SSH
+	Copy is hardlink	हार्डलिंक के रूप में कॉपी करें
+	Api password	API पासवर्ड
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	वर्कस्टेशन
+	Use kerberos	Kerberos उपयोग करें
+	Hide special share	विशेष शेयर छिपाएँ
+	Kerberos ccache	Kerberos कैश
+	App token	ऐप टोकन
+	Root folder slug	रूट फ़ोल्डर स्लग
+	List page size	सूची पृष्ठ आकार
+	Account	खाता
+	Env auth	पर्यावरण से प्रमाणीकरण
+	Key	कुंजी
+	Sas url	SAS URL
+	Connection string	कनेक्शन स्ट्रिंग
+	Client id	क्लाइंट ID
+	Client secret	क्लाइंट रहस्य
+	Client certificate path	क्लाइंट प्रमाणपत्र पाथ
+	Client certificate password	क्लाइंट प्रमाणपत्र पासवर्ड
+	Client send certificate chain	प्रमाणपत्र शृंखला भेजें
+	Service principal file	सेवा प्रधान फ़ाइल
+	Disable instance discovery	इंस्टेंस खोज बंद करें
+	Use msi	MSI उपयोग करें
+	Msi object id	MSI ऑब्जेक्ट ID
+	Msi client id	MSI क्लाइंट ID
+	Msi mi res id	MSI संसाधन ID
+	Use emulator	एम्युलेटर उपयोग करें
+	Use az	az उपयोग करें
+	Share name	शेयर का नाम
+	Max stream size	अधिकतम स्ट्रीम आकार
+	Filename encryption	फ़ाइल नाम एन्क्रिप्शन
+	Directory name encryption	निर्देशिका नाम एन्क्रिप्शन
+	Password2	पासवर्ड 2
+	Server side across configs	कॉन्फ़िगरेशनों के पार सर्वर-साइड
+	Show mapping	मैपिंग दिखाएँ
+	No data encryption	डेटा एन्क्रिप्शन नहीं
+	Pass bad blocks	ख़राब ब्लॉक आगे जाने दें
+	Strict names	सख़्त नाम
+	Filename encoding	फ़ाइल नाम एन्कोडिंग
+	Suffix	प्रत्यय
+	Email	ईमेल
+	Master keys	मास्टर कुंजियाँ
+	Auth version	प्रमाणीकरण संस्करण
+	Base folder uuid	आधार फ़ोल्डर UUID
+	Access token	पहुँच टोकन
+	Account id	खाता ID
+	List chunk	सूची चंक
+	Apple id	Apple ID
+	Trust token	विश्वास टोकन
+	Cookies	कुकीज़
+	Discard	त्यागें
+	Protocol	प्रोटोकॉल
+	Secret	रहस्य
+	Zone	ज़ोन
+	Connection retries	कनेक्शन पुनःप्रयास
+	Upload cutoff	अपलोड सीमा
+	Bearer token	Bearer टोकन
+	Bearer token command	Bearer टोकन कमांड
+	Pacer min sleep	कॉल के बीच न्यूनतम विराम
+	Nextcloud chunk size	Nextcloud चंक आकार
+	Owncloud exclude shares	ownCloud शेयर बाहर रखें
+	Owncloud exclude mounts	ownCloud माउंट बाहर रखें
+	Unix socket	Unix सॉकेट
+	Auth redirect	रीडायरेक्ट पर प्रमाणीकरण
+	Copy cutoff	कॉपी सीमा
+	Copy concurrency	कॉपी समवर्तिता
+	Copy total concurrency	कुल कॉपी समवर्तिता
+	Use copy blob	Copy Blob उपयोग करें
+	Use arrow list	Arrow सूची उपयोग करें
+	List parallelism	सूची समानांतरता
+	Access tier	पहुँच स्तर
+	Archive tier delete	संग्रह स्तर हटाएँ
+	Memory pool flush time	मेमोरी पूल फ़्लश अंतराल
+	Memory pool use mmap	मेमोरी पूल में mmap
+	Public access	सार्वजनिक पहुँच
+	Directory markers	निर्देशिका मार्कर
+	Hns	HNS
+	No check container	कंटेनर जाँचें नहीं
+	No head object	ऑब्जेक्ट पर HEAD नहीं
+	Delete snapshots	स्नैपशॉट हटाएँ
+	Decompress	डीकंप्रेस करें
+	Web token	वेब टोकन
+	Access	पहुँच
+	Effective upload time	प्रभावी अपलोड समय
+	Minimal chunk size	न्यूनतम चंक आकार
+	Maximal summary chunk size	अधिकतम कुल चंक आकार
+	Skip project folders	प्रोजेक्ट फ़ोल्डर छोड़ें
+	Drive id	ड्राइव ID
+	Max upload parts	अधिकतम अपलोड भाग
+	Test mode	परीक्षण मोड
+	Version at	समय पर संस्करण
+	Download url	डाउनलोड URL
+	Download auth duration	डाउनलोड प्राधिकरण अवधि
+	Lifecycle	जीवनचक्र
+	Sse customer algorithm	SSE ग्राहक कुंजी एल्गोरिदम
+	Sse customer key	SSE ग्राहक कुंजी
+	Sse customer key base64	SSE ग्राहक कुंजी (Base64)
+	Sse customer key md5	SSE ग्राहक कुंजी MD5
+	Plex url	Plex URL
+	Plex username	Plex उपयोगकर्ता नाम
+	Plex password	Plex पासवर्ड
+	Plex token	Plex टोकन
+	Plex insecure	Plex असुरक्षित
+	Info age	जानकारी की आयु
+	Chunk total size	कुल चंक आकार
+	Db path	डेटाबेस पाथ
+	Chunk path	चंक पाथ
+	Db purge	डेटाबेस साफ़ करें
+	Chunk clean interval	चंक सफ़ाई अंतराल
+	Read retries	पठन पुनःप्रयास
+	Workers	वर्कर
+	Chunk no memory	बिना मेमोरी के चंक
+	Rps	प्रति सेकंड अनुरोध
+	Writes	लेखन
+	Tmp upload path	अस्थायी अपलोड पाथ
+	Tmp wait time	अस्थायी प्रतीक्षा समय
+	Db wait time	डेटाबेस प्रतीक्षा समय
+	Name format	नाम प्रारूप
+	Start from	यहाँ से शुरू करें
+	Meta format	मेटाडेटा प्रारूप
+	Hash type	हैश प्रकार
+	Fail hard	त्रुटि पर रुकें
+	Transactions	लेन-देन
+	Upstreams	अपस्ट्रीम
+	Max age	अधिकतम आयु
+	Auto size	स्वचालित आकार
+	Namespace	नेमस्पेस
+	Compartment	कम्पार्टमेंट
+	Config file	कॉन्फ़िग फ़ाइल
+	Config profile	कॉन्फ़िग प्रोफ़ाइल
+	Storage tier	स्टोरेज स्तर
+	Copy timeout	कॉपी टाइमआउट
+	Leave parts on error	त्रुटि पर भाग रखें
+	Attempt resume upload	अपलोड फिर शुरू करने का प्रयास करें
+	No check bucket	बकेट जाँचें नहीं
+	Sse customer key file	SSE ग्राहक कुंजी फ़ाइल
+	Sse customer key sha256	SSE ग्राहक कुंजी SHA256
+	Sse kms key id	SSE KMS कुंजी ID
+	Location constraint	स्थान बाध्यता
+	Acl	ACL
+	Bucket acl	बकेट ACL
+	Requester pays	अनुरोधकर्ता भुगतान करे
+	Server side encryption	सर्वर-साइड एन्क्रिप्शन
+	Storage class	स्टोरेज क्लास
+	Shared credentials file	साझा क्रेडेंशियल फ़ाइल
+	Profile	प्रोफ़ाइल
+	Session token	सत्र टोकन
+	Role arn	भूमिका ARN
+	Role session name	भूमिका सत्र नाम
+	Role session duration	भूमिका सत्र अवधि
+	Role external id	भूमिका बाहरी ID
+	Force path style	पाथ शैली अनिवार्य करें
+	V2 auth	V2 प्रमाणीकरण
+	Use dual stack	डुअल स्टैक उपयोग करें
+	Use accelerate endpoint	त्वरित एंडपॉइंट उपयोग करें
+	Use arn region	ARN क्षेत्र उपयोग करें
+	List version	सूची संस्करण
+	List url encode	सूची को URL एन्कोड करें
+	Disable http2	HTTP/2 बंद करें
+	Use multipart etag	मल्टीपार्ट ETag उपयोग करें
+	Use unsigned payload	बिना हस्ताक्षर वाला पेलोड उपयोग करें
+	Use presigned request	पूर्व-हस्ताक्षरित अनुरोध उपयोग करें
+	Use data integrity protections	डेटा अखंडता सुरक्षा उपयोग करें
+	Version deleted	हटाए गए संस्करण
+	Might gzip	शायद gzip
+	Use accept encoding gzip	Accept-Encoding gzip उपयोग करें
+	No system metadata	सिस्टम मेटाडेटा नहीं
+	Sts endpoint	STS एंडपॉइंट
+	Use already exists	“पहले से मौजूद” उपयोग करें
+	Use multipart uploads	मल्टीपार्ट अपलोड उपयोग करें
+	List versions oldest first	सबसे पुराने संस्करण पहले
+	Use x id	x-id उपयोग करें
+	Sign accept encoding	Accept-Encoding पर हस्ताक्षर करें
+	Directory bucket	निर्देशिका बकेट
+	Sdk log mode	SDK लॉग मोड
+	Ibm api key	IBM API कुंजी
+	Ibm resource instance id	IBM संसाधन इंस्टेंस ID
+	Ibm iam endpoint	IBM IAM एंडपॉइंट
+	Object lock mode	Object Lock मोड
+	Object lock retain until date	Object Lock: तक रखें
+	Object lock legal hold status	Object Lock कानूनी रोक स्थिति
+	Bypass governance retention	गवर्नेंस प्रतिधारण बायपास करें
+	Bucket object lock enabled	बकेट Object Lock चालू
+	Object lock set after upload	अपलोड के बाद Object Lock सेट करें
+	Object lock supported	Object Lock समर्थित
+	App id	ऐप ID
+	Private access key	निजी पहुँच कुंजी
+	Refresh token	रीफ़्रेश टोकन
+	Authorization	प्राधिकरण
+	Authorization expiry	प्राधिकरण समाप्ति
+	Root id	रूट ID
+	Deleted id	हटाए गए आइटम ID
+	Auth	प्रमाणीकरण
+	User id	उपयोगकर्ता ID
+	Tenant id	टेनेंट ID
+	Tenant domain	टेनेंट डोमेन
+	Storage url	स्टोरेज URL
+	Application credential id	एप्लिकेशन क्रेडेंशियल ID
+	Application credential name	एप्लिकेशन क्रेडेंशियल नाम
+	Application credential secret	एप्लिकेशन क्रेडेंशियल रहस्य
+	Endpoint type	एंडपॉइंट प्रकार
+	Storage policy	स्टोरेज नीति
+	Fetch until empty page	ख़ाली पृष्ठ तक लाएँ
+	Partial page fetch threshold	आंशिक पृष्ठ सीमा
+	No chunk	चंक न करें
+	No large objects	बड़े ऑब्जेक्ट नहीं
+	Use segments container	सेगमेंट कंटेनर उपयोग करें
+	Action policy	क्रिया नीति
+	Create policy	निर्माण नीति
+	Search policy	खोज नीति
+	Cache time	कैश समय
+	Min free space	न्यूनतम ख़ाली जगह
+	Mode	मोड
+	Level	स्तर
+	Ram cache limit	RAM कैश सीमा
+	Auth url	प्रमाणीकरण URL
+	Token url	टोकन URL
+	Client credentials	क्लाइंट क्रेडेंशियल
+	Impersonate	प्रतिरूपण करें
+	Impersonate admin	व्यवस्थापक का प्रतिरूपण करें
+	Shared files	साझा फ़ाइलें
+	Shared folders	साझा फ़ोल्डर
+	Skip shared folders	साझा फ़ोल्डर छोड़ें
+	Skip unowned folders	दूसरों के फ़ोल्डर छोड़ें
+	Root namespace	रूट नेमस्पेस
+	Export formats	निर्यात प्रारूप
+	Skip exports	निर्यात छोड़ें
+	Show all exports	सभी निर्यात दिखाएँ
+	Batch mode	बैच मोड
+	Batch size	बैच आकार
+	Batch timeout	बैच टाइमआउट
+	Batch commit timeout	बैच कमिट टाइमआउट
+	Read only	केवल पठन
+	Read size	आकार पढ़ें
+	Start year	प्रारंभ वर्ष
+	Include archived	संग्रहीत शामिल करें
+	Proxy	प्रॉक्सी
+	Scope access	पहुँच दायरा
+	Scope role	भूमिका दायरा
+	Root prefix	रूट उपसर्ग
+	Disable fetching member count	सदस्य संख्या न लाएँ
+	Mnemonic	स्मृति-सहायक वाक्यांश
+	Skip hash validation	हैश सत्यापन छोड़ें
+	Md5 memory limit	MD5 मेमोरी सीमा
+	Trashed only	केवल ट्रैश
+	Upload resume limit	अपलोड पुनरारंभ सीमा
+	No versions	संस्करण नहीं
+	Speedup enable	गति बढ़ाना चालू करें
+	Speedup file patterns	गति बढ़ाने के फ़ाइल पैटर्न
+	Speedup max disk	गति बढ़ाने हेतु अधिकतम डिस्क
+	Speedup max memory	गति बढ़ाने हेतु अधिकतम मेमोरी
+	Check hash	हैश जाँचें
+	Quirks	विशेष व्यवहार
+	Tenant url	टेनेंट URL
+	Tenant api version	टेनेंट API संस्करण
+	Drive type	ड्राइव प्रकार
+	Access scopes	पहुँच दायरे
+	Disable site permission	साइट अनुमति बंद करें
+	Expose onenote files	OneNote फ़ाइलें दिखाएँ
+	Link scope	लिंक दायरा
+	Link type	लिंक प्रकार
+	Link password	लिंक पासवर्ड
+	Av override	वायरस चेतावनी अनदेखी करें
+	Delta	डेल्टा
+	Metadata permissions	मेटाडेटा में अनुमतियाँ
+	Hostname	होस्टनाम
+	Device id	डिवाइस ID
+	Use trash	ट्रैश उपयोग करें
+	No media link	मीडिया लिंक नहीं
+	Hash memory limit	हैश मेमोरी सीमा
+	Spoof ua	User-Agent नकली बनाएँ
+	Upload wait	अपलोड के बाद प्रतीक्षा
+	App folder	ऐप फ़ोल्डर
+	Tpslimit	प्रति सेकंड अनुरोध
+	Tpslimit burst	लगातार अनुरोध
+	List folder limit	फ़ोल्डर सूची सीमा
+	List folder window	फ़ोल्डर सूची विंडो
+	List folder burst	लगातार फ़ोल्डर सूचियाँ
+	Box config file	Box कॉन्फ़िग फ़ाइल
+	Config credentials	कॉन्फ़िग क्रेडेंशियल
+	Box sub type	Box उपप्रकार
+	Commit retries	कमिट पुनःप्रयास
+	Owned by	स्वामी
+	Scope	दायरा
+	Service account file	सेवा खाता फ़ाइल
+	Service account credentials	सेवा खाता क्रेडेंशियल
+	Team drive	टीम ड्राइव
+	Auth owner only	केवल अपनी फ़ाइलें
+	Copy shortcut content	शॉर्टकट की सामग्री कॉपी करें
+	Skip gdocs	Google Docs छोड़ें
+	Show all gdocs	सभी Google Docs दिखाएँ
+	Skip checksum gphotos	Google Photos चेकसम छोड़ें
+	Shared with me	मेरे साथ साझा
+	Starred only	केवल तारांकित
+	Formats	प्रारूप
+	Import formats	आयात प्रारूप
+	Allow import name change	आयात पर नाम बदलने दें
+	Use created date	निर्माण तिथि उपयोग करें
+	Use shared date	साझा करने की तिथि उपयोग करें
+	Alternate export	वैकल्पिक निर्यात
+	Acknowledge abuse	दुरुपयोग चेतावनी स्वीकारें
+	Keep revision forever	संशोधन हमेशा रखें
+	Size as quota	आकार कोटा के रूप में
+	V2 download min size	V2 डाउनलोड का न्यूनतम आकार
+	Pacer burst	लगातार अनुरोध
+	Stop on upload limit	अपलोड सीमा पर रुकें
+	Stop on download limit	डाउनलोड सीमा पर रुकें
+	Skip shortcuts	शॉर्टकट छोड़ें
+	Skip dangling shortcuts	टूटे शॉर्टकट छोड़ें
+	Resource key	संसाधन कुंजी
+	Fast list bug fix	त्वरित सूची सुधार
+	Metadata owner	मेटाडेटा में स्वामी
+	Metadata labels	मेटाडेटा में लेबल
+	Metadata enforce expansive access	विस्तृत पहुँच नियम लागू करें
+	Project number	प्रोजेक्ट संख्या
+	User project	उपयोगकर्ता प्रोजेक्ट
+	Anonymous	अनाम
+	Object acl	ऑब्जेक्ट ACL
+	Bucket policy only	केवल बकेट नीति
+	Remote or path to alias.	वह रिमोट या पाथ जिसका उपनाम है।
+	Description of the remote.	रिमोट का विवरण।
+	Hadoop name nodes and ports.	Hadoop NameNode और पोर्ट।
+	Hadoop user name.	Hadoop उपयोगकर्ता नाम।
+	Kerberos service principal name for the namenode.	NameNode के लिए Kerberos सेवा प्रधान नाम।
+	Kerberos data transfer protection: authentication|integrity|privacy.	Kerberos डेटा स्थानांतरण सुरक्षा: authentication|integrity|privacy।
+	The encoding for the backend.	बैकएंड के लिए एन्कोडिंग।
+	Disable UNC (long path names) conversion on Windows.	Windows पर UNC (लंबे पाथ नाम) रूपांतरण बंद करें।
+	Follow symlinks and copy the pointed to item.	सिमलिंक का अनुसरण करें और जिस आइटम की ओर वे इंगित करते हैं उसे कॉपी करें।
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	सिमलिंक को “.rclonelink” एक्सटेंशन वाली सामान्य फ़ाइलों में बदलें और वापस (स्थानीय बैकएंड)।
+	Don't warn about skipped symlinks.	छोड़े गए सिमलिंक पर चेतावनी न दें।
+	Don't warn about skipped pipes, sockets and device objects.	छोड़े गए पाइप, सॉकेट और डिवाइस ऑब्जेक्ट पर चेतावनी न दें।
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	लिंक का Stat आकार शून्य मानें (और उसके बजाय उन्हें पढ़ें) (अप्रचलित)।
+	Apply unicode NFC normalization to paths and filenames.	पाथ और फ़ाइल नामों पर यूनिकोड NFC सामान्यीकरण लागू करें।
+	Don't check to see if the files change during upload.	अपलोड के दौरान फ़ाइलें बदलती हैं या नहीं, यह न जाँचें।
+	Don't cross filesystem boundaries (unix/macOS only).	फ़ाइल सिस्टम की सीमाएँ पार न करें (केवल Unix/macOS)।
+	Force the filesystem to report itself as case sensitive.	फ़ाइल सिस्टम को केस-संवेदी के रूप में दर्ज करने को बाध्य करें।
+	Force the filesystem to report itself as case insensitive.	फ़ाइल सिस्टम को केस-असंवेदी के रूप में दर्ज करने को बाध्य करें।
+	Disable reflink cloning for server-side copies.	सर्वर-साइड कॉपी के लिए reflink क्लोनिंग बंद करें।
+	Disable preallocation of disk space for transferred files.	स्थानांतरित फ़ाइलों के लिए डिस्क स्थान का पूर्व-आवंटन बंद करें।
+	Disable sparse files for multi-thread downloads.	मल्टी-थ्रेड डाउनलोड के लिए विरल फ़ाइलें बंद करें।
+	Disable setting modtime.	संशोधन समय सेट करना बंद करें।
+	Restore the setuid, setgid and sticky bits from metadata.	मेटाडेटा से setuid, setgid और sticky बिट बहाल करें।
+	Make out-of-space errors fatal during transfers.	स्थानांतरण के दौरान जगह ख़त्म होने की त्रुटियों को घातक मानें।
+	Set what kind of time is returned.	लौटाए जाने वाले समय का प्रकार सेट करें।
+	Comma separated list of supported checksum types.	समर्थित चेकसम प्रकारों की अल्पविराम से अलग सूची।
+	Choose an authentication method.	प्रमाणीकरण का तरीका चुनें।
+	Access grant.	पहुँच अनुमति।
+	Satellite address.	सैटेलाइट पता।
+	API key.	API कुंजी।
+	Encryption passphrase.	एन्क्रिप्शन पासफ़्रेज़।
+	Cloudinary Environment Name	Cloudinary पर्यावरण का नाम
+	Cloudinary API Key	Cloudinary API कुंजी
+	Cloudinary API Secret	Cloudinary API रहस्य
+	Specify the API endpoint for environments out of the US	अमेरिका के बाहर के पर्यावरणों के लिए API एंडपॉइंट बताएँ
+	Upload Preset to select asset manipulation on upload	अपलोड प्रीसेट जो अपलोड पर फ़ाइल प्रोसेसिंग चुनता है
+	Wait N seconds for eventual consistency of the databases that support the backend operation	बैकएंड संचालन वाले डेटाबेस के अंततः संगत होने के लिए N सेकंड प्रतीक्षा करें
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary मीडिया प्रारूप को फ़ाइल गुण मानता है और नाम से हटा देता है, जो अधिकांश फ़ाइल सिस्टम से अलग है
+	Cloudinary supported media extensions	Cloudinary द्वारा समर्थित मीडिया एक्सटेंशन
+	The DOI or the doi.org URL.	DOI या doi.org URL।
+	DOI provider.	DOI प्रदाता।
+	The URL of the DOI resolver API to use.	उपयोग किए जाने वाले DOI रिज़ॉल्वर API का URL।
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	आपकी API कुंजी, https://dosya.dev/profile पर “API keys” में से लें।
+	Your workspace ID.	आपकी कार्यक्षेत्र ID।
+	API base URL.	API आधार URL।
+	Concurrency for multipart uploads.	मल्टीपार्ट अपलोड की समवर्तिता।
+	Your API Key, get it from https://1fichier.com/console/params.pl.	आपकी API कुंजी, https://1fichier.com/console/params.pl से लें।
+	If you want to download a shared folder, add this parameter.	साझा फ़ोल्डर डाउनलोड करना हो तो यह पैरामीटर जोड़ें।
+	If you want to download a shared file that is password protected, add this parameter.	पासवर्ड-सुरक्षित साझा फ़ाइल डाउनलोड करनी हो तो यह पैरामीटर जोड़ें।
+	If you want to list the files in a shared folder that is password protected, add this parameter.	पासवर्ड-सुरक्षित साझा फ़ोल्डर की फ़ाइलें सूचीबद्ध करनी हों तो यह पैरामीटर जोड़ें।
+	Set if you wish to use CDN download links.	CDN डाउनलोड लिंक उपयोग करने हों तो सेट करें।
+	URL of the Enterprise File Fabric to connect to.	जिस Enterprise File Fabric से जुड़ना है उसका URL।
+	ID of the root folder.	रूट फ़ोल्डर की ID।
+	Permanent Authentication Token.	स्थायी प्रमाणीकरण टोकन।
+	Session Token.	सत्र टोकन।
+	Token expiry time.	टोकन की समाप्ति का समय।
+	Version read from the file fabric.	File Fabric से पढ़ा गया संस्करण।
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	आपकी साइट का सबडोमेन (जैसे mysite) या कस्टम डोमेन (जैसे myfiles.customdomain.com)।
+	The username used to authenticate with Files.com.	Files.com पर प्रमाणीकरण के लिए उपयोगकर्ता नाम।
+	The password used to authenticate with Files.com.	Files.com पर प्रमाणीकरण के लिए पासवर्ड।
+	The API key used to authenticate with Files.com.	Files.com पर प्रमाणीकरण के लिए API कुंजी।
+	FTP host to connect to.	जिस FTP होस्ट से जुड़ना है।
+	FTP username.	FTP उपयोगकर्ता नाम।
+	FTP port number.	FTP पोर्ट संख्या।
+	FTP password.	FTP पासवर्ड।
+	Use Implicit FTPS (FTP over TLS).	अंतर्निहित FTPS (TLS पर FTP) उपयोग करें।
+	Use Explicit FTPS (FTP over TLS).	स्पष्ट FTPS (TLS पर FTP) उपयोग करें।
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	एक साथ FTP कनेक्शनों की अधिकतम संख्या, असीमित के लिए 0।
+	Do not verify the TLS certificate of the server.	सर्वर का TLS प्रमाणपत्र सत्यापित न करें।
+	Disable using EPSV even if server advertises support.	सर्वर समर्थन करे तब भी EPSV उपयोग न करें।
+	Disable using MLSD even if server advertises support.	सर्वर समर्थन करे तब भी MLSD उपयोग न करें।
+	Disable using UTF-8 even if server advertises support.	सर्वर समर्थन करे तब भी UTF-8 उपयोग न करें।
+	Use MDTM to set modification time (VsFtpd quirk)	संशोधन समय सेट करने के लिए MDTM उपयोग करें (VsFtpd विशेष व्यवहार)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	छिपी फ़ाइलें और फ़ोल्डर सूचीबद्ध करने के लिए LIST -a उपयोग करें। इससे MLSD का उपयोग बंद होगा।
+	Max time before closing idle connections.	निष्क्रिय कनेक्शन बंद करने से पहले अधिकतम समय।
+	Maximum time to wait for a response to close.	बंद करते समय प्रतिक्रिया की अधिकतम प्रतीक्षा।
+	Size of TLS session cache for all control and data connections.	सभी नियंत्रण और डेटा कनेक्शनों के लिए TLS सत्र कैश का आकार।
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	TLS 1.3 बंद करें (त्रुटिपूर्ण TLS वाले FTP सर्वरों के लिए उपाय)
+	Allow insecure TLS ciphers	असुरक्षित TLS सिफ़र की अनुमति दें
+	Maximum time to wait for data connection closing status.	डेटा कनेक्शन बंद होने की स्थिति की अधिकतम प्रतीक्षा।
+	Allow asking for FTP password when needed.	ज़रूरत पड़ने पर FTP पासवर्ड पूछें।
+	Socks 5 proxy host.	SOCKS5 प्रॉक्सी होस्ट।
+	URL for HTTP CONNECT proxy	HTTP CONNECT प्रॉक्सी का URL
+	Don't check the upload is OK	अपलोड ठीक हुआ या नहीं, यह न जाँचें
+	URL of HTTP host to connect to.	जिस HTTP होस्ट से जुड़ना है उसका URL।
+	Set HTTP headers for all transactions.	सभी अनुरोधों के लिए HTTP हेडर सेट करें।
+	Set this if the site doesn't end directories with /.	अगर साइट निर्देशिकाओं को / से समाप्त नहीं करती, तो सेट करें।
+	Don't use HEAD requests.	HEAD अनुरोध उपयोग न करें।
+	Set the reported file size for --http-no-head.	--http-no-head के लिए बताया जाने वाला फ़ाइल आकार सेट करें।
+	Set a default modification time for --http-no-head.	--http-no-head के लिए डिफ़ॉल्ट संशोधन समय सेट करें।
+	Do not escape URL metacharacters in path names.	पाथ नामों में URL मेटाकैरेक्टर एस्केप न करें।
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io URL एंडपॉइंट आपके [डैशबोर्ड](https://imagekit.io/dashboard/developer/api-keys) में मिलेगा
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io सार्वजनिक कुंजी आपके [डैशबोर्ड](https://imagekit.io/dashboard/developer/api-keys) में मिलेगी
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io निजी कुंजी आपके [डैशबोर्ड](https://imagekit.io/dashboard/developer/api-keys) में मिलेगी
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	अगर आपने डैशबोर्ड सेटिंग में `Restrict unsigned image URLs` कॉन्फ़िगर किया है, तो इसे true करें।
+	Include old versions in directory listings.	निर्देशिका सूचियों में पुराने संस्करण शामिल करें।
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	अपलोड की गई फ़ाइलों में जोड़ने के टैग, जैसे “tag1,tag2”।
+	IAS3 Access Key.	IAS3 पहुँच कुंजी।
+	IAS3 Secret Key (password).	IAS3 गुप्त कुंजी (पासवर्ड)।
+	IAS3 Endpoint.	IAS3 एंडपॉइंट।
+	Host of InternetArchive Frontend.	InternetArchive फ़्रंटएंड का होस्ट।
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	IA आइटम पर सेट किया जाने वाला मेटाडेटा; यह --metadata-set से सेट फ़ाइल-स्तर मेटाडेटा से अलग है।
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	IA आइटम पर व्युत्पत्ति चलानी है या नहीं। false होने पर IA अपलोड के बाद आइटम व्युत्पन्न नहीं करेगा।
+	Don't ask the server to test against MD5 checksum calculated by rclone.	सर्वर से rclone द्वारा गणना किए गए MD5 चेकसम से जाँच करने को न कहें।
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	सर्वर के प्रोसेसिंग कार्य (विशेषकर archive और book_op) पूरे होने की प्रतीक्षा का टाइमआउट।
+	Choose your storage provider.	अपना स्टोरेज प्रदाता चुनें।
+	The Koofr API endpoint to use.	उपयोग किया जाने वाला Koofr API एंडपॉइंट।
+	Mount ID of the mount to use.	उपयोग किए जाने वाले माउंट की ID।
+	Does the backend support setting modification time.	क्या बैकएंड संशोधन समय सेट करना समर्थित करता है।
+	Your user name.	आपका उपयोगकर्ता नाम।
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	rclone के लिए आपका पासवर्ड; https://app.koofr.net/app/admin/preferences/password पर बनाएँ।
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	rclone के लिए आपका पासवर्ड; https://storage.rcs-rds.ro/app/admin/preferences/password पर बनाएँ।
+	Your password for rclone (generate one at your service's settings page).	rclone के लिए आपका पासवर्ड (अपनी सेवा के सेटिंग पृष्ठ पर बनाएँ)।
+	User name.	उपयोगकर्ता नाम।
+	Password.	पासवर्ड।
+	The 2FA code of your MEGA account if the account is set up with one	आपके MEGA खाते का 2FA कोड, यदि खाता इसका उपयोग करता है
+	Session (internal use only)	सत्र (केवल आंतरिक उपयोग)
+	Master key (internal use only)	मास्टर कुंजी (केवल आंतरिक उपयोग)
+	Output more debug from Mega.	Mega से अधिक डीबग आउटपुट।
+	Delete files permanently rather than putting them into the trash.	फ़ाइलों को ट्रैश में डालने के बजाय स्थायी रूप से हटाएँ।
+	Use HTTPS for transfers.	स्थानांतरण के लिए HTTPS उपयोग करें।
+	API key for your pixeldrain account.	आपके pixeldrain खाते की API कुंजी।
+	Root of the filesystem to use.	उपयोग किए जाने वाले फ़ाइल सिस्टम का रूट।
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	जिस API एंडपॉइंट से जुड़ना है। अधिकांश मामलों में इसे ख़ाली छोड़ा जा सकता है
+	The username of your proton account	आपके Proton खाते का उपयोगकर्ता नाम
+	The password of your proton account.	आपके Proton खाते का पासवर्ड।
+	The mailbox password of your two-password proton account.	दो-पासवर्ड वाले Proton खाते का मेलबॉक्स पासवर्ड।
+	The 2FA code	2FA कोड
+	The OTP secret key	OTP गुप्त कुंजी
+	Client uid key (internal use only)	क्लाइंट UID कुंजी (केवल आंतरिक उपयोग)
+	Client access token key (internal use only)	क्लाइंट पहुँच टोकन कुंजी (केवल आंतरिक उपयोग)
+	Client refresh token key (internal use only)	क्लाइंट रीफ़्रेश टोकन कुंजी (केवल आंतरिक उपयोग)
+	Client salted key pass key (internal use only)	क्लाइंट साल्टेड कुंजी पासवर्ड (केवल आंतरिक उपयोग)
+	Return the file size before encryption	एन्क्रिप्शन से पहले का फ़ाइल आकार लौटाएँ
+	The app version string 	ऐप संस्करण स्ट्रिंग
+	Create a new revision when filename conflict is detected	फ़ाइल नाम टकराव होने पर नया संशोधन बनाएँ
+	Caches the files and folders metadata to reduce API calls	API कॉल घटाने के लिए फ़ाइल और फ़ोल्डर मेटाडेटा कैश करें
+	URL of seafile host to connect to.	जिस Seafile होस्ट से जुड़ना है उसका URL।
+	User name (usually email address).	उपयोगकर्ता नाम (आमतौर पर ईमेल पता)।
+	Two-factor authentication ('true' if the account has 2FA enabled).	दो-चरणीय प्रमाणीकरण (खाते में 2FA चालू हो तो “true”)।
+	Name of the library.	लाइब्रेरी का नाम।
+	Library password (for encrypted libraries only).	लाइब्रेरी पासवर्ड (केवल एन्क्रिप्टेड लाइब्रेरी के लिए)।
+	Should rclone create a library if it doesn't exist.	लाइब्रेरी न होने पर क्या rclone उसे बनाए।
+	Authentication token.	प्रमाणीकरण टोकन।
+	SSH host to connect to.	जिस SSH होस्ट से जुड़ना है।
+	SSH username.	SSH उपयोगकर्ता नाम।
+	SSH port number.	SSH पोर्ट संख्या।
+	SSH password, leave blank to use ssh-agent.	SSH पासवर्ड, ssh-agent उपयोग करने के लिए ख़ाली छोड़ें।
+	Raw PEM-encoded private key.	PEM-एन्कोडेड निजी कुंजी, मूल रूप में।
+	Path to PEM-encoded private key file.	PEM-एन्कोडेड निजी कुंजी फ़ाइल का पाथ।
+	The passphrase to decrypt the PEM-encoded private key file.	PEM निजी कुंजी फ़ाइल को डिक्रिप्ट करने का पासफ़्रेज़।
+	SSH public certificate for public certificate based authentication.	प्रमाणपत्र-आधारित प्रमाणीकरण के लिए SSH सार्वजनिक प्रमाणपत्र।
+	Optional path to public key file.	सार्वजनिक कुंजी फ़ाइल का वैकल्पिक पाथ।
+	Optional path to known_hosts file.	known_hosts फ़ाइल का वैकल्पिक पाथ।
+	Pin the server host key on first connection (Trust On First Use).	पहले कनेक्शन पर सर्वर की होस्ट कुंजी पिन करें (Trust On First Use)।
+	Pinned host keys for this remote, used to verify the server.	इस रिमोट की पिन की गई होस्ट कुंजियाँ, सर्वर सत्यापित करने के लिए।
+	When set forces the usage of the ssh-agent.	सेट होने पर ssh-agent का उपयोग अनिवार्य होता है।
+	Enable the use of insecure ciphers and key exchange methods.	असुरक्षित सिफ़र और कुंजी विनिमय विधियों की अनुमति दें।
+	Disable the execution of SSH commands to determine if remote file hashing is available.	रिमोट फ़ाइल हैशिंग उपलब्ध है या नहीं, यह जानने के लिए SSH कमांड न चलाएँ।
+	Allow asking for SFTP password when needed.	ज़रूरत पड़ने पर SFTP पासवर्ड पूछें।
+	Override path used by SSH shell commands.	SSH शेल कमांड द्वारा उपयोग किया पाथ ओवरराइड करें।
+	Set the modified time on the remote if set.	सेट होने पर रिमोट पर संशोधन समय सेट करें।
+	The type of SSH shell on remote server, if any.	रिमोट सर्वर पर SSH शेल का प्रकार, यदि हो।
+	The command used to read MD5 hashes.	MD5 हैश पढ़ने की कमांड।
+	The command used to read SHA-1 hashes.	SHA-1 हैश पढ़ने की कमांड।
+	The command used to read CRC-32 hashes.	CRC-32 हैश पढ़ने की कमांड।
+	The command used to read SHA-256 hashes.	SHA-256 हैश पढ़ने की कमांड।
+	The command used to read BLAKE3 hashes.	BLAKE3 हैश पढ़ने की कमांड।
+	The command used to read XXH3 hashes.	XXH3 हैश पढ़ने की कमांड।
+	The command used to read XXH128 hashes.	XXH128 हैश पढ़ने की कमांड।
+	Set to skip any symlinks and any other non regular files.	सिमलिंक और अन्य गैर-सामान्य फ़ाइलें छोड़ने के लिए सेट करें।
+	Specifies the SSH2 subsystem on the remote host.	रिमोट होस्ट पर SSH2 सबसिस्टम बताता है।
+	Specifies the path or command to run a sftp server on the remote host.	रिमोट होस्ट पर SFTP सर्वर चलाने का पाथ या कमांड बताता है।
+	If set use fstat instead of stat.	सेट होने पर stat के बजाय fstat उपयोग करें।
+	If set don't use concurrent reads.	सेट होने पर समवर्ती पठन उपयोग न करें।
+	If set don't use concurrent writes.	सेट होने पर समवर्ती लेखन उपयोग न करें।
+	Set this to use multi-thread (multi-connection) uploads.	मल्टी-थ्रेड (मल्टी-कनेक्शन) अपलोड के लिए सेट करें।
+	Upload and download chunk size.	अपलोड और डाउनलोड चंक आकार।
+	The maximum number of outstanding requests for one file	एक फ़ाइल के लिए लंबित अनुरोधों की अधिकतम संख्या
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	एक साथ SFTP कनेक्शनों की अधिकतम संख्या, असीमित के लिए 0।
+	Environment variables to pass to sftp and commands	sftp और कमांड को दिए जाने वाले पर्यावरण चर
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	सत्र एन्क्रिप्शन के सिफ़रों की स्पेस से अलग सूची, वरीयता क्रम में।
+	Space separated list of key exchange algorithms, ordered by preference.	कुंजी विनिमय एल्गोरिदम की स्पेस से अलग सूची, वरीयता क्रम में।
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	MAC (संदेश प्रमाणीकरण कोड) एल्गोरिदम की स्पेस से अलग सूची, वरीयता क्रम में।
+	Space separated list of host key algorithms, ordered by preference.	होस्ट कुंजी एल्गोरिदम की स्पेस से अलग सूची, वरीयता क्रम में।
+	Path and arguments to external ssh binary.	बाहरी ssh प्रोग्राम का पाथ और आर्ग्युमेंट।
+	Set to enable server side copies using hardlinks.	हार्डलिंक से सर्वर-साइड कॉपी चालू करने के लिए सेट करें।
+	Sia daemon API URL, like http://sia.daemon.host:9980.	Sia डेमन API URL, जैसे http://sia.daemon.host:9980।
+	Sia Daemon API Password.	Sia डेमन API पासवर्ड।
+	Siad User Agent	Siad User-Agent
+	SMB server hostname to connect to.	जिस SMB सर्वर से जुड़ना है उसका होस्टनाम।
+	SMB username.	SMB उपयोगकर्ता नाम।
+	SMB port number.	SMB पोर्ट संख्या।
+	SMB password.	SMB पासवर्ड।
+	Domain name for NTLM authentication.	NTLM प्रमाणीकरण के लिए डोमेन नाम।
+	Service principal name.	सेवा प्रधान नाम।
+	Workstation name sent in NTLM authentication.	NTLM प्रमाणीकरण में भेजा जाने वाला वर्कस्टेशन नाम।
+	Use Kerberos authentication.	Kerberos प्रमाणीकरण उपयोग करें।
+	Hide special shares (e.g. print$) which users aren't supposed to access.	ऐसे विशेष शेयर (जैसे print$) छिपाएँ जिन तक उपयोगकर्ताओं को नहीं पहुँचना चाहिए।
+	Whether the server is configured to be case-insensitive.	क्या सर्वर केस-असंवेदी के रूप में कॉन्फ़िगर है।
+	Path to the Kerberos credential cache (krb5cc).	Kerberos क्रेडेंशियल कैश (krb5cc) का पाथ।
+	The application token identifying the app. An app API key can be either found in the API	ऐप की पहचान करने वाला एप्लिकेशन टोकन। ऐप की API कुंजी API में मिलती है
+	The username of the principal to operate as.	जिस प्रधान के रूप में काम करना है उसका उपयोगकर्ता नाम।
+	The password for the user.	उपयोगकर्ता का पासवर्ड।
+	If set, rclone will use this folder as the root folder for all operations. For example,	सेट होने पर rclone सभी संचालनों के लिए इस फ़ोल्डर को रूट के रूप में उपयोग करेगा। उदाहरण के लिए,
+	The size of a single page for list commands. 1-500	सूची कमांड के लिए एक पृष्ठ का आकार। 1-500
+	Azure Storage Account Name.	Azure स्टोरेज खाते का नाम।
+	Read credentials from runtime (environment variables, CLI or MSI).	रनटाइम पर क्रेडेंशियल पढ़ें (पर्यावरण चर, CLI या MSI)।
+	Storage Account Shared Key.	स्टोरेज खाते की साझा कुंजी।
+	SAS URL for container level access only.	केवल कंटेनर-स्तर पहुँच के लिए SAS URL।
+	Storage Connection String.	स्टोरेज कनेक्शन स्ट्रिंग।
+	ID of the service principal's tenant. Also called its directory ID.	सेवा प्रधान की टेनेंट ID, जिसे निर्देशिका ID भी कहते हैं।
+	The ID of the client in use.	उपयोग में क्लाइंट की ID।
+	One of the service principal's client secrets	सेवा प्रधान के क्लाइंट रहस्यों में से एक
+	Path to a PEM or PKCS12 certificate file including the private key.	निजी कुंजी सहित PEM या PKCS12 प्रमाणपत्र फ़ाइल का पाथ।
+	Password for the certificate file (optional).	प्रमाणपत्र फ़ाइल का पासवर्ड (वैकल्पिक)।
+	Send the certificate chain when using certificate auth.	प्रमाणपत्र प्रमाणीकरण में प्रमाणपत्र शृंखला भेजें।
+	User name (usually an email address)	उपयोगकर्ता नाम (आमतौर पर ईमेल पता)
+	The user's password	उपयोगकर्ता का पासवर्ड
+	Path to file containing credentials for use with a service principal.	सेवा प्रधान के क्रेडेंशियल वाली फ़ाइल का पाथ।
+	Skip requesting Microsoft Entra instance metadata	Microsoft Entra इंस्टेंस मेटाडेटा का अनुरोध छोड़ें
+	Use a managed service identity to authenticate (only works in Azure).	प्रबंधित सेवा पहचान से प्रमाणीकरण करें (केवल Azure में काम करता है)।
+	Object ID of the user-assigned MSI to use, if any.	उपयोगकर्ता-निर्दिष्ट MSI की ऑब्जेक्ट ID, यदि हो।
+	Azure resource ID of the user-assigned MSI to use, if any.	उपयोगकर्ता-निर्दिष्ट MSI की Azure संसाधन ID, यदि हो।
+	Uses local storage emulator if provided as 'true'.	“true” देने पर स्थानीय स्टोरेज एम्युलेटर उपयोग करता है।
+	Use Azure CLI tool az for authentication	प्रमाणीकरण के लिए Azure CLI टूल az उपयोग करें
+	Endpoint for the service.	सेवा का एंडपॉइंट।
+	Azure Files Share Name.	Azure Files शेयर का नाम।
+	Upload chunk size.	अपलोड चंक आकार।
+	Max size for streamed files.	स्ट्रीम की गई फ़ाइलों का अधिकतम आकार।
+	Remote to encrypt/decrypt.	एन्क्रिप्ट/डिक्रिप्ट करने के लिए रिमोट।
+	How to encrypt the filenames.	फ़ाइल नाम कैसे एन्क्रिप्ट करें।
+	Option to either encrypt directory names or leave them intact.	निर्देशिका नाम एन्क्रिप्ट करें या जैसे हैं वैसे छोड़ें।
+	Password or pass phrase for encryption.	एन्क्रिप्शन के लिए पासवर्ड या पासफ़्रेज़।
+	Password or pass phrase for salt.	साल्ट के लिए पासवर्ड या पासफ़्रेज़।
+	Deprecated: use --server-side-across-configs instead.	अप्रचलित: इसके बजाय --server-side-across-configs उपयोग करें।
+	For all files listed show how the names encrypt.	सूचीबद्ध सभी फ़ाइलों के लिए दिखाएँ कि नाम कैसे एन्क्रिप्ट होते हैं।
+	Option to either encrypt file data or leave it unencrypted.	फ़ाइल डेटा एन्क्रिप्ट करें या बिना एन्क्रिप्शन के छोड़ें।
+	If set this will pass bad blocks through as all 0.	सेट होने पर ख़राब ब्लॉक सभी शून्य के रूप में आगे जाते हैं।
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	सेट होने पर crypt ऐसे फ़ाइल नाम पर त्रुटि देगा जो डिक्रिप्ट नहीं हो सकता।
+	How to encode the encrypted filename to text string.	एन्क्रिप्ट किए गए फ़ाइल नाम को टेक्स्ट में कैसे एन्कोड करें।
+	If this is set it will override the default suffix of ".bin".	सेट होने पर यह डिफ़ॉल्ट प्रत्यय “.bin” की जगह लेगा।
+	Email of your Filen account	आपके Filen खाते का ईमेल
+	Password of your Filen account	आपके Filen खाते का पासवर्ड
+	API Key for your Filen account	आपके Filen खाते की API कुंजी
+	Concurrency for chunked uploads.	चंक वाले अपलोड की समवर्तिता।
+	Master Keys (internal use only)	मास्टर कुंजियाँ (केवल आंतरिक उपयोग)
+	Private RSA Key (internal use only)	निजी RSA कुंजी (केवल आंतरिक उपयोग)
+	Public RSA Key (internal use only)	सार्वजनिक RSA कुंजी (केवल आंतरिक उपयोग)
+	Authentication Version (internal use only)	प्रमाणीकरण संस्करण (केवल आंतरिक उपयोग)
+	UUID of Account Root Directory (internal use only)	खाते की रूट निर्देशिका का UUID (केवल आंतरिक उपयोग)
+	API Access token	API पहुँच टोकन
+	ID of the root folder	रूट फ़ोल्डर की ID
+	Account ID	खाता ID
+	Number of items to list in each call	हर कॉल में सूचीबद्ध आइटमों की संख्या
+	iCloud service to use.	उपयोग की जाने वाली iCloud सेवा।
+	Apple ID.	Apple ID।
+	Trust token for session authentication.	सत्र प्रमाणीकरण के लिए विश्वास टोकन।
+	Session cookies.	सत्र कुकीज़।
+	Client ID for iCloud API access.	iCloud API पहुँच के लिए क्लाइंट ID।
+	If set all writes will be discarded and reads will return an error	सेट होने पर सभी लेखन त्याग दिए जाएँगे और पठन त्रुटि लौटाएगा
+	Select between HTTP or HTTPS protocol.	HTTP या HTTPS में से चुनें।
+	Domain+path of NetStorage host to connect to.	जिस NetStorage होस्ट से जुड़ना है उसका डोमेन और पाथ।
+	Set the NetStorage account name	NetStorage खाते का नाम सेट करें
+	Set the NetStorage account secret/G2O key for authentication.	प्रमाणीकरण के लिए NetStorage खाते का रहस्य/G2O कुंजी सेट करें।
+	Get QingStor credentials from runtime.	रनटाइम पर QingStor क्रेडेंशियल लें।
+	QingStor Access Key ID.	QingStor पहुँच कुंजी ID।
+	QingStor Secret Access Key (password).	QingStor गुप्त पहुँच कुंजी (पासवर्ड)।
+	Enter an endpoint URL to connection QingStor API.	QingStor API से जुड़ने के लिए एंडपॉइंट URL दर्ज करें।
+	Zone to connect to.	जिस ज़ोन से जुड़ना है।
+	Number of connection retries.	कनेक्शन पुनःप्रयासों की संख्या।
+	Cutoff for switching to chunked upload.	चंक वाले अपलोड पर जाने की सीमा।
+	Chunk size to use for uploading.	अपलोड के लिए चंक आकार।
+	URL of http host to connect to.	जिस HTTP होस्ट से जुड़ना है उसका URL।
+	Name of the WebDAV site/service/software you are using.	आप जो WebDAV साइट/सेवा/सॉफ़्टवेयर उपयोग कर रहे हैं उसका नाम।
+	Bearer token instead of user/pass (e.g. a Macaroon).	उपयोगकर्ता/पासवर्ड के बजाय Bearer टोकन (जैसे Macaroon)।
+	Command to run to get a bearer token.	Bearer टोकन पाने के लिए चलाने वाली कमांड।
+	Minimum time to sleep between API calls.	API कॉल के बीच न्यूनतम विराम।
+	Nextcloud upload chunk size.	Nextcloud अपलोड चंक आकार।
+	Exclude ownCloud shares	ownCloud शेयर बाहर रखें
+	Exclude ownCloud mounted storages	ownCloud में माउंट किए स्टोरेज बाहर रखें
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	सीधे TCP कनेक्शन खोलने के बजाय जिस Unix डोमेन सॉकेट से जुड़ना है उसका पाथ
+	Preserve authentication on redirect.	रीडायरेक्ट पर प्रमाणीकरण बनाए रखें।
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	चंक वाले अपलोड पर जाने की सीमा (<= 256 MiB) (अप्रचलित)।
+	Cutoff for switching to multipart copy.	मल्टीपार्ट कॉपी पर जाने की सीमा।
+	Concurrency for multipart copy.	मल्टीपार्ट कॉपी की समवर्तिता।
+	Global concurrency limit for multipart copy chunks.	मल्टीपार्ट कॉपी चंकों की कुल समवर्तिता सीमा।
+	Whether to use the Copy Blob API when copying to the same storage account.	उसी स्टोरेज खाते में कॉपी करते समय Copy Blob API उपयोग करें या नहीं।
+	Size of blob list.	blob सूची का आकार।
+	Use the Apache Arrow listing format.	Apache Arrow सूची प्रारूप उपयोग करें।
+	Number of parallel shards to list a directory with.	किसी निर्देशिका को सूचीबद्ध करने के समानांतर शार्ड की संख्या।
+	Access tier of blob: hot, cool, cold or archive.	blob का पहुँच स्तर: hot, cool, cold या archive।
+	Delete archive tier blobs before overwriting.	ओवरराइट से पहले संग्रह-स्तर blob हटाएँ।
+	Don't store MD5 checksum with object metadata.	ऑब्जेक्ट मेटाडेटा में MD5 चेकसम न रखें।
+	How often internal memory buffer pools will be flushed. (no longer used)	आंतरिक मेमोरी बफ़र पूल कितनी बार फ़्लश हों। (अब उपयोग नहीं)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	आंतरिक मेमोरी पूल में mmap बफ़र उपयोग करें या नहीं। (अब उपयोग नहीं)
+	Public access level of a container: blob or container.	कंटेनर का सार्वजनिक पहुँच स्तर: blob या container।
+	Upload an empty object with a trailing slash when a new directory is created	नई निर्देशिका बनाने पर अंत में स्लैश वाला ख़ाली ऑब्जेक्ट अपलोड करें
+	Set if the storage account has a hierarchical namespace.	अगर स्टोरेज खाते में पदानुक्रमित नेमस्पेस है, तो सेट करें।
+	If set, don't attempt to check the container exists or create it.	सेट होने पर कंटेनर के अस्तित्व की जाँच न करें और उसे न बनाएँ।
+	If set, do not do HEAD before GET when getting objects.	सेट होने पर ऑब्जेक्ट लाते समय GET से पहले HEAD न करें।
+	Set to specify how to deal with snapshots on blob deletion.	blob हटाते समय स्नैपशॉट से कैसे निपटना है, यह सेट करें।
+	If set this will decompress gzip encoded objects.	सेट होने पर gzip-एन्कोडेड ऑब्जेक्ट डीकंप्रेस होंगे।
+	Concurrency for multipart uploads and copies.	मल्टीपार्ट अपलोड और कॉपी की समवर्तिता।
+	Your FileLu Rclone key from My Account	“My Account” से आपकी FileLu Rclone कुंजी
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	चंक वाले अपलोड पर जाने की सीमा। इससे बड़ी फ़ाइलें chunk_size के चंकों में अपलोड होंगी।
+	Chunk size to use for uploading. Used for multipart uploads.	अपलोड के लिए चंक आकार। मल्टीपार्ट अपलोड में उपयोग होता है।
+	Token from https://www.linkbox.to/admin/account	https://www.linkbox.to/admin/account से टोकन
+	Email for login	लॉगिन के लिए ईमेल
+	Password for login	लॉगिन के लिए पासवर्ड
+	Web API login token - set automatically.	वेब API लॉगिन टोकन, अपने-आप सेट होता है।
+	Username.	उपयोगकर्ता नाम।
+	Files will be uploaded in chunks this size.	फ़ाइलें इस आकार के चंकों में अपलोड होंगी।
+	Files and folders will be uploaded with this access permission (default private)	फ़ाइलें और फ़ोल्डर इस पहुँच अनुमति के साथ अपलोड होंगे (डिफ़ॉल्ट निजी)
+	API key for accessing Quatrix account	Quatrix खाते तक पहुँच के लिए API कुंजी
+	Host name of Quatrix account	Quatrix खाते का होस्टनाम
+	Wanted upload time for one chunk	एक चंक का इच्छित अपलोड समय
+	The minimal size for one chunk	एक चंक का न्यूनतम आकार
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	सभी चंकों का अधिकतम कुल आकार। यह 'transfers'*'minimal_chunk_size' से कम नहीं होना चाहिए
+	Delete files permanently rather than putting them into the trash	फ़ाइलों को ट्रैश में डालने के बजाय स्थायी रूप से हटाएँ
+	Skip project folders in operations	संचालनों में प्रोजेक्ट फ़ोल्डर छोड़ें
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	आपकी ड्राइव की ID, ड्राइव सेटिंग में दिखती है। हर ड्राइव के लिए अलग rclone कॉन्फ़िग बनाना होगा।
+	An API key for your account.	आपके खाते की API कुंजी।
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	मल्टीपार्ट अपलोड और कॉपी की समवर्तिता: एक ही फ़ाइल के कितने चंक एक साथ स्थानांतरित हों।
+	Maximum amount of parts in a multipart upload.	मल्टीपार्ट अपलोड में भागों की अधिकतम संख्या।
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Shade FS संचालनों के लिए JWT टोकन। इसे सेट न करें – rclone इसे अपने-आप सेट करेगा
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	JWT टोकन समाप्ति समय। इसे सेट न करें – rclone इसे अपने-आप सेट करेगा
+	Account ID or Application Key ID.	खाता ID या एप्लिकेशन कुंजी ID।
+	Application Key.	एप्लिकेशन कुंजी।
+	A flag string for X-Bz-Test-Mode header for debugging.	डीबगिंग के लिए X-Bz-Test-Mode हेडर की फ़्लैग स्ट्रिंग।
+	Show file versions as they were at the specified time.	निर्दिष्ट समय पर जैसे थे वैसे फ़ाइल संस्करण दिखाएँ।
+	Permanently delete files on remote removal, otherwise hide files.	रिमोट से हटाने पर फ़ाइलें स्थायी रूप से हटाएँ, अन्यथा छिपाएँ।
+	Disable checksums for large (> upload cutoff) files.	बड़ी फ़ाइलों (> अपलोड सीमा) के लिए चेकसम बंद करें।
+	Custom endpoint for downloads.	डाउनलोड के लिए कस्टम एंडपॉइंट।
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	सार्वजनिक लिंक प्राधिकरण टोकन समाप्त होने तक का समय, सेकंड में या ms|s|m|h|d प्रत्यय के साथ।
+	Set the number of days deleted files should be kept when creating a bucket.	बकेट बनाते समय हटाई गई फ़ाइलें कितने दिन रखी जाएँ, यह सेट करें।
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	SSE-C उपयोग करने पर, इस ऑब्जेक्ट को B2 में रखते समय सर्वर-साइड एन्क्रिप्शन एल्गोरिदम।
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	SSE-C के लिए आप डेटा एन्क्रिप्ट/डिक्रिप्ट करने हेतु गुप्त कुंजी UTF-8 संगत स्ट्रिंग में दे सकते हैं
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	SSE-C के लिए आप डेटा एन्क्रिप्ट/डिक्रिप्ट करने हेतु गुप्त कुंजी Base64 प्रारूप में दे सकते हैं
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	SSE-C उपयोग करने पर आप गुप्त कुंजी का MD5 चेकसम दे सकते हैं (वैकल्पिक)।
+	Remote to cache.	कैश करने के लिए रिमोट।
+	The URL of the Plex server.	Plex सर्वर का URL।
+	The username of the Plex user.	Plex उपयोगकर्ता का उपयोगकर्ता नाम।
+	The password of the Plex user.	Plex उपयोगकर्ता का पासवर्ड।
+	The plex token for authentication - auto set normally.	प्रमाणीकरण के लिए Plex टोकन – सामान्यतः अपने-आप सेट होता है।
+	Skip all certificate verification when connecting to the Plex server.	Plex सर्वर से जुड़ते समय सभी प्रमाणपत्र सत्यापन छोड़ें।
+	The size of a chunk (partial file data).	चंक (फ़ाइल डेटा का भाग) का आकार।
+	How long to cache file structure information (directory listings, file size, times, etc.). 	फ़ाइल संरचना जानकारी (निर्देशिका सूचियाँ, फ़ाइल आकार, समय आदि) कितनी देर कैश करें।
+	The total size that the chunks can take up on the local disk.	स्थानीय डिस्क पर चंक कुल कितनी जगह ले सकते हैं।
+	Directory to store file structure metadata DB.	फ़ाइल संरचना मेटाडेटा DB रखने की निर्देशिका।
+	Directory to cache chunk files.	चंक फ़ाइलें कैश करने की निर्देशिका।
+	Clear all the cached data for this remote on start.	शुरू होने पर इस रिमोट का सारा कैश डेटा साफ़ करें।
+	How often should the cache perform cleanups of the chunk storage.	कैश कितनी बार चंक स्टोरेज की सफ़ाई करे।
+	How many times to retry a read from a cache storage.	कैश स्टोरेज से पठन कितनी बार फिर से करें।
+	How many workers should run in parallel to download chunks.	कितने वर्कर समानांतर रूप से चंक डाउनलोड करें।
+	Disable the in-memory cache for storing chunks during streaming.	स्ट्रीमिंग के दौरान चंकों का इन-मेमोरी कैश बंद करें।
+	Limits the number of requests per second to the source FS (-1 to disable).	स्रोत फ़ाइल सिस्टम को प्रति सेकंड अनुरोध सीमित करता है (बंद करने के लिए -1)।
+	Cache file data on writes through the FS.	फ़ाइल सिस्टम से लेखन पर फ़ाइल डेटा कैश करें।
+	Directory to keep temporary files until they are uploaded.	अपलोड होने तक अस्थायी फ़ाइलें रखने की निर्देशिका।
+	How long should files be stored in local cache before being uploaded.	अपलोड से पहले फ़ाइलें स्थानीय कैश में कितनी देर रहें।
+	How long to wait for the DB to be available - 0 is unlimited.	DB उपलब्ध होने की कितनी प्रतीक्षा करें – 0 असीमित है।
+	Remote to chunk/unchunk.	चंक/अनचंक करने के लिए रिमोट।
+	Files larger than chunk size will be split in chunks.	चंक आकार से बड़ी फ़ाइलें चंकों में बँटेंगी।
+	String format of chunk file names.	चंक फ़ाइल नामों का स्ट्रिंग प्रारूप।
+	Minimum valid chunk number. Usually 0 or 1.	न्यूनतम मान्य चंक संख्या, आमतौर पर 0 या 1।
+	Format of the metadata object or "none".	मेटाडेटा ऑब्जेक्ट का प्रारूप या “none”।
+	Choose how chunker handles hash sums.	चुनें कि chunker हैश योग कैसे संभाले।
+	Choose how chunker should handle files with missing or invalid chunks.	चुनें कि chunker गायब या अमान्य चंक वाली फ़ाइलें कैसे संभाले।
+	Choose how chunker should handle temporary files during transactions.	चुनें कि chunker लेन-देन के दौरान अस्थायी फ़ाइलें कैसे संभाले।
+	Upstreams for combining	जोड़ने के लिए अपस्ट्रीम
+	Remote to cache checksums for (e.g. myRemote:path).	जिस रिमोट के चेकसम कैश करने हैं (जैसे myRemote:path)।
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	चेकसम को कैश में रखने का अधिकतम समय (0 = कैश नहीं, off = हमेशा के लिए)।
+	Auto-update checksum for files smaller than this size (disabled by default).	इस आकार से छोटी फ़ाइलों का चेकसम अपने-आप अपडेट करें (डिफ़ॉल्ट रूप से बंद)।
+	Choose your Auth Provider	अपना प्रमाणीकरण प्रदाता चुनें
+	Object storage namespace	ऑब्जेक्ट स्टोरेज नेमस्पेस
+	Specify compartment OCID, if you need to list buckets.	बकेट सूचीबद्ध करने हों तो कम्पार्टमेंट OCID बताएँ।
+	Object storage Region	ऑब्जेक्ट स्टोरेज क्षेत्र
+	Endpoint for Object storage API.	ऑब्जेक्ट स्टोरेज API का एंडपॉइंट।
+	Path to OCI config file	OCI कॉन्फ़िग फ़ाइल का पाथ
+	Profile name inside the oci config file	OCI कॉन्फ़िग फ़ाइल में प्रोफ़ाइल का नाम
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	नए ऑब्जेक्ट रखने के लिए स्टोरेज क्लास। https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	मल्टीपार्ट अपलोड में भागों की अधिकतम संख्या।
+	Timeout for copy.	कॉपी टाइमआउट।
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	true होने पर विफलता पर अपलोड रद्द न करें और अपलोड हुए भाग मैन्युअल पुनर्प्राप्ति के लिए रखें।
+	If true attempt to resume previously started multipart upload for the object.	true होने पर ऑब्जेक्ट के पहले शुरू किए मल्टीपार्ट अपलोड को फिर शुरू करने का प्रयास करें।
+	If set, don't attempt to check the bucket exists or create it.	सेट होने पर बकेट के अस्तित्व की जाँच न करें और उसे न बनाएँ।
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	SSE-C के लिए, संबंधित AES-256 एन्क्रिप्शन कुंजी की Base64 स्ट्रिंग वाली फ़ाइल
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	SSE-C के लिए, वैकल्पिक हेडर जो उपयोग होने वाली Base64 एन्कोडेड 256-बिट एन्क्रिप्शन कुंजी बताता है
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	SSE-C उपयोग करने पर, वैकल्पिक हेडर जो एन्क्रिप्शन कुंजी का Base64 एन्कोडेड SHA256 हैश बताता है
+	if using your own master key in vault, this header specifies the	अगर आप vault में अपनी मास्टर कुंजी उपयोग करते हैं, तो यह हेडर बताता है
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	SSE-C उपयोग करने पर, वैकल्पिक हेडर जो एन्क्रिप्शन एल्गोरिदम के रूप में “AES256” बताता है।
+	Choose your S3 provider.	अपना S3 प्रदाता चुनें।
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	रनटाइम पर AWS क्रेडेंशियल लें (पर्यावरण चर, न हों तो EC2/ECS मेटाडेटा)।
+	AWS Access Key ID.	AWS पहुँच कुंजी ID।
+	AWS Secret Access Key (password).	AWS गुप्त पहुँच कुंजी (पासवर्ड)।
+	Region to connect to.	जिस क्षेत्र से जुड़ना है।
+	Endpoint for S3 API.	S3 API का एंडपॉइंट।
+	Location constraint - must be set to match the Region.	स्थान बाध्यता – क्षेत्र से मेल खानी चाहिए।
+	Canned ACL used when creating buckets and storing or copying objects.	बकेट बनाते और ऑब्जेक्ट रखते या कॉपी करते समय उपयोग होने वाला पूर्वनिर्धारित ACL।
+	Canned ACL used when creating buckets.	बकेट बनाते समय उपयोग होने वाला पूर्वनिर्धारित ACL।
+	Enables requester pays option when interacting with S3 bucket.	S3 बकेट के साथ काम करते समय अनुरोधकर्ता-भुगतान विकल्प चालू करता है।
+	The server-side encryption algorithm used when storing this object in S3.	इस ऑब्जेक्ट को S3 में रखते समय सर्वर-साइड एन्क्रिप्शन एल्गोरिदम।
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	SSE-C उपयोग करने पर, इस ऑब्जेक्ट को S3 में रखते समय सर्वर-साइड एन्क्रिप्शन एल्गोरिदम।
+	If using KMS ID you must provide the ARN of Key.	KMS ID उपयोग करने पर कुंजी का ARN देना ज़रूरी है।
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	SSE-C के लिए आप डेटा एन्क्रिप्ट/डिक्रिप्ट करने वाली गुप्त कुंजी दे सकते हैं।
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	SSE-C उपयोग करने पर डेटा एन्क्रिप्ट/डिक्रिप्ट करने के लिए गुप्त कुंजी Base64 प्रारूप में देनी होगी।
+	The storage class to use when storing new objects in S3.	S3 में नए ऑब्जेक्ट रखने के लिए स्टोरेज क्लास।
+	Path to the shared credentials file.	साझा क्रेडेंशियल फ़ाइल का पाथ।
+	Profile to use in the shared credentials file.	साझा क्रेडेंशियल फ़ाइल में उपयोग होने वाली प्रोफ़ाइल।
+	An AWS session token.	AWS सत्र टोकन।
+	ARN of the IAM role to assume.	ग्रहण की जाने वाली IAM भूमिका का ARN।
+	Session name for assumed role.	ग्रहण की गई भूमिका का सत्र नाम।
+	Session duration for assumed role.	ग्रहण की गई भूमिका की सत्र अवधि।
+	External ID for assumed role.	ग्रहण की गई भूमिका की बाहरी ID।
+	If true use path style access if false use virtual hosted style.	true होने पर पाथ शैली पहुँच, false होने पर वर्चुअल होस्ट शैली।
+	If true use v2 authentication.	true होने पर V2 प्रमाणीकरण उपयोग करें।
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	true होने पर AWS S3 डुअल-स्टैक एंडपॉइंट (IPv6 समर्थन) उपयोग करें।
+	If true use the AWS S3 accelerated endpoint.	true होने पर AWS S3 त्वरित एंडपॉइंट उपयोग करें।
+	If true, enables arn region support for the service.	true होने पर सेवा के लिए ARN क्षेत्र समर्थन चालू करता है।
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	true होने पर विफलता पर अपलोड रद्द न करें और अपलोड हुए भाग मैन्युअल पुनर्प्राप्ति के लिए S3 पर रखें।
+	Size of listing chunk (response list for each ListObject S3 request).	सूची चंक का आकार (हर ListObject S3 अनुरोध की प्रतिक्रिया सूची)।
+	Version of ListObjects to use: 1,2 or 0 for auto.	उपयोग होने वाला ListObjects संस्करण: 1, 2 या स्वचालित के लिए 0।
+	Whether to url encode listings: true/false/unset	सूचियों को URL एन्कोड करें या नहीं: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	सेट होने पर अखंडता जाँचने के लिए अपलोड किए ऑब्जेक्ट पर HEAD न करें।
+	Disable usage of http2 for S3 backends.	S3 बैकएंड के लिए http2 का उपयोग बंद करें।
+	Whether to use ETag in multipart uploads for verification	सत्यापन के लिए मल्टीपार्ट अपलोड में ETag उपयोग करें या नहीं
+	Whether to use an unsigned payload in PutObject	PutObject में बिना हस्ताक्षर वाला पेलोड उपयोग करें या नहीं
+	Whether to use a presigned request or PutObject for single part uploads	एक-भाग वाले अपलोड के लिए पूर्व-हस्ताक्षरित अनुरोध उपयोग करें या PutObject
+	If true use AWS S3 data integrity protections.	true होने पर AWS S3 डेटा अखंडता सुरक्षा उपयोग करें।
+	Show deleted file markers when using versions.	संस्करण उपयोग करते समय हटाई गई फ़ाइलों के मार्कर दिखाएँ।
+	Set this if the backend might gzip objects.	अगर बैकएंड ऑब्जेक्ट को gzip कर सकता है तो सेट करें।
+	Whether to send `Accept-Encoding: gzip` header.	`Accept-Encoding: gzip` हेडर भेजें या नहीं।
+	Suppress setting and reading of system metadata	सिस्टम मेटाडेटा सेट करना और पढ़ना रोकें
+	Endpoint for STS (deprecated).	STS के लिए एंडपॉइंट (अप्रचलित)।
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	अगर rclone को बकेट बनाते समय BucketAlreadyExists त्रुटियाँ बतानी हों तो सेट करें।
+	Set if rclone should use multipart uploads.	अगर rclone को मल्टीपार्ट अपलोड उपयोग करना हो तो सेट करें।
+	Set if the backend returns object versions oldest first.	अगर बैकएंड सबसे पुराने ऑब्जेक्ट संस्करण पहले लौटाता है तो सेट करें।
+	Set if rclone should add x-id URL parameters.	अगर rclone को x-id URL पैरामीटर जोड़ने हों तो सेट करें।
+	Set if rclone should include Accept-Encoding as part of the signature.	अगर rclone को हस्ताक्षर में Accept-Encoding शामिल करना हो तो सेट करें।
+	Set to use AWS Directory Buckets	AWS Directory Buckets उपयोग करने के लिए सेट करें
+	Set to debug the SDK	SDK डीबग करने के लिए सेट करें
+	IBM API Key to be used to obtain IAM token	IAM टोकन पाने के लिए उपयोग होने वाली IBM API कुंजी
+	IBM service instance id	IBM सेवा इंस्टेंस ID
+	IBM IAM Endpoint to use for authentication.	प्रमाणीकरण के लिए IBM IAM एंडपॉइंट।
+	Object Lock mode to apply when uploading or copying objects.	ऑब्जेक्ट अपलोड या कॉपी करते समय लागू Object Lock मोड।
+	Object Lock retention until date to apply when uploading or copying objects.	ऑब्जेक्ट अपलोड या कॉपी करते समय लागू Object Lock प्रतिधारण तिथि।
+	Object Lock legal hold status to apply when uploading or copying objects.	ऑब्जेक्ट अपलोड या कॉपी करते समय लागू Object Lock कानूनी रोक स्थिति।
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	GOVERNANCE मोड से लॉक किए ऑब्जेक्ट हटाने या बदलने की अनुमति दें।
+	Enable Object Lock when creating new buckets.	नए बकेट बनाते समय Object Lock चालू करें।
+	Set Object Lock via separate API calls after upload.	अपलोड के बाद अलग API कॉल से Object Lock सेट करें।
+	Whether the provider supports S3 Object Lock.	क्या प्रदाता S3 Object Lock समर्थित करता है।
+	Sugarsync App ID.	Sugarsync ऐप ID।
+	Sugarsync Access Key ID.	Sugarsync पहुँच कुंजी ID।
+	Sugarsync Private Access Key.	Sugarsync निजी पहुँच कुंजी।
+	Permanently delete files if true	true होने पर फ़ाइलें स्थायी रूप से हटाएँ
+	Sugarsync refresh token.	Sugarsync रीफ़्रेश टोकन।
+	Sugarsync authorization.	Sugarsync प्राधिकरण।
+	Sugarsync authorization expiry.	Sugarsync प्राधिकरण समाप्ति।
+	Sugarsync user.	Sugarsync उपयोगकर्ता।
+	Sugarsync root id.	Sugarsync रूट ID।
+	Sugarsync deleted folder id.	Sugarsync हटाए गए फ़ोल्डर की ID।
+	Get swift credentials from environment variables in standard OpenStack form.	मानक OpenStack रूप में पर्यावरण चरों से swift क्रेडेंशियल लें।
+	User name to log in (OS_USERNAME).	लॉगिन के लिए उपयोगकर्ता नाम (OS_USERNAME)।
+	API key or password (OS_PASSWORD).	API कुंजी या पासवर्ड (OS_PASSWORD)।
+	Authentication URL for server (OS_AUTH_URL).	सर्वर का प्रमाणीकरण URL (OS_AUTH_URL)।
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	लॉगिन के लिए उपयोगकर्ता ID – वैकल्पिक – अधिकांश swift सिस्टम उपयोगकर्ता नाम उपयोग करते हैं और इसे ख़ाली छोड़ते हैं (v3 auth) (OS_USER_ID)।
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	उपयोगकर्ता डोमेन – वैकल्पिक (v3 auth) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	टेनेंट नाम – v1 auth के लिए वैकल्पिक, अन्यथा यह या tenant_id ज़रूरी (OS_TENANT_NAME या OS_PROJECT_NAME)।
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	टेनेंट ID – v1 auth के लिए वैकल्पिक, अन्यथा यह या tenant ज़रूरी (OS_TENANT_ID)।
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	टेनेंट डोमेन – वैकल्पिक (v3 auth) (OS_PROJECT_DOMAIN_NAME)।
+	Region name - optional (OS_REGION_NAME).	क्षेत्र नाम – वैकल्पिक (OS_REGION_NAME)।
+	Storage URL - optional (OS_STORAGE_URL).	स्टोरेज URL – वैकल्पिक (OS_STORAGE_URL)।
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	किसी अन्य प्रमाणीकरण से मिला प्रमाणीकरण टोकन – वैकल्पिक (OS_AUTH_TOKEN)।
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	एप्लिकेशन क्रेडेंशियल ID (OS_APPLICATION_CREDENTIAL_ID)।
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	एप्लिकेशन क्रेडेंशियल नाम (OS_APPLICATION_CREDENTIAL_NAME)।
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	एप्लिकेशन क्रेडेंशियल रहस्य (OS_APPLICATION_CREDENTIAL_SECRET)।
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion – वैकल्पिक – अगर आपके प्रमाणीकरण URL में संस्करण नहीं है तो 1, 2 या 3 सेट करें (ST_AUTH_VERSION)।
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	सेवा सूची से चुना जाने वाला एंडपॉइंट प्रकार (OS_ENDPOINT_TYPE)।
+	If true avoid calling abort upload on a failure.	true होने पर विफलता पर अपलोड रद्द न करें।
+	The storage policy to use when creating a new container.	नया कंटेनर बनाते समय उपयोग होने वाली स्टोरेज नीति।
+	When paginating, always fetch unless we received an empty page.	पृष्ठांकन में, ख़ाली पृष्ठ मिलने तक हमेशा लाते रहें।
+	When paginating, fetch if the current page is within this percentage of the limit.	पृष्ठांकन में, अगर वर्तमान पृष्ठ सीमा के इस प्रतिशत के भीतर है तो और लाएँ।
+	Above this size files will be chunked.	इस आकार से बड़ी फ़ाइलें चंक होंगी।
+	Don't chunk files during streaming upload.	स्ट्रीमिंग अपलोड के दौरान फ़ाइलें चंक न करें।
+	Disable support for static and dynamic large objects	स्थिर और गतिशील बड़े ऑब्जेक्ट का समर्थन बंद करें
+	Choose destination for large object segments	बड़े ऑब्जेक्ट के सेगमेंट का गंतव्य चुनें
+	List of space separated upstreams.	स्पेस से अलग अपस्ट्रीम की सूची।
+	Policy to choose upstream on ACTION category.	ACTION श्रेणी पर अपस्ट्रीम चुनने की नीति।
+	Policy to choose upstream on CREATE category.	CREATE श्रेणी पर अपस्ट्रीम चुनने की नीति।
+	Policy to choose upstream on SEARCH category.	SEARCH श्रेणी पर अपस्ट्रीम चुनने की नीति।
+	Cache time of usage and free space (in seconds).	उपयोग और ख़ाली जगह का कैश समय (सेकंड में)।
+	Minimum viable free space for lfs/eplfs policies.	lfs/eplfs नीतियों के लिए न्यूनतम व्यावहारिक ख़ाली जगह।
+	Remote to compress.	कंप्रेस करने के लिए रिमोट।
+	Compression mode.	कंप्रेशन मोड।
+	GZIP (levels -2 to 9):	GZIP (स्तर -2 से 9):
+	Some remotes don't allow the upload of files with unknown size.	कुछ रिमोट अज्ञात आकार वाली फ़ाइलों का अपलोड स्वीकार नहीं करते।
+	OAuth Client Id.	OAuth क्लाइंट ID।
+	OAuth Client Secret.	OAuth क्लाइंट रहस्य।
+	OAuth Access Token as a JSON blob.	JSON के रूप में OAuth पहुँच टोकन।
+	Auth server URL.	प्रमाणीकरण सर्वर URL।
+	Token server url.	टोकन सर्वर URL।
+	Use client credentials OAuth flow.	क्लाइंट क्रेडेंशियल OAuth प्रवाह उपयोग करें।
+	Upload chunk size (< 150Mi).	अपलोड चंक आकार (< 150Mi)।
+	Impersonate this user when using a business account.	व्यावसायिक खाता उपयोग करते समय इस उपयोगकर्ता का प्रतिरूपण करें।
+	Team admin ID to use when performing actions as a team administrator.	टीम व्यवस्थापक के रूप में काम करते समय उपयोग होने वाली टीम व्यवस्थापक ID।
+	Instructs rclone to work on individual shared files.	rclone को अलग-अलग साझा फ़ाइलों पर काम करने का निर्देश देता है।
+	Instructs rclone to work on shared folders.	rclone को साझा फ़ोल्डरों पर काम करने का निर्देश देता है।
+	Instructs rclone to skip all shared folders.	rclone को सभी साझा फ़ोल्डर छोड़ने का निर्देश देता है।
+	Instructs rclone to skip shared folders not owned by the current user.	rclone को वर्तमान उपयोगकर्ता के स्वामित्व से बाहर के साझा फ़ोल्डर छोड़ने का निर्देश देता है।
+	Specify a different Dropbox namespace ID to use as the root for all paths.	सभी पाथ के रूट के रूप में कोई दूसरी Dropbox नेमस्पेस ID बताएँ।
+	Comma separated list of preferred formats for exporting files	फ़ाइलें निर्यात करने के पसंदीदा प्रारूपों की अल्पविराम से अलग सूची
+	Skip exportable files in all listings.	सभी सूचियों में निर्यात योग्य फ़ाइलें छोड़ें।
+	Show all exportable files in listings.	सूचियों में सभी निर्यात योग्य फ़ाइलें दिखाएँ।
+	Upload file batching sync|async|off.	फ़ाइल अपलोड बैचिंग: sync|async|off।
+	Max number of files in upload batch.	अपलोड बैच में अधिकतम फ़ाइलें।
+	Max time to allow an idle upload batch before uploading.	अपलोड से पहले निष्क्रिय अपलोड बैच के लिए अधिकतम समय।
+	Max time to wait for a batch to finish committing. (no longer used)	बैच के कमिट पूरा होने की अधिकतम प्रतीक्षा। (अब उपयोग नहीं)
+	Set to make the Google Photos backend read only.	Google Photos बैकएंड को केवल पठन बनाने के लिए सेट करें।
+	Set to read the size of media items.	मीडिया आइटम का आकार पढ़ने के लिए सेट करें।
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	केवल दिए गए वर्ष के बाद अपलोड हुई तस्वीरें डाउनलोड करता है।
+	Also view and download archived media.	संग्रहीत मीडिया भी देखें और डाउनलोड करें।
+	Use the gphotosdl proxy for downloading the full resolution images	पूरे रिज़ॉल्यूशन की छवियाँ डाउनलोड करने के लिए gphotosdl प्रॉक्सी उपयोग करें
+	Access permissions that rclone should use when requesting access from HiDrive.	HiDrive से पहुँच माँगते समय rclone द्वारा उपयोग की जाने वाली पहुँच अनुमतियाँ।
+	User-level that rclone should use when requesting access from HiDrive.	HiDrive से पहुँच माँगते समय rclone द्वारा उपयोग होने वाला उपयोगकर्ता स्तर।
+	The root/parent folder for all paths.	सभी पाथ के लिए रूट/पैरेंट फ़ोल्डर।
+	Do not fetch number of objects in directories unless it is absolutely necessary.	जब तक बिल्कुल ज़रूरी न हो, निर्देशिकाओं में ऑब्जेक्ट की संख्या न लाएँ।
+	Chunksize for chunked uploads.	चंक वाले अपलोड के लिए चंक आकार।
+	Cutoff/Threshold for chunked uploads.	चंक वाले अपलोड के लिए सीमा।
+	Size of listing chunk 1-1000.	सूची चंक का आकार 1-1000।
+	Cutoff for switching to resumable upload.	फिर से शुरू होने योग्य अपलोड पर जाने की सीमा।
+	Email of your Internxt account.	आपके Internxt खाते का ईमेल।
+	Mnemonic (internal use only)	स्मृति-सहायक वाक्यांश (केवल आंतरिक उपयोग)
+	Skip hash validation when downloading files.	फ़ाइलें डाउनलोड करते समय हैश सत्यापन छोड़ें।
+	Cutoff for switching to multipart upload.	मल्टीपार्ट अपलोड पर जाने की सीमा।
+	Chunk size for multipart uploads.	मल्टीपार्ट अपलोड के लिए चंक आकार।
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	इससे बड़ी फ़ाइलें ज़रूरत पड़ने पर MD5 की गणना के लिए डिस्क पर कैश होंगी।
+	Only show files that are in the trash.	केवल ट्रैश में मौजूद फ़ाइलें दिखाएँ।
+	Files bigger than this can be resumed if the upload fail's.	इससे बड़ी फ़ाइलों का अपलोड विफल होने पर फिर शुरू किया जा सकता है।
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	फ़ाइलें ओवरराइट करने के बजाय हटाकर फिर बनाते हुए सर्वर-साइड संस्करण से बचें।
+	The folder to use as root.	रूट के रूप में उपयोग होने वाला फ़ोल्डर।
+	ID of the kDrive to use.	उपयोग होने वाले kDrive की ID।
+	Files above this size are uploaded in chunks of this size.	इस आकार से बड़ी फ़ाइलें इस आकार के चंकों में अपलोड होती हैं।
+	The API endpoint to use.	उपयोग होने वाला API एंडपॉइंट।
+	User name (usually email).	उपयोगकर्ता नाम (आमतौर पर ईमेल)।
+	Skip full upload if there is another file with same data hash.	अगर समान डेटा हैश वाली कोई और फ़ाइल है तो पूरा अपलोड छोड़ें।
+	Comma separated list of file name patterns eligible for speedup (put by hash).	गति बढ़ाने (हैश से रखना) योग्य फ़ाइल नाम पैटर्न की अल्पविराम से अलग सूची।
+	This option allows you to disable speedup (put by hash) for large files.	यह विकल्प बड़ी फ़ाइलों के लिए गति बढ़ाना (हैश से रखना) बंद करने देता है।
+	Files larger than the size given below will always be hashed on disk.	नीचे दिए आकार से बड़ी फ़ाइलें हमेशा डिस्क पर हैश होंगी।
+	What should copy do if file checksum is mismatched or invalid.	फ़ाइल चेकसम मेल न खाए या अमान्य हो तो कॉपी क्या करे।
+	HTTP user agent used internally by client.	क्लाइंट द्वारा आंतरिक रूप से उपयोग होने वाला HTTP User-Agent।
+	Comma separated list of internal maintenance flags.	आंतरिक रखरखाव फ़्लैग की अल्पविराम से अलग सूची।
+	Choose national cloud region for OneDrive.	OneDrive के लिए राष्ट्रीय क्लाउड क्षेत्र चुनें।
+	The tenant URL for non-admin OneDrive access.	गैर-व्यवस्थापक OneDrive पहुँच के लिए टेनेंट URL।
+	The SharePoint API version to use with tenant_url.	tenant_url के साथ उपयोग होने वाला SharePoint API संस्करण।
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	फ़ाइल अपलोड का चंक आकार – 320k (327,680 बाइट) का गुणज होना चाहिए।
+	The ID of the drive to use.	उपयोग होने वाली ड्राइव की ID।
+	The type of the drive (personal | business | documentLibrary).	ड्राइव का प्रकार (personal | business | documentLibrary)।
+	Set scopes to be requested by rclone.	rclone द्वारा माँगे जाने वाले दायरे सेट करें।
+	Disable the request for Sites.Read.All permission.	Sites.Read.All अनुमति का अनुरोध बंद करें।
+	Set to make OneNote files show up in directory listings.	OneNote फ़ाइलों को निर्देशिका सूचियों में दिखाने के लिए सेट करें।
+	Size of listing chunk.	सूची चंक का आकार।
+	Remove all versions on modifying operations.	बदलाव वाले संचालनों पर सभी संस्करण हटाएँ।
+	Permanently delete files on removal.	हटाने पर फ़ाइलें स्थायी रूप से हटाएँ।
+	Set the scope of the links created by the link command.	link कमांड से बने लिंक का दायरा सेट करें।
+	Set the type of the links created by the link command.	link कमांड से बने लिंक का प्रकार सेट करें।
+	Set the password for links created by the link command.	link कमांड से बने लिंक का पासवर्ड सेट करें।
+	Specify the hash in use for the backend.	बैकएंड में उपयोग होने वाला हैश बताएँ।
+	Allows download of files the server thinks has a virus.	सर्वर जिन फ़ाइलों में वायरस मानता है उन्हें डाउनलोड करने देता है।
+	If set rclone will use delta listing to implement recursive listings.	सेट होने पर rclone पुनरावर्ती सूचियों के लिए डेल्टा सूची उपयोग करेगा।
+	Control whether permissions should be read or written in metadata.	नियंत्रित करता है कि मेटाडेटा में अनुमतियाँ पढ़ी या लिखी जाएँ।
+	Fill in for rclone to use a non root folder as its starting point.	rclone को रूट के अलावा किसी फ़ोल्डर से शुरू करवाने के लिए भरें।
+	Hostname to connect to.	जिस होस्टनाम से जुड़ना है।
+	Your pcloud username.	आपका pCloud उपयोगकर्ता नाम।
+	Your pcloud password.	आपका pCloud पासवर्ड।
+	Pikpak username.	PikPak उपयोगकर्ता नाम।
+	Pikpak password.	PikPak पासवर्ड।
+	Device ID used for authorization.	प्राधिकरण के लिए उपयोग होने वाली डिवाइस ID।
+	HTTP user agent for pikpak.	PikPak के लिए HTTP User-Agent।
+	Send files to the trash instead of deleting permanently.	फ़ाइलें स्थायी रूप से हटाने के बजाय ट्रैश में भेजें।
+	Use original file links instead of media links.	मीडिया लिंक के बजाय मूल फ़ाइल लिंक उपयोग करें।
+	Files bigger than this will be cached on disk to calculate hash if required.	इससे बड़ी फ़ाइलें ज़रूरत पड़ने पर हैश की गणना के लिए डिस्क पर कैश होंगी।
+	API Key.	API कुंजी।
+	Endpoint for API calls.	API कॉल के लिए एंडपॉइंट।
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	User-Agent को Yandex Disk क्लाइंट के आधिकारिक संस्करण जैसा सेट करें। अपलोड प्रदर्शन में मदद कर सकता है।
+	Wait this long after an upload before setting the modification time.	संशोधन समय सेट करने से पहले अपलोड के बाद इतनी देर प्रतीक्षा करें।
+	Use the application folder as the root.	एप्लिकेशन फ़ोल्डर को रूट के रूप में उपयोग करें।
+	Zoho region to connect to.	जिस Zoho क्षेत्र से जुड़ना है।
+	Cutoff for switching to large file upload api (>= 10 MiB).	बड़ी फ़ाइल अपलोड API पर जाने की सीमा (>= 10 MiB)।
+	Max number of API transactions per second.	प्रति सेकंड अधिकतम API लेन-देन।
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	--zoho-tpslimit के लिए बिना विराम लगातार अनुमत API कॉल की संख्या।
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	हर --zoho-list-folder-window में एक ही फ़ोल्डर की अधिकतम सूचियाँ।
+	The window for --zoho-list-folder-limit.	--zoho-list-folder-limit के लिए विंडो।
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	--zoho-list-folder-limit द्वारा धीमा करने से पहले एक ही फ़ोल्डर की लगातार अनुमत सूचियाँ।
+	Box App config.json location	Box ऐप config.json का स्थान
+	Box App config.json contents.	Box ऐप config.json की सामग्री।
+	Box App Primary Access Token	Box ऐप का प्राथमिक पहुँच टोकन
+	Cutoff for switching to multipart upload (>= 50 MiB).	मल्टीपार्ट अपलोड पर जाने की सीमा (>= 50 MiB)।
+	Max number of times to try committing a multipart file.	मल्टीपार्ट फ़ाइल कमिट करने के अधिकतम प्रयास।
+	Only show items owned by the login (email address) passed in.	केवल दिए गए लॉगिन (ईमेल पता) के स्वामित्व वाले आइटम दिखाएँ।
+	Impersonate this user ID when using a service account.	सेवा खाता उपयोग करते समय इस उपयोगकर्ता ID का प्रतिरूपण करें।
+	Remote to wrap to read archives from.	संग्रह पढ़ने के लिए लपेटा जाने वाला रिमोट।
+	Google Application Client Id	Google एप्लिकेशन क्लाइंट ID
+	Google Application Client Secret	Google एप्लिकेशन क्लाइंट रहस्य
+	Comma separated list of scopes that rclone should use when requesting access from drive.	ड्राइव से पहुँच माँगते समय rclone द्वारा उपयोग होने वाले दायरों की अल्पविराम से अलग सूची।
+	Service Account Credentials JSON file path.	सेवा खाता क्रेडेंशियल JSON फ़ाइल का पाथ।
+	Service Account Credentials JSON blob.	JSON के रूप में सेवा खाता क्रेडेंशियल।
+	ID of the Shared Drive (Team Drive).	साझा ड्राइव (टीम ड्राइव) की ID।
+	Only consider files owned by the authenticated user.	केवल प्रमाणित उपयोगकर्ता की फ़ाइलों पर विचार करें।
+	Server side copy contents of shortcuts instead of the shortcut.	शॉर्टकट के बजाय शॉर्टकट की सामग्री सर्वर-साइड कॉपी करें।
+	Skip google documents in all listings.	सभी सूचियों में Google दस्तावेज़ छोड़ें।
+	Show all Google Docs including non-exportable ones in listings.	सूचियों में सभी Google Docs दिखाएँ, गैर-निर्यात योग्य भी।
+	Skip checksums on Google photos and videos only.	केवल Google तस्वीरों और वीडियो पर चेकसम छोड़ें।
+	Only show files that are shared with me.	केवल मेरे साथ साझा की गई फ़ाइलें दिखाएँ।
+	Only show files that are starred.	केवल तारांकित फ़ाइलें दिखाएँ।
+	Deprecated: See export_formats.	अप्रचलित: export_formats देखें।
+	Comma separated list of preferred formats for downloading Google docs.	Google दस्तावेज़ डाउनलोड करने के पसंदीदा प्रारूपों की अल्पविराम से अलग सूची।
+	Comma separated list of preferred formats for uploading Google docs.	Google दस्तावेज़ अपलोड करने के पसंदीदा प्रारूपों की अल्पविराम से अलग सूची।
+	Allow the filetype to change when uploading Google docs.	Google दस्तावेज़ अपलोड करते समय फ़ाइल प्रकार बदलने दें।
+	Use file created date instead of modified date.	संशोधन तिथि के बजाय फ़ाइल निर्माण तिथि उपयोग करें।
+	Use date file was shared instead of modified date.	संशोधन तिथि के बजाय फ़ाइल साझा करने की तिथि उपयोग करें।
+	Size of listing chunk 100-1000, 0 to disable.	सूची चंक आकार 100-1000, बंद करने के लिए 0।
+	Impersonate this user when using a service account.	सेवा खाता उपयोग करते समय इस उपयोगकर्ता का प्रतिरूपण करें।
+	Deprecated: No longer needed.	अप्रचलित: अब ज़रूरत नहीं।
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	cannotDownloadAbusiveFile लौटाने वाली फ़ाइलें डाउनलोड करने देने के लिए सेट करें।
+	Keep new head revision of each file forever.	हर फ़ाइल का नया हेड संशोधन हमेशा के लिए रखें।
+	Show sizes as storage quota usage, not actual size.	वास्तविक आकार के बजाय आकार को स्टोरेज कोटा उपयोग के रूप में दिखाएँ।
+	If Object's are greater, use drive v2 API to download.	इससे बड़े ऑब्जेक्ट ड्राइव v2 API से डाउनलोड करें।
+	Number of API calls to allow without sleeping.	बिना विराम अनुमत API कॉल की संख्या।
+	Disable drive using http2.	ड्राइव के लिए http2 बंद करें।
+	Make upload limit errors be fatal.	अपलोड सीमा त्रुटियों को घातक बनाएँ।
+	Make download limit errors be fatal.	डाउनलोड सीमा त्रुटियों को घातक बनाएँ।
+	If set skip shortcut files.	सेट होने पर शॉर्टकट फ़ाइलें छोड़ें।
+	If set skip dangling shortcut files.	सेट होने पर टूटी शॉर्टकट फ़ाइलें छोड़ें।
+	Resource key for accessing a link-shared file.	लिंक से साझा फ़ाइल तक पहुँचने के लिए संसाधन कुंजी।
+	Work around a bug in Google Drive listing.	Google Drive सूची के एक बग से बचें।
+	Control whether owner should be read or written in metadata.	नियंत्रित करता है कि मेटाडेटा में स्वामी पढ़ा या लिखा जाए।
+	Control whether labels should be read or written in metadata.	नियंत्रित करता है कि मेटाडेटा में लेबल पढ़े या लिखे जाएँ।
+	Whether the request should enforce expansive access rules.	क्या अनुरोध को विस्तृत पहुँच नियम लागू करने चाहिए।
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	रनटाइम पर IAM क्रेडेंशियल लें (पर्यावरण चर, न हों तो इंस्टेंस मेटाडेटा)।
+	Project number.	प्रोजेक्ट संख्या।
+	User project.	उपयोगकर्ता प्रोजेक्ट।
+	Short-lived access token.	अल्पकालिक पहुँच टोकन।
+	Access public buckets and objects without credentials.	बिना क्रेडेंशियल सार्वजनिक बकेट और ऑब्जेक्ट तक पहुँचें।
+	Access Control List for new objects.	नए ऑब्जेक्ट के लिए पहुँच नियंत्रण सूची।
+	Access Control List for new buckets.	नए बकेट के लिए पहुँच नियंत्रण सूची।
+	Access checks should use bucket-level IAM policies.	पहुँच जाँच में बकेट-स्तर IAM नीतियाँ उपयोग हों।
+	Location for the newly created buckets.	नए बनाए गए बकेट का स्थान।
+	The storage class to use when storing objects in Google Cloud Storage.	Google Cloud Storage में ऑब्जेक्ट रखने के लिए स्टोरेज क्लास।
+	Custom endpoint for the storage API. Leave blank to use the provider default.	स्टोरेज API के लिए कस्टम एंडपॉइंट। प्रदाता का डिफ़ॉल्ट उपयोग करने के लिए ख़ाली छोड़ें।
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	रनटाइम पर GCP IAM क्रेडेंशियल लें (पर्यावरण चर, न हों तो इंस्टेंस मेटाडेटा)।

@@ -1,0 +1,1120 @@
+# rclone's option labels and help in 日本語, for the New Connection dialog. Embedded after ja.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	リモート
+	Description	説明
+	Namenode	NameNode
+	Service principal name	サービスプリンシパル名
+	Data transfer protection	データ転送の保護
+	Encoding	エンコーディング
+	Nounc	UNC なし
+	Copy links	リンクをコピー
+	Links	リンク
+	Skip links	リンクをスキップ
+	Skip specials	特殊ファイルをスキップ
+	Zero size links	サイズ 0 のリンク
+	Unicode normalization	Unicode 正規化
+	No check updated	変更を確認しない
+	One file system	単一ファイルシステム
+	Case sensitive	大文字と小文字を区別
+	Case insensitive	大文字と小文字を区別しない
+	No clone	クローンしない
+	No preallocate	事前割り当てしない
+	No sparse	スパースファイルなし
+	No set modtime	更新日時を設定しない
+	Metadata restore special bits	メタデータから特殊ビットを復元
+	Fatal if no space	容量不足で中止
+	Time type	時刻の種類
+	Hashes	ハッシュ
+	Access grant	アクセス許可
+	Satellite address	サテライトアドレス
+	Api key	API キー
+	Passphrase	パスフレーズ
+	Cloud name	クラウド名
+	Api secret	API シークレット
+	Upload prefix	アップロードの接頭辞
+	Upload preset	アップロードのプリセット
+	Eventually consistent delay	整合性の待ち時間
+	Adjust media files extensions	メディアファイルの拡張子を調整
+	Media extensions	メディアの拡張子
+	Doi	DOI
+	Doi resolver api url	DOI リゾルバー API の URL
+	Workspace id	ワークスペース ID
+	Api url	API の URL
+	Upload concurrency	同時アップロード数
+	Shared folder	共有フォルダー
+	File password	ファイルのパスワード
+	Folder password	フォルダーのパスワード
+	Cdn	CDN
+	Url	URL
+	Root folder id	ルートフォルダー ID
+	Permanent token	永続トークン
+	Token	トークン
+	Token expiry	トークンの有効期限
+	Version	バージョン
+	Site	サイト
+	Host	ホスト
+	User	ユーザー
+	Pass	パスワード
+	Tls	TLS
+	Explicit tls	明示的 TLS
+	Concurrency	並列数
+	No check certificate	証明書を確認しない
+	Disable epsv	EPSV を無効化
+	Disable mlsd	MLSD を無効化
+	Disable utf8	UTF-8 を無効化
+	Writing mdtm	MDTM を書き込む
+	Force list hidden	隠し項目を一覧表示
+	Idle timeout	アイドルタイムアウト
+	Close timeout	クローズのタイムアウト
+	Tls cache size	TLS キャッシュのサイズ
+	Disable tls13	TLS 1.3 を無効化
+	Allow insecure tls ciphers	安全でない TLS 暗号を許可
+	Shut timeout	終了時のタイムアウト
+	Ask password	パスワードを尋ねる
+	Socks proxy	SOCKS プロキシ
+	Http proxy	HTTP プロキシ
+	No check upload	アップロードを確認しない
+	Headers	ヘッダー
+	No slash	スラッシュなし
+	No head	HEAD なし
+	No head size	HEAD なしのサイズ
+	No head time	HEAD なしの時刻
+	No escape	エスケープしない
+	Public key	公開鍵
+	Private key	秘密鍵
+	Only signed	署名済みのみ
+	Versions	バージョン
+	Upload tags	アップロードのタグ
+	Access key id	アクセスキー ID
+	Front endpoint	フロントエンドのエンドポイント
+	Item metadata	アイテムのメタデータ
+	Item derive	アイテムの派生
+	Disable checksum	チェックサムを無効化
+	Wait archive	アーカイブを待つ
+	Mountid	マウント ID
+	Setmtime	更新日時を設定
+	2fa	2FA
+	Session id	セッション ID
+	Master key	マスターキー
+	Debug	デバッグ
+	Hard delete	完全に削除
+	Use https	HTTPS を使用
+	Mailbox password	メールボックスのパスワード
+	Otp secret key	OTP シークレットキー
+	Client uid	クライアント UID
+	Client access token	クライアントのアクセストークン
+	Client refresh token	クライアントのリフレッシュトークン
+	Client salted key pass	クライアントのソルト付き鍵パスワード
+	Original file size	元のファイルサイズ
+	App version	アプリのバージョン
+	Replace existing draft	既存の下書きを置き換える
+	Enable caching	キャッシュを有効化
+	Library	ライブラリ
+	Library key	ライブラリのキー
+	Create library	ライブラリを作成
+	Auth token	認証トークン
+	Key pem	PEM 鍵
+	Key file	鍵ファイル
+	Key file pass	鍵ファイルのパスワード
+	Pubkey	公開鍵
+	Pubkey file	公開鍵ファイル
+	Known hosts file	known_hosts ファイル
+	Pin host key	ホスト鍵を固定
+	Host keys	ホスト鍵
+	Key use agent	エージェントで鍵を使用
+	Use insecure cipher	安全でない暗号を使用
+	Disable hashcheck	ハッシュ確認を無効化
+	Path override	パスを上書き
+	Set modtime	更新日時を設定
+	Shell type	シェルの種類
+	Md5sum command	MD5 コマンド
+	Sha1sum command	SHA-1 コマンド
+	Crc32sum command	CRC-32 コマンド
+	Sha256sum command	SHA-256 コマンド
+	Blake3sum command	BLAKE3 コマンド
+	Xxh3sum command	XXH3 コマンド
+	Xxh128sum command	XXH128 コマンド
+	Subsystem	サブシステム
+	Server command	サーバーコマンド
+	Use fstat	fstat を使用
+	Disable concurrent reads	同時読み込みを無効化
+	Disable concurrent writes	同時書き込みを無効化
+	Multithread upload	マルチスレッドアップロード
+	Chunk size	チャンクサイズ
+	Connections	接続数
+	Set env	環境変数
+	Ciphers	暗号方式
+	Key exchange	鍵交換
+	Macs	MAC
+	Host key algorithms	ホスト鍵アルゴリズム
+	Ssh	SSH
+	Copy is hardlink	ハードリンクでコピー
+	Api password	API パスワード
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	ワークステーション
+	Use kerberos	Kerberos を使用
+	Hide special share	特殊な共有を隠す
+	Kerberos ccache	Kerberos キャッシュ
+	App token	アプリトークン
+	Root folder slug	ルートフォルダーのスラッグ
+	List page size	一覧のページサイズ
+	Account	アカウント
+	Env auth	環境で認証
+	Key	キー
+	Sas url	SAS URL
+	Connection string	接続文字列
+	Client id	クライアント ID
+	Client secret	クライアントシークレット
+	Client certificate path	クライアント証明書のパス
+	Client certificate password	クライアント証明書のパスワード
+	Client send certificate chain	証明書チェーンを送信
+	Service principal file	サービスプリンシパルのファイル
+	Disable instance discovery	インスタンス検出を無効化
+	Use msi	MSI を使用
+	Msi object id	MSI オブジェクト ID
+	Msi client id	MSI クライアント ID
+	Msi mi res id	MSI リソース ID
+	Use emulator	エミュレーターを使用
+	Use az	az を使用
+	Share name	共有名
+	Max stream size	最大ストリームサイズ
+	Filename encryption	ファイル名の暗号化
+	Directory name encryption	ディレクトリ名の暗号化
+	Password2	パスワード 2
+	Server side across configs	構成をまたいだサーバー側処理
+	Show mapping	対応を表示
+	No data encryption	データを暗号化しない
+	Pass bad blocks	不良ブロックをそのまま通す
+	Strict names	厳密な名前
+	Filename encoding	ファイル名のエンコーディング
+	Suffix	接尾辞
+	Email	メール
+	Master keys	マスターキー
+	Auth version	認証バージョン
+	Base folder uuid	ベースフォルダーの UUID
+	Access token	アクセストークン
+	Account id	アカウント ID
+	List chunk	一覧のチャンク
+	Apple id	Apple ID
+	Trust token	信頼トークン
+	Cookies	Cookie
+	Discard	破棄
+	Protocol	プロトコル
+	Secret	シークレット
+	Zone	ゾーン
+	Connection retries	接続の再試行回数
+	Upload cutoff	アップロードのしきい値
+	Bearer token	Bearer トークン
+	Bearer token command	Bearer トークンのコマンド
+	Pacer min sleep	呼び出し間の最小待機
+	Nextcloud chunk size	Nextcloud のチャンクサイズ
+	Owncloud exclude shares	ownCloud の共有を除外
+	Owncloud exclude mounts	ownCloud のマウントを除外
+	Unix socket	Unix ソケット
+	Auth redirect	リダイレクト時の認証
+	Copy cutoff	コピーのしきい値
+	Copy concurrency	コピーの並列数
+	Copy total concurrency	コピーの総並列数
+	Use copy blob	Copy Blob を使用
+	Use arrow list	Arrow 形式で一覧
+	List parallelism	一覧の並列度
+	Access tier	アクセス層
+	Archive tier delete	アーカイブ層を削除
+	Memory pool flush time	メモリプールのフラッシュ間隔
+	Memory pool use mmap	メモリプールで mmap
+	Public access	パブリックアクセス
+	Directory markers	ディレクトリマーカー
+	Hns	HNS
+	No check container	コンテナーを確認しない
+	No head object	オブジェクトに HEAD しない
+	Delete snapshots	スナップショットを削除
+	Decompress	展開
+	Web token	Web トークン
+	Access	アクセス
+	Effective upload time	実効アップロード時間
+	Minimal chunk size	最小チャンクサイズ
+	Maximal summary chunk size	チャンクの最大合計サイズ
+	Skip project folders	プロジェクトフォルダーをスキップ
+	Drive id	ドライブ ID
+	Max upload parts	最大アップロードパート数
+	Test mode	テストモード
+	Version at	指定時点のバージョン
+	Download url	ダウンロード URL
+	Download auth duration	ダウンロード認可の期間
+	Lifecycle	ライフサイクル
+	Sse customer algorithm	SSE 顧客鍵のアルゴリズム
+	Sse customer key	SSE 顧客鍵
+	Sse customer key base64	SSE 顧客鍵（Base64）
+	Sse customer key md5	SSE 顧客鍵の MD5
+	Plex url	Plex の URL
+	Plex username	Plex のユーザー名
+	Plex password	Plex のパスワード
+	Plex token	Plex のトークン
+	Plex insecure	Plex の証明書を確認しない
+	Info age	情報の有効期間
+	Chunk total size	チャンクの合計サイズ
+	Db path	データベースのパス
+	Chunk path	チャンクのパス
+	Db purge	データベースを消去
+	Chunk clean interval	チャンクの掃除間隔
+	Read retries	読み込みの再試行回数
+	Workers	ワーカー数
+	Chunk no memory	メモリを使わないチャンク
+	Rps	毎秒リクエスト数
+	Writes	書き込み
+	Tmp upload path	一時アップロードのパス
+	Tmp wait time	一時待機時間
+	Db wait time	データベースの待機時間
+	Name format	名前の形式
+	Start from	開始番号
+	Meta format	メタデータの形式
+	Hash type	ハッシュの種類
+	Fail hard	エラーで中止
+	Transactions	トランザクション
+	Upstreams	アップストリーム
+	Max age	最大保持期間
+	Auto size	自動サイズ
+	Namespace	名前空間
+	Compartment	コンパートメント
+	Config file	設定ファイル
+	Config profile	設定プロファイル
+	Storage tier	ストレージ層
+	Copy timeout	コピーのタイムアウト
+	Leave parts on error	エラー時にパートを残す
+	Attempt resume upload	アップロードの再開を試みる
+	No check bucket	バケットを確認しない
+	Sse customer key file	SSE 顧客鍵のファイル
+	Sse customer key sha256	SSE 顧客鍵の SHA256
+	Sse kms key id	SSE KMS キー ID
+	Location constraint	場所の制約
+	Acl	ACL
+	Bucket acl	バケット ACL
+	Requester pays	リクエスタ支払い
+	Server side encryption	サーバー側暗号化
+	Storage class	ストレージクラス
+	Shared credentials file	共有認証情報ファイル
+	Profile	プロファイル
+	Session token	セッショントークン
+	Role arn	ロール ARN
+	Role session name	ロールのセッション名
+	Role session duration	ロールのセッション期間
+	Role external id	ロールの外部 ID
+	Force path style	パス形式を強制
+	V2 auth	V2 認証
+	Use dual stack	デュアルスタックを使用
+	Use accelerate endpoint	高速化エンドポイントを使用
+	Use arn region	ARN のリージョンを使用
+	List version	一覧のバージョン
+	List url encode	一覧を URL エンコード
+	Disable http2	HTTP/2 を無効化
+	Use multipart etag	マルチパート ETag を使用
+	Use unsigned payload	署名なしペイロードを使用
+	Use presigned request	署名付きリクエストを使用
+	Use data integrity protections	データ整合性保護を使用
+	Version deleted	削除されたバージョン
+	Might gzip	gzip の可能性
+	Use accept encoding gzip	Accept-Encoding gzip を使用
+	No system metadata	システムメタデータなし
+	Sts endpoint	STS エンドポイント
+	Use already exists	「既に存在」を使用
+	Use multipart uploads	マルチパートアップロードを使用
+	List versions oldest first	古いバージョンから順に
+	Use x id	x-id を使用
+	Sign accept encoding	Accept-Encoding に署名
+	Directory bucket	ディレクトリバケット
+	Sdk log mode	SDK のログモード
+	Ibm api key	IBM API キー
+	Ibm resource instance id	IBM リソースインスタンス ID
+	Ibm iam endpoint	IBM IAM エンドポイント
+	Object lock mode	Object Lock モード
+	Object lock retain until date	Object Lock の保持期限
+	Object lock legal hold status	Object Lock のリーガルホールド状態
+	Bypass governance retention	ガバナンス保持を回避
+	Bucket object lock enabled	バケットの Object Lock 有効
+	Object lock set after upload	アップロード後に Object Lock を設定
+	Object lock supported	Object Lock 対応
+	App id	アプリ ID
+	Private access key	プライベートアクセスキー
+	Refresh token	リフレッシュトークン
+	Authorization	認可
+	Authorization expiry	認可の有効期限
+	Root id	ルート ID
+	Deleted id	削除済み ID
+	Auth	認証
+	User id	ユーザー ID
+	Tenant id	テナント ID
+	Tenant domain	テナントドメイン
+	Storage url	ストレージ URL
+	Application credential id	アプリケーション資格情報 ID
+	Application credential name	アプリケーション資格情報名
+	Application credential secret	アプリケーション資格情報シークレット
+	Endpoint type	エンドポイントの種類
+	Storage policy	ストレージポリシー
+	Fetch until empty page	空ページまで取得
+	Partial page fetch threshold	部分ページのしきい値
+	No chunk	分割しない
+	No large objects	大きなオブジェクトなし
+	Use segments container	セグメントコンテナーを使用
+	Action policy	アクションのポリシー
+	Create policy	作成のポリシー
+	Search policy	検索のポリシー
+	Cache time	キャッシュ時間
+	Min free space	最小空き容量
+	Mode	モード
+	Level	レベル
+	Ram cache limit	RAM キャッシュの上限
+	Auth url	認証 URL
+	Token url	トークン URL
+	Client credentials	クライアント資格情報
+	Impersonate	なりすまし
+	Impersonate admin	管理者としてなりすまし
+	Shared files	共有ファイル
+	Shared folders	共有フォルダー
+	Skip shared folders	共有フォルダーをスキップ
+	Skip unowned folders	他人のフォルダーをスキップ
+	Root namespace	ルート名前空間
+	Export formats	エクスポート形式
+	Skip exports	エクスポートをスキップ
+	Show all exports	すべてのエクスポートを表示
+	Batch mode	バッチモード
+	Batch size	バッチサイズ
+	Batch timeout	バッチのタイムアウト
+	Batch commit timeout	バッチ確定のタイムアウト
+	Read only	読み取り専用
+	Read size	サイズを読み取る
+	Start year	開始年
+	Include archived	アーカイブ済みを含める
+	Proxy	プロキシ
+	Scope access	アクセススコープ
+	Scope role	ロールのスコープ
+	Root prefix	ルートの接頭辞
+	Disable fetching member count	メンバー数を取得しない
+	Mnemonic	ニーモニック
+	Skip hash validation	ハッシュ検証をスキップ
+	Md5 memory limit	MD5 のメモリ上限
+	Trashed only	ゴミ箱のみ
+	Upload resume limit	アップロード再開の上限
+	No versions	バージョンなし
+	Speedup enable	高速化を有効化
+	Speedup file patterns	高速化するファイルのパターン
+	Speedup max disk	高速化の最大ディスク
+	Speedup max memory	高速化の最大メモリ
+	Check hash	ハッシュを確認
+	Quirks	特殊対応
+	Tenant url	テナント URL
+	Tenant api version	テナント API バージョン
+	Drive type	ドライブの種類
+	Access scopes	アクセススコープ
+	Disable site permission	サイトのアクセス許可を無効化
+	Expose onenote files	OneNote ファイルを表示
+	Link scope	リンクのスコープ
+	Link type	リンクの種類
+	Link password	リンクのパスワード
+	Av override	ウイルス警告を無視
+	Delta	デルタ
+	Metadata permissions	メタデータの権限
+	Hostname	ホスト名
+	Device id	デバイス ID
+	Use trash	ゴミ箱を使用
+	No media link	メディアリンクなし
+	Hash memory limit	ハッシュのメモリ上限
+	Spoof ua	User-Agent を偽装
+	Upload wait	アップロード後の待機
+	App folder	アプリフォルダー
+	Tpslimit	毎秒リクエスト数
+	Tpslimit burst	連続リクエスト数
+	List folder limit	フォルダー一覧の上限
+	List folder window	フォルダー一覧の時間枠
+	List folder burst	フォルダー一覧の連続数
+	Box config file	Box 設定ファイル
+	Config credentials	設定の資格情報
+	Box sub type	Box のサブタイプ
+	Commit retries	確定の再試行回数
+	Owned by	所有者
+	Scope	スコープ
+	Service account file	サービスアカウントのファイル
+	Service account credentials	サービスアカウントの資格情報
+	Team drive	チームドライブ
+	Auth owner only	自分のファイルのみ
+	Copy shortcut content	ショートカットの内容をコピー
+	Skip gdocs	Google ドキュメントをスキップ
+	Show all gdocs	すべての Google ドキュメントを表示
+	Skip checksum gphotos	Google フォトのチェックサムをスキップ
+	Shared with me	共有アイテム
+	Starred only	スター付きのみ
+	Formats	形式
+	Import formats	インポート形式
+	Allow import name change	インポート時の名前変更を許可
+	Use created date	作成日を使用
+	Use shared date	共有日を使用
+	Alternate export	代替エクスポート
+	Acknowledge abuse	不正使用の警告を承認
+	Keep revision forever	リビジョンを永久保存
+	Size as quota	サイズを容量で表示
+	V2 download min size	V2 ダウンロードの最小サイズ
+	Pacer burst	連続リクエスト数
+	Stop on upload limit	アップロード上限で停止
+	Stop on download limit	ダウンロード上限で停止
+	Skip shortcuts	ショートカットをスキップ
+	Skip dangling shortcuts	リンク切れショートカットをスキップ
+	Resource key	リソースキー
+	Fast list bug fix	高速一覧の不具合回避
+	Metadata owner	メタデータの所有者
+	Metadata labels	メタデータのラベル
+	Metadata enforce expansive access	拡張アクセスルールを適用
+	Project number	プロジェクト番号
+	User project	ユーザープロジェクト
+	Anonymous	匿名
+	Object acl	オブジェクト ACL
+	Bucket policy only	バケットポリシーのみ
+	Remote or path to alias.	エイリアスの対象となるリモートまたはパス。
+	Description of the remote.	リモートの説明。
+	Hadoop name nodes and ports.	Hadoop の NameNode とポート。
+	Hadoop user name.	Hadoop のユーザー名。
+	Kerberos service principal name for the namenode.	NameNode の Kerberos サービスプリンシパル名。
+	Kerberos data transfer protection: authentication|integrity|privacy.	Kerberos のデータ転送の保護：authentication|integrity|privacy。
+	The encoding for the backend.	バックエンドのエンコーディング。
+	Disable UNC (long path names) conversion on Windows.	Windows で UNC（長いパス名）変換を無効にします。
+	Follow symlinks and copy the pointed to item.	シンボリックリンクをたどり、指す先の項目をコピーします。
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	シンボリックリンクを拡張子「.rclonelink」の通常ファイルに変換し、またその逆も行います（ローカルバックエンド）。
+	Don't warn about skipped symlinks.	スキップしたシンボリックリンクについて警告しません。
+	Don't warn about skipped pipes, sockets and device objects.	スキップしたパイプ、ソケット、デバイスについて警告しません。
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	リンクの Stat サイズを 0 とみなします（代わりに内容を読み取ります）（非推奨）。
+	Apply unicode NFC normalization to paths and filenames.	パスとファイル名に Unicode NFC 正規化を適用します。
+	Don't check to see if the files change during upload.	アップロード中にファイルが変わったかを確認しません。
+	Don't cross filesystem boundaries (unix/macOS only).	ファイルシステムの境界を越えません（Unix/macOS のみ）。
+	Force the filesystem to report itself as case sensitive.	ファイルシステムが大文字と小文字を区別するものとして扱います。
+	Force the filesystem to report itself as case insensitive.	ファイルシステムが大文字と小文字を区別しないものとして扱います。
+	Disable reflink cloning for server-side copies.	サーバー側コピーでの reflink クローンを無効にします。
+	Disable preallocation of disk space for transferred files.	転送するファイルのディスク領域の事前割り当てを無効にします。
+	Disable sparse files for multi-thread downloads.	マルチスレッドダウンロードでのスパースファイルを無効にします。
+	Disable setting modtime.	更新日時の設定を無効にします。
+	Restore the setuid, setgid and sticky bits from metadata.	メタデータから setuid、setgid、sticky ビットを復元します。
+	Make out-of-space errors fatal during transfers.	転送中の容量不足エラーを致命的エラーとして扱います。
+	Set what kind of time is returned.	返す時刻の種類を設定します。
+	Comma separated list of supported checksum types.	対応するチェックサムの種類（カンマ区切り）。
+	Choose an authentication method.	認証方法を選んでください。
+	Access grant.	アクセス許可。
+	Satellite address.	サテライトアドレス。
+	API key.	API キー。
+	Encryption passphrase.	暗号化のパスフレーズ。
+	Cloudinary Environment Name	Cloudinary の環境名
+	Cloudinary API Key	Cloudinary の API キー
+	Cloudinary API Secret	Cloudinary の API シークレット
+	Specify the API endpoint for environments out of the US	米国以外の環境用の API エンドポイントを指定します
+	Upload Preset to select asset manipulation on upload	アップロード時のファイル処理を選ぶアップロードプリセット
+	Wait N seconds for eventual consistency of the databases that support the backend operation	バックエンド処理を支えるデータベースの結果整合性のため N 秒待ちます
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary はメディア形式をファイル属性として扱い名前から除きます。多くのファイルシステムとは異なります
+	Cloudinary supported media extensions	Cloudinary が対応するメディアの拡張子
+	The DOI or the doi.org URL.	DOI または doi.org の URL。
+	DOI provider.	DOI のプロバイダー。
+	The URL of the DOI resolver API to use.	使用する DOI リゾルバー API の URL。
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	API キー。https://dosya.dev/profile の「API keys」で取得できます。
+	Your workspace ID.	ワークスペース ID。
+	API base URL.	API のベース URL。
+	Concurrency for multipart uploads.	マルチパートアップロードの並列数。
+	Your API Key, get it from https://1fichier.com/console/params.pl.	API キー。https://1fichier.com/console/params.pl で取得できます。
+	If you want to download a shared folder, add this parameter.	共有フォルダーをダウンロードする場合に指定します。
+	If you want to download a shared file that is password protected, add this parameter.	パスワード保護された共有ファイルをダウンロードする場合に指定します。
+	If you want to list the files in a shared folder that is password protected, add this parameter.	パスワード保護された共有フォルダーのファイルを一覧表示する場合に指定します。
+	Set if you wish to use CDN download links.	CDN のダウンロードリンクを使う場合に設定します。
+	URL of the Enterprise File Fabric to connect to.	接続先の Enterprise File Fabric の URL。
+	ID of the root folder.	ルートフォルダーの ID。
+	Permanent Authentication Token.	永続的な認証トークン。
+	Session Token.	セッショントークン。
+	Token expiry time.	トークンの有効期限。
+	Version read from the file fabric.	File Fabric から読み取ったバージョン。
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	サイトのサブドメイン（例：mysite）または独自ドメイン（例：myfiles.customdomain.com）。
+	The username used to authenticate with Files.com.	Files.com の認証に使うユーザー名。
+	The password used to authenticate with Files.com.	Files.com の認証に使うパスワード。
+	The API key used to authenticate with Files.com.	Files.com の認証に使う API キー。
+	FTP host to connect to.	接続先の FTP ホスト。
+	FTP username.	FTP のユーザー名。
+	FTP port number.	FTP のポート番号。
+	FTP password.	FTP のパスワード。
+	Use Implicit FTPS (FTP over TLS).	暗黙的 FTPS（TLS 上の FTP）を使用します。
+	Use Explicit FTPS (FTP over TLS).	明示的 FTPS（TLS 上の FTP）を使用します。
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	FTP の同時接続数の上限。0 で無制限。
+	Do not verify the TLS certificate of the server.	サーバーの TLS 証明書を検証しません。
+	Disable using EPSV even if server advertises support.	サーバーが対応していても EPSV を使いません。
+	Disable using MLSD even if server advertises support.	サーバーが対応していても MLSD を使いません。
+	Disable using UTF-8 even if server advertises support.	サーバーが対応していても UTF-8 を使いません。
+	Use MDTM to set modification time (VsFtpd quirk)	MDTM で更新日時を設定します（VsFtpd の特殊対応）
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	LIST -a で隠しファイルやフォルダーを一覧表示します。この場合 MLSD は使いません。
+	Max time before closing idle connections.	アイドル接続を閉じるまでの最大時間。
+	Maximum time to wait for a response to close.	クローズ時に応答を待つ最大時間。
+	Size of TLS session cache for all control and data connections.	すべての制御接続とデータ接続の TLS セッションキャッシュのサイズ。
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	TLS 1.3 を無効にします（TLS に不具合のある FTP サーバー向け）
+	Allow insecure TLS ciphers	安全でない TLS 暗号を許可します
+	Maximum time to wait for data connection closing status.	データ接続のクローズ状態を待つ最大時間。
+	Allow asking for FTP password when needed.	必要なときに FTP パスワードを尋ねます。
+	Socks 5 proxy host.	SOCKS5 プロキシのホスト。
+	URL for HTTP CONNECT proxy	HTTP CONNECT プロキシの URL
+	Don't check the upload is OK	アップロードが正常か確認しません
+	URL of HTTP host to connect to.	接続先の HTTP ホストの URL。
+	Set HTTP headers for all transactions.	すべてのリクエストに HTTP ヘッダーを設定します。
+	Set this if the site doesn't end directories with /.	サイトがディレクトリ名を / で終えない場合に設定します。
+	Don't use HEAD requests.	HEAD リクエストを使いません。
+	Set the reported file size for --http-no-head.	--http-no-head で報告するファイルサイズを設定します。
+	Set a default modification time for --http-no-head.	--http-no-head の既定の更新日時を設定します。
+	Do not escape URL metacharacters in path names.	パス名の URL メタ文字をエスケープしません。
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io の URL エンドポイントは[ダッシュボード](https://imagekit.io/dashboard/developer/api-keys)で確認できます
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io の公開鍵は[ダッシュボード](https://imagekit.io/dashboard/developer/api-keys)で確認できます
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	ImageKit.io の秘密鍵は[ダッシュボード](https://imagekit.io/dashboard/developer/api-keys)で確認できます
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	ダッシュボードの設定で `Restrict unsigned image URLs` を構成した場合は true にします。
+	Include old versions in directory listings.	ディレクトリ一覧に古いバージョンを含めます。
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	アップロードしたファイルに付けるタグ（例：「tag1,tag2」）。
+	IAS3 Access Key.	IAS3 のアクセスキー。
+	IAS3 Secret Key (password).	IAS3 のシークレットキー（パスワード）。
+	IAS3 Endpoint.	IAS3 のエンドポイント。
+	Host of InternetArchive Frontend.	InternetArchive フロントエンドのホスト。
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	IA アイテムに設定するメタデータ。--metadata-set で設定するファイル単位のメタデータとは別です。
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	IA アイテムの派生処理を実行するか。false の場合、アップロード後に IA は派生処理をしません。
+	Don't ask the server to test against MD5 checksum calculated by rclone.	rclone が計算した MD5 チェックサムとの照合をサーバーに求めません。
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	サーバーの処理（特に archive と book_op）の完了を待つタイムアウト。
+	Choose your storage provider.	ストレージプロバイダーを選んでください。
+	The Koofr API endpoint to use.	使用する Koofr の API エンドポイント。
+	Mount ID of the mount to use.	使用するマウントの ID。
+	Does the backend support setting modification time.	バックエンドが更新日時の設定に対応しているか。
+	Your user name.	ユーザー名。
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	rclone 用のパスワード。https://app.koofr.net/app/admin/preferences/password で生成してください。
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	rclone 用のパスワード。https://storage.rcs-rds.ro/app/admin/preferences/password で生成してください。
+	Your password for rclone (generate one at your service's settings page).	rclone 用のパスワード（サービスの設定ページで生成してください）。
+	User name.	ユーザー名。
+	Password.	パスワード。
+	The 2FA code of your MEGA account if the account is set up with one	MEGA アカウントで設定している場合の 2FA コード
+	Session (internal use only)	セッション（内部用）
+	Master key (internal use only)	マスターキー（内部用）
+	Output more debug from Mega.	Mega のデバッグ出力を増やします。
+	Delete files permanently rather than putting them into the trash.	ファイルをゴミ箱に移さず完全に削除します。
+	Use HTTPS for transfers.	転送に HTTPS を使用します。
+	API key for your pixeldrain account.	pixeldrain アカウントの API キー。
+	Root of the filesystem to use.	使用するファイルシステムのルート。
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	接続先の API エンドポイント。ほとんどの場合は空のままで構いません
+	The username of your proton account	Proton アカウントのユーザー名
+	The password of your proton account.	Proton アカウントのパスワード。
+	The mailbox password of your two-password proton account.	2 パスワード型 Proton アカウントのメールボックスパスワード。
+	The 2FA code	2FA コード
+	The OTP secret key	OTP シークレットキー
+	Client uid key (internal use only)	クライアント UID キー（内部用）
+	Client access token key (internal use only)	クライアントのアクセストークンキー（内部用）
+	Client refresh token key (internal use only)	クライアントのリフレッシュトークンキー（内部用）
+	Client salted key pass key (internal use only)	クライアントのソルト付き鍵パスワード（内部用）
+	Return the file size before encryption	暗号化前のファイルサイズを返します
+	The app version string 	アプリのバージョン文字列
+	Create a new revision when filename conflict is detected	ファイル名が衝突したら新しいリビジョンを作成します
+	Caches the files and folders metadata to reduce API calls	API 呼び出しを減らすため、ファイルとフォルダーのメタデータをキャッシュします
+	URL of seafile host to connect to.	接続先の Seafile ホストの URL。
+	User name (usually email address).	ユーザー名（通常はメールアドレス）。
+	Two-factor authentication ('true' if the account has 2FA enabled).	2 要素認証（アカウントで 2FA を有効にしている場合は「true」）。
+	Name of the library.	ライブラリ名。
+	Library password (for encrypted libraries only).	ライブラリのパスワード（暗号化ライブラリのみ）。
+	Should rclone create a library if it doesn't exist.	ライブラリがない場合に rclone が作成するか。
+	Authentication token.	認証トークン。
+	SSH host to connect to.	接続先の SSH ホスト。
+	SSH username.	SSH のユーザー名。
+	SSH port number.	SSH のポート番号。
+	SSH password, leave blank to use ssh-agent.	SSH のパスワード。空にすると ssh-agent を使います。
+	Raw PEM-encoded private key.	PEM 形式の秘密鍵（そのままの内容）。
+	Path to PEM-encoded private key file.	PEM 形式の秘密鍵ファイルのパス。
+	The passphrase to decrypt the PEM-encoded private key file.	PEM 秘密鍵ファイルを復号するパスフレーズ。
+	SSH public certificate for public certificate based authentication.	公開証明書による認証用の SSH 公開証明書。
+	Optional path to public key file.	公開鍵ファイルのパス（任意）。
+	Optional path to known_hosts file.	known_hosts ファイルのパス（任意）。
+	Pin the server host key on first connection (Trust On First Use).	初回接続時にサーバーのホスト鍵を固定します（Trust On First Use）。
+	Pinned host keys for this remote, used to verify the server.	このリモートの固定済みホスト鍵。サーバーの検証に使います。
+	When set forces the usage of the ssh-agent.	設定すると ssh-agent を必ず使います。
+	Enable the use of insecure ciphers and key exchange methods.	安全でない暗号方式と鍵交換方式を許可します。
+	Disable the execution of SSH commands to determine if remote file hashing is available.	リモートのファイルハッシュが使えるか調べるための SSH コマンドを実行しません。
+	Allow asking for SFTP password when needed.	必要なときに SFTP パスワードを尋ねます。
+	Override path used by SSH shell commands.	SSH シェルコマンドが使うパスを上書きします。
+	Set the modified time on the remote if set.	設定すると、リモートで更新日時を設定します。
+	The type of SSH shell on remote server, if any.	リモートサーバーの SSH シェルの種類（ある場合）。
+	The command used to read MD5 hashes.	MD5 ハッシュを読み取るコマンド。
+	The command used to read SHA-1 hashes.	SHA-1 ハッシュを読み取るコマンド。
+	The command used to read CRC-32 hashes.	CRC-32 ハッシュを読み取るコマンド。
+	The command used to read SHA-256 hashes.	SHA-256 ハッシュを読み取るコマンド。
+	The command used to read BLAKE3 hashes.	BLAKE3 ハッシュを読み取るコマンド。
+	The command used to read XXH3 hashes.	XXH3 ハッシュを読み取るコマンド。
+	The command used to read XXH128 hashes.	XXH128 ハッシュを読み取るコマンド。
+	Set to skip any symlinks and any other non regular files.	シンボリックリンクなど通常でないファイルをスキップする場合に設定します。
+	Specifies the SSH2 subsystem on the remote host.	リモートホストの SSH2 サブシステムを指定します。
+	Specifies the path or command to run a sftp server on the remote host.	リモートホストで SFTP サーバーを起動するパスまたはコマンドを指定します。
+	If set use fstat instead of stat.	設定すると stat の代わりに fstat を使います。
+	If set don't use concurrent reads.	設定すると同時読み込みを使いません。
+	If set don't use concurrent writes.	設定すると同時書き込みを使いません。
+	Set this to use multi-thread (multi-connection) uploads.	マルチスレッド（複数接続）アップロードを使う場合に設定します。
+	Upload and download chunk size.	アップロードとダウンロードのチャンクサイズ。
+	The maximum number of outstanding requests for one file	1 ファイルあたりの未完了リクエストの最大数
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	SFTP の同時接続数の上限。0 で無制限。
+	Environment variables to pass to sftp and commands	sftp とコマンドに渡す環境変数
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	セッション暗号化に使う暗号方式（空白区切り、優先順）。
+	Space separated list of key exchange algorithms, ordered by preference.	鍵交換アルゴリズム（空白区切り、優先順）。
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	MAC（メッセージ認証コード）アルゴリズム（空白区切り、優先順）。
+	Space separated list of host key algorithms, ordered by preference.	ホスト鍵アルゴリズム（空白区切り、優先順）。
+	Path and arguments to external ssh binary.	外部 ssh プログラムのパスと引数。
+	Set to enable server side copies using hardlinks.	ハードリンクによるサーバー側コピーを有効にする場合に設定します。
+	Sia daemon API URL, like http://sia.daemon.host:9980.	Sia デーモン API の URL（例：http://sia.daemon.host:9980）。
+	Sia Daemon API Password.	Sia デーモン API のパスワード。
+	Siad User Agent	Siad の User-Agent
+	SMB server hostname to connect to.	接続先の SMB サーバーのホスト名。
+	SMB username.	SMB のユーザー名。
+	SMB port number.	SMB のポート番号。
+	SMB password.	SMB のパスワード。
+	Domain name for NTLM authentication.	NTLM 認証のドメイン名。
+	Service principal name.	サービスプリンシパル名。
+	Workstation name sent in NTLM authentication.	NTLM 認証で送るワークステーション名。
+	Use Kerberos authentication.	Kerberos 認証を使用します。
+	Hide special shares (e.g. print$) which users aren't supposed to access.	ユーザーがアクセスすべきでない特殊な共有（例：print$）を隠します。
+	Whether the server is configured to be case-insensitive.	サーバーが大文字と小文字を区別しない設定か。
+	Path to the Kerberos credential cache (krb5cc).	Kerberos 資格情報キャッシュ（krb5cc）のパス。
+	The application token identifying the app. An app API key can be either found in the API	アプリを識別するアプリケーショントークン。アプリの API キーは API で確認できます
+	The username of the principal to operate as.	操作に使うプリンシパルのユーザー名。
+	The password for the user.	ユーザーのパスワード。
+	If set, rclone will use this folder as the root folder for all operations. For example,	設定すると、rclone はすべての操作でこのフォルダーをルートとして使います。例：
+	The size of a single page for list commands. 1-500	一覧コマンドの 1 ページのサイズ。1-500
+	Azure Storage Account Name.	Azure ストレージアカウント名。
+	Read credentials from runtime (environment variables, CLI or MSI).	実行時に資格情報を読み取ります（環境変数、CLI、MSI）。
+	Storage Account Shared Key.	ストレージアカウントの共有キー。
+	SAS URL for container level access only.	コンテナーレベルのアクセス専用の SAS URL。
+	Storage Connection String.	ストレージの接続文字列。
+	ID of the service principal's tenant. Also called its directory ID.	サービスプリンシパルのテナント ID（ディレクトリ ID とも呼びます）。
+	The ID of the client in use.	使用するクライアントの ID。
+	One of the service principal's client secrets	サービスプリンシパルのクライアントシークレットの 1 つ
+	Path to a PEM or PKCS12 certificate file including the private key.	秘密鍵を含む PEM または PKCS12 証明書ファイルのパス。
+	Password for the certificate file (optional).	証明書ファイルのパスワード（任意）。
+	Send the certificate chain when using certificate auth.	証明書認証で証明書チェーンを送信します。
+	User name (usually an email address)	ユーザー名（通常はメールアドレス）
+	The user's password	ユーザーのパスワード
+	Path to file containing credentials for use with a service principal.	サービスプリンシパル用の資格情報を含むファイルのパス。
+	Skip requesting Microsoft Entra instance metadata	Microsoft Entra のインスタンスメタデータの要求を省略します
+	Use a managed service identity to authenticate (only works in Azure).	マネージドサービス ID で認証します（Azure 内でのみ動作）。
+	Object ID of the user-assigned MSI to use, if any.	ユーザー割り当て MSI のオブジェクト ID（ある場合）。
+	Azure resource ID of the user-assigned MSI to use, if any.	ユーザー割り当て MSI の Azure リソース ID（ある場合）。
+	Uses local storage emulator if provided as 'true'.	「true」を指定するとローカルのストレージエミュレーターを使います。
+	Use Azure CLI tool az for authentication	Azure CLI ツール az で認証します
+	Endpoint for the service.	サービスのエンドポイント。
+	Azure Files Share Name.	Azure Files の共有名。
+	Upload chunk size.	アップロードのチャンクサイズ。
+	Max size for streamed files.	ストリーム転送するファイルの最大サイズ。
+	Remote to encrypt/decrypt.	暗号化・復号するリモート。
+	How to encrypt the filenames.	ファイル名の暗号化方法。
+	Option to either encrypt directory names or leave them intact.	ディレクトリ名を暗号化するか、そのままにするか。
+	Password or pass phrase for encryption.	暗号化のパスワードまたはパスフレーズ。
+	Password or pass phrase for salt.	ソルトのパスワードまたはパスフレーズ。
+	Deprecated: use --server-side-across-configs instead.	非推奨：代わりに --server-side-across-configs を使ってください。
+	For all files listed show how the names encrypt.	一覧表示したすべてのファイルについて、名前がどう暗号化されるかを表示します。
+	Option to either encrypt file data or leave it unencrypted.	ファイルのデータを暗号化するか、暗号化しないままにするか。
+	If set this will pass bad blocks through as all 0.	設定すると不良ブロックをすべて 0 として通します。
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	設定すると、復号できないファイル名に出会ったとき crypt がエラーを出します。
+	How to encode the encrypted filename to text string.	暗号化したファイル名をテキストにエンコードする方法。
+	If this is set it will override the default suffix of ".bin".	設定すると既定の接尾辞「.bin」を置き換えます。
+	Email of your Filen account	Filen アカウントのメール
+	Password of your Filen account	Filen アカウントのパスワード
+	API Key for your Filen account	Filen アカウントの API キー
+	Concurrency for chunked uploads.	チャンク分割アップロードの並列数。
+	Master Keys (internal use only)	マスターキー（内部用）
+	Private RSA Key (internal use only)	RSA 秘密鍵（内部用）
+	Public RSA Key (internal use only)	RSA 公開鍵（内部用）
+	Authentication Version (internal use only)	認証バージョン（内部用）
+	UUID of Account Root Directory (internal use only)	アカウントのルートディレクトリの UUID（内部用）
+	API Access token	API アクセストークン
+	ID of the root folder	ルートフォルダーの ID
+	Account ID	アカウント ID
+	Number of items to list in each call	1 回の呼び出しで一覧表示する項目数
+	iCloud service to use.	使用する iCloud サービス。
+	Apple ID.	Apple ID。
+	Trust token for session authentication.	セッション認証用の信頼トークン。
+	Session cookies.	セッションの Cookie。
+	Client ID for iCloud API access.	iCloud API アクセス用のクライアント ID。
+	If set all writes will be discarded and reads will return an error	設定すると、書き込みはすべて破棄され、読み込みはエラーを返します
+	Select between HTTP or HTTPS protocol.	HTTP と HTTPS のどちらかを選びます。
+	Domain+path of NetStorage host to connect to.	接続先の NetStorage ホストのドメインとパス。
+	Set the NetStorage account name	NetStorage アカウント名を設定します
+	Set the NetStorage account secret/G2O key for authentication.	認証用の NetStorage アカウントのシークレット/G2O キーを設定します。
+	Get QingStor credentials from runtime.	実行時に QingStor の資格情報を取得します。
+	QingStor Access Key ID.	QingStor のアクセスキー ID。
+	QingStor Secret Access Key (password).	QingStor のシークレットアクセスキー（パスワード）。
+	Enter an endpoint URL to connection QingStor API.	QingStor API に接続するエンドポイント URL を入力します。
+	Zone to connect to.	接続先のゾーン。
+	Number of connection retries.	接続の再試行回数。
+	Cutoff for switching to chunked upload.	チャンク分割アップロードに切り替えるしきい値。
+	Chunk size to use for uploading.	アップロードに使うチャンクサイズ。
+	URL of http host to connect to.	接続先の HTTP ホストの URL。
+	Name of the WebDAV site/service/software you are using.	使用している WebDAV のサイト/サービス/ソフトウェアの名前。
+	Bearer token instead of user/pass (e.g. a Macaroon).	ユーザー/パスワードの代わりに使う Bearer トークン（例：Macaroon）。
+	Command to run to get a bearer token.	Bearer トークンを取得するコマンド。
+	Minimum time to sleep between API calls.	API 呼び出し間の最小待機時間。
+	Nextcloud upload chunk size.	Nextcloud のアップロードチャンクサイズ。
+	Exclude ownCloud shares	ownCloud の共有を除外します
+	Exclude ownCloud mounted storages	ownCloud のマウントしたストレージを除外します
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	TCP 接続を直接開く代わりに接続する Unix ドメインソケットのパス
+	Preserve authentication on redirect.	リダイレクト時に認証を維持します。
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	チャンク分割アップロードに切り替えるしきい値（<= 256 MiB）（非推奨）。
+	Cutoff for switching to multipart copy.	マルチパートコピーに切り替えるしきい値。
+	Concurrency for multipart copy.	マルチパートコピーの並列数。
+	Global concurrency limit for multipart copy chunks.	マルチパートコピーのチャンク全体の並列数上限。
+	Whether to use the Copy Blob API when copying to the same storage account.	同じストレージアカウント内へのコピーに Copy Blob API を使うか。
+	Size of blob list.	BLOB 一覧のサイズ。
+	Use the Apache Arrow listing format.	Apache Arrow の一覧形式を使います。
+	Number of parallel shards to list a directory with.	ディレクトリを一覧表示する並列シャード数。
+	Access tier of blob: hot, cool, cold or archive.	BLOB のアクセス層：hot、cool、cold、archive。
+	Delete archive tier blobs before overwriting.	上書きする前にアーカイブ層の BLOB を削除します。
+	Don't store MD5 checksum with object metadata.	MD5 チェックサムをオブジェクトのメタデータに保存しません。
+	How often internal memory buffer pools will be flushed. (no longer used)	内部メモリバッファープールをフラッシュする頻度。（現在は未使用）
+	Whether to use mmap buffers in internal memory pool. (no longer used)	内部メモリプールで mmap バッファーを使うか。（現在は未使用）
+	Public access level of a container: blob or container.	コンテナーのパブリックアクセスレベル：blob または container。
+	Upload an empty object with a trailing slash when a new directory is created	新しいディレクトリの作成時に、末尾がスラッシュの空オブジェクトをアップロードします
+	Set if the storage account has a hierarchical namespace.	ストレージアカウントに階層型名前空間がある場合に設定します。
+	If set, don't attempt to check the container exists or create it.	設定すると、コンテナーの存在確認や作成を行いません。
+	If set, do not do HEAD before GET when getting objects.	設定すると、オブジェクト取得時に GET の前に HEAD を行いません。
+	Set to specify how to deal with snapshots on blob deletion.	BLOB 削除時のスナップショットの扱いを指定します。
+	If set this will decompress gzip encoded objects.	設定すると、gzip エンコードされたオブジェクトを展開します。
+	Concurrency for multipart uploads and copies.	マルチパートアップロードとコピーの並列数。
+	Your FileLu Rclone key from My Account	「My Account」にある FileLu の Rclone キー
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	チャンク分割アップロードに切り替えるしきい値。これより大きいファイルは chunk_size のチャンクでアップロードします。
+	Chunk size to use for uploading. Used for multipart uploads.	アップロードに使うチャンクサイズ。マルチパートアップロードで使います。
+	Token from https://www.linkbox.to/admin/account	https://www.linkbox.to/admin/account のトークン
+	Email for login	ログイン用のメール
+	Password for login	ログイン用のパスワード
+	Web API login token - set automatically.	Web API のログイントークン（自動で設定されます）。
+	Username.	ユーザー名。
+	Files will be uploaded in chunks this size.	ファイルはこのサイズのチャンクでアップロードされます。
+	Files and folders will be uploaded with this access permission (default private)	ファイルとフォルダーはこのアクセス権でアップロードされます（既定は非公開）
+	API key for accessing Quatrix account	Quatrix アカウントにアクセスする API キー
+	Host name of Quatrix account	Quatrix アカウントのホスト名
+	Wanted upload time for one chunk	1 チャンクの目標アップロード時間
+	The minimal size for one chunk	1 チャンクの最小サイズ
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	全チャンクの最大合計サイズ。'transfers'*'minimal_chunk_size' 以上にしてください
+	Delete files permanently rather than putting them into the trash	ファイルをゴミ箱に移さず完全に削除します
+	Skip project folders in operations	操作時にプロジェクトフォルダーをスキップします
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	ドライブの ID。ドライブの設定で確認できます。rclone の設定はドライブごとに作る必要があります。
+	An API key for your account.	アカウントの API キー。
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	マルチパートアップロードとコピーの並列数。同じファイルのチャンクを同時に転送する数です。
+	Maximum amount of parts in a multipart upload.	マルチパートアップロードの最大パート数。
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Shade FS 操作用の JWT トークン。設定しないでください。rclone が自動で設定します
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	JWT トークンの有効期限。設定しないでください。rclone が自動で設定します
+	Account ID or Application Key ID.	アカウント ID またはアプリケーションキー ID。
+	Application Key.	アプリケーションキー。
+	A flag string for X-Bz-Test-Mode header for debugging.	デバッグ用 X-Bz-Test-Mode ヘッダーのフラグ文字列。
+	Show file versions as they were at the specified time.	指定した時点でのファイルのバージョンを表示します。
+	Permanently delete files on remote removal, otherwise hide files.	リモートから削除するときファイルを完全に削除します。設定しない場合は非表示にします。
+	Disable checksums for large (> upload cutoff) files.	大きなファイル（> アップロードのしきい値）のチェックサムを無効にします。
+	Custom endpoint for downloads.	ダウンロード用の独自エンドポイント。
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	公開リンクの認可トークンが期限切れになるまでの時間。秒数、または接尾辞 ms|s|m|h|d で指定します。
+	Set the number of days deleted files should be kept when creating a bucket.	バケット作成時に、削除したファイルを保持する日数を設定します。
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	SSE-C を使う場合、このオブジェクトを B2 に保存する際のサーバー側暗号化アルゴリズム。
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	SSE-C では、データの暗号化・復号に使う秘密鍵を UTF-8 互換の文字列で指定できます
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	SSE-C では、データの暗号化・復号に使う秘密鍵を Base64 形式で指定できます
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	SSE-C を使う場合、秘密鍵の MD5 チェックサムを指定できます（任意）。
+	Remote to cache.	キャッシュするリモート。
+	The URL of the Plex server.	Plex サーバーの URL。
+	The username of the Plex user.	Plex ユーザーのユーザー名。
+	The password of the Plex user.	Plex ユーザーのパスワード。
+	The plex token for authentication - auto set normally.	認証用の Plex トークン（通常は自動で設定されます）。
+	Skip all certificate verification when connecting to the Plex server.	Plex サーバーへの接続時に証明書の検証をすべて省略します。
+	The size of a chunk (partial file data).	チャンク（ファイルデータの一部）のサイズ。
+	How long to cache file structure information (directory listings, file size, times, etc.). 	ファイル構造の情報（ディレクトリ一覧、サイズ、日時など）をキャッシュする期間。
+	The total size that the chunks can take up on the local disk.	チャンクがローカルディスクで使える合計サイズ。
+	Directory to store file structure metadata DB.	ファイル構造のメタデータ DB を保存するディレクトリ。
+	Directory to cache chunk files.	チャンクファイルをキャッシュするディレクトリ。
+	Clear all the cached data for this remote on start.	起動時にこのリモートのキャッシュデータをすべて消去します。
+	How often should the cache perform cleanups of the chunk storage.	キャッシュがチャンクストレージを掃除する頻度。
+	How many times to retry a read from a cache storage.	キャッシュからの読み込みを再試行する回数。
+	How many workers should run in parallel to download chunks.	チャンクを並列にダウンロードするワーカー数。
+	Disable the in-memory cache for storing chunks during streaming.	ストリーミング中のチャンクのメモリキャッシュを無効にします。
+	Limits the number of requests per second to the source FS (-1 to disable).	元のファイルシステムへの毎秒リクエスト数を制限します（-1 で無効）。
+	Cache file data on writes through the FS.	ファイルシステム経由の書き込みでファイルデータをキャッシュします。
+	Directory to keep temporary files until they are uploaded.	アップロードされるまで一時ファイルを置くディレクトリ。
+	How long should files be stored in local cache before being uploaded.	アップロード前にファイルをローカルキャッシュに保持する期間。
+	How long to wait for the DB to be available - 0 is unlimited.	DB が使えるようになるまで待つ時間（0 は無制限）。
+	Remote to chunk/unchunk.	チャンク分割・結合するリモート。
+	Files larger than chunk size will be split in chunks.	チャンクサイズより大きいファイルはチャンクに分割されます。
+	String format of chunk file names.	チャンクファイル名の形式。
+	Minimum valid chunk number. Usually 0 or 1.	有効なチャンク番号の最小値（通常は 0 または 1）。
+	Format of the metadata object or "none".	メタデータオブジェクトの形式、または「none」。
+	Choose how chunker handles hash sums.	chunker がハッシュ値をどう扱うかを選びます。
+	Choose how chunker should handle files with missing or invalid chunks.	chunker がチャンクの欠落や不正のあるファイルをどう扱うかを選びます。
+	Choose how chunker should handle temporary files during transactions.	chunker がトランザクション中の一時ファイルをどう扱うかを選びます。
+	Upstreams for combining	結合するアップストリーム
+	Remote to cache checksums for (e.g. myRemote:path).	チェックサムをキャッシュするリモート（例：myRemote:path）。
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	チェックサムをキャッシュに保持する最大期間（0 = キャッシュなし、off = 無期限）。
+	Auto-update checksum for files smaller than this size (disabled by default).	このサイズより小さいファイルのチェックサムを自動更新します（既定では無効）。
+	Choose your Auth Provider	認証プロバイダーを選んでください
+	Object storage namespace	オブジェクトストレージの名前空間
+	Specify compartment OCID, if you need to list buckets.	バケットを一覧表示する必要がある場合は、コンパートメントの OCID を指定します。
+	Object storage Region	オブジェクトストレージのリージョン
+	Endpoint for Object storage API.	オブジェクトストレージ API のエンドポイント。
+	Path to OCI config file	OCI 設定ファイルのパス
+	Profile name inside the oci config file	OCI 設定ファイル内のプロファイル名
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	新しいオブジェクトの保存に使うストレージクラス。https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	マルチパートアップロードの最大パート数。
+	Timeout for copy.	コピーのタイムアウト。
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	true の場合、失敗時にアップロードを中止せず、アップロード済みのパートを手動復旧用に残します。
+	If true attempt to resume previously started multipart upload for the object.	true の場合、開始済みのオブジェクトのマルチパートアップロードの再開を試みます。
+	If set, don't attempt to check the bucket exists or create it.	設定すると、バケットの存在確認や作成を行いません。
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	SSE-C で使う、関連付けた AES-256 暗号鍵の Base64 文字列を含むファイル
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	SSE-C で使う、Base64 エンコードした 256 ビット暗号鍵を指定する任意のヘッダー。この鍵で
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	SSE-C を使う場合、暗号鍵の Base64 エンコードした SHA256 ハッシュを指定する任意のヘッダー
+	if using your own master key in vault, this header specifies the	Vault で独自のマスターキーを使う場合、このヘッダーは次を指定します：
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	SSE-C を使う場合、暗号化アルゴリズムとして「AES256」を指定する任意のヘッダー。
+	Choose your S3 provider.	S3 プロバイダーを選んでください。
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	実行時に AWS 資格情報を取得します（環境変数、なければ EC2/ECS メタデータ）。
+	AWS Access Key ID.	AWS アクセスキー ID。
+	AWS Secret Access Key (password).	AWS シークレットアクセスキー（パスワード）。
+	Region to connect to.	接続先のリージョン。
+	Endpoint for S3 API.	S3 API のエンドポイント。
+	Location constraint - must be set to match the Region.	場所の制約：リージョンと一致させる必要があります。
+	Canned ACL used when creating buckets and storing or copying objects.	バケット作成時とオブジェクトの保存・コピー時に使う既定 ACL。
+	Canned ACL used when creating buckets.	バケット作成時に使う既定 ACL。
+	Enables requester pays option when interacting with S3 bucket.	S3 バケットの操作でリクエスタ支払いを有効にします。
+	The server-side encryption algorithm used when storing this object in S3.	このオブジェクトを S3 に保存する際のサーバー側暗号化アルゴリズム。
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	SSE-C を使う場合、このオブジェクトを S3 に保存する際のサーバー側暗号化アルゴリズム。
+	If using KMS ID you must provide the ARN of Key.	KMS ID を使う場合はキーの ARN を指定する必要があります。
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	SSE-C では、データの暗号化・復号に使う秘密鍵を指定できます。
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	SSE-C では、データの暗号化・復号に使う秘密鍵を Base64 形式で指定する必要があります。
+	The storage class to use when storing new objects in S3.	S3 に新しいオブジェクトを保存する際のストレージクラス。
+	Path to the shared credentials file.	共有認証情報ファイルのパス。
+	Profile to use in the shared credentials file.	共有認証情報ファイルで使うプロファイル。
+	An AWS session token.	AWS セッショントークン。
+	ARN of the IAM role to assume.	引き受ける IAM ロールの ARN。
+	Session name for assumed role.	引き受けたロールのセッション名。
+	Session duration for assumed role.	引き受けたロールのセッション期間。
+	External ID for assumed role.	引き受けたロールの外部 ID。
+	If true use path style access if false use virtual hosted style.	true でパス形式のアクセス、false で仮想ホスト形式のアクセス。
+	If true use v2 authentication.	true で V2 認証を使います。
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	true で AWS S3 のデュアルスタックエンドポイント（IPv6 対応）を使います。
+	If true use the AWS S3 accelerated endpoint.	true で AWS S3 の高速化エンドポイントを使います。
+	If true, enables arn region support for the service.	true でサービスの ARN リージョン対応を有効にします。
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	true の場合、失敗時にアップロードを中止せず、アップロード済みのパートを手動復旧用に S3 に残します。
+	Size of listing chunk (response list for each ListObject S3 request).	一覧チャンクのサイズ（S3 の ListObject リクエストごとの応答リスト）。
+	Version of ListObjects to use: 1,2 or 0 for auto.	使用する ListObjects のバージョン：1、2、または自動の 0。
+	Whether to url encode listings: true/false/unset	一覧を URL エンコードするか：true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	設定すると、整合性確認のためにアップロードしたオブジェクトへ HEAD を行いません。
+	Disable usage of http2 for S3 backends.	S3 バックエンドで HTTP/2 を使いません。
+	Whether to use ETag in multipart uploads for verification	マルチパートアップロードの検証に ETag を使うか
+	Whether to use an unsigned payload in PutObject	PutObject で署名なしペイロードを使うか
+	Whether to use a presigned request or PutObject for single part uploads	単一パートのアップロードに署名付きリクエストと PutObject のどちらを使うか
+	If true use AWS S3 data integrity protections.	true で AWS S3 のデータ整合性保護を使います。
+	Show deleted file markers when using versions.	バージョン使用時に削除済みファイルのマーカーを表示します。
+	Set this if the backend might gzip objects.	バックエンドがオブジェクトを gzip 圧縮する可能性がある場合に設定します。
+	Whether to send `Accept-Encoding: gzip` header.	`Accept-Encoding: gzip` ヘッダーを送るか。
+	Suppress setting and reading of system metadata	システムメタデータの設定と読み取りを行いません
+	Endpoint for STS (deprecated).	STS のエンドポイント（非推奨）。
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	バケット作成時に BucketAlreadyExists エラーを報告させる場合に設定します。
+	Set if rclone should use multipart uploads.	rclone にマルチパートアップロードを使わせる場合に設定します。
+	Set if the backend returns object versions oldest first.	バックエンドがオブジェクトのバージョンを古い順に返す場合に設定します。
+	Set if rclone should add x-id URL parameters.	rclone に x-id の URL パラメーターを付けさせる場合に設定します。
+	Set if rclone should include Accept-Encoding as part of the signature.	rclone に Accept-Encoding を署名に含めさせる場合に設定します。
+	Set to use AWS Directory Buckets	AWS Directory Buckets を使う場合に設定します
+	Set to debug the SDK	SDK をデバッグする場合に設定します
+	IBM API Key to be used to obtain IAM token	IAM トークンの取得に使う IBM API キー
+	IBM service instance id	IBM サービスインスタンスの ID
+	IBM IAM Endpoint to use for authentication.	認証に使う IBM IAM エンドポイント。
+	Object Lock mode to apply when uploading or copying objects.	オブジェクトのアップロードやコピー時に適用する Object Lock モード。
+	Object Lock retention until date to apply when uploading or copying objects.	オブジェクトのアップロードやコピー時に適用する Object Lock の保持期限。
+	Object Lock legal hold status to apply when uploading or copying objects.	オブジェクトのアップロードやコピー時に適用する Object Lock のリーガルホールド状態。
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	GOVERNANCE モードでロックされたオブジェクトの削除や変更を許可します。
+	Enable Object Lock when creating new buckets.	新しいバケットの作成時に Object Lock を有効にします。
+	Set Object Lock via separate API calls after upload.	アップロード後に別の API 呼び出しで Object Lock を設定します。
+	Whether the provider supports S3 Object Lock.	プロバイダーが S3 Object Lock に対応しているか。
+	Sugarsync App ID.	SugarSync のアプリ ID。
+	Sugarsync Access Key ID.	SugarSync のアクセスキー ID。
+	Sugarsync Private Access Key.	SugarSync のプライベートアクセスキー。
+	Permanently delete files if true	true の場合、ファイルを完全に削除します
+	Sugarsync refresh token.	SugarSync のリフレッシュトークン。
+	Sugarsync authorization.	SugarSync の認可。
+	Sugarsync authorization expiry.	SugarSync の認可の有効期限。
+	Sugarsync user.	SugarSync のユーザー。
+	Sugarsync root id.	SugarSync のルート ID。
+	Sugarsync deleted folder id.	SugarSync の削除済みフォルダー ID。
+	Get swift credentials from environment variables in standard OpenStack form.	標準の OpenStack 形式の環境変数から Swift の資格情報を取得します。
+	User name to log in (OS_USERNAME).	ログインに使うユーザー名（OS_USERNAME）。
+	API key or password (OS_PASSWORD).	API キーまたはパスワード（OS_PASSWORD）。
+	Authentication URL for server (OS_AUTH_URL).	サーバーの認証 URL（OS_AUTH_URL）。
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ログインに使うユーザー ID（任意。多くの Swift はユーザー名を使い、これは空のままです）（v3 認証）（OS_USER_ID）。
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	ユーザーのドメイン（任意）（v3 認証）（OS_USER_DOMAIN_NAME）
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	テナント名（v1 認証では任意。それ以外はこれか tenant_id が必要）（OS_TENANT_NAME または OS_PROJECT_NAME）。
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	テナント ID（v1 認証では任意。それ以外はこれか tenant が必要）（OS_TENANT_ID）。
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	テナントのドメイン（任意）（v3 認証）（OS_PROJECT_DOMAIN_NAME）。
+	Region name - optional (OS_REGION_NAME).	リージョン名（任意）（OS_REGION_NAME）。
+	Storage URL - optional (OS_STORAGE_URL).	ストレージ URL（任意）（OS_STORAGE_URL）。
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	別の認証で得た認証トークン（任意）（OS_AUTH_TOKEN）。
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	アプリケーション資格情報 ID（OS_APPLICATION_CREDENTIAL_ID）。
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	アプリケーション資格情報名（OS_APPLICATION_CREDENTIAL_NAME）。
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	アプリケーション資格情報シークレット（OS_APPLICATION_CREDENTIAL_SECRET）。
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion（任意。認証 URL にバージョンがない場合は 1、2、3 のいずれかを指定）（ST_AUTH_VERSION）。
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	サービスカタログから選ぶエンドポイントの種類（OS_ENDPOINT_TYPE）。
+	If true avoid calling abort upload on a failure.	true の場合、失敗時にアップロードを中止しません。
+	The storage policy to use when creating a new container.	新しいコンテナーの作成時に使うストレージポリシー。
+	When paginating, always fetch unless we received an empty page.	ページ分割時、空のページを受け取るまで常に取得します。
+	When paginating, fetch if the current page is within this percentage of the limit.	ページ分割時、現在のページが上限のこの割合以内なら続けて取得します。
+	Above this size files will be chunked.	このサイズを超えるファイルは分割されます。
+	Don't chunk files during streaming upload.	ストリーミングアップロードでファイルを分割しません。
+	Disable support for static and dynamic large objects	静的・動的な大きなオブジェクトへの対応を無効にします
+	Choose destination for large object segments	大きなオブジェクトのセグメントの保存先を選びます
+	List of space separated upstreams.	アップストリームの一覧（空白区切り）。
+	Policy to choose upstream on ACTION category.	ACTION カテゴリでアップストリームを選ぶポリシー。
+	Policy to choose upstream on CREATE category.	CREATE カテゴリでアップストリームを選ぶポリシー。
+	Policy to choose upstream on SEARCH category.	SEARCH カテゴリでアップストリームを選ぶポリシー。
+	Cache time of usage and free space (in seconds).	使用量と空き容量のキャッシュ時間（秒）。
+	Minimum viable free space for lfs/eplfs policies.	lfs/eplfs ポリシーで必要な最小空き容量。
+	Remote to compress.	圧縮するリモート。
+	Compression mode.	圧縮モード。
+	GZIP (levels -2 to 9):	GZIP（レベル -2 から 9）：
+	Some remotes don't allow the upload of files with unknown size.	サイズ不明のファイルのアップロードを許可しないリモートもあります。
+	OAuth Client Id.	OAuth クライアント ID。
+	OAuth Client Secret.	OAuth クライアントシークレット。
+	OAuth Access Token as a JSON blob.	JSON 形式の OAuth アクセストークン。
+	Auth server URL.	認証サーバーの URL。
+	Token server url.	トークンサーバーの URL。
+	Use client credentials OAuth flow.	クライアント資格情報の OAuth フローを使います。
+	Upload chunk size (< 150Mi).	アップロードのチャンクサイズ（< 150Mi）。
+	Impersonate this user when using a business account.	ビジネスアカウント使用時にこのユーザーになりすまします。
+	Team admin ID to use when performing actions as a team administrator.	チーム管理者として操作する際に使うチーム管理者 ID。
+	Instructs rclone to work on individual shared files.	個々の共有ファイルを対象に動作するよう rclone に指示します。
+	Instructs rclone to work on shared folders.	共有フォルダーを対象に動作するよう rclone に指示します。
+	Instructs rclone to skip all shared folders.	すべての共有フォルダーをスキップするよう rclone に指示します。
+	Instructs rclone to skip shared folders not owned by the current user.	現在のユーザーが所有しない共有フォルダーをスキップするよう rclone に指示します。
+	Specify a different Dropbox namespace ID to use as the root for all paths.	すべてのパスのルートとして別の Dropbox 名前空間 ID を指定します。
+	Comma separated list of preferred formats for exporting files	ファイルのエクスポートで優先する形式（カンマ区切り）
+	Skip exportable files in all listings.	すべての一覧でエクスポート可能なファイルをスキップします。
+	Show all exportable files in listings.	一覧にエクスポート可能なファイルをすべて表示します。
+	Upload file batching sync|async|off.	アップロードのバッチ処理：sync|async|off。
+	Max number of files in upload batch.	アップロードバッチ内の最大ファイル数。
+	Max time to allow an idle upload batch before uploading.	アイドル状態のアップロードバッチをアップロードするまで待つ最大時間。
+	Max time to wait for a batch to finish committing. (no longer used)	バッチの確定完了を待つ最大時間。（現在は未使用）
+	Set to make the Google Photos backend read only.	Google フォトのバックエンドを読み取り専用にする場合に設定します。
+	Set to read the size of media items.	メディアアイテムのサイズを読み取る場合に設定します。
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	指定した年より後にアップロードした写真だけをダウンロードします。
+	Also view and download archived media.	アーカイブ済みのメディアも表示・ダウンロードします。
+	Use the gphotosdl proxy for downloading the full resolution images	フル解像度の画像のダウンロードに gphotosdl プロキシを使います
+	Access permissions that rclone should use when requesting access from HiDrive.	HiDrive にアクセスを要求する際に rclone が使うアクセス権。
+	User-level that rclone should use when requesting access from HiDrive.	HiDrive にアクセスを要求する際に rclone が使うユーザーレベル。
+	The root/parent folder for all paths.	すべてのパスのルート/親フォルダー。
+	Do not fetch number of objects in directories unless it is absolutely necessary.	どうしても必要な場合を除き、ディレクトリ内のオブジェクト数を取得しません。
+	Chunksize for chunked uploads.	チャンク分割アップロードのチャンクサイズ。
+	Cutoff/Threshold for chunked uploads.	チャンク分割アップロードのしきい値。
+	Size of listing chunk 1-1000.	一覧チャンクのサイズ（1-1000）。
+	Cutoff for switching to resumable upload.	再開可能アップロードに切り替えるしきい値。
+	Email of your Internxt account.	Internxt アカウントのメール。
+	Mnemonic (internal use only)	ニーモニック（内部用）
+	Skip hash validation when downloading files.	ダウンロード時のハッシュ検証をスキップします。
+	Cutoff for switching to multipart upload.	マルチパートアップロードに切り替えるしきい値。
+	Chunk size for multipart uploads.	マルチパートアップロードのチャンクサイズ。
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	これより大きいファイルは、必要に応じて MD5 を計算するためディスクにキャッシュされます。
+	Only show files that are in the trash.	ゴミ箱内のファイルだけを表示します。
+	Files bigger than this can be resumed if the upload fail's.	これより大きいファイルは、アップロードに失敗しても再開できます。
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	上書きせずに削除して作り直すことで、サーバー側のバージョン管理を避けます。
+	The folder to use as root.	ルートとして使うフォルダー。
+	ID of the kDrive to use.	使用する kDrive の ID。
+	Files above this size are uploaded in chunks of this size.	このサイズを超えるファイルは、このサイズのチャンクでアップロードされます。
+	The API endpoint to use.	使用する API エンドポイント。
+	User name (usually email).	ユーザー名（通常はメール）。
+	Skip full upload if there is another file with same data hash.	同じデータハッシュのファイルが既にある場合、アップロードを省略します。
+	Comma separated list of file name patterns eligible for speedup (put by hash).	高速化（ハッシュによる配置）の対象となるファイル名パターン（カンマ区切り）。
+	This option allows you to disable speedup (put by hash) for large files.	大きなファイルの高速化（ハッシュによる配置）を無効にできます。
+	Files larger than the size given below will always be hashed on disk.	下に指定したサイズより大きいファイルは常にディスク上でハッシュを計算します。
+	What should copy do if file checksum is mismatched or invalid.	ファイルのチェックサムが一致しないか不正な場合にコピーをどうするか。
+	HTTP user agent used internally by client.	クライアントが内部で使う HTTP User-Agent。
+	Comma separated list of internal maintenance flags.	内部メンテナンス用フラグ（カンマ区切り）。
+	Choose national cloud region for OneDrive.	OneDrive の国別クラウドリージョンを選んでください。
+	The tenant URL for non-admin OneDrive access.	管理者以外が OneDrive にアクセスするためのテナント URL。
+	The SharePoint API version to use with tenant_url.	tenant_url で使う SharePoint API のバージョン。
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	ファイルのアップロードに使うチャンクサイズ。320k（327,680 バイト）の倍数である必要があります。
+	The ID of the drive to use.	使用するドライブの ID。
+	The type of the drive (personal | business | documentLibrary).	ドライブの種類（personal | business | documentLibrary）。
+	Set scopes to be requested by rclone.	rclone が要求するスコープを設定します。
+	Disable the request for Sites.Read.All permission.	Sites.Read.All 権限の要求を無効にします。
+	Set to make OneNote files show up in directory listings.	OneNote ファイルをディレクトリ一覧に表示する場合に設定します。
+	Size of listing chunk.	一覧チャンクのサイズ。
+	Remove all versions on modifying operations.	変更操作の際にすべてのバージョンを削除します。
+	Permanently delete files on removal.	削除時にファイルを完全に削除します。
+	Set the scope of the links created by the link command.	link コマンドで作るリンクのスコープを設定します。
+	Set the type of the links created by the link command.	link コマンドで作るリンクの種類を設定します。
+	Set the password for links created by the link command.	link コマンドで作るリンクのパスワードを設定します。
+	Specify the hash in use for the backend.	バックエンドで使うハッシュを指定します。
+	Allows download of files the server thinks has a virus.	サーバーがウイルスありと判断したファイルのダウンロードを許可します。
+	If set rclone will use delta listing to implement recursive listings.	設定すると、rclone は再帰的な一覧表示にデルタ一覧を使います。
+	Control whether permissions should be read or written in metadata.	メタデータで権限を読み書きするかを指定します。
+	Fill in for rclone to use a non root folder as its starting point.	rclone がルート以外のフォルダーを起点にする場合に入力します。
+	Hostname to connect to.	接続先のホスト名。
+	Your pcloud username.	pCloud のユーザー名。
+	Your pcloud password.	pCloud のパスワード。
+	Pikpak username.	PikPak のユーザー名。
+	Pikpak password.	PikPak のパスワード。
+	Device ID used for authorization.	認可に使うデバイス ID。
+	HTTP user agent for pikpak.	PikPak 用の HTTP User-Agent。
+	Send files to the trash instead of deleting permanently.	ファイルを完全に削除せずゴミ箱に移します。
+	Use original file links instead of media links.	メディアリンクの代わりに元のファイルのリンクを使います。
+	Files bigger than this will be cached on disk to calculate hash if required.	これより大きいファイルは、必要に応じてハッシュを計算するためディスクにキャッシュされます。
+	API Key.	API キー。
+	Endpoint for API calls.	API 呼び出しのエンドポイント。
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	User-Agent を Yandex Disk 公式クライアントのものにします。アップロード性能が上がる場合があります。
+	Wait this long after an upload before setting the modification time.	アップロード後、更新日時を設定するまでこの時間待ちます。
+	Use the application folder as the root.	アプリケーションフォルダーをルートとして使います。
+	Zoho region to connect to.	接続先の Zoho リージョン。
+	Cutoff for switching to large file upload api (>= 10 MiB).	大容量ファイル用アップロード API に切り替えるしきい値（>= 10 MiB）。
+	Max number of API transactions per second.	毎秒の API トランザクションの最大数。
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	待機なしで連続して許可する API 呼び出し数（--zoho-tpslimit 用）。
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	--zoho-list-folder-window あたりの「同じ」フォルダーの一覧表示の最大回数。
+	The window for --zoho-list-folder-limit.	--zoho-list-folder-limit の時間枠。
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	--zoho-list-folder-limit で間隔を空けるまでに連続して許可する同一フォルダーの一覧表示数。
+	Box App config.json location	Box アプリの config.json の場所
+	Box App config.json contents.	Box アプリの config.json の内容。
+	Box App Primary Access Token	Box アプリのプライマリアクセストークン
+	Cutoff for switching to multipart upload (>= 50 MiB).	マルチパートアップロードに切り替えるしきい値（>= 50 MiB）。
+	Max number of times to try committing a multipart file.	マルチパートファイルの確定を試みる最大回数。
+	Only show items owned by the login (email address) passed in.	指定したログイン（メールアドレス）が所有するアイテムだけを表示します。
+	Impersonate this user ID when using a service account.	サービスアカウント使用時にこのユーザー ID になりすまします。
+	Remote to wrap to read archives from.	アーカイブを読み取るためにラップするリモート。
+	Google Application Client Id	Google アプリケーションのクライアント ID
+	Google Application Client Secret	Google アプリケーションのクライアントシークレット
+	Comma separated list of scopes that rclone should use when requesting access from drive.	ドライブにアクセスを要求する際に rclone が使うスコープ（カンマ区切り）。
+	Service Account Credentials JSON file path.	サービスアカウントの資格情報 JSON ファイルのパス。
+	Service Account Credentials JSON blob.	JSON 形式のサービスアカウントの資格情報。
+	ID of the Shared Drive (Team Drive).	共有ドライブ（チームドライブ）の ID。
+	Only consider files owned by the authenticated user.	認証したユーザーが所有するファイルだけを対象にします。
+	Server side copy contents of shortcuts instead of the shortcut.	ショートカットそのものではなく、その内容をサーバー側でコピーします。
+	Skip google documents in all listings.	すべての一覧で Google ドキュメントをスキップします。
+	Show all Google Docs including non-exportable ones in listings.	エクスポートできないものも含め、すべての Google ドキュメントを一覧に表示します。
+	Skip checksums on Google photos and videos only.	Google の写真と動画のみチェックサムをスキップします。
+	Only show files that are shared with me.	共有アイテムだけを表示します。
+	Only show files that are starred.	スター付きのファイルだけを表示します。
+	Deprecated: See export_formats.	非推奨：export_formats を参照してください。
+	Comma separated list of preferred formats for downloading Google docs.	Google ドキュメントのダウンロードで優先する形式（カンマ区切り）。
+	Comma separated list of preferred formats for uploading Google docs.	Google ドキュメントのアップロードで優先する形式（カンマ区切り）。
+	Allow the filetype to change when uploading Google docs.	Google ドキュメントのアップロード時にファイル形式の変更を許可します。
+	Use file created date instead of modified date.	更新日の代わりにファイルの作成日を使います。
+	Use date file was shared instead of modified date.	更新日の代わりにファイルが共有された日を使います。
+	Size of listing chunk 100-1000, 0 to disable.	一覧チャンクのサイズ（100-1000、0 で無効）。
+	Impersonate this user when using a service account.	サービスアカウント使用時にこのユーザーになりすまします。
+	Deprecated: No longer needed.	非推奨：現在は不要です。
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	cannotDownloadAbusiveFile を返すファイルのダウンロードを許可する場合に設定します。
+	Keep new head revision of each file forever.	各ファイルの新しい最新リビジョンを永久に保存します。
+	Show sizes as storage quota usage, not actual size.	サイズを実際のサイズではなく容量の使用量として表示します。
+	If Object's are greater, use drive v2 API to download.	これより大きいオブジェクトはドライブ v2 API でダウンロードします。
+	Number of API calls to allow without sleeping.	待機なしで許可する API 呼び出し数。
+	Disable drive using http2.	ドライブで HTTP/2 を使いません。
+	Make upload limit errors be fatal.	アップロード上限のエラーを致命的エラーにします。
+	Make download limit errors be fatal.	ダウンロード上限のエラーを致命的エラーにします。
+	If set skip shortcut files.	設定すると、ショートカットファイルをスキップします。
+	If set skip dangling shortcut files.	設定すると、リンク切れのショートカットファイルをスキップします。
+	Resource key for accessing a link-shared file.	リンクで共有されたファイルにアクセスするためのリソースキー。
+	Work around a bug in Google Drive listing.	Google ドライブの一覧表示の不具合を回避します。
+	Control whether owner should be read or written in metadata.	メタデータで所有者を読み書きするかを指定します。
+	Control whether labels should be read or written in metadata.	メタデータでラベルを読み書きするかを指定します。
+	Whether the request should enforce expansive access rules.	リクエストで拡張アクセスルールを適用するか。
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	実行時に IAM 資格情報を取得します（環境変数、なければインスタンスのメタデータ）。
+	Project number.	プロジェクト番号。
+	User project.	ユーザープロジェクト。
+	Short-lived access token.	有効期間の短いアクセストークン。
+	Access public buckets and objects without credentials.	資格情報なしで公開バケットとオブジェクトにアクセスします。
+	Access Control List for new objects.	新しいオブジェクトのアクセス制御リスト。
+	Access Control List for new buckets.	新しいバケットのアクセス制御リスト。
+	Access checks should use bucket-level IAM policies.	アクセスチェックにバケットレベルの IAM ポリシーを使います。
+	Location for the newly created buckets.	新しく作成するバケットの場所。
+	The storage class to use when storing objects in Google Cloud Storage.	Google Cloud Storage にオブジェクトを保存する際のストレージクラス。
+	Custom endpoint for the storage API. Leave blank to use the provider default.	ストレージ API の独自エンドポイント。空にするとプロバイダーの既定値を使います。
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	実行時に GCP IAM 資格情報を取得します（環境変数、なければインスタンスのメタデータ）。

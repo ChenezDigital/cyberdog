@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+# The release's Inno Setup installer (the "Make the installer" step of .github/workflows/release.yml): for the current
+# user, in %LOCALAPPDATA%\Programs\Cyberdog. ProductCode is its AppId and Inno's suffix.
+PackageIdentifier: ChenezDigital.Cyberdog
+PackageVersion: @VERSION@
+InstallerType: inno
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+UpgradeBehavior: install
+ProductCode: '{3A9C6F52-8E1B-4C7D-9F20-6B4E8D1C2A57}_is1'
+Commands:
+  - cyberdog
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Rclone.Rclone
+ReleaseDate: @DATE@
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-x86_64-pc-windows-msvc-setup.exe
+    InstallerSha256: @SHA256_x86_64-pc-windows-msvc-setup.exe@
+  - Architecture: arm64
+    InstallerUrl: https://github.com/ChenezDigital/cyberdog/releases/download/v@VERSION@/cyberdog-aarch64-pc-windows-msvc-setup.exe
+    InstallerSha256: @SHA256_aarch64-pc-windows-msvc-setup.exe@
+ManifestType: installer
+ManifestVersion: 1.9.0

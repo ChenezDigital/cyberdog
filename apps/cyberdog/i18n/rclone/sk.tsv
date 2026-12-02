@@ -1,0 +1,1120 @@
+# rclone's option labels and help in Slovenčina, for the New Connection dialog. Embedded after sk.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	Remote
+	Description	Popis
+	Namenode	NameNode
+	Service principal name	Hlavný názov služby
+	Data transfer protection	Ochrana prenosu dát
+	Encoding	Kódovanie
+	Nounc	Bez UNC
+	Copy links	Kopírovať odkazy
+	Links	Odkazy
+	Skip links	Preskočiť odkazy
+	Skip specials	Preskočiť špeciálne súbory
+	Zero size links	Odkazy s nulovou veľkosťou
+	Unicode normalization	Normalizácia Unicode
+	No check updated	Nekontrolovať zmeny
+	One file system	Jeden súborový systém
+	Case sensitive	Rozlišovať veľkosť písmen
+	Case insensitive	Nerozlišovať veľkosť písmen
+	No clone	Neklonovať
+	No preallocate	Nepredalokovať
+	No sparse	Bez riedkych súborov
+	No set modtime	Nenastavovať čas zmeny
+	Metadata restore special bits	Obnoviť špeciálne bity z metadát
+	Fatal if no space	Ukončiť pri nedostatku miesta
+	Time type	Typ času
+	Hashes	Hashe
+	Access grant	Udelenie prístupu
+	Satellite address	Adresa satelitu
+	Api key	Kľúč API
+	Passphrase	Heslová fráza
+	Cloud name	Názov cloudu
+	Api secret	Tajný kľúč API
+	Upload prefix	Predpona nahrávania
+	Upload preset	Predvoľba nahrávania
+	Eventually consistent delay	Oneskorenie pre konzistenciu
+	Adjust media files extensions	Upraviť prípony mediálnych súborov
+	Media extensions	Prípony médií
+	Doi	DOI
+	Doi resolver api url	URL API resolvera DOI
+	Workspace id	ID pracovného priestoru
+	Api url	URL API
+	Upload concurrency	Súbežné nahrávanie
+	Shared folder	Zdieľaný priečinok
+	File password	Heslo súboru
+	Folder password	Heslo priečinka
+	Cdn	CDN
+	Url	URL
+	Root folder id	ID koreňového priečinka
+	Permanent token	Trvalý token
+	Token	Token
+	Token expiry	Platnosť tokenu
+	Version	Verzia
+	Site	Web
+	Host	Hostiteľ
+	User	Používateľ
+	Pass	Heslo
+	Tls	TLS
+	Explicit tls	Explicitné TLS
+	Concurrency	Súbežnosť
+	No check certificate	Nekontrolovať certifikát
+	Disable epsv	Vypnúť EPSV
+	Disable mlsd	Vypnúť MLSD
+	Disable utf8	Vypnúť UTF-8
+	Writing mdtm	Zapisovať MDTM
+	Force list hidden	Vypisovať skryté položky
+	Idle timeout	Časový limit nečinnosti
+	Close timeout	Časový limit zatvorenia
+	Tls cache size	Veľkosť vyrovnávacej pamäte TLS
+	Disable tls13	Vypnúť TLS 1.3
+	Allow insecure tls ciphers	Povoliť nezabezpečené šifry TLS
+	Shut timeout	Časový limit ukončenia
+	Ask password	Pýtať sa na heslo
+	Socks proxy	Proxy SOCKS
+	Http proxy	Proxy HTTP
+	No check upload	Nekontrolovať nahranie
+	Headers	Hlavičky
+	No slash	Bez lomky
+	No head	Bez HEAD
+	No head size	Veľkosť bez HEAD
+	No head time	Čas bez HEAD
+	No escape	Neescapovať
+	Public key	Verejný kľúč
+	Private key	Súkromný kľúč
+	Only signed	Len podpísané
+	Versions	Verzie
+	Upload tags	Štítky nahrávania
+	Access key id	ID prístupového kľúča
+	Front endpoint	Koncový bod frontendu
+	Item metadata	Metadáta položky
+	Item derive	Odvodiť položku
+	Disable checksum	Vypnúť kontrolný súčet
+	Wait archive	Čakať na archiváciu
+	Mountid	ID pripojenia
+	Setmtime	Nastaviť čas zmeny
+	2fa	2FA
+	Session id	ID relácie
+	Master key	Hlavný kľúč
+	Debug	Ladenie
+	Hard delete	Trvalo mazať
+	Use https	Používať HTTPS
+	Mailbox password	Heslo schránky
+	Otp secret key	Tajný kľúč OTP
+	Client uid	UID klienta
+	Client access token	Prístupový token klienta
+	Client refresh token	Obnovovací token klienta
+	Client salted key pass	Solené heslo kľúča klienta
+	Original file size	Pôvodná veľkosť súboru
+	App version	Verzia aplikácie
+	Replace existing draft	Nahradiť existujúci koncept
+	Enable caching	Zapnúť vyrovnávaciu pamäť
+	Library	Knižnica
+	Library key	Kľúč knižnice
+	Create library	Vytvoriť knižnicu
+	Auth token	Overovací token
+	Key pem	Kľúč PEM
+	Key file	Súbor kľúča
+	Key file pass	Heslo súboru kľúča
+	Pubkey	Verejný kľúč
+	Pubkey file	Súbor verejného kľúča
+	Known hosts file	Súbor known_hosts
+	Pin host key	Pripnúť kľúč hostiteľa
+	Host keys	Kľúče hostiteľa
+	Key use agent	Kľúč cez agenta
+	Use insecure cipher	Použiť nezabezpečenú šifru
+	Disable hashcheck	Vypnúť kontrolu hashu
+	Path override	Prepísať cestu
+	Set modtime	Nastaviť čas zmeny
+	Shell type	Typ shellu
+	Md5sum command	Príkaz MD5
+	Sha1sum command	Príkaz SHA-1
+	Crc32sum command	Príkaz CRC-32
+	Sha256sum command	Príkaz SHA-256
+	Blake3sum command	Príkaz BLAKE3
+	Xxh3sum command	Príkaz XXH3
+	Xxh128sum command	Príkaz XXH128
+	Subsystem	Subsystém
+	Server command	Príkaz servera
+	Use fstat	Použiť fstat
+	Disable concurrent reads	Vypnúť súbežné čítanie
+	Disable concurrent writes	Vypnúť súbežný zápis
+	Multithread upload	Viacvláknové nahrávanie
+	Chunk size	Veľkosť bloku
+	Connections	Pripojenia
+	Set env	Premenné prostredia
+	Ciphers	Šifry
+	Key exchange	Výmena kľúčov
+	Macs	MAC
+	Host key algorithms	Algoritmy kľúča hostiteľa
+	Ssh	SSH
+	Copy is hardlink	Kopírovať ako pevný odkaz
+	Api password	Heslo API
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	Pracovná stanica
+	Use kerberos	Použiť Kerberos
+	Hide special share	Skryť špeciálne zdieľania
+	Kerberos ccache	Vyrovnávacia pamäť Kerberos
+	App token	Token aplikácie
+	Root folder slug	Slug koreňového priečinka
+	List page size	Veľkosť stránky výpisu
+	Account	Účet
+	Env auth	Overenie z prostredia
+	Key	Kľúč
+	Sas url	URL SAS
+	Connection string	Pripájací reťazec
+	Client id	ID klienta
+	Client secret	Tajný kľúč klienta
+	Client certificate path	Cesta k certifikátu klienta
+	Client certificate password	Heslo certifikátu klienta
+	Client send certificate chain	Odoslať reťaz certifikátov
+	Service principal file	Súbor objektu služby
+	Disable instance discovery	Vypnúť zisťovanie inštancie
+	Use msi	Použiť MSI
+	Msi object id	ID objektu MSI
+	Msi client id	ID klienta MSI
+	Msi mi res id	ID prostriedku MSI
+	Use emulator	Použiť emulátor
+	Use az	Použiť az
+	Share name	Názov zdieľania
+	Max stream size	Maximálna veľkosť streamu
+	Filename encryption	Šifrovanie názvov súborov
+	Directory name encryption	Šifrovanie názvov adresárov
+	Password2	Heslo 2
+	Server side across configs	Na strane servera naprieč konfiguráciami
+	Show mapping	Zobraziť mapovanie
+	No data encryption	Bez šifrovania dát
+	Pass bad blocks	Prepúšťať chybné bloky
+	Strict names	Prísne názvy
+	Filename encoding	Kódovanie názvov súborov
+	Suffix	Prípona
+	Email	E-mail
+	Master keys	Hlavné kľúče
+	Auth version	Verzia overenia
+	Base folder uuid	UUID základného priečinka
+	Access token	Prístupový token
+	Account id	ID účtu
+	List chunk	Blok výpisu
+	Apple id	Apple ID
+	Trust token	Token dôvery
+	Cookies	Súbory cookie
+	Discard	Zahodiť
+	Protocol	Protokol
+	Secret	Tajný kľúč
+	Zone	Zóna
+	Connection retries	Opakovania pripojenia
+	Upload cutoff	Hranica nahrávania
+	Bearer token	Token Bearer
+	Bearer token command	Príkaz pre token Bearer
+	Pacer min sleep	Minimálna pauza medzi volaniami
+	Nextcloud chunk size	Veľkosť bloku Nextcloud
+	Owncloud exclude shares	Vylúčiť zdieľania ownCloud
+	Owncloud exclude mounts	Vylúčiť pripojenia ownCloud
+	Unix socket	Unixový socket
+	Auth redirect	Overenie pri presmerovaní
+	Copy cutoff	Hranica kopírovania
+	Copy concurrency	Súbežnosť kopírovania
+	Copy total concurrency	Celková súbežnosť kopírovania
+	Use copy blob	Použiť Copy Blob
+	Use arrow list	Výpis vo formáte Arrow
+	List parallelism	Paralelizmus výpisu
+	Access tier	Úroveň prístupu
+	Archive tier delete	Mazať archívnu úroveň
+	Memory pool flush time	Interval vyprázdnenia pamäťového fondu
+	Memory pool use mmap	mmap v pamäťovom fonde
+	Public access	Verejný prístup
+	Directory markers	Značky adresárov
+	Hns	HNS
+	No check container	Nekontrolovať kontajner
+	No head object	Bez HEAD na objekty
+	Delete snapshots	Mazať snímky
+	Decompress	Rozbaliť
+	Web token	Webový token
+	Access	Prístup
+	Effective upload time	Efektívny čas nahrávania
+	Minimal chunk size	Minimálna veľkosť bloku
+	Maximal summary chunk size	Maximálna súhrnná veľkosť blokov
+	Skip project folders	Preskočiť priečinky projektov
+	Drive id	ID disku
+	Max upload parts	Maximum častí nahrávania
+	Test mode	Testovací režim
+	Version at	Verzia k okamihu
+	Download url	URL na stiahnutie
+	Download auth duration	Trvanie autorizácie sťahovania
+	Lifecycle	Životný cyklus
+	Sse customer algorithm	Algoritmus kľúča zákazníka SSE
+	Sse customer key	Kľúč zákazníka SSE
+	Sse customer key base64	Kľúč zákazníka SSE (Base64)
+	Sse customer key md5	MD5 kľúča zákazníka SSE
+	Plex url	URL Plex
+	Plex username	Používateľské meno Plex
+	Plex password	Heslo Plex
+	Plex token	Token Plex
+	Plex insecure	Plex nezabezpečene
+	Info age	Vek informácií
+	Chunk total size	Celková veľkosť blokov
+	Db path	Cesta k databáze
+	Chunk path	Cesta k blokom
+	Db purge	Vyčistiť databázu
+	Chunk clean interval	Interval čistenia blokov
+	Read retries	Opakovania čítania
+	Workers	Pracovné procesy
+	Chunk no memory	Bloky bez pamäte
+	Rps	Požiadavky za sekundu
+	Writes	Zápisy
+	Tmp upload path	Dočasná cesta nahrávania
+	Tmp wait time	Dočasná čakacia doba
+	Db wait time	Čakanie na databázu
+	Name format	Formát názvov
+	Start from	Začať od
+	Meta format	Formát metadát
+	Hash type	Typ hashu
+	Fail hard	Pri chybe skončiť
+	Transactions	Transakcie
+	Upstreams	Upstreamy
+	Max age	Maximálny vek
+	Auto size	Automatická veľkosť
+	Namespace	Menný priestor
+	Compartment	Compartment
+	Config file	Konfiguračný súbor
+	Config profile	Konfiguračný profil
+	Storage tier	Úroveň úložiska
+	Copy timeout	Časový limit kopírovania
+	Leave parts on error	Ponechať časti pri chybe
+	Attempt resume upload	Pokúsiť sa nadviazať nahrávanie
+	No check bucket	Nekontrolovať bucket
+	Sse customer key file	Súbor kľúča zákazníka SSE
+	Sse customer key sha256	SHA256 kľúča zákazníka SSE
+	Sse kms key id	ID kľúča SSE KMS
+	Location constraint	Obmedzenie umiestnenia
+	Acl	ACL
+	Bucket acl	ACL bucketu
+	Requester pays	Platí žiadateľ
+	Server side encryption	Šifrovanie na strane servera
+	Storage class	Trieda úložiska
+	Shared credentials file	Súbor zdieľaných prihlasovacích údajov
+	Profile	Profil
+	Session token	Token relácie
+	Role arn	ARN roly
+	Role session name	Názov relácie roly
+	Role session duration	Trvanie relácie roly
+	Role external id	Externé ID roly
+	Force path style	Vynútiť štýl cesty
+	V2 auth	Overenie V2
+	Use dual stack	Použiť dual-stack
+	Use accelerate endpoint	Použiť zrýchlený koncový bod
+	Use arn region	Použiť oblasť z ARN
+	List version	Verzia výpisu
+	List url encode	Kódovať výpis pre URL
+	Disable http2	Vypnúť HTTP/2
+	Use multipart etag	Použiť ETag viacdielneho nahrávania
+	Use unsigned payload	Použiť nepodpísaný obsah
+	Use presigned request	Použiť vopred podpísanú požiadavku
+	Use data integrity protections	Použiť ochranu integrity dát
+	Version deleted	Zmazané verzie
+	Might gzip	Možno gzip
+	Use accept encoding gzip	Použiť Accept-Encoding gzip
+	No system metadata	Bez systémových metadát
+	Sts endpoint	Koncový bod STS
+	Use already exists	Použiť „už existuje“
+	Use multipart uploads	Použiť viacdielne nahrávanie
+	List versions oldest first	Najstaršie verzie najprv
+	Use x id	Použiť x-id
+	Sign accept encoding	Podpisovať Accept-Encoding
+	Directory bucket	Adresárový bucket
+	Sdk log mode	Režim protokolu SDK
+	Ibm api key	Kľúč API IBM
+	Ibm resource instance id	ID inštancie prostriedku IBM
+	Ibm iam endpoint	Koncový bod IBM IAM
+	Object lock mode	Režim Object Lock
+	Object lock retain until date	Object Lock uchovať do
+	Object lock legal hold status	Stav právneho zadržania Object Lock
+	Bypass governance retention	Obísť uchovávanie governance
+	Bucket object lock enabled	Object Lock bucketu zapnutý
+	Object lock set after upload	Nastaviť Object Lock po nahraní
+	Object lock supported	Object Lock podporovaný
+	App id	ID aplikácie
+	Private access key	Súkromný prístupový kľúč
+	Refresh token	Obnovovací token
+	Authorization	Autorizácia
+	Authorization expiry	Platnosť autorizácie
+	Root id	ID koreňa
+	Deleted id	ID zmazaných
+	Auth	Overenie
+	User id	ID používateľa
+	Tenant id	ID tenanta
+	Tenant domain	Doména tenanta
+	Storage url	URL úložiska
+	Application credential id	ID prihlasovacích údajov aplikácie
+	Application credential name	Názov prihlasovacích údajov aplikácie
+	Application credential secret	Tajný kľúč prihlasovacích údajov aplikácie
+	Endpoint type	Typ koncového bodu
+	Storage policy	Politika úložiska
+	Fetch until empty page	Načítať po prázdnu stránku
+	Partial page fetch threshold	Prah čiastočnej stránky
+	No chunk	Nedeliť
+	No large objects	Bez veľkých objektov
+	Use segments container	Použiť kontajner segmentov
+	Action policy	Politika pre akcie
+	Create policy	Politika pre vytváranie
+	Search policy	Politika pre hľadanie
+	Cache time	Doba vyrovnávacej pamäte
+	Min free space	Minimum voľného miesta
+	Mode	Režim
+	Level	Úroveň
+	Ram cache limit	Limit vyrovnávacej pamäte RAM
+	Auth url	URL overenia
+	Token url	URL tokenu
+	Client credentials	Prihlasovacie údaje klienta
+	Impersonate	Vystupovať ako
+	Impersonate admin	Vystupovať ako správca
+	Shared files	Zdieľané súbory
+	Shared folders	Zdieľané priečinky
+	Skip shared folders	Preskočiť zdieľané priečinky
+	Skip unowned folders	Preskočiť cudzie priečinky
+	Root namespace	Koreňový menný priestor
+	Export formats	Formáty exportu
+	Skip exports	Preskočiť exporty
+	Show all exports	Zobraziť všetky exporty
+	Batch mode	Dávkový režim
+	Batch size	Veľkosť dávky
+	Batch timeout	Časový limit dávky
+	Batch commit timeout	Časový limit potvrdenia dávky
+	Read only	Len na čítanie
+	Read size	Načítať veľkosť
+	Start year	Počiatočný rok
+	Include archived	Zahrnúť archivované
+	Proxy	Proxy
+	Scope access	Rozsah prístupu
+	Scope role	Rozsah roly
+	Root prefix	Koreňová predpona
+	Disable fetching member count	Nezisťovať počet členov
+	Mnemonic	Mnemotechnická fráza
+	Skip hash validation	Preskočiť kontrolu hashu
+	Md5 memory limit	Limit pamäte pre MD5
+	Trashed only	Len kôš
+	Upload resume limit	Limit nadväzovania nahrávania
+	No versions	Bez verzií
+	Speedup enable	Zapnúť zrýchlenie
+	Speedup file patterns	Vzory súborov pre zrýchlenie
+	Speedup max disk	Max. disk pre zrýchlenie
+	Speedup max memory	Max. pamäť pre zrýchlenie
+	Check hash	Kontrolovať hash
+	Quirks	Zvláštnosti
+	Tenant url	URL tenanta
+	Tenant api version	Verzia API tenanta
+	Drive type	Typ disku
+	Access scopes	Rozsahy prístupu
+	Disable site permission	Vypnúť oprávnenie webu
+	Expose onenote files	Zobraziť súbory OneNote
+	Link scope	Rozsah odkazu
+	Link type	Typ odkazu
+	Link password	Heslo odkazu
+	Av override	Prepísať antivírusové varovanie
+	Delta	Delta
+	Metadata permissions	Oprávnenia v metadátach
+	Hostname	Názov hostiteľa
+	Device id	ID zariadenia
+	Use trash	Používať kôš
+	No media link	Bez mediálnych odkazov
+	Hash memory limit	Limit pamäte pre hashe
+	Spoof ua	Podvrhnúť User-Agent
+	Upload wait	Čakanie po nahraní
+	App folder	Priečinok aplikácie
+	Tpslimit	Požiadavky za sekundu
+	Tpslimit burst	Požiadavky za sebou
+	List folder limit	Limit výpisov priečinka
+	List folder window	Okno výpisov priečinka
+	List folder burst	Výpisy priečinka za sebou
+	Box config file	Konfiguračný súbor Box
+	Config credentials	Konfiguračné prihlasovacie údaje
+	Box sub type	Podtyp Box
+	Commit retries	Opakovania potvrdenia
+	Owned by	Vlastník
+	Scope	Rozsah
+	Service account file	Súbor servisného účtu
+	Service account credentials	Prihlasovacie údaje servisného účtu
+	Team drive	Tímový disk
+	Auth owner only	Len vlastné súbory
+	Copy shortcut content	Kopírovať obsah skratiek
+	Skip gdocs	Preskočiť Google Docs
+	Show all gdocs	Zobraziť všetky Google Docs
+	Skip checksum gphotos	Preskočiť kontrolný súčet Google Fotiek
+	Shared with me	Zdieľané so mnou
+	Starred only	Len s hviezdičkou
+	Formats	Formáty
+	Import formats	Formáty importu
+	Allow import name change	Povoliť zmenu názvu pri importe
+	Use created date	Použiť dátum vytvorenia
+	Use shared date	Použiť dátum zdieľania
+	Alternate export	Alternatívny export
+	Acknowledge abuse	Potvrdiť zneužitie
+	Keep revision forever	Uchovať revíziu navždy
+	Size as quota	Veľkosť ako kvóta
+	V2 download min size	Min. veľkosť pre sťahovanie V2
+	Pacer burst	Požiadavky za sebou
+	Stop on upload limit	Zastaviť pri limite nahrávania
+	Stop on download limit	Zastaviť pri limite sťahovania
+	Skip shortcuts	Preskočiť skratky
+	Skip dangling shortcuts	Preskočiť osirelé skratky
+	Resource key	Kľúč prostriedku
+	Fast list bug fix	Oprava rýchleho výpisu
+	Metadata owner	Vlastník v metadátach
+	Metadata labels	Štítky v metadátach
+	Metadata enforce expansive access	Vynútiť rozšírené pravidlá prístupu
+	Project number	Číslo projektu
+	User project	Používateľský projekt
+	Anonymous	Anonymne
+	Object acl	ACL objektu
+	Bucket policy only	Len politika bucketu
+	Remote or path to alias.	Remote alebo cesta, pre ktorú je alias.
+	Description of the remote.	Popis remote.
+	Hadoop name nodes and ports.	NameNody a porty Hadoopu.
+	Hadoop user name.	Používateľské meno Hadoopu.
+	Kerberos service principal name for the namenode.	Hlavný názov služby Kerberos pre NameNode.
+	Kerberos data transfer protection: authentication|integrity|privacy.	Ochrana prenosu dát Kerberos: authentication|integrity|privacy.
+	The encoding for the backend.	Kódovanie pre backend.
+	Disable UNC (long path names) conversion on Windows.	Vypnúť prevod UNC (dlhé cesty) vo Windows.
+	Follow symlinks and copy the pointed to item.	Nasledovať symbolické odkazy a kopírovať cieľ.
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	Prevádzať symbolické odkazy na bežné súbory s príponou „.rclonelink“ a späť (pre lokálny backend).
+	Don't warn about skipped symlinks.	Nevarovať pred preskočenými symbolickými odkazmi.
+	Don't warn about skipped pipes, sockets and device objects.	Nevarovať pred preskočenými rúrami, socketmi a zariadeniami.
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	Predpokladať nulovú veľkosť odkazov zo Stat (a namiesto toho ich čítať) (zastarané).
+	Apply unicode NFC normalization to paths and filenames.	Použiť normalizáciu Unicode NFC na cesty a názvy súborov.
+	Don't check to see if the files change during upload.	Nekontrolovať, či sa súbory počas nahrávania menia.
+	Don't cross filesystem boundaries (unix/macOS only).	Neprekračovať hranice súborových systémov (len Unix/macOS).
+	Force the filesystem to report itself as case sensitive.	Vynútiť, aby súborový systém rozlišoval veľkosť písmen.
+	Force the filesystem to report itself as case insensitive.	Vynútiť, aby súborový systém nerozlišoval veľkosť písmen.
+	Disable reflink cloning for server-side copies.	Vypnúť klonovanie reflink pri kopírovaní na strane servera.
+	Disable preallocation of disk space for transferred files.	Vypnúť predalokáciu miesta pre prenášané súbory.
+	Disable sparse files for multi-thread downloads.	Vypnúť riedke súbory pri viacvláknovom sťahovaní.
+	Disable setting modtime.	Vypnúť nastavovanie času zmeny.
+	Restore the setuid, setgid and sticky bits from metadata.	Obnoviť bity setuid, setgid a sticky z metadát.
+	Make out-of-space errors fatal during transfers.	Chyby nedostatku miesta pri prenosoch považovať za fatálne.
+	Set what kind of time is returned.	Nastaviť, aký druh času sa vracia.
+	Comma separated list of supported checksum types.	Zoznam podporovaných typov kontrolných súčtov oddelený čiarkami.
+	Choose an authentication method.	Vyberte spôsob overenia.
+	Access grant.	Udelenie prístupu.
+	Satellite address.	Adresa satelitu.
+	API key.	Kľúč API.
+	Encryption passphrase.	Heslová fráza pre šifrovanie.
+	Cloudinary Environment Name	Názov prostredia Cloudinary
+	Cloudinary API Key	Kľúč API Cloudinary
+	Cloudinary API Secret	Tajný kľúč API Cloudinary
+	Specify the API endpoint for environments out of the US	Zadajte koncový bod API pre prostredia mimo USA
+	Upload Preset to select asset manipulation on upload	Predvoľba nahrávania určujúca úpravy súborov pri nahraní
+	Wait N seconds for eventual consistency of the databases that support the backend operation	Čakať N sekúnd na konečnú konzistenciu databáz, ktoré podporujú operáciu backendu
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary berie formát média ako atribút súboru a odstraňuje ho z názvu, na rozdiel od väčšiny súborových systémov
+	Cloudinary supported media extensions	Prípony médií podporované Cloudinary
+	The DOI or the doi.org URL.	DOI alebo URL doi.org.
+	DOI provider.	Poskytovateľ DOI.
+	The URL of the DOI resolver API to use.	URL API resolvera DOI, ktorá sa použije.
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	Váš kľúč API, získate ho na https://dosya.dev/profile v časti „API keys“.
+	Your workspace ID.	ID vášho pracovného priestoru.
+	API base URL.	Základná URL API.
+	Concurrency for multipart uploads.	Súbežnosť viacdielneho nahrávania.
+	Your API Key, get it from https://1fichier.com/console/params.pl.	Váš kľúč API, získate ho na https://1fichier.com/console/params.pl.
+	If you want to download a shared folder, add this parameter.	Ak chcete stiahnuť zdieľaný priečinok, pridajte tento parameter.
+	If you want to download a shared file that is password protected, add this parameter.	Ak chcete stiahnuť zdieľaný súbor chránený heslom, pridajte tento parameter.
+	If you want to list the files in a shared folder that is password protected, add this parameter.	Ak chcete vypísať súbory v zdieľanom priečinku chránenom heslom, pridajte tento parameter.
+	Set if you wish to use CDN download links.	Nastavte, ak chcete používať odkazy na stiahnutie cez CDN.
+	URL of the Enterprise File Fabric to connect to.	URL Enterprise File Fabric, ku ktorej sa pripojiť.
+	ID of the root folder.	ID koreňového priečinka.
+	Permanent Authentication Token.	Trvalý overovací token.
+	Session Token.	Token relácie.
+	Token expiry time.	Čas skončenia platnosti tokenu.
+	Version read from the file fabric.	Verzia načítaná z File Fabric.
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	Vaša subdoména (napr. mysite) alebo vlastná doména (napr. myfiles.customdomain.com).
+	The username used to authenticate with Files.com.	Používateľské meno na prihlásenie do Files.com.
+	The password used to authenticate with Files.com.	Heslo na prihlásenie do Files.com.
+	The API key used to authenticate with Files.com.	Kľúč API na prihlásenie do Files.com.
+	FTP host to connect to.	Hostiteľ FTP, ku ktorému sa pripojiť.
+	FTP username.	Používateľské meno FTP.
+	FTP port number.	Číslo portu FTP.
+	FTP password.	Heslo FTP.
+	Use Implicit FTPS (FTP over TLS).	Použiť implicitné FTPS (FTP cez TLS).
+	Use Explicit FTPS (FTP over TLS).	Použiť explicitné FTPS (FTP cez TLS).
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	Maximálny počet súbežných pripojení FTP, 0 pre neobmedzene.
+	Do not verify the TLS certificate of the server.	Neoverovať certifikát TLS servera.
+	Disable using EPSV even if server advertises support.	Nepoužívať EPSV, aj keď ho server ponúka.
+	Disable using MLSD even if server advertises support.	Nepoužívať MLSD, aj keď ho server ponúka.
+	Disable using UTF-8 even if server advertises support.	Nepoužívať UTF-8, aj keď ho server ponúka.
+	Use MDTM to set modification time (VsFtpd quirk)	Nastavovať čas zmeny pomocou MDTM (zvláštnosť VsFtpd)
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	Vypisovať skryté súbory a priečinky pomocou LIST -a. Tým sa prestane používať MLSD.
+	Max time before closing idle connections.	Maximálny čas pred zatvorením nečinných pripojení.
+	Maximum time to wait for a response to close.	Maximálny čas čakania na odpoveď pri zatváraní.
+	Size of TLS session cache for all control and data connections.	Veľkosť vyrovnávacej pamäte relácií TLS pre všetky riadiace a dátové pripojenia.
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	Vypnúť TLS 1.3 (obídenie FTP serverov s chybným TLS)
+	Allow insecure TLS ciphers	Povoliť nezabezpečené šifry TLS
+	Maximum time to wait for data connection closing status.	Maximálny čas čakania na stav pri zatváraní dátového pripojenia.
+	Allow asking for FTP password when needed.	Pýtať sa na heslo FTP, keď je to potrebné.
+	Socks 5 proxy host.	Hostiteľ proxy SOCKS5.
+	URL for HTTP CONNECT proxy	URL proxy HTTP CONNECT
+	Don't check the upload is OK	Nekontrolovať, či nahranie prebehlo v poriadku
+	URL of HTTP host to connect to.	URL hostiteľa HTTP, ku ktorému sa pripojiť.
+	Set HTTP headers for all transactions.	Nastaviť hlavičky HTTP pre všetky požiadavky.
+	Set this if the site doesn't end directories with /.	Nastavte, ak web neukončuje adresáre znakom /.
+	Don't use HEAD requests.	Nepoužívať požiadavky HEAD.
+	Set the reported file size for --http-no-head.	Nastaviť hlásenú veľkosť súboru pre --http-no-head.
+	Set a default modification time for --http-no-head.	Nastaviť predvolený čas zmeny pre --http-no-head.
+	Do not escape URL metacharacters in path names.	Neescapovať metaznaky URL v cestách.
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Koncový bod URL ImageKit.io nájdete na svojom [paneli](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Verejný kľúč ImageKit.io nájdete na svojom [paneli](https://imagekit.io/dashboard/developer/api-keys)
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	Súkromný kľúč ImageKit.io nájdete na svojom [paneli](https://imagekit.io/dashboard/developer/api-keys)
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	Ak máte v nastaveniach panela zapnuté `Restrict unsigned image URLs`, nastavte na true.
+	Include old versions in directory listings.	Zahrnúť staré verzie do výpisov adresárov.
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	Štítky pre nahrané súbory, napr. „tag1,tag2“.
+	IAS3 Access Key.	Prístupový kľúč IAS3.
+	IAS3 Secret Key (password).	Tajný kľúč IAS3 (heslo).
+	IAS3 Endpoint.	Koncový bod IAS3.
+	Host of InternetArchive Frontend.	Hostiteľ frontendu InternetArchive.
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	Metadáta pre položku IA; líšia sa od metadát jednotlivých súborov nastavovaných cez --metadata-set.
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	Či pri položke IA spustiť odvodenie. Pri false IA po nahraní položku neodvodí.
+	Don't ask the server to test against MD5 checksum calculated by rclone.	Nežiadať server o kontrolu podľa kontrolného súčtu MD5 vypočítaného rclone.
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	Časový limit čakania na dokončenie spracovania na serveri (konkrétne archive a book_op).
+	Choose your storage provider.	Vyberte poskytovateľa úložiska.
+	The Koofr API endpoint to use.	Koncový bod API Koofr, ktorý sa použije.
+	Mount ID of the mount to use.	ID pripojenia, ktoré sa použije.
+	Does the backend support setting modification time.	Či backend podporuje nastavenie času zmeny.
+	Your user name.	Vaše používateľské meno.
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	Vaše heslo pre rclone; vytvorte ho na https://app.koofr.net/app/admin/preferences/password.
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	Vaše heslo pre rclone; vytvorte ho na https://storage.rcs-rds.ro/app/admin/preferences/password.
+	Your password for rclone (generate one at your service's settings page).	Vaše heslo pre rclone (vytvorte ho v nastaveniach svojej služby).
+	User name.	Používateľské meno.
+	Password.	Heslo.
+	The 2FA code of your MEGA account if the account is set up with one	Kód 2FA vášho účtu MEGA, ak ho účet používa
+	Session (internal use only)	Relácia (len na interné použitie)
+	Master key (internal use only)	Hlavný kľúč (len na interné použitie)
+	Output more debug from Mega.	Viac ladiacich výpisov z Mega.
+	Delete files permanently rather than putting them into the trash.	Mazať súbory trvalo namiesto presunu do koša.
+	Use HTTPS for transfers.	Používať HTTPS na prenosy.
+	API key for your pixeldrain account.	Kľúč API vášho účtu pixeldrain.
+	Root of the filesystem to use.	Koreň súborového systému, ktorý sa použije.
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	Koncový bod API, ku ktorému sa pripojiť. Vo veľkej väčšine prípadov ho možno nechať prázdny
+	The username of your proton account	Používateľské meno vášho účtu Proton
+	The password of your proton account.	Heslo vášho účtu Proton.
+	The mailbox password of your two-password proton account.	Heslo schránky vášho účtu Proton s dvoma heslami.
+	The 2FA code	Kód 2FA
+	The OTP secret key	Tajný kľúč OTP
+	Client uid key (internal use only)	Kľúč UID klienta (len na interné použitie)
+	Client access token key (internal use only)	Kľúč prístupového tokenu klienta (len na interné použitie)
+	Client refresh token key (internal use only)	Kľúč obnovovacieho tokenu klienta (len na interné použitie)
+	Client salted key pass key (internal use only)	Solené heslo kľúča klienta (len na interné použitie)
+	Return the file size before encryption	Vracať veľkosť súboru pred zašifrovaním
+	The app version string 	Reťazec verzie aplikácie
+	Create a new revision when filename conflict is detected	Pri konflikte názvov súborov vytvoriť novú revíziu
+	Caches the files and folders metadata to reduce API calls	Ukladať metadáta súborov a priečinkov do vyrovnávacej pamäte a šetriť tak volania API
+	URL of seafile host to connect to.	URL hostiteľa Seafile, ku ktorému sa pripojiť.
+	User name (usually email address).	Používateľské meno (zvyčajne e-mailová adresa).
+	Two-factor authentication ('true' if the account has 2FA enabled).	Dvojfázové overenie („true“, ak má účet zapnuté 2FA).
+	Name of the library.	Názov knižnice.
+	Library password (for encrypted libraries only).	Heslo knižnice (len pre šifrované knižnice).
+	Should rclone create a library if it doesn't exist.	Či má rclone knižnicu vytvoriť, ak neexistuje.
+	Authentication token.	Overovací token.
+	SSH host to connect to.	Hostiteľ SSH, ku ktorému sa pripojiť.
+	SSH username.	Používateľské meno SSH.
+	SSH port number.	Číslo portu SSH.
+	SSH password, leave blank to use ssh-agent.	Heslo SSH; nechajte prázdne pre použitie ssh-agent.
+	Raw PEM-encoded private key.	Súkromný kľúč vo formáte PEM, bez zmien.
+	Path to PEM-encoded private key file.	Cesta k súboru so súkromným kľúčom vo formáte PEM.
+	The passphrase to decrypt the PEM-encoded private key file.	Heslová fráza na dešifrovanie súboru so súkromným kľúčom PEM.
+	SSH public certificate for public certificate based authentication.	Verejný certifikát SSH na overenie pomocou certifikátu.
+	Optional path to public key file.	Voliteľná cesta k súboru s verejným kľúčom.
+	Optional path to known_hosts file.	Voliteľná cesta k súboru known_hosts.
+	Pin the server host key on first connection (Trust On First Use).	Pripnúť kľúč hostiteľa servera pri prvom pripojení (Trust On First Use).
+	Pinned host keys for this remote, used to verify the server.	Pripnuté kľúče hostiteľa tohto remote, ktorými sa overuje server.
+	When set forces the usage of the ssh-agent.	Ak je nastavené, vynúti sa použitie ssh-agent.
+	Enable the use of insecure ciphers and key exchange methods.	Povoliť nezabezpečené šifry a metódy výmeny kľúčov.
+	Disable the execution of SSH commands to determine if remote file hashing is available.	Nespúšťať príkazy SSH na zistenie, či sa na serveri dajú počítať hashe súborov.
+	Allow asking for SFTP password when needed.	Pýtať sa na heslo SFTP, keď je to potrebné.
+	Override path used by SSH shell commands.	Prepísať cestu používanú príkazmi shellu SSH.
+	Set the modified time on the remote if set.	Ak je nastavené, nastaviť na remote čas zmeny.
+	The type of SSH shell on remote server, if any.	Typ shellu SSH na serveri, ak nejaký je.
+	The command used to read MD5 hashes.	Príkaz na čítanie hashov MD5.
+	The command used to read SHA-1 hashes.	Príkaz na čítanie hashov SHA-1.
+	The command used to read CRC-32 hashes.	Príkaz na čítanie hashov CRC-32.
+	The command used to read SHA-256 hashes.	Príkaz na čítanie hashov SHA-256.
+	The command used to read BLAKE3 hashes.	Príkaz na čítanie hashov BLAKE3.
+	The command used to read XXH3 hashes.	Príkaz na čítanie hashov XXH3.
+	The command used to read XXH128 hashes.	Príkaz na čítanie hashov XXH128.
+	Set to skip any symlinks and any other non regular files.	Nastavte na preskočenie symbolických odkazov a ďalších nebežných súborov.
+	Specifies the SSH2 subsystem on the remote host.	Určuje subsystém SSH2 na vzdialenom hostiteľovi.
+	Specifies the path or command to run a sftp server on the remote host.	Určuje cestu alebo príkaz na spustenie servera SFTP na vzdialenom hostiteľovi.
+	If set use fstat instead of stat.	Ak je nastavené, použiť fstat namiesto stat.
+	If set don't use concurrent reads.	Ak je nastavené, nepoužívať súbežné čítanie.
+	If set don't use concurrent writes.	Ak je nastavené, nepoužívať súbežný zápis.
+	Set this to use multi-thread (multi-connection) uploads.	Nastavte pre viacvláknové nahrávanie (viac pripojení).
+	Upload and download chunk size.	Veľkosť bloku pre nahrávanie a sťahovanie.
+	The maximum number of outstanding requests for one file	Maximálny počet nevybavených požiadaviek na jeden súbor
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	Maximálny počet súbežných pripojení SFTP, 0 pre neobmedzene.
+	Environment variables to pass to sftp and commands	Premenné prostredia odovzdávané sftp a príkazom
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	Medzerami oddelený zoznam šifier pre šifrovanie relácie, zoradený podľa priority.
+	Space separated list of key exchange algorithms, ordered by preference.	Medzerami oddelený zoznam algoritmov výmeny kľúčov, zoradený podľa priority.
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	Medzerami oddelený zoznam algoritmov MAC (kód na overenie správy), zoradený podľa priority.
+	Space separated list of host key algorithms, ordered by preference.	Medzerami oddelený zoznam algoritmov kľúča hostiteľa, zoradený podľa priority.
+	Path and arguments to external ssh binary.	Cesta a argumenty externého programu ssh.
+	Set to enable server side copies using hardlinks.	Nastavte na kopírovanie na strane servera pomocou pevných odkazov.
+	Sia daemon API URL, like http://sia.daemon.host:9980.	URL API démona Sia, napr. http://sia.daemon.host:9980.
+	Sia Daemon API Password.	Heslo API démona Sia.
+	Siad User Agent	User-Agent Siad
+	SMB server hostname to connect to.	Názov hostiteľa servera SMB, ku ktorému sa pripojiť.
+	SMB username.	Používateľské meno SMB.
+	SMB port number.	Číslo portu SMB.
+	SMB password.	Heslo SMB.
+	Domain name for NTLM authentication.	Názov domény na overenie NTLM.
+	Service principal name.	Hlavný názov služby.
+	Workstation name sent in NTLM authentication.	Názov pracovnej stanice odosielaný pri overení NTLM.
+	Use Kerberos authentication.	Použiť overenie Kerberos.
+	Hide special shares (e.g. print$) which users aren't supposed to access.	Skryť špeciálne zdieľania (napr. print$), ku ktorým používatelia nemajú pristupovať.
+	Whether the server is configured to be case-insensitive.	Či je server nastavený tak, že nerozlišuje veľkosť písmen.
+	Path to the Kerberos credential cache (krb5cc).	Cesta k vyrovnávacej pamäti prihlasovacích údajov Kerberos (krb5cc).
+	The application token identifying the app. An app API key can be either found in the API	Token aplikácie, ktorý ju identifikuje. Kľúč API aplikácie nájdete v API
+	The username of the principal to operate as.	Používateľské meno principalu, za ktorý sa koná.
+	The password for the user.	Heslo používateľa.
+	If set, rclone will use this folder as the root folder for all operations. For example,	Ak je nastavené, rclone použije tento priečinok ako koreň pre všetky operácie. Napríklad
+	The size of a single page for list commands. 1-500	Veľkosť jednej stránky pri príkazoch výpisu. 1-500
+	Azure Storage Account Name.	Názov účtu úložiska Azure.
+	Read credentials from runtime (environment variables, CLI or MSI).	Načítať prihlasovacie údaje za behu (premenné prostredia, CLI alebo MSI).
+	Storage Account Shared Key.	Zdieľaný kľúč účtu úložiska.
+	SAS URL for container level access only.	URL SAS len na prístup na úrovni kontajnera.
+	Storage Connection String.	Pripájací reťazec úložiska.
+	ID of the service principal's tenant. Also called its directory ID.	ID tenanta objektu služby, nazývané aj ID adresára.
+	The ID of the client in use.	ID používaného klienta.
+	One of the service principal's client secrets	Jeden z tajných kľúčov klienta objektu služby
+	Path to a PEM or PKCS12 certificate file including the private key.	Cesta k súboru certifikátu PEM alebo PKCS12 vrátane súkromného kľúča.
+	Password for the certificate file (optional).	Heslo súboru certifikátu (voliteľné).
+	Send the certificate chain when using certificate auth.	Pri overení certifikátom odoslať reťaz certifikátov.
+	User name (usually an email address)	Používateľské meno (zvyčajne e-mailová adresa)
+	The user's password	Heslo používateľa
+	Path to file containing credentials for use with a service principal.	Cesta k súboru s prihlasovacími údajmi objektu služby.
+	Skip requesting Microsoft Entra instance metadata	Preskočiť načítanie metadát inštancie Microsoft Entra
+	Use a managed service identity to authenticate (only works in Azure).	Overiť sa spravovanou identitou služby (funguje len v Azure).
+	Object ID of the user-assigned MSI to use, if any.	ID objektu používateľom priradenej MSI, ak sa používa.
+	Azure resource ID of the user-assigned MSI to use, if any.	ID prostriedku Azure používateľom priradenej MSI, ak sa používa.
+	Uses local storage emulator if provided as 'true'.	Použije lokálny emulátor úložiska, ak je zadané „true“.
+	Use Azure CLI tool az for authentication	Na overenie použiť nástroj Azure CLI az
+	Endpoint for the service.	Koncový bod služby.
+	Azure Files Share Name.	Názov zdieľania Azure Files.
+	Upload chunk size.	Veľkosť bloku nahrávania.
+	Max size for streamed files.	Maximálna veľkosť streamovaných súborov.
+	Remote to encrypt/decrypt.	Remote, ktorý sa šifruje a dešifruje.
+	How to encrypt the filenames.	Ako šifrovať názvy súborov.
+	Option to either encrypt directory names or leave them intact.	Či šifrovať názvy adresárov, alebo ich ponechať bez zmeny.
+	Password or pass phrase for encryption.	Heslo alebo heslová fráza pre šifrovanie.
+	Password or pass phrase for salt.	Heslo alebo heslová fráza pre soľ.
+	Deprecated: use --server-side-across-configs instead.	Zastarané: použite namiesto toho --server-side-across-configs.
+	For all files listed show how the names encrypt.	Pri všetkých vypísaných súboroch ukázať, ako sa šifrujú názvy.
+	Option to either encrypt file data or leave it unencrypted.	Či šifrovať dáta súborov, alebo ich ponechať nešifrované.
+	If set this will pass bad blocks through as all 0.	Ak je nastavené, chybné bloky sa prepustia ako samé nuly.
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	Ak je nastavené, crypt ohlási chybu, keď narazí na názov súboru, ktorý nemožno dešifrovať.
+	How to encode the encrypted filename to text string.	Ako zakódovať šifrovaný názov súboru do textu.
+	If this is set it will override the default suffix of ".bin".	Ak je nastavené, nahradí predvolenú príponu „.bin“.
+	Email of your Filen account	E-mail vášho účtu Filen
+	Password of your Filen account	Heslo vášho účtu Filen
+	API Key for your Filen account	Kľúč API vášho účtu Filen
+	Concurrency for chunked uploads.	Súbežnosť deleného nahrávania.
+	Master Keys (internal use only)	Hlavné kľúče (len na interné použitie)
+	Private RSA Key (internal use only)	Súkromný kľúč RSA (len na interné použitie)
+	Public RSA Key (internal use only)	Verejný kľúč RSA (len na interné použitie)
+	Authentication Version (internal use only)	Verzia overenia (len na interné použitie)
+	UUID of Account Root Directory (internal use only)	UUID koreňového adresára účtu (len na interné použitie)
+	API Access token	Prístupový token API
+	ID of the root folder	ID koreňového priečinka
+	Account ID	ID účtu
+	Number of items to list in each call	Počet položiek vypísaných v jednom volaní
+	iCloud service to use.	Služba iCloud, ktorá sa použije.
+	Apple ID.	Apple ID.
+	Trust token for session authentication.	Token dôvery na overenie relácie.
+	Session cookies.	Súbory cookie relácie.
+	Client ID for iCloud API access.	ID klienta na prístup k API iCloud.
+	If set all writes will be discarded and reads will return an error	Ak je nastavené, všetky zápisy sa zahodia a čítanie vráti chybu
+	Select between HTTP or HTTPS protocol.	Vybrať protokol HTTP alebo HTTPS.
+	Domain+path of NetStorage host to connect to.	Doména a cesta hostiteľa NetStorage, ku ktorému sa pripojiť.
+	Set the NetStorage account name	Nastaviť názov účtu NetStorage
+	Set the NetStorage account secret/G2O key for authentication.	Nastaviť tajný kľúč / kľúč G2O účtu NetStorage na overenie.
+	Get QingStor credentials from runtime.	Získať prihlasovacie údaje QingStor za behu.
+	QingStor Access Key ID.	ID prístupového kľúča QingStor.
+	QingStor Secret Access Key (password).	Tajný prístupový kľúč QingStor (heslo).
+	Enter an endpoint URL to connection QingStor API.	Zadajte URL koncového bodu na pripojenie k API QingStor.
+	Zone to connect to.	Zóna, ku ktorej sa pripojiť.
+	Number of connection retries.	Počet opakovaní pripojenia.
+	Cutoff for switching to chunked upload.	Hranica, od ktorej sa nahráva po blokoch.
+	Chunk size to use for uploading.	Veľkosť bloku na nahrávanie.
+	URL of http host to connect to.	URL hostiteľa HTTP, ku ktorému sa pripojiť.
+	Name of the WebDAV site/service/software you are using.	Názov používaného webu, služby alebo softvéru WebDAV.
+	Bearer token instead of user/pass (e.g. a Macaroon).	Token Bearer namiesto používateľa a hesla (napr. Macaroon).
+	Command to run to get a bearer token.	Príkaz, ktorý vráti token Bearer.
+	Minimum time to sleep between API calls.	Minimálna pauza medzi volaniami API.
+	Nextcloud upload chunk size.	Veľkosť bloku nahrávania pre Nextcloud.
+	Exclude ownCloud shares	Vylúčiť zdieľania ownCloud
+	Exclude ownCloud mounted storages	Vylúčiť pripojené úložiská ownCloud
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	Cesta k unixovému socketu, cez ktorý sa pripojiť namiesto priameho spojenia TCP
+	Preserve authentication on redirect.	Zachovať overenie pri presmerovaní.
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	Hranica, od ktorej sa nahráva po blokoch (<= 256 MiB) (zastarané).
+	Cutoff for switching to multipart copy.	Hranica, od ktorej sa kopíruje po častiach.
+	Concurrency for multipart copy.	Súbežnosť viacdielneho kopírovania.
+	Global concurrency limit for multipart copy chunks.	Globálny limit súbežnosti blokov pri viacdielnom kopírovaní.
+	Whether to use the Copy Blob API when copying to the same storage account.	Či pri kopírovaní do rovnakého účtu úložiska použiť API Copy Blob.
+	Size of blob list.	Veľkosť zoznamu blobov.
+	Use the Apache Arrow listing format.	Použiť formát výpisu Apache Arrow.
+	Number of parallel shards to list a directory with.	Počet paralelných častí, ktorými sa vypisuje adresár.
+	Access tier of blob: hot, cool, cold or archive.	Úroveň prístupu blobu: hot, cool, cold alebo archive.
+	Delete archive tier blobs before overwriting.	Pred prepísaním zmazať bloby v archívnej úrovni.
+	Don't store MD5 checksum with object metadata.	Neukladať kontrolný súčet MD5 do metadát objektu.
+	How often internal memory buffer pools will be flushed. (no longer used)	Ako často sa vyprázdňujú interné pamäťové fondy. (už sa nepoužíva)
+	Whether to use mmap buffers in internal memory pool. (no longer used)	Či v internom pamäťovom fonde používať buffery mmap. (už sa nepoužíva)
+	Public access level of a container: blob or container.	Úroveň verejného prístupu kontajnera: blob alebo container.
+	Upload an empty object with a trailing slash when a new directory is created	Pri vytvorení nového adresára nahrať prázdny objekt s koncovou lomkou
+	Set if the storage account has a hierarchical namespace.	Nastavte, ak má účet úložiska hierarchický menný priestor.
+	If set, don't attempt to check the container exists or create it.	Ak je nastavené, nekontrolovať existenciu kontajnera a nevytvárať ho.
+	If set, do not do HEAD before GET when getting objects.	Ak je nastavené, nevykonávať HEAD pred GET pri načítaní objektov.
+	Set to specify how to deal with snapshots on blob deletion.	Nastavte, ako naložiť so snímkami pri mazaní blobu.
+	If set this will decompress gzip encoded objects.	Ak je nastavené, rozbalí objekty kódované gzipom.
+	Concurrency for multipart uploads and copies.	Súbežnosť viacdielneho nahrávania a kopírovania.
+	Your FileLu Rclone key from My Account	Váš kľúč FileLu pre rclone z „My Account“
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	Hranica, od ktorej sa nahráva po blokoch. Väčšie súbory sa nahrajú po blokoch veľkosti chunk_size.
+	Chunk size to use for uploading. Used for multipart uploads.	Veľkosť bloku na nahrávanie. Používa sa pri viacdielnom nahrávaní.
+	Token from https://www.linkbox.to/admin/account	Token z https://www.linkbox.to/admin/account
+	Email for login	E-mail na prihlásenie
+	Password for login	Heslo na prihlásenie
+	Web API login token - set automatically.	Prihlasovací token webového API – nastaví sa automaticky.
+	Username.	Používateľské meno.
+	Files will be uploaded in chunks this size.	Súbory sa budú nahrávať po blokoch tejto veľkosti.
+	Files and folders will be uploaded with this access permission (default private)	Súbory a priečinky sa nahrajú s týmto oprávnením (predvolene súkromné)
+	API key for accessing Quatrix account	Kľúč API na prístup k účtu Quatrix
+	Host name of Quatrix account	Názov hostiteľa účtu Quatrix
+	Wanted upload time for one chunk	Požadovaný čas nahrania jedného bloku
+	The minimal size for one chunk	Minimálna veľkosť jedného bloku
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	Maximálna súhrnná veľkosť všetkých blokov. Nemala by byť menšia než 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	Mazať súbory trvalo namiesto presunu do koša
+	Skip project folders in operations	Pri operáciách preskočiť priečinky projektov
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	ID vášho disku, nájdete ho v nastaveniach disku. Pre každý disk treba samostatnú konfiguráciu rclone.
+	An API key for your account.	Kľúč API pre váš účet.
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	Súbežnosť viacdielneho nahrávania a kopírovania: počet blokov toho istého súboru prenášaných naraz.
+	Maximum amount of parts in a multipart upload.	Maximálny počet častí viacdielneho nahrávania.
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	Token JWT pre operácie Shade FS. Nenastavujte – rclone ho nastaví automaticky
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	Čas skončenia platnosti tokenu JWT. Nenastavujte – rclone ho nastaví automaticky
+	Account ID or Application Key ID.	ID účtu alebo ID aplikačného kľúča.
+	Application Key.	Aplikačný kľúč.
+	A flag string for X-Bz-Test-Mode header for debugging.	Reťazec príznakov pre hlavičku X-Bz-Test-Mode na ladenie.
+	Show file versions as they were at the specified time.	Zobraziť verzie súborov tak, ako boli v zadanom čase.
+	Permanently delete files on remote removal, otherwise hide files.	Pri odstránení z remote súbory trvalo zmazať, inak ich skryť.
+	Disable checksums for large (> upload cutoff) files.	Vypnúť kontrolné súčty pri veľkých súboroch (> hranica nahrávania).
+	Custom endpoint for downloads.	Vlastný koncový bod na sťahovanie.
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	Čas do skončenia platnosti autorizačného tokenu verejného odkazu, v s alebo s príponou ms|s|m|h|d.
+	Set the number of days deleted files should be kept when creating a bucket.	Nastaviť počet dní, počas ktorých sa pri vytvorení bucketu uchovávajú zmazané súbory.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	Pri SSE-C algoritmus šifrovania na strane servera, ktorým sa objekt ukladá v B2.
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	Pre SSE-C môžete zadať tajný šifrovací kľúč ako reťazec kompatibilný s UTF-8 na šifrovanie a dešifrovanie dát
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	Pre SSE-C môžete zadať tajný šifrovací kľúč vo formáte Base64 na šifrovanie a dešifrovanie dát
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	Pri SSE-C môžete zadať kontrolný súčet MD5 tajného kľúča (voliteľné).
+	Remote to cache.	Remote, ktorý sa ukladá do vyrovnávacej pamäte.
+	The URL of the Plex server.	URL servera Plex.
+	The username of the Plex user.	Používateľské meno používateľa Plex.
+	The password of the Plex user.	Heslo používateľa Plex.
+	The plex token for authentication - auto set normally.	Token Plex na overenie – zvyčajne sa nastaví automaticky.
+	Skip all certificate verification when connecting to the Plex server.	Pri pripojení k serveru Plex preskočiť všetko overovanie certifikátov.
+	The size of a chunk (partial file data).	Veľkosť bloku (časti dát súboru).
+	How long to cache file structure information (directory listings, file size, times, etc.). 	Ako dlho uchovávať informácie o štruktúre súborov (výpisy adresárov, veľkosti, časy atď.).
+	The total size that the chunks can take up on the local disk.	Celková veľkosť, ktorú smú bloky zaberať na lokálnom disku.
+	Directory to store file structure metadata DB.	Adresár pre databázu metadát štruktúry súborov.
+	Directory to cache chunk files.	Adresár pre bloky vo vyrovnávacej pamäti.
+	Clear all the cached data for this remote on start.	Pri spustení vymazať všetky dáta tohto remote vo vyrovnávacej pamäti.
+	How often should the cache perform cleanups of the chunk storage.	Ako často má vyrovnávacia pamäť čistiť úložisko blokov.
+	How many times to retry a read from a cache storage.	Koľkokrát opakovať čítanie z vyrovnávacej pamäte.
+	How many workers should run in parallel to download chunks.	Koľko pracovných procesov má paralelne sťahovať bloky.
+	Disable the in-memory cache for storing chunks during streaming.	Vypnúť pamäťovú vyrovnávaciu pamäť blokov pri streamovaní.
+	Limits the number of requests per second to the source FS (-1 to disable).	Obmedzuje počet požiadaviek za sekundu na zdrojový súborový systém (-1 vypne).
+	Cache file data on writes through the FS.	Ukladať dáta súborov do vyrovnávacej pamäte pri zápise cez súborový systém.
+	Directory to keep temporary files until they are uploaded.	Adresár pre dočasné súbory, kým sa nenahrajú.
+	How long should files be stored in local cache before being uploaded.	Ako dlho majú súbory zostať v lokálnej vyrovnávacej pamäti, kým sa nahrajú.
+	How long to wait for the DB to be available - 0 is unlimited.	Ako dlho čakať na dostupnosť databázy – 0 znamená neobmedzene.
+	Remote to chunk/unchunk.	Remote, ktorého súbory sa delia a spájajú.
+	Files larger than chunk size will be split in chunks.	Súbory väčšie než veľkosť bloku sa rozdelia na bloky.
+	String format of chunk file names.	Formát názvov súborov blokov.
+	Minimum valid chunk number. Usually 0 or 1.	Najmenšie platné číslo bloku, zvyčajne 0 alebo 1.
+	Format of the metadata object or "none".	Formát objektu metadát alebo „none“.
+	Choose how chunker handles hash sums.	Vyberte, ako chunker naloží s hashovými súčtami.
+	Choose how chunker should handle files with missing or invalid chunks.	Vyberte, ako chunker naloží so súbormi s chýbajúcimi alebo neplatnými blokmi.
+	Choose how chunker should handle temporary files during transactions.	Vyberte, ako chunker naloží s dočasnými súbormi počas transakcií.
+	Upstreams for combining	Upstreamy na spojenie
+	Remote to cache checksums for (e.g. myRemote:path).	Remote, pre ktorý sa kontrolné súčty ukladajú do vyrovnávacej pamäte (napr. myRemote:path).
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	Ako dlho najviac uchovávať kontrolné súčty (0 = bez vyrovnávacej pamäte, off = navždy).
+	Auto-update checksum for files smaller than this size (disabled by default).	Automaticky aktualizovať kontrolný súčet súborov menších než táto veľkosť (predvolene vypnuté).
+	Choose your Auth Provider	Vyberte poskytovateľa overenia
+	Object storage namespace	Menný priestor objektového úložiska
+	Specify compartment OCID, if you need to list buckets.	Zadajte OCID compartmentu, ak potrebujete vypisovať buckety.
+	Object storage Region	Oblasť objektového úložiska
+	Endpoint for Object storage API.	Koncový bod API objektového úložiska.
+	Path to OCI config file	Cesta ku konfiguračnému súboru OCI
+	Profile name inside the oci config file	Názov profilu v konfiguračnom súbore OCI
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	Trieda úložiska pre nové objekty. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	Maximálny počet častí viacdielneho nahrávania.
+	Timeout for copy.	Časový limit kopírovania.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	Pri true pri chybe neprerušiť nahrávanie a ponechať úspešne nahrané časti na ručnú obnovu.
+	If true attempt to resume previously started multipart upload for the object.	Pri true sa pokúsiť nadviazať skôr začaté viacdielne nahrávanie objektu.
+	If set, don't attempt to check the bucket exists or create it.	Ak je nastavené, nekontrolovať existenciu bucketu a nevytvárať ho.
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	Pre SSE-C súbor s reťazcom Base64 priradeného šifrovacieho kľúča AES-256
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	Pre SSE-C voliteľná hlavička s 256-bitovým šifrovacím kľúčom v Base64, ktorým sa
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	Pri SSE-C voliteľná hlavička s hashom SHA256 šifrovacieho kľúča v Base64
+	if using your own master key in vault, this header specifies the	ak používate vlastný hlavný kľúč v trezore, táto hlavička určuje
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	Pri SSE-C voliteľná hlavička, ktorá určuje „AES256“ ako šifrovací algoritmus.
+	Choose your S3 provider.	Vyberte poskytovateľa S3.
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	Získať prihlasovacie údaje AWS za behu (premenné prostredia, inak metadáta EC2/ECS).
+	AWS Access Key ID.	ID prístupového kľúča AWS.
+	AWS Secret Access Key (password).	Tajný prístupový kľúč AWS (heslo).
+	Region to connect to.	Oblasť, ku ktorej sa pripojiť.
+	Endpoint for S3 API.	Koncový bod API S3.
+	Location constraint - must be set to match the Region.	Obmedzenie umiestnenia – musí zodpovedať oblasti.
+	Canned ACL used when creating buckets and storing or copying objects.	Preddefinované ACL pri vytváraní bucketov a ukladaní či kopírovaní objektov.
+	Canned ACL used when creating buckets.	Preddefinované ACL pri vytváraní bucketov.
+	Enables requester pays option when interacting with S3 bucket.	Zapne možnosť „platí žiadateľ“ pri práci s bucketom S3.
+	The server-side encryption algorithm used when storing this object in S3.	Algoritmus šifrovania na strane servera, ktorým sa objekt ukladá v S3.
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	Pri SSE-C algoritmus šifrovania na strane servera, ktorým sa objekt ukladá v S3.
+	If using KMS ID you must provide the ARN of Key.	Ak používate ID KMS, musíte zadať ARN kľúča.
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	Pre SSE-C môžete zadať tajný kľúč, ktorým sa dáta šifrujú a dešifrujú.
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	Pri SSE-C musíte zadať tajný šifrovací kľúč vo formáte Base64 na šifrovanie a dešifrovanie dát.
+	The storage class to use when storing new objects in S3.	Trieda úložiska pre nové objekty v S3.
+	Path to the shared credentials file.	Cesta k súboru zdieľaných prihlasovacích údajov.
+	Profile to use in the shared credentials file.	Profil v súbore zdieľaných prihlasovacích údajov.
+	An AWS session token.	Token relácie AWS.
+	ARN of the IAM role to assume.	ARN roly IAM, ktorá sa prevezme.
+	Session name for assumed role.	Názov relácie prevzatej roly.
+	Session duration for assumed role.	Trvanie relácie prevzatej roly.
+	External ID for assumed role.	Externé ID prevzatej roly.
+	If true use path style access if false use virtual hosted style.	Pri true prístup v štýle cesty, pri false v štýle virtuálnych hostiteľov.
+	If true use v2 authentication.	Pri true použiť overenie V2.
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	Pri true použiť koncový bod dual-stack AWS S3 (podpora IPv6).
+	If true use the AWS S3 accelerated endpoint.	Pri true použiť zrýchlený koncový bod AWS S3.
+	If true, enables arn region support for the service.	Pri true zapne pre službu podporu oblasti z ARN.
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	Pri true pri chybe neprerušiť nahrávanie a ponechať úspešne nahrané časti v S3 na ručnú obnovu.
+	Size of listing chunk (response list for each ListObject S3 request).	Veľkosť bloku výpisu (zoznam v odpovedi na každú požiadavku ListObject S3).
+	Version of ListObjects to use: 1,2 or 0 for auto.	Verzia ListObjects: 1, 2 alebo 0 pre automaticky.
+	Whether to url encode listings: true/false/unset	Či kódovať výpisy pre URL: true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	Ak je nastavené, nekontrolovať integritu nahraných objektov pomocou HEAD.
+	Disable usage of http2 for S3 backends.	Nepoužívať HTTP/2 pre backendy S3.
+	Whether to use ETag in multipart uploads for verification	Či pri viacdielnom nahrávaní overovať pomocou ETag
+	Whether to use an unsigned payload in PutObject	Či v PutObject použiť nepodpísaný obsah
+	Whether to use a presigned request or PutObject for single part uploads	Či pri jednodielnom nahrávaní použiť vopred podpísanú požiadavku, alebo PutObject
+	If true use AWS S3 data integrity protections.	Pri true použiť ochranu integrity dát AWS S3.
+	Show deleted file markers when using versions.	Pri práci s verziami zobraziť značky zmazaných súborov.
+	Set this if the backend might gzip objects.	Nastavte, ak backend môže objekty komprimovať gzipom.
+	Whether to send `Accept-Encoding: gzip` header.	Či posielať hlavičku `Accept-Encoding: gzip`.
+	Suppress setting and reading of system metadata	Potlačiť nastavovanie a čítanie systémových metadát
+	Endpoint for STS (deprecated).	Koncový bod STS (zastarané).
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	Nastavte, ak má rclone pri vytváraní bucketu hlásiť chyby BucketAlreadyExists.
+	Set if rclone should use multipart uploads.	Nastavte, ak má rclone používať viacdielne nahrávanie.
+	Set if the backend returns object versions oldest first.	Nastavte, ak backend vracia verzie objektov od najstaršej.
+	Set if rclone should add x-id URL parameters.	Nastavte, ak má rclone pridávať parameter URL x-id.
+	Set if rclone should include Accept-Encoding as part of the signature.	Nastavte, ak má rclone zahrnúť Accept-Encoding do podpisu.
+	Set to use AWS Directory Buckets	Nastavte na použitie AWS Directory Buckets
+	Set to debug the SDK	Nastavte na ladenie SDK
+	IBM API Key to be used to obtain IAM token	Kľúč API IBM na získanie tokenu IAM
+	IBM service instance id	ID inštancie služby IBM
+	IBM IAM Endpoint to use for authentication.	Koncový bod IBM IAM na overenie.
+	Object Lock mode to apply when uploading or copying objects.	Režim Object Lock pri nahrávaní alebo kopírovaní objektov.
+	Object Lock retention until date to apply when uploading or copying objects.	Dátum uchovania Object Lock pri nahrávaní alebo kopírovaní objektov.
+	Object Lock legal hold status to apply when uploading or copying objects.	Stav právneho zadržania Object Lock pri nahrávaní alebo kopírovaní objektov.
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	Povoliť mazanie či úpravu objektov uzamknutých v režime GOVERNANCE.
+	Enable Object Lock when creating new buckets.	Zapnúť Object Lock pri vytváraní nových bucketov.
+	Set Object Lock via separate API calls after upload.	Nastaviť Object Lock po nahraní samostatnými volaniami API.
+	Whether the provider supports S3 Object Lock.	Či poskytovateľ podporuje S3 Object Lock.
+	Sugarsync App ID.	ID aplikácie SugarSync.
+	Sugarsync Access Key ID.	ID prístupového kľúča SugarSync.
+	Sugarsync Private Access Key.	Súkromný prístupový kľúč SugarSync.
+	Permanently delete files if true	Pri true mazať súbory trvalo
+	Sugarsync refresh token.	Obnovovací token SugarSync.
+	Sugarsync authorization.	Autorizácia SugarSync.
+	Sugarsync authorization expiry.	Platnosť autorizácie SugarSync.
+	Sugarsync user.	Používateľ SugarSync.
+	Sugarsync root id.	ID koreňa SugarSync.
+	Sugarsync deleted folder id.	ID priečinka zmazaných SugarSync.
+	Get swift credentials from environment variables in standard OpenStack form.	Získať prihlasovacie údaje Swift z premenných prostredia v bežnom tvare OpenStack.
+	User name to log in (OS_USERNAME).	Používateľské meno na prihlásenie (OS_USERNAME).
+	API key or password (OS_PASSWORD).	Kľúč API alebo heslo (OS_PASSWORD).
+	Authentication URL for server (OS_AUTH_URL).	URL overenia servera (OS_AUTH_URL).
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	ID používateľa na prihlásenie – voliteľné – väčšina systémov Swift používa meno a toto nechá prázdne (overenie v3) (OS_USER_ID).
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	Doména používateľa – voliteľné (overenie v3) (OS_USER_DOMAIN_NAME)
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	Názov tenanta – voliteľné pri overení v1, inak je nutné toto alebo tenant_id (OS_TENANT_NAME alebo OS_PROJECT_NAME).
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	ID tenanta – voliteľné pri overení v1, inak je nutné toto alebo tenant (OS_TENANT_ID).
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	Doména tenanta – voliteľné (overenie v3) (OS_PROJECT_DOMAIN_NAME).
+	Region name - optional (OS_REGION_NAME).	Názov oblasti – voliteľné (OS_REGION_NAME).
+	Storage URL - optional (OS_STORAGE_URL).	URL úložiska – voliteľné (OS_STORAGE_URL).
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	Overovací token z iného prihlásenia – voliteľné (OS_AUTH_TOKEN).
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	ID prihlasovacích údajov aplikácie (OS_APPLICATION_CREDENTIAL_ID).
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	Názov prihlasovacích údajov aplikácie (OS_APPLICATION_CREDENTIAL_NAME).
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	Tajný kľúč prihlasovacích údajov aplikácie (OS_APPLICATION_CREDENTIAL_SECRET).
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion – voliteľné – nastavte na 1, 2 alebo 3, ak URL overenia neobsahuje verziu (ST_AUTH_VERSION).
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	Typ koncového bodu z katalógu služieb (OS_ENDPOINT_TYPE).
+	If true avoid calling abort upload on a failure.	Pri true pri chybe neprerušiť nahrávanie.
+	The storage policy to use when creating a new container.	Politika úložiska pri vytváraní nového kontajnera.
+	When paginating, always fetch unless we received an empty page.	Pri stránkovaní načítať vždy, kým nepríde prázdna stránka.
+	When paginating, fetch if the current page is within this percentage of the limit.	Pri stránkovaní načítať, ak je aktuálna stránka v tomto percente limitu.
+	Above this size files will be chunked.	Súbory nad touto veľkosťou sa rozdelia.
+	Don't chunk files during streaming upload.	Nedeliť súbory pri streamovanom nahrávaní.
+	Disable support for static and dynamic large objects	Vypnúť podporu statických a dynamických veľkých objektov
+	Choose destination for large object segments	Vyberte cieľ pre segmenty veľkých objektov
+	List of space separated upstreams.	Medzerami oddelený zoznam upstreamov.
+	Policy to choose upstream on ACTION category.	Politika výberu upstreamu pre kategóriu ACTION.
+	Policy to choose upstream on CREATE category.	Politika výberu upstreamu pre kategóriu CREATE.
+	Policy to choose upstream on SEARCH category.	Politika výberu upstreamu pre kategóriu SEARCH.
+	Cache time of usage and free space (in seconds).	Doba vyrovnávacej pamäte využitého a voľného miesta (v sekundách).
+	Minimum viable free space for lfs/eplfs policies.	Minimum voľného miesta pre politiky lfs/eplfs.
+	Remote to compress.	Remote, ktorý sa komprimuje.
+	Compression mode.	Režim kompresie.
+	GZIP (levels -2 to 9):	GZIP (úrovne -2 až 9):
+	Some remotes don't allow the upload of files with unknown size.	Niektoré remote neumožňujú nahrať súbory neznámej veľkosti.
+	OAuth Client Id.	ID klienta OAuth.
+	OAuth Client Secret.	Tajný kľúč klienta OAuth.
+	OAuth Access Token as a JSON blob.	Prístupový token OAuth ako blok JSON.
+	Auth server URL.	URL overovacieho servera.
+	Token server url.	URL servera tokenov.
+	Use client credentials OAuth flow.	Použiť tok OAuth s prihlasovacími údajmi klienta.
+	Upload chunk size (< 150Mi).	Veľkosť bloku nahrávania (< 150Mi).
+	Impersonate this user when using a business account.	Pri firemnom účte vystupovať ako tento používateľ.
+	Team admin ID to use when performing actions as a team administrator.	ID správcu tímu pre akcie vykonávané ako správca tímu.
+	Instructs rclone to work on individual shared files.	Hovorí rclone, aby pracoval s jednotlivými zdieľanými súbormi.
+	Instructs rclone to work on shared folders.	Hovorí rclone, aby pracoval so zdieľanými priečinkami.
+	Instructs rclone to skip all shared folders.	Hovorí rclone, aby preskočil všetky zdieľané priečinky.
+	Instructs rclone to skip shared folders not owned by the current user.	Hovorí rclone, aby preskočil zdieľané priečinky, ktoré nevlastní aktuálny používateľ.
+	Specify a different Dropbox namespace ID to use as the root for all paths.	Zadajte iné ID menného priestoru Dropbox ako koreň všetkých ciest.
+	Comma separated list of preferred formats for exporting files	Čiarkami oddelený zoznam preferovaných formátov na export súborov
+	Skip exportable files in all listings.	Preskočiť exportovateľné súbory vo všetkých výpisoch.
+	Show all exportable files in listings.	Zobraziť vo výpisoch všetky exportovateľné súbory.
+	Upload file batching sync|async|off.	Dávkové nahrávanie: sync|async|off.
+	Max number of files in upload batch.	Maximálny počet súborov v dávke nahrávania.
+	Max time to allow an idle upload batch before uploading.	Maximálny čas nečinnosti dávky nahrávania pred nahraním.
+	Max time to wait for a batch to finish committing. (no longer used)	Maximálny čas čakania na dokončenie potvrdenia dávky. (už sa nepoužíva)
+	Set to make the Google Photos backend read only.	Nastavte, aby bol backend Fotiek Google len na čítanie.
+	Set to read the size of media items.	Nastavte na načítanie veľkosti mediálnych položiek.
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	Stiahnuť len fotky nahrané po zadanom roku.
+	Also view and download archived media.	Zobraziť a sťahovať aj archivované médiá.
+	Use the gphotosdl proxy for downloading the full resolution images	Na stiahnutie obrázkov v plnom rozlíšení použiť proxy gphotosdl
+	Access permissions that rclone should use when requesting access from HiDrive.	Prístupové oprávnenia, ktoré rclone použije pri žiadosti o prístup v HiDrive.
+	User-level that rclone should use when requesting access from HiDrive.	Používateľská úroveň, ktorú rclone použije pri žiadosti o prístup v HiDrive.
+	The root/parent folder for all paths.	Koreňový či nadradený priečinok pre všetky cesty.
+	Do not fetch number of objects in directories unless it is absolutely necessary.	Nezisťovať počet objektov v adresároch, pokiaľ to nie je nevyhnutné.
+	Chunksize for chunked uploads.	Veľkosť bloku pre delené nahrávanie.
+	Cutoff/Threshold for chunked uploads.	Hranica pre delené nahrávanie.
+	Size of listing chunk 1-1000.	Veľkosť bloku výpisu 1-1000.
+	Cutoff for switching to resumable upload.	Hranica, od ktorej sa nahráva s možnosťou nadviazania.
+	Email of your Internxt account.	E-mail vášho účtu Internxt.
+	Mnemonic (internal use only)	Mnemotechnická fráza (len na interné použitie)
+	Skip hash validation when downloading files.	Pri sťahovaní preskočiť kontrolu hashu.
+	Cutoff for switching to multipart upload.	Hranica, od ktorej sa nahráva po častiach.
+	Chunk size for multipart uploads.	Veľkosť bloku pre viacdielne nahrávanie.
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	Väčšie súbory sa na výpočet MD5 v prípade potreby uložia do vyrovnávacej pamäte na disk.
+	Only show files that are in the trash.	Zobraziť len súbory v koši.
+	Files bigger than this can be resumed if the upload fail's.	Nahrávanie väčších súborov možno po chybe nadviazať.
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	Vyhnúť sa verziovaniu na serveri: súbory mazať a vytvárať znova namiesto prepisovania.
+	The folder to use as root.	Priečinok, ktorý sa použije ako koreň.
+	ID of the kDrive to use.	ID kDrive, ktorý sa použije.
+	Files above this size are uploaded in chunks of this size.	Súbory nad touto veľkosťou sa nahrávajú po blokoch tejto veľkosti.
+	The API endpoint to use.	Koncový bod API, ktorý sa použije.
+	User name (usually email).	Používateľské meno (zvyčajne e-mail).
+	Skip full upload if there is another file with same data hash.	Preskočiť celé nahranie, ak existuje iný súbor s rovnakým hashom dát.
+	Comma separated list of file name patterns eligible for speedup (put by hash).	Čiarkami oddelený zoznam vzorov názvov súborov vhodných na zrýchlenie (uloženie podľa hashu).
+	This option allows you to disable speedup (put by hash) for large files.	Táto voľba umožňuje vypnúť zrýchlenie (uloženie podľa hashu) pre veľké súbory.
+	Files larger than the size given below will always be hashed on disk.	Súbory väčšie než nižšie uvedená veľkosť sa vždy hashujú na disku.
+	What should copy do if file checksum is mismatched or invalid.	Čo má kopírovanie urobiť, keď kontrolný súčet nesúhlasí alebo je neplatný.
+	HTTP user agent used internally by client.	HTTP User-Agent používaný interne klientom.
+	Comma separated list of internal maintenance flags.	Čiarkami oddelený zoznam interných príznakov údržby.
+	Choose national cloud region for OneDrive.	Vyberte národnú oblasť cloudu pre OneDrive.
+	The tenant URL for non-admin OneDrive access.	URL tenanta pre prístup k OneDrive bez práv správcu.
+	The SharePoint API version to use with tenant_url.	Verzia API SharePointu používaná s tenant_url.
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	Veľkosť bloku nahrávania – musí byť násobkom 320k (327 680 bajtov).
+	The ID of the drive to use.	ID disku, ktorý sa použije.
+	The type of the drive (personal | business | documentLibrary).	Typ disku (personal | business | documentLibrary).
+	Set scopes to be requested by rclone.	Nastaviť rozsahy, o ktoré rclone požiada.
+	Disable the request for Sites.Read.All permission.	Vypnúť žiadosť o oprávnenie Sites.Read.All.
+	Set to make OneNote files show up in directory listings.	Nastavte, aby sa vo výpisoch adresárov zobrazovali súbory OneNote.
+	Size of listing chunk.	Veľkosť bloku výpisu.
+	Remove all versions on modifying operations.	Pri meniacich operáciách odstrániť všetky verzie.
+	Permanently delete files on removal.	Pri odstránení súbory trvalo zmazať.
+	Set the scope of the links created by the link command.	Nastaviť rozsah odkazov vytváraných príkazom link.
+	Set the type of the links created by the link command.	Nastaviť typ odkazov vytváraných príkazom link.
+	Set the password for links created by the link command.	Nastaviť heslo odkazov vytváraných príkazom link.
+	Specify the hash in use for the backend.	Určiť hash, ktorý backend používa.
+	Allows download of files the server thinks has a virus.	Umožní stiahnuť súbory, ktoré server považuje za zavírené.
+	If set rclone will use delta listing to implement recursive listings.	Ak je nastavené, rclone použije pre rekurzívne výpisy delta výpis.
+	Control whether permissions should be read or written in metadata.	Určuje, či sa oprávnenia čítajú alebo zapisujú v metadátach.
+	Fill in for rclone to use a non root folder as its starting point.	Vyplňte, ak má rclone začínať v inom než koreňovom priečinku.
+	Hostname to connect to.	Názov hostiteľa, ku ktorému sa pripojiť.
+	Your pcloud username.	Vaše používateľské meno pCloud.
+	Your pcloud password.	Vaše heslo pCloud.
+	Pikpak username.	Používateľské meno PikPak.
+	Pikpak password.	Heslo PikPak.
+	Device ID used for authorization.	ID zariadenia používané na autorizáciu.
+	HTTP user agent for pikpak.	HTTP User-Agent pre PikPak.
+	Send files to the trash instead of deleting permanently.	Presúvať súbory do koša namiesto trvalého zmazania.
+	Use original file links instead of media links.	Používať odkazy na pôvodné súbory namiesto mediálnych odkazov.
+	Files bigger than this will be cached on disk to calculate hash if required.	Väčšie súbory sa na výpočet hashu v prípade potreby uložia do vyrovnávacej pamäte na disk.
+	API Key.	Kľúč API.
+	Endpoint for API calls.	Koncový bod pre volania API.
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	Nastaviť User-Agent ako oficiálna verzia klienta Yandex Disk. Môže zlepšiť výkon nahrávania.
+	Wait this long after an upload before setting the modification time.	Po nahraní počkať takto dlho, než sa nastaví čas zmeny.
+	Use the application folder as the root.	Použiť priečinok aplikácie ako koreň.
+	Zoho region to connect to.	Oblasť Zoho, ku ktorej sa pripojiť.
+	Cutoff for switching to large file upload api (>= 10 MiB).	Hranica pre prechod na API nahrávania veľkých súborov (>= 10 MiB).
+	Max number of API transactions per second.	Maximálny počet transakcií API za sekundu.
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	Počet volaní API povolených za sebou bez pauzy, pre --zoho-tpslimit.
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	Maximum výpisov TOHO ISTÉHO priečinka za --zoho-list-folder-window.
+	The window for --zoho-list-folder-limit.	Časové okno pre --zoho-list-folder-limit.
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	Výpisy toho istého priečinka povolené za sebou, kým ich --zoho-list-folder-limit nezačne brzdiť.
+	Box App config.json location	Umiestnenie config.json aplikácie Box
+	Box App config.json contents.	Obsah config.json aplikácie Box.
+	Box App Primary Access Token	Primárny prístupový token aplikácie Box
+	Cutoff for switching to multipart upload (>= 50 MiB).	Hranica, od ktorej sa nahráva po častiach (>= 50 MiB).
+	Max number of times to try committing a multipart file.	Maximálny počet pokusov o potvrdenie viacdielneho súboru.
+	Only show items owned by the login (email address) passed in.	Zobraziť len položky vlastnené zadaným prihlásením (e-mailovou adresou).
+	Impersonate this user ID when using a service account.	Pri servisnom účte vystupovať ako toto ID používateľa.
+	Remote to wrap to read archives from.	Remote, z ktorého sa čítajú archívy.
+	Google Application Client Id	ID klienta aplikácie Google
+	Google Application Client Secret	Tajný kľúč klienta aplikácie Google
+	Comma separated list of scopes that rclone should use when requesting access from drive.	Čiarkami oddelený zoznam rozsahov, ktoré rclone použije pri žiadosti o prístup k Disku.
+	Service Account Credentials JSON file path.	Cesta k súboru JSON s prihlasovacími údajmi servisného účtu.
+	Service Account Credentials JSON blob.	Prihlasovacie údaje servisného účtu ako blok JSON.
+	ID of the Shared Drive (Team Drive).	ID zdieľaného disku (Team Drive).
+	Only consider files owned by the authenticated user.	Brať do úvahy len súbory vlastnené prihláseným používateľom.
+	Server side copy contents of shortcuts instead of the shortcut.	Na strane servera kopírovať obsah skratiek namiesto skratky.
+	Skip google documents in all listings.	Preskočiť dokumenty Google vo všetkých výpisoch.
+	Show all Google Docs including non-exportable ones in listings.	Zobraziť vo výpisoch všetky dokumenty Google vrátane neexportovateľných.
+	Skip checksums on Google photos and videos only.	Preskočiť kontrolné súčty len pri fotkách a videách Google.
+	Only show files that are shared with me.	Zobraziť len súbory zdieľané so mnou.
+	Only show files that are starred.	Zobraziť len súbory s hviezdičkou.
+	Deprecated: See export_formats.	Zastarané: pozri export_formats.
+	Comma separated list of preferred formats for downloading Google docs.	Čiarkami oddelený zoznam preferovaných formátov na sťahovanie dokumentov Google.
+	Comma separated list of preferred formats for uploading Google docs.	Čiarkami oddelený zoznam preferovaných formátov na nahrávanie dokumentov Google.
+	Allow the filetype to change when uploading Google docs.	Povoliť zmenu typu súboru pri nahrávaní dokumentov Google.
+	Use file created date instead of modified date.	Použiť dátum vytvorenia súboru namiesto dátumu zmeny.
+	Use date file was shared instead of modified date.	Použiť dátum zdieľania súboru namiesto dátumu zmeny.
+	Size of listing chunk 100-1000, 0 to disable.	Veľkosť bloku výpisu 100-1000, 0 vypne.
+	Impersonate this user when using a service account.	Pri servisnom účte vystupovať ako tento používateľ.
+	Deprecated: No longer needed.	Zastarané: už nie je potrebné.
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	Nastavte na stiahnutie súborov, ktoré vracajú cannotDownloadAbusiveFile.
+	Keep new head revision of each file forever.	Uchovať novú hlavnú revíziu každého súboru navždy.
+	Show sizes as storage quota usage, not actual size.	Zobrazovať veľkosti ako využitie kvóty, nie skutočnú veľkosť.
+	If Object's are greater, use drive v2 API to download.	Väčšie objekty sťahovať cez API Disku v2.
+	Number of API calls to allow without sleeping.	Počet volaní API povolených bez pauzy.
+	Disable drive using http2.	Vypnúť HTTP/2 pre Disk.
+	Make upload limit errors be fatal.	Chyby limitu nahrávania považovať za fatálne.
+	Make download limit errors be fatal.	Chyby limitu sťahovania považovať za fatálne.
+	If set skip shortcut files.	Ak je nastavené, preskočiť súbory skratiek.
+	If set skip dangling shortcut files.	Ak je nastavené, preskočiť osirelé súbory skratiek.
+	Resource key for accessing a link-shared file.	Kľúč prostriedku na prístup k súboru zdieľanému odkazom.
+	Work around a bug in Google Drive listing.	Obísť chybu vo výpisoch Disku Google.
+	Control whether owner should be read or written in metadata.	Určuje, či sa vlastník číta alebo zapisuje v metadátach.
+	Control whether labels should be read or written in metadata.	Určuje, či sa štítky čítajú alebo zapisujú v metadátach.
+	Whether the request should enforce expansive access rules.	Či má požiadavka vynútiť rozšírené pravidlá prístupu.
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	Získať prihlasovacie údaje IAM za behu (premenné prostredia, inak metadáta inštancie).
+	Project number.	Číslo projektu.
+	User project.	Používateľský projekt.
+	Short-lived access token.	Krátkodobý prístupový token.
+	Access public buckets and objects without credentials.	Pristupovať k verejným bucketom a objektom bez prihlasovacích údajov.
+	Access Control List for new objects.	Zoznam riadenia prístupu pre nové objekty.
+	Access Control List for new buckets.	Zoznam riadenia prístupu pre nové buckety.
+	Access checks should use bucket-level IAM policies.	Kontroly prístupu majú používať politiky IAM na úrovni bucketu.
+	Location for the newly created buckets.	Umiestnenie novo vytváraných bucketov.
+	The storage class to use when storing objects in Google Cloud Storage.	Trieda úložiska pre objekty v Google Cloud Storage.
+	Custom endpoint for the storage API. Leave blank to use the provider default.	Vlastný koncový bod API úložiska. Nechajte prázdne pre predvolenú hodnotu poskytovateľa.
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	Získať prihlasovacie údaje GCP IAM za behu (premenné prostredia, inak metadáta inštancie).

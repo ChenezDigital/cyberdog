@@ -1,0 +1,22 @@
+[package]
+name = "cyberdog-rclone"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Runs `rclone rcd` in the background and talks to it over the rclone remote-control (RC) HTTP API"
+
+[lints]
+workspace = true
+
+[dependencies]
+log = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+ureq = { workspace = true }
+sha2 = { workspace = true }
+argon2 = { workspace = true }
+pbkdf2 = { workspace = true }
+hmac = { workspace = true }
+zip = { workspace = true }

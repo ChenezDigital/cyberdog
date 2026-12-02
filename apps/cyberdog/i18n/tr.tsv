@@ -1,0 +1,516 @@
+# Cyberdog's Türkçe catalog (gui-i18n format: context, English, translation). Written by a tool; review by a native speaker welcome.
+@id	language.name	Türkçe
+@msg	File	Dosya
+@msg	Edit	Düzen
+@msg	View	Görünüm
+@msg	Go	Git
+@msg	Transfer	Aktarım
+@msg	Help	Yardım
+@msg	Window	Pencere
+@msg	Appearance	Görünüm
+@msg	New Connection…	Yeni bağlantı…
+@msg	Change Password…	Parolayı değiştir…
+@msg	Delete Connection…	Bağlantıyı sil…
+@msg	Close Tab	Sekmeyi kapat
+@msg	Copy to Other Pane	Diğer panele kopyala
+@msg	Move to Other Pane	Diğer panele taşı
+@msg	Rename…	Yeniden adlandır…
+@msg	New Folder…	Yeni klasör…
+@msg	Delete…	Sil…
+@msg	Select All	Tümünü seç
+@msg	Preferences…	Tercihler…
+@msg	Refresh	Yenile
+@msg	Show Hidden Files	Gizli dosyaları göster
+@msg	Show Transfers	Aktarımları göster
+@msg	Parent Folder	Üst klasör
+@msg	Home Folder	Ev klasörü
+@msg	Switch Pane	Panel değiştir
+@msg	Swap Panes	Panelleri değiştir
+@msg	Same Folder in Other Pane	Diğer panelde aynı klasör
+@msg	Stop All Transfers	Tüm aktarımları durdur
+@msg	Clear Finished	Bitenleri temizle
+@msg	Toolbar	Araç çubuğu
+@msg	Status Bar	Durum çubuğu
+@msg	Match System	Sisteme uy
+@msg	Light	Açık
+@msg	Dark	Koyu
+@msg	About	Hakkında
+@msg	About {app}	{app} hakkında
+@msg	Quit {app}	{app} uygulamasından çık
+@msg	Quit	Çık
+@msg	Exit	Çık
+@msg	Hide {app}	{app} uygulamasını gizle
+@msg	Hide Others	Diğerlerini gizle
+@msg	Minimize	Simge durumuna küçült
+@msg	Settings…	Ayarlar…
+@msg	Settings	Ayarlar
+@msg	Language	Dil
+@msg	Dual-pane file transfer for the local disk and cloud storage, driven by rclone	Yerel disk ve bulut depolama için iki panelli dosya aktarımı, rclone ile çalışır
+@msg	Connect	Bağlan
+@msg	Copy	Kopyala
+@msg	Move	Taşı
+@msg	Rename	Yeniden adlandır
+@msg	New Folder	Yeni klasör
+@msg	Delete	Sil
+@msg	Transfers	Aktarımlar
+@msgplural	{n} folder|{n} folders	{n} klasör|{n} klasör
+@msgplural	{n} file|{n} files	{n} dosya|{n} dosya
+@msgplural	{n} item|{n} items	{n} öğe|{n} öğe
+@msgplural	{n} connection|{n} connections	{n} bağlantı|{n} bağlantı
+@msg	{folders}, {files} · {size}	{folders}, {files} · {size}
+@msg	{picked} of {total} selected · {size}	{total} öğeden {picked} tanesi seçili · {size}
+@msg	Local ({drive})	Yerel ({drive})
+@msg	Local	Yerel
+@msg	Home	Ev
+@msg	Drive	Sürücü
+@msg	Path	Yol
+@msg	Loading…	Yükleniyor…
+@msg	Cannot list this folder: {error}	Bu klasör listelenemiyor: {error}
+@msg	Name	Ad
+@msg	Type	Tür
+@msg	Size	Boyut
+@msg	Modified	Değiştirilme
+@msg	This folder is empty	Bu klasör boş
+@msg	Files	Dosyalar
+@msg	Folder	Klasör
+@msg	+ Connection	+ Bağlantı
+@msg	New connection…	Yeni bağlantı…
+@msg	Open connection	Bağlantı aç
+@msg	Location	Konum
+@msg	Waiting	Bekliyor
+@msg	{done} of {total}	{done} / {total}
+@msg	{time} left	{time} kaldı
+@msg	Done · {size}	Bitti · {size}
+@msg	Failed: {error}	Başarısız: {error}
+@msg	Stopped	Durduruldu
+@msg	Transfers · {n} running	Aktarımlar · {n} çalışıyor
+@msg	Stop	Durdur
+@msg	This connection needs rclone: {error}	Bu bağlantı rclone gerektiriyor: {error}
+@msg	Password needed: File › Change Password… to enter it.	Parola gerekli: girmek için Dosya › Parolayı değiştir… seçeneğini kullanın.
+@msg	rclone is still starting. Try again in a moment.	rclone hâlâ başlatılıyor. Birazdan yeniden deneyin.
+@msg	rclone is being installed. Try again once it is ready.	rclone yükleniyor. Hazır olduğunda yeniden deneyin.
+@msg	This needs rclone, which is not installed.	Bu işlem için rclone gerekiyor, ancak yüklü değil.
+@msg	Getting rclone…	rclone alınıyor…
+@msg	Installing rclone with winget…	rclone winget ile yükleniyor…
+@msg	Select files to copy first.	Önce kopyalanacak dosyaları seçin.
+@msg	Both panes show the same folder.	İki panel de aynı klasörü gösteriyor.
+@msg	Password not saved ({error}); it will be asked next time.	Parola kaydedilmedi ({error}); bir dahaki sefere yeniden sorulacak.
+@msg	Password not saved: {error}	Parola kaydedilmedi: {error}
+@msg	Installing rclone failed: {error}.	rclone yüklenemedi: {error}.
+@msg	rclone is not installed.	rclone yüklü değil.
+@msg	Cannot read the rclone configuration: {error}	rclone yapılandırması okunamıyor: {error}
+@msg	Cannot read the rclone services: {error}	rclone hizmetleri okunamıyor: {error}
+@msg	Connection “{name}” created	“{name}” bağlantısı oluşturuldu
+@msg	Connection deleted	Bağlantı silindi
+@msg	“{name}” failed: {error}	“{name}” başarısız: {error}
+@msg	Moved “{name}”	“{name}” taşındı
+@msg	Copied “{name}”	“{name}” kopyalandı
+@msg	Stop transfer	Aktarımı durdurma
+@msg	{what}: done	{what}: bitti
+@msg	{what} failed: {error}	{what} başarısız: {error}
+@msg	Create folder “{path}”	“{path}” klasörünü oluşturma
+@msg	Delete “{path}”	“{path}” silme
+@msg	Delete {items}	{items} silme
+@msg	Rename “{from}” to “{to}”	“{from}” adını “{to}” olarak değiştirme
+@msg	Starting…	Başlatılıyor…
+@msg	Working…	Çalışıyor…
+@msg	Restarting rclone…	rclone yeniden başlatılıyor…
+@msg	Updating rclone with winget…	rclone winget ile güncelleniyor…
+@msg	Updating rclone…	rclone güncelleniyor…
+@msg	Update this rclone where it was installed.	Bu rclone'u yüklendiği yerden güncelleyin.
+@msg	Uninstalling rclone with winget…	rclone winget ile kaldırılıyor…
+@msg	Uninstalling rclone…	rclone kaldırılıyor…
+@msg	Remove this rclone where it was installed.	Bu rclone'u yüklendiği yerden kaldırın.
+@msg	Starting rclone…	rclone başlatılıyor…
+@msg	Cannot open {path}: {error}	{path} açılamıyor: {error}
+@msg	Finding the current rclone release…	Güncel rclone sürümü aranıyor…
+@msg	Downloading rclone: {done} of {total}	rclone indiriliyor: {done} / {total}
+@msg	Downloading rclone: {done}	rclone indiriliyor: {done}
+@msg	Checking the rclone download…	rclone indirmesi denetleniyor…
+@msg	Waiting for rclone to start…	rclone'un başlaması bekleniyor…
+@msg	Open a connection in the active pane first.	Önce etkin panelde bir bağlantı açın.
+@msg	Select one item to rename.	Yeniden adlandırmak için bir öğe seçin.
+@msg	rclone unavailable: {error}	rclone kullanılamıyor: {error}
+@msg	rclone uninstalled; another copy of it is in use	rclone kaldırıldı; başka bir kopyası kullanılıyor
+@msg	rclone {version} ready	rclone {version} hazır
+@msg	the rclone program set in Preferences does not exist: {path}	Tercihler'de ayarlanan rclone programı yok: {path}
+@msg	rclone is not running	rclone çalışmıyor
+@msg	cannot remove {path}: {error}	{path} kaldırılamıyor: {error}
+@msg	rclone is not installed (install it from https://rclone.org/downloads/ or your package manager)	rclone yüklü değil (https://rclone.org/downloads/ adresinden ya da paket yöneticinizle yükleyin)
+@msg	rclone daemon: {error}	rclone hizmeti: {error}
+@msg	cannot reach rclone: {error}	rclone'a ulaşılamıyor: {error}
+@msg	unexpected answer from rclone: {error}	rclone'dan beklenmeyen yanıt: {error}
+@msg	“{name}” keeps its password in the rclone configuration.	“{name}” parolasını rclone yapılandırmasında tutuyor.
+@msg	General	Genel
+@msg	Modules	Modüller
+@msg	The interface language and how the file panes behave.	Arayüz dili ve dosya panellerinin davranışı.
+@msg	How Cyberdog looks.	Cyberdog'un görünümü.
+@msg	The programs Cyberdog works with.	Cyberdog'un birlikte çalıştığı programlar.
+@msg	Discard Changes	Değişiklikleri at
+@msg	Keep Editing	Düzenlemeye devam et
+@msg	Apply and Close	Uygula ve kapat
+@msg	Close	Kapat
+@msg	Apply	Uygula
+@msg	Preferences	Tercihler
+@msg	Your changes are not applied.	Değişiklikleriniz uygulanmadı.
+@msg	Search settings	Ayarlarda ara
+@msg	No setting matches.	Eşleşen ayar yok.
+@msg	Interface	Arayüz
+@msg	Automatic ({language})	Otomatik ({language})
+@msg	Automatic follows the language of the operating system.	Otomatik, işletim sisteminin dilini izler.
+@msg	File panes	Dosya panelleri
+@msg	Hidden files	Gizli dosyalar
+@msg	Show hidden files	Gizli dosyaları göster
+@msg	Files whose names start with a dot, and files the system marks hidden.	Adı nokta ile başlayan dosyalar ve sistemin gizli olarak işaretlediği dosyalar.
+@msg	Show the transfer queue	Aktarım kuyruğunu göster
+@msg	Copies and moves with their progress, under the panes.	Kopyalama ve taşıma işlemleri ilerlemeleriyle birlikte, panellerin altında.
+@msg	Theme	Tema
+@msg	Match System follows the light or dark setting of the operating system.	“Sisteme uy”, işletim sisteminin açık veya koyu ayarını izler.
+@msg	Connects to cloud storage and remote servers. Without it Cyberdog shows local files only.	Bulut depolamaya ve uzak sunuculara bağlanır. O olmadan Cyberdog yalnızca yerel dosyaları gösterir.
+@msg	Status	Durum
+@msg	Program	Program
+@msg	Configuration file	Yapılandırma dosyası
+@msg	Empty: found automatically.	Boş: otomatik bulunur.
+@msg	Empty: rclone's own default.	Boş: rclone'un varsayılanı.
+@msg	In use: “{path}”	Kullanılan: “{path}”
+@msg	Running · {version} · {connections}	Çalışıyor · {version} · {connections}
+@msg	Not installed	Yüklü değil
+@msg	Not running	Çalışmıyor
+@msg	Uninstall rclone? Connections stay in the configuration file.	rclone kaldırılsın mı? Bağlantılar yapılandırma dosyasında kalır.
+@msg	Uninstall	Kaldır
+@msg	Cancel	İptal
+@msg	Install with winget	winget ile yükle
+@msg	Download from rclone.org	rclone.org'dan indir
+@msg	Start	Başlat
+@msg	Update	Güncelle
+@msg	Uninstall…	Kaldır…
+@msg	Automatic	Otomatik
+@msg	Graphics	Grafik
+@msg	Takes effect when Cyberdog starts again.	Cyberdog yeniden başladığında geçerli olur.
+@msg	Open	Aç
+@msg	Create	Oluştur
+@msg	Create a folder in {path}	{path} içinde klasör oluştur
+@msg	Folder name	Klasör adı
+@msg	New name for “{name}”	“{name}” için yeni ad
+@msg	Delete the folder “{name}” and everything in it?	“{name}” klasörü ve içindeki her şey silinsin mi?
+@msg	Delete “{name}”?	“{name}” silinsin mi?
+@msg	Delete {items}? Folders are deleted with everything in them.	{items} silinsin mi? Klasörler içindeki her şeyle birlikte silinir.
+@msg	This cannot be undone.	Bu işlem geri alınamaz.
+@msg	Delete Connection	Bağlantıyı sil
+@msg	Remove the connection “{name}” from the rclone configuration? Files on it are not touched.	“{name}” bağlantısı rclone yapılandırmasından kaldırılsın mı? Üzerindeki dosyalara dokunulmaz.
+@msg	Cyberdog installs it with winget (Windows Package Manager), which accepts the rclone package's and the winget source's agreements. If that fails, it downloads the current release from rclone.org instead and checks it against the release's SHA256 checksums.	Cyberdog bunu winget (Windows Paket Yöneticisi) ile yükler ve rclone paketinin ve winget kaynağının sözleşmelerini kabul eder. Bu başarısız olursa, bunun yerine güncel sürümü rclone.org'dan indirir ve sürümün SHA256 sağlama toplamlarıyla denetler.
+@msg	Cyberdog downloads the current release from rclone.org and checks it against the release's SHA256 checksums.	Cyberdog güncel sürümü rclone.org'dan indirir ve sürümün SHA256 sağlama toplamlarıyla denetler.
+@msg	Install rclone	rclone'u yükle
+@msg	OK	Tamam
+@msg	Install it now?	Şimdi yüklensin mi?
+@msg	Cyberdog uses rclone for every connection (SFTP, S3, Google Drive and the rest). Local folders work without it.	Cyberdog her bağlantı (SFTP, S3, Google Drive ve diğerleri) için rclone kullanır. Yerel klasörler onsuz da çalışır.
+@msg	New Connection	Yeni bağlantı
+@msg	Loading the list of services from rclone…	Hizmet listesi rclone'dan yükleniyor…
+@msg	Service	Hizmet
+@msg	Simple	Basit
+@msg	Advanced	Gelişmiş
+@msg	This service signs in through a web browser: press Connect. If that fails, run “rclone config” in a terminal once; the connection then shows up here.	Bu hizmet web tarayıcısı üzerinden oturum açar: Bağlan'a basın. Başarısız olursa bir terminalde bir kez “rclone config” çalıştırın; bağlantı ardından burada görünür.
+@msg	Nothing to set up: press Connect.	Ayarlanacak bir şey yok: Bağlan'a basın.
+@msg	URL	URL
+@msg	This service has no other settings.	Bu hizmetin başka ayarı yok.
+@msg	Save password in the system keyring	Parolayı sistem anahtarlığına kaydet
+@msg	Passwords and keys are stored in the system keyring.	Parolalar ve anahtarlar sistem anahtarlığında saklanır.
+@msg	Passwords and keys are kept for this session only and asked again next time.	Parolalar ve anahtarlar yalnızca bu oturum için tutulur ve bir dahaki sefere yeniden sorulur.
+@msg	Give the connection a name of letters, digits, “-”, “_” or “.”.	Bağlantıya harf, rakam, “-”, “_” veya “.” içeren bir ad verin.
+@msg	A connection named “{name}” already exists.	“{name}” adında bir bağlantı zaten var.
+@msg	Pick a service.	Bir hizmet seçin.
+@msg	“{label}” is required.	“{label}” gerekli.
+@msg	Password Needed	Parola gerekli
+@msg	Enter the credentials for “{name}”.	“{name}” için kimlik bilgilerini girin.
+@msg	Save in the system keyring	Sistem anahtarlığına kaydet
+@msg	Server	Sunucu
+@msg	Port	Bağlantı noktası
+@msg	Username	Kullanıcı adı
+@msg	Password	Parola
+@msg	SSH key file	SSH anahtar dosyası
+@msg	Explicit TLS (FTPES)	Açık TLS (FTPES)
+@msg	Domain	Etki alanı
+@msg	Vendor	Satıcı
+@msg	Provider	Sağlayıcı
+@msg	Access key ID	Erişim anahtarı kimliği
+@msg	Secret access key	Gizli erişim anahtarı
+@msg	Region	Bölge
+@msg	Endpoint	Uç nokta
+@msg	Key ID	Anahtar kimliği
+@msg	Application key	Uygulama anahtarı
+@msg	Storage account	Depolama hesabı
+@msg	Access key	Erişim anahtarı
+@msg	Auth URL	Kimlik doğrulama URL'si
+@msg	API key / password	API anahtarı / parola
+@msg	Tenant	Kiracı
+	Cancel	İptal
+	OK	Tamam
+	Close	Kapat
+	Columns	Sütunlar
+	Search	Ara
+	Clear	Temizle
+	Apply	Uygula
+	Delete	Sil
+	Yes	Evet
+	No	Hayır
+@msg	Update Available	Güncelleme var
+@msg	Update Installed	Güncelleme yüklendi
+@msg	Update Failed	Güncelleme başarısız
+@msg	Release Notes	Sürüm notları
+@msg	Skip This Version	Bu sürümü atla
+@msg	Later	Daha sonra
+@msg	Download and Install	İndir ve yükle
+@msg	Hide	Gizle
+@msg	Restart Now	Şimdi yeniden başlat
+@msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} çıktı. Sizdeki sürüm {current}.
+@msg	This copy is updated by another tool. Update it with “{how}”.	Bu kopyayı başka bir araç güncelliyor. “{how}” ile güncelleyin.
+@msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog bunu GitHub'dan indirir, denetler ve siz hazır olduğunuzda yeniden başlar.
+@msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} yüklendi. Kullanmaya başlamak için Cyberdog'u yeniden başlatın.
+@msg	The update could not be installed: {error}	Güncelleme yüklenemedi: {error}
+@msg	Downloading Cyberdog…	Cyberdog indiriliyor…
+@msg	Downloading Cyberdog: {done} of {total}	Cyberdog indiriliyor: {done} / {total}
+@msg	Downloading Cyberdog: {done}	Cyberdog indiriliyor: {done}
+@msg	Checking the download…	İndirme denetleniyor…
+@msg	Checking for updates…	Güncellemeler denetleniyor…
+@msg	Cyberdog {version} is the latest version.	Cyberdog {version} en son sürüm.
+@msg	Cannot check for updates: {error}	Güncellemeler denetlenemiyor: {error}
+@msg	no release of {repo} has been published yet	{repo} için henüz bir sürüm yayımlanmadı
+@msg	GitHub API rate limit reached; try again later	GitHub API sınırına ulaşıldı; daha sonra yeniden deneyin
+@msg	cannot reach GitHub: {error}	GitHub'a ulaşılamıyor: {error}
+@msg	checksum mismatch for {archive}; nothing was changed	{archive} için sağlama toplamı uyuşmuyor; hiçbir şey değiştirilmedi
+@msg	there is no prebuilt Cyberdog for this platform	bu platform için hazır bir Cyberdog yok
+@msg	Updates	Güncellemeler
+@msg	Check for updates when Cyberdog starts	Cyberdog başlarken güncellemeleri denetle
+@msg	Version {version}. Cyberdog looks for a newer release on GitHub.	Sürüm {version}. Cyberdog GitHub'da daha yeni bir sürüm arar.
+@msg	Check Now	Şimdi denetle
+@msg	Preview	Önizleme
+@msg	Show in File Manager	Dosya yöneticisinde göster
+@msg	Open Folder in File Manager	Klasörü dosya yöneticisinde aç
+@msg	Copy Path	Yolu kopyala
+@msg	Properties…	Özellikler…
+@msg	Folder Properties…	Klasör özellikleri…
+@msg	Properties	Özellikler
+@msg	Save	Kaydet
+@msg	Open in App	Uygulamada aç
+@msg	Text	Metin
+@msg	This file is not text. Open it in its app to see it.	Bu dosya metin değil. Görmek için kendi uygulamasında açın.
+@msg	Cannot read this file: {error}	Bu dosya okunamıyor: {error}
+@msg	Only the start of this large file is shown; it cannot be edited here.	Bu büyük dosyanın yalnızca başı gösteriliyor; burada düzenlenemez.
+@msg	Files on a connection are shown read-only.	Bir bağlantıdaki dosyalar salt okunur gösterilir.
+@msg	Changed — Save writes it to the file.	Değiştirildi — Kaydet bunu dosyaya yazar.
+@msg	Created	Oluşturulma
+@msg	Accessed	Son erişim
+@msg	Link to	Bağlantı hedefi
+@msg	Permissions	İzinler
+@msg	Owner	Sahip
+@msg	Read-only	Salt okunur
+@msg	Items	Öğeler
+@msg	Counting…	Sayılıyor…
+@msg	Unknown	Bilinmiyor
+@msg	Cannot count: {error}	Sayılamıyor: {error}
+@msg	{size} ({bytes} bytes)	{size} ({bytes} bayt)
+@msg	{size} ({bytes} bytes) in {files}	{size} ({bytes} bayt), {files}
+@msg	No transfers. Drag files to the other pane, or select them and press F6 to copy.	Aktarım yok. Dosyaları diğer panele sürükleyin ya da seçip kopyalamak için F6'e basın.
+@msg	Remove from List	Listeden kaldır
+@msg	Show in Folder	Klasörde göster
+@msg	Copy · {from} → {to}	Kopyala · {from} → {to}
+@msg	Move · {from} → {to}	Taşı · {from} → {to}
+@msg	Started {time}	Başlangıç {time}
+@msg	{start} · took {duration}	{start} · {duration} sürdü
+@msg	Select a file to open.	Açmak için bir dosya seçin.
+@msg	Downloading “{name}” to open it…	“{name}” açmak için indiriliyor…
+@msg	Cannot open the file: {error}	Dosya açılamıyor: {error}
+@msg	Select one file to preview.	Önizleme için tek bir dosya seçin.
+@msg	Select a file to preview.	Önizleme için bir dosya seçin.
+@msg	Only files on this computer can be shown in the file manager.	Dosya yöneticisinde yalnızca bu bilgisayardaki dosyalar gösterilebilir.
+@msg	Path copied	Yol kopyalandı
+@msg	Save “{name}”	“{name}” kaydet
+@msg	Parent folder	Üst klasör
+@msg	Home or root folder	Ev veya kök klasör
+@msg	Tabs	Sekmeler
+@msg	Categories	Kategoriler
+@msg	Category	Kategori
+@msg	Check for Updates…	Güncellemeleri denetle…
+@msg	Show Preview	Önizlemeyi göster
+@msg	Cannot preview this file: {error}	Önizlenemiyor: {error}
+@msg	This file is larger than {size}.	Bu dosya {size} boyutundan büyük.
+@msg	The image is {width} × {height}; the preview shows images up to {max_width} × {max_height}.	Resim {width} × {height}; önizleme en fazla {max_width} × {max_height} resimleri gösterir.
+@msg	Unknown image format	Bilinmeyen resim biçimi
+@msg	Grayscale	Gri tonlama
+@msg	Grayscale with alpha	Alfalı gri tonlama
+@msg	RGB	RGB
+@msg	RGBA	RGBA
+@msg	Indexed	Dizinli
+@msg	{n} bits per channel	Kanal başına {n} bit
+@msg	Vector image	Vektör resim
+@msg	The server does not report this file's size, so it is not downloaded for a preview.	Sunucu bu dosyanın boyutunu bildirmiyor, bu yüzden önizleme için indirilmiyor.
+@msg	Files on a connection are previewed up to {size}.	Bağlantıdaki dosyalar {size} boyutuna kadar önizlenir.
+@msg	Open With	Birlikte aç
+@msg	Open With…	Birlikte aç…
+@msg	No apps for this kind of file	Bu dosya türü için uygulama yok
+@msg	{name} (default)	{name} (varsayılan)
+@msg	{app} is no longer installed	{app} artık yüklü değil
+@msg	Extract Here	Buraya çıkar
+@msg	Extract to Folder	Klasöre çıkar
+@msg	Select an archive to extract.	Çıkarmak için bir arşiv seçin.
+@msg	RAR archives can be read but not changed.	RAR arşivleri okunabilir ama değiştirilemez.
+@msg	Encrypted archives are not supported.	Şifreli arşivler desteklenmiyor.
+@msg	Archives	Arşivler
+@msg	Open archives like folders	Arşivleri klasör gibi aç
+@msg	ZIP, TAR, 7z and RAR files open in the pane, to browse and change like a folder. Off, they open in the system's app for them.	ZIP, TAR, 7z ve RAR dosyaları panelde açılır, bir klasör gibi gezilip değiştirilebilir. Kapalıyken sistemin uygulamasında açılır.
+@msg	Synchronize Folders…	Klasörleri eşitle…
+@msg	Synchronize Folders	Klasörleri eşitle
+@msg	Synchronize	Eşitle
+@msg	Swap Direction	Yönü değiştir
+@msg	Makes the destination the same as the source: copies what is new or changed and deletes what the source does not have.	Hedefi kaynakla aynı yapar: yeni veya değişeni kopyalar, kaynakta olmayanı siler.
+@msg	Comparing the folders…	Klasörler karşılaştırılıyor…
+@msg	Cannot compare the folders: {error}	Klasörler karşılaştırılamıyor: {error}
+@msg	The folders are already the same.	Klasörler zaten aynı.
+@msgplural	{n} file to copy|{n} files to copy	kopyalanacak {n} dosya|kopyalanacak {n} dosya
+@msgplural	{n} file to replace|{n} files to replace	değiştirilecek {n} dosya|değiştirilecek {n} dosya
+@msgplural	{n} file to delete|{n} files to delete	silinecek {n} dosya|silinecek {n} dosya
+@msg	{n} unchanged	{n} değişmedi
+@msg	…and {n} more	…ve {n} tane daha
+@msgplural	{n} file could not be compared.|{n} files could not be compared.	{n} dosya karşılaştırılamadı.|{n} dosya karşılaştırılamadı.
+@msg	Files only in the destination are deleted. This cannot be undone.	Yalnızca hedefte olan dosyalar silinir. Bu geri alınamaz.
+@msg	Sync · {from} → {to}	Eşitleme · {from} → {to}
+@msg	Folders inside archives cannot be synchronized.	Arşivlerin içindeki klasörler eşitlenemez.
+@msg	The two folders are the same folder.	İki klasör aynı klasör.
+@msg	One folder is inside the other; they cannot be synchronized.	Bir klasör diğerinin içinde; eşitlenemezler.
+@msg	Dimensions	Boyutlar
+@msg	Colors	Renkler
+@msg	{bits}-bit	{bits} bit
+@msg	From	Kaynak
+@msg	To	Hedef
+@msg	New folder	Yeni klasör
+@msg	New name	Yeni ad
+@msg	In {path}	Konum: {path}
+@msg	Enter a name.	Bir ad girin.
+@msg	“.” and “..” cannot be used as names.	“.” ve “..” ad olarak kullanılamaz.
+@msg	A name cannot contain “/”.	Ad “/” içeremez.
+@msg	The name is too long: most disks allow at most 255 bytes.	Ad çok uzun: çoğu disk en fazla 255 bayta izin verir.
+@msg	“{name}” already exists here.	“{name}” burada zaten var.
+@msg	Windows does not allow these characters in names: {chars}	Windows adlarda şu karakterlere izin vermez: {chars}
+@msg	The name contains invisible control characters, which many apps and Windows refuse.	Ad, birçok uygulamanın ve Windows'un reddettiği görünmez denetim karakterleri içeriyor.
+@msg	Windows does not allow a name to end with a dot or a space.	Windows bir adın nokta veya boşlukla bitmesine izin vermez.
+@msg	“{name}” is a reserved name on Windows; such a file cannot be opened there.	“{name}”, Windows'ta ayrılmış bir addır; böyle bir dosya orada açılamaz.
+@msg	Another item here differs only in upper and lower case; Windows and macOS treat the two names as the same.	Buradaki başka bir öğe yalnızca büyük/küçük harfle farklı; Windows ve macOS iki adı aynı sayar.
+@msg	Names starting with a dot are hidden on Linux and macOS.	Noktayla başlayan adlar Linux ve macOS'ta gizlidir.
+@msg	New Archive	Yeni arşiv
+@msg	New archive	Yeni arşiv
+@msg	Add to Archive	Arşive ekle
+@msg	Archive	Arşiv
+@msg	Archive name	Arşiv adı
+@msg	With “{name}”	“{name}” ile
+@msg	With {items}	{items} ile
+@msg	End the name with an archive extension: {exts}	Adı bir arşiv uzantısıyla bitirin: {exts}
+@msg	Create archive “{name}”	“{name}” arşivini oluştur
+@msg	Creating “{name}”…	“{name}” oluşturuluyor…
+@msg	Select the files to add to an archive.	Arşive eklenecek dosyaları seçin.
+@msg	New File…	Yeni dosya…
+@msg	New File	Yeni dosya
+@msg	New file	Yeni dosya
+@msg	File name	Dosya adı
+@msg	Create file “{name}”	“{name}” dosyasını oluştur
+@msg	{format} archive	{format} arşivi
+@msg	Undo	Geri al
+@msg	Redo	Yinele
+@msg	Cut	Kes
+@msg	Paste	Yapıştır
+@msg	Find	Bul
+@msg	Replace	Değiştir
+@msg	Replace with	Şununla değiştir
+@msg	Replace All	Tümünü değiştir
+@msg	Match case	Büyük/küçük harf eşleştir
+@msg	Next	Sonraki
+@msg	Go to Line	Satıra git
+@msg	Line	Satır
+@msg	No such line	Böyle bir satır yok
+@msg	Not found	Bulunamadı
+@msg	{n} replaced	{n} değiştirildi
+@msg	{n} selected	{n} seçili
+@msg	{n} selected ({lines} lines)	{n} seçili ({lines} satır)
+@msg	Toggle Comment	Yorumu aç/kapat
+@msg	This file has no line comments	Bu dosyada satır yorumu yok
+@msg	Indent	Girinti ekle
+@msg	Outdent	Girintiyi azalt
+@msg	Format Document	Belgeyi biçimlendir
+@msg	Nothing to format	Biçimlendirilecek bir şey yok
+@msg	Wrap Lines	Satırları kaydır
+@msg	Line Numbers	Satır numaraları
+@msg	Ln	Sat.
+@msg	Col	Süt.
+@msg	lines	satır
+@msg	Spaces	Boşluk
+@msg	with BOM	BOM ile
+@msg	Unix, Linux and macOS	Unix, Linux ve macOS
+@msg	Classic Mac	Klasik Mac
+@msg	Western Europe	Batı Avrupa
+@msg	Central Europe	Orta Avrupa
+@msg	Romania	Romanya
+@msg	South-Eastern Europe	Güneydoğu Avrupa
+@msg	Turkey	Türkiye
+@msg	Greece	Yunanistan
+@msg	Russia	Rusya
+@msg	Ukraine	Ukrayna
+@msg	Baltic	Baltık
+@msg	Nordic	İskandinav
+@msg	Celtic	Kelt
+@msg	Arabic	Arapça
+@msg	Hebrew	İbranice
+@msg	Thailand	Tayland
+@msg	Vietnam	Vietnam
+@msg	China	Çin
+@msg	Taiwan and Hong Kong	Tayvan ve Hong Kong
+@msg	Japan	Japonya
+@msg	Korea	Kore
+@msg	Unsaved changes	Kaydedilmemiş değişiklikler
+@msg	Synchronized “{name}”	“{name}” eşitlendi
+@msg	The folder is deleted with everything in it. This cannot be undone.	Klasör içindeki her şeyle birlikte silinir. Bu geri alınamaz.
+@msg	Folders are deleted with everything in them. This cannot be undone.	Klasörler içindeki her şeyle birlikte silinir. Bu geri alınamaz.
+@msg	Error	Hata
+@msg	Information	Bilgi
+@msg	Version {version}	Sürüm {version}
+@msg	Authors	Yazarlar
+@msg	License	Lisans
+@msg	Website	Web sitesi
+@msg	Date and time	Tarih ve saat
+@msg	Custom…	Özel…
+@msg	Day.Month.Year	Gün.Ay.Yıl
+@msg	Day/Month/Year	Gün/Ay/Yıl
+@msg	Month/Day/Year, 12-hour	Ay/Gün/Yıl, 12 saat
+@msg	Day, month name, year	Gün, ay adı, yıl
+@msg	Pattern	Desen
+@msg	This pattern cannot be read.	Bu desen okunamıyor.
+@msg	Shows as “{sample}”. %d day, %m month, %Y year, %H:%M time, %I and %p for 12-hour.	“{sample}” olarak görünür. %d gün, %m ay, %Y yıl, %H:%M saat, 12 saat için %I ve %p.
+@msg	Automatic follows the region settings of the operating system.	Otomatik, işletim sisteminin bölge ayarlarını izler.
+@msg	Edit the path	Yolu düzenle
+@msg	Edit the search	Aramayı düzenle
+@msg	Common places	Sık kullanılan yerler
+@msg	Folders above	Üst klasörler
+@msg	Folders in it	İçindeki klasörler
+@msg	Folders	Klasörler
+@msg	No folders	Klasör yok
+@msg	Recent places	Son yerler
+@msg	No recent places	Son yer yok
+@msg	Edit Path	Yolu Düzenle
+@msg	Desktop	Masaüstü
+@msg	Documents	Belgeler
+@msg	Downloads	İndirilenler
+@msg	Pictures	Resimler
+@msg	Music	Müzik
+@msg	Videos	Videolar
+@msg	Search {place}	{place} içinde ara
+@msg	Searching…	Aranıyor…
+@msg	Nothing found	Hiçbir şey bulunamadı
+@msg	In folder	Klasörde
+@msg	Search does not look inside archives.	Arama arşivlerin içine bakmaz.
+@msg	Showing the first {count} items found.	Bulunan ilk {count} öğe gösteriliyor.
+@msgplural	{n} item found|{n} items found	{n} öğe bulundu|{n} öğe bulundu
+@msg	All buckets	Tüm bucket'lar
+@msg	Bucket	Bucket
+@msg	Open Cyberdog	Cyberdog’u aç
+@msg	Check for updates	Güncellemeleri denetle
+@msg	Keep running in the tray when the window is closed	Pencere kapatılınca sistem tepsisinde çalışmaya devam et
+@msg	Closing the window hides it; the tray icon opens it again.	Pencereyi kapatmak onu gizler; tepsi simgesi yeniden açar.
+@msg	Done	Bitti

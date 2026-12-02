@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Cyberdog
+GenericName=File Transfer
+Comment=Dual-pane file transfer for the local disk and cloud storage
+Exec=cyberdog %U
+Icon=io.github.ChenezDigital.Cyberdog
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=sftp;ftp;webdav;s3;cloud;rclone;sync;backup;
+StartupWMClass=cyberdog

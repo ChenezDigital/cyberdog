@@ -1,0 +1,1120 @@
+# rclone's option labels and help in 简体中文, for the New Connection dialog. Embedded after zh-hans.tsv;
+# rows are `<TAB>English<TAB>translation`. Made with tools/rclone_catalogs.py; written by a tool, review welcome.
+	Remote	远程
+	Description	描述
+	Namenode	NameNode
+	Service principal name	服务主体名称
+	Data transfer protection	数据传输保护
+	Encoding	编码
+	Nounc	不使用 UNC
+	Copy links	复制链接
+	Links	链接
+	Skip links	跳过链接
+	Skip specials	跳过特殊文件
+	Zero size links	零大小链接
+	Unicode normalization	Unicode 规范化
+	No check updated	不检查更新
+	One file system	单一文件系统
+	Case sensitive	区分大小写
+	Case insensitive	不区分大小写
+	No clone	不克隆
+	No preallocate	不预分配
+	No sparse	不使用稀疏文件
+	No set modtime	不设置修改时间
+	Metadata restore special bits	从元数据恢复特殊位
+	Fatal if no space	空间不足时失败
+	Time type	时间类型
+	Hashes	哈希
+	Access grant	访问授权
+	Satellite address	卫星地址
+	Api key	API 密钥
+	Passphrase	密码短语
+	Cloud name	云名称
+	Api secret	API 密钥（机密）
+	Upload prefix	上传前缀
+	Upload preset	上传预设
+	Eventually consistent delay	一致性延迟
+	Adjust media files extensions	调整媒体文件扩展名
+	Media extensions	媒体扩展名
+	Doi	DOI
+	Doi resolver api url	DOI 解析器 API URL
+	Workspace id	工作区 ID
+	Api url	API URL
+	Upload concurrency	并发上传数
+	Shared folder	共享文件夹
+	File password	文件密码
+	Folder password	文件夹密码
+	Cdn	CDN
+	Url	URL
+	Root folder id	根文件夹 ID
+	Permanent token	永久令牌
+	Token	令牌
+	Token expiry	令牌过期时间
+	Version	版本
+	Site	站点
+	Host	主机
+	User	用户
+	Pass	密码
+	Tls	TLS
+	Explicit tls	显式 TLS
+	Concurrency	并发数
+	No check certificate	不检查证书
+	Disable epsv	禁用 EPSV
+	Disable mlsd	禁用 MLSD
+	Disable utf8	禁用 UTF-8
+	Writing mdtm	写入 MDTM
+	Force list hidden	列出隐藏项
+	Idle timeout	空闲超时
+	Close timeout	关闭超时
+	Tls cache size	TLS 缓存大小
+	Disable tls13	禁用 TLS 1.3
+	Allow insecure tls ciphers	允许不安全的 TLS 加密套件
+	Shut timeout	关闭连接超时
+	Ask password	询问密码
+	Socks proxy	SOCKS 代理
+	Http proxy	HTTP 代理
+	No check upload	不检查上传
+	Headers	标头
+	No slash	无斜杠
+	No head	不使用 HEAD
+	No head size	无 HEAD 时的大小
+	No head time	无 HEAD 时的时间
+	No escape	不转义
+	Public key	公钥
+	Private key	私钥
+	Only signed	仅已签名
+	Versions	版本
+	Upload tags	上传标签
+	Access key id	访问密钥 ID
+	Front endpoint	前端端点
+	Item metadata	项目元数据
+	Item derive	派生项目
+	Disable checksum	禁用校验和
+	Wait archive	等待归档
+	Mountid	挂载 ID
+	Setmtime	设置修改时间
+	2fa	双重验证
+	Session id	会话 ID
+	Master key	主密钥
+	Debug	调试
+	Hard delete	永久删除
+	Use https	使用 HTTPS
+	Mailbox password	邮箱密码
+	Otp secret key	OTP 密钥
+	Client uid	客户端 UID
+	Client access token	客户端访问令牌
+	Client refresh token	客户端刷新令牌
+	Client salted key pass	客户端加盐密钥密码
+	Original file size	原始文件大小
+	App version	应用版本
+	Replace existing draft	替换现有草稿
+	Enable caching	启用缓存
+	Library	资料库
+	Library key	资料库密钥
+	Create library	创建资料库
+	Auth token	认证令牌
+	Key pem	PEM 密钥
+	Key file	密钥文件
+	Key file pass	密钥文件密码
+	Pubkey	公钥
+	Pubkey file	公钥文件
+	Known hosts file	known_hosts 文件
+	Pin host key	固定主机密钥
+	Host keys	主机密钥
+	Key use agent	通过代理使用密钥
+	Use insecure cipher	使用不安全的加密算法
+	Disable hashcheck	禁用哈希检查
+	Path override	覆盖路径
+	Set modtime	设置修改时间
+	Shell type	Shell 类型
+	Md5sum command	MD5 命令
+	Sha1sum command	SHA-1 命令
+	Crc32sum command	CRC-32 命令
+	Sha256sum command	SHA-256 命令
+	Blake3sum command	BLAKE3 命令
+	Xxh3sum command	XXH3 命令
+	Xxh128sum command	XXH128 命令
+	Subsystem	子系统
+	Server command	服务器命令
+	Use fstat	使用 fstat
+	Disable concurrent reads	禁用并发读取
+	Disable concurrent writes	禁用并发写入
+	Multithread upload	多线程上传
+	Chunk size	分块大小
+	Connections	连接数
+	Set env	环境变量
+	Ciphers	加密算法
+	Key exchange	密钥交换
+	Macs	MAC
+	Host key algorithms	主机密钥算法
+	Ssh	SSH
+	Copy is hardlink	以硬链接复制
+	Api password	API 密码
+	User agent	User-Agent
+	Spn	SPN
+	Workstation	工作站
+	Use kerberos	使用 Kerberos
+	Hide special share	隐藏特殊共享
+	Kerberos ccache	Kerberos 缓存
+	App token	应用令牌
+	Root folder slug	根文件夹别名
+	List page size	列表分页大小
+	Account	账户
+	Env auth	从环境认证
+	Key	密钥
+	Sas url	SAS URL
+	Connection string	连接字符串
+	Client id	客户端 ID
+	Client secret	客户端密钥
+	Client certificate path	客户端证书路径
+	Client certificate password	客户端证书密码
+	Client send certificate chain	发送证书链
+	Service principal file	服务主体文件
+	Disable instance discovery	禁用实例发现
+	Use msi	使用 MSI
+	Msi object id	MSI 对象 ID
+	Msi client id	MSI 客户端 ID
+	Msi mi res id	MSI 资源 ID
+	Use emulator	使用模拟器
+	Use az	使用 az
+	Share name	共享名称
+	Max stream size	最大流大小
+	Filename encryption	文件名加密
+	Directory name encryption	目录名加密
+	Password2	密码 2
+	Server side across configs	跨配置服务器端操作
+	Show mapping	显示映射
+	No data encryption	不加密数据
+	Pass bad blocks	放行坏块
+	Strict names	严格命名
+	Filename encoding	文件名编码
+	Suffix	后缀
+	Email	电子邮件
+	Master keys	主密钥
+	Auth version	认证版本
+	Base folder uuid	基础文件夹 UUID
+	Access token	访问令牌
+	Account id	账户 ID
+	List chunk	列表分块
+	Apple id	Apple ID
+	Trust token	信任令牌
+	Cookies	Cookie
+	Discard	丢弃
+	Protocol	协议
+	Secret	密钥（机密）
+	Zone	区域
+	Connection retries	连接重试次数
+	Upload cutoff	上传阈值
+	Bearer token	Bearer 令牌
+	Bearer token command	Bearer 令牌命令
+	Pacer min sleep	调用间最短休眠
+	Nextcloud chunk size	Nextcloud 分块大小
+	Owncloud exclude shares	排除 ownCloud 共享
+	Owncloud exclude mounts	排除 ownCloud 挂载
+	Unix socket	Unix 套接字
+	Auth redirect	重定向时保留认证
+	Copy cutoff	复制阈值
+	Copy concurrency	复制并发数
+	Copy total concurrency	复制总并发数
+	Use copy blob	使用 Copy Blob
+	Use arrow list	使用 Arrow 列表
+	List parallelism	列表并行度
+	Access tier	访问层
+	Archive tier delete	删除归档层
+	Memory pool flush time	内存池刷新间隔
+	Memory pool use mmap	内存池使用 mmap
+	Public access	公共访问
+	Directory markers	目录标记
+	Hns	HNS
+	No check container	不检查容器
+	No head object	不对对象执行 HEAD
+	Delete snapshots	删除快照
+	Decompress	解压
+	Web token	Web 令牌
+	Access	访问
+	Effective upload time	有效上传时间
+	Minimal chunk size	最小分块大小
+	Maximal summary chunk size	最大分块总大小
+	Skip project folders	跳过项目文件夹
+	Drive id	驱动器 ID
+	Max upload parts	最大上传分片数
+	Test mode	测试模式
+	Version at	指定时间的版本
+	Download url	下载 URL
+	Download auth duration	下载授权时长
+	Lifecycle	生命周期
+	Sse customer algorithm	SSE 客户密钥算法
+	Sse customer key	SSE 客户密钥
+	Sse customer key base64	SSE 客户密钥（Base64）
+	Sse customer key md5	SSE 客户密钥 MD5
+	Plex url	Plex URL
+	Plex username	Plex 用户名
+	Plex password	Plex 密码
+	Plex token	Plex 令牌
+	Plex insecure	Plex 不验证
+	Info age	信息有效期
+	Chunk total size	分块总大小
+	Db path	数据库路径
+	Chunk path	分块路径
+	Db purge	清空数据库
+	Chunk clean interval	分块清理间隔
+	Read retries	读取重试次数
+	Workers	工作线程
+	Chunk no memory	不占内存的分块
+	Rps	每秒请求数
+	Writes	写入
+	Tmp upload path	临时上传路径
+	Tmp wait time	临时等待时间
+	Db wait time	数据库等待时间
+	Name format	名称格式
+	Start from	起始编号
+	Meta format	元数据格式
+	Hash type	哈希类型
+	Fail hard	出错即失败
+	Transactions	事务
+	Upstreams	上游
+	Max age	最长保留时间
+	Auto size	自动大小
+	Namespace	命名空间
+	Compartment	区间
+	Config file	配置文件
+	Config profile	配置档案
+	Storage tier	存储层
+	Copy timeout	复制超时
+	Leave parts on error	出错时保留分片
+	Attempt resume upload	尝试恢复上传
+	No check bucket	不检查存储桶
+	Sse customer key file	SSE 客户密钥文件
+	Sse customer key sha256	SSE 客户密钥 SHA256
+	Sse kms key id	SSE KMS 密钥 ID
+	Location constraint	位置约束
+	Acl	ACL
+	Bucket acl	存储桶 ACL
+	Requester pays	请求者付费
+	Server side encryption	服务器端加密
+	Storage class	存储类别
+	Shared credentials file	共享凭据文件
+	Profile	配置档案
+	Session token	会话令牌
+	Role arn	角色 ARN
+	Role session name	角色会话名称
+	Role session duration	角色会话时长
+	Role external id	角色外部 ID
+	Force path style	强制路径样式
+	V2 auth	V2 认证
+	Use dual stack	使用双栈
+	Use accelerate endpoint	使用加速端点
+	Use arn region	使用 ARN 区域
+	List version	列表版本
+	List url encode	列表 URL 编码
+	Disable http2	禁用 HTTP/2
+	Use multipart etag	使用分片 ETag
+	Use unsigned payload	使用未签名负载
+	Use presigned request	使用预签名请求
+	Use data integrity protections	使用数据完整性保护
+	Version deleted	已删除版本
+	Might gzip	可能使用 gzip
+	Use accept encoding gzip	使用 Accept-Encoding gzip
+	No system metadata	不使用系统元数据
+	Sts endpoint	STS 端点
+	Use already exists	使用“已存在”
+	Use multipart uploads	使用分片上传
+	List versions oldest first	最旧版本优先
+	Use x id	使用 x-id
+	Sign accept encoding	签名 Accept-Encoding
+	Directory bucket	目录存储桶
+	Sdk log mode	SDK 日志模式
+	Ibm api key	IBM API 密钥
+	Ibm resource instance id	IBM 资源实例 ID
+	Ibm iam endpoint	IBM IAM 端点
+	Object lock mode	对象锁定模式
+	Object lock retain until date	对象锁定保留截止日期
+	Object lock legal hold status	对象锁定合法保留状态
+	Bypass governance retention	绕过治理保留
+	Bucket object lock enabled	存储桶已启用对象锁定
+	Object lock set after upload	上传后设置对象锁定
+	Object lock supported	支持对象锁定
+	App id	应用 ID
+	Private access key	私有访问密钥
+	Refresh token	刷新令牌
+	Authorization	授权
+	Authorization expiry	授权过期时间
+	Root id	根 ID
+	Deleted id	已删除项 ID
+	Auth	认证
+	User id	用户 ID
+	Tenant id	租户 ID
+	Tenant domain	租户域
+	Storage url	存储 URL
+	Application credential id	应用凭据 ID
+	Application credential name	应用凭据名称
+	Application credential secret	应用凭据密钥
+	Endpoint type	端点类型
+	Storage policy	存储策略
+	Fetch until empty page	读取到空页为止
+	Partial page fetch threshold	部分页阈值
+	No chunk	不分块
+	No large objects	不使用大对象
+	Use segments container	使用分段容器
+	Action policy	操作策略
+	Create policy	创建策略
+	Search policy	搜索策略
+	Cache time	缓存时间
+	Min free space	最小可用空间
+	Mode	模式
+	Level	级别
+	Ram cache limit	RAM 缓存上限
+	Auth url	认证 URL
+	Token url	令牌 URL
+	Client credentials	客户端凭据
+	Impersonate	模拟身份
+	Impersonate admin	模拟管理员
+	Shared files	共享文件
+	Shared folders	共享文件夹
+	Skip shared folders	跳过共享文件夹
+	Skip unowned folders	跳过他人的文件夹
+	Root namespace	根命名空间
+	Export formats	导出格式
+	Skip exports	跳过导出
+	Show all exports	显示所有导出
+	Batch mode	批处理模式
+	Batch size	批大小
+	Batch timeout	批处理超时
+	Batch commit timeout	批处理提交超时
+	Read only	只读
+	Read size	读取大小
+	Start year	起始年份
+	Include archived	包含已归档
+	Proxy	代理
+	Scope access	访问范围
+	Scope role	角色范围
+	Root prefix	根前缀
+	Disable fetching member count	不获取成员数
+	Mnemonic	助记词
+	Skip hash validation	跳过哈希验证
+	Md5 memory limit	MD5 内存上限
+	Trashed only	仅回收站
+	Upload resume limit	上传续传上限
+	No versions	无版本
+	Speedup enable	启用加速
+	Speedup file patterns	加速文件模式
+	Speedup max disk	加速最大磁盘
+	Speedup max memory	加速最大内存
+	Check hash	检查哈希
+	Quirks	特殊处理
+	Tenant url	租户 URL
+	Tenant api version	租户 API 版本
+	Drive type	驱动器类型
+	Access scopes	访问范围
+	Disable site permission	禁用站点权限
+	Expose onenote files	显示 OneNote 文件
+	Link scope	链接范围
+	Link type	链接类型
+	Link password	链接密码
+	Av override	忽略病毒警告
+	Delta	增量
+	Metadata permissions	元数据中的权限
+	Hostname	主机名
+	Device id	设备 ID
+	Use trash	使用回收站
+	No media link	无媒体链接
+	Hash memory limit	哈希内存上限
+	Spoof ua	伪装 User-Agent
+	Upload wait	上传后等待
+	App folder	应用文件夹
+	Tpslimit	每秒请求数
+	Tpslimit burst	连续请求数
+	List folder limit	文件夹列表上限
+	List folder window	文件夹列表时间窗
+	List folder burst	连续文件夹列表数
+	Box config file	Box 配置文件
+	Config credentials	配置凭据
+	Box sub type	Box 子类型
+	Commit retries	提交重试次数
+	Owned by	所有者
+	Scope	范围
+	Service account file	服务账号文件
+	Service account credentials	服务账号凭据
+	Team drive	团队盘
+	Auth owner only	仅自己的文件
+	Copy shortcut content	复制快捷方式内容
+	Skip gdocs	跳过 Google 文档
+	Show all gdocs	显示所有 Google 文档
+	Skip checksum gphotos	跳过 Google 相册校验和
+	Shared with me	与我共享
+	Starred only	仅已加星标
+	Formats	格式
+	Import formats	导入格式
+	Allow import name change	允许导入时改名
+	Use created date	使用创建日期
+	Use shared date	使用共享日期
+	Alternate export	备用导出
+	Acknowledge abuse	确认滥用警告
+	Keep revision forever	永久保留修订版本
+	Size as quota	以配额计大小
+	V2 download min size	V2 下载最小大小
+	Pacer burst	连续请求数
+	Stop on upload limit	达到上传上限时停止
+	Stop on download limit	达到下载上限时停止
+	Skip shortcuts	跳过快捷方式
+	Skip dangling shortcuts	跳过失效快捷方式
+	Resource key	资源密钥
+	Fast list bug fix	快速列表修复
+	Metadata owner	元数据中的所有者
+	Metadata labels	元数据中的标签
+	Metadata enforce expansive access	强制执行扩展访问规则
+	Project number	项目编号
+	User project	用户项目
+	Anonymous	匿名
+	Object acl	对象 ACL
+	Bucket policy only	仅存储桶策略
+	Remote or path to alias.	别名所指向的远程或路径。
+	Description of the remote.	远程的描述。
+	Hadoop name nodes and ports.	Hadoop 名称节点及端口。
+	Hadoop user name.	Hadoop 用户名。
+	Kerberos service principal name for the namenode.	名称节点的 Kerberos 服务主体名称。
+	Kerberos data transfer protection: authentication|integrity|privacy.	Kerberos 数据传输保护：authentication|integrity|privacy。
+	The encoding for the backend.	后端的编码。
+	Disable UNC (long path names) conversion on Windows.	在 Windows 上禁用 UNC（长路径名）转换。
+	Follow symlinks and copy the pointed to item.	跟随符号链接并复制其指向的项目。
+	Translate symlinks to/from regular files with a '.rclonelink' extension for the local backend.	将符号链接与扩展名为“.rclonelink”的普通文件互相转换（本地后端）。
+	Don't warn about skipped symlinks.	不对跳过的符号链接发出警告。
+	Don't warn about skipped pipes, sockets and device objects.	不对跳过的管道、套接字和设备发出警告。
+	Assume the Stat size of links is zero (and read them instead) (deprecated).	假定链接的 Stat 大小为零（改为读取其内容）（已弃用）。
+	Apply unicode NFC normalization to paths and filenames.	对路径和文件名应用 Unicode NFC 规范化。
+	Don't check to see if the files change during upload.	不检查文件在上传期间是否变化。
+	Don't cross filesystem boundaries (unix/macOS only).	不跨越文件系统边界（仅限 Unix/macOS）。
+	Force the filesystem to report itself as case sensitive.	强制文件系统报告为区分大小写。
+	Force the filesystem to report itself as case insensitive.	强制文件系统报告为不区分大小写。
+	Disable reflink cloning for server-side copies.	服务器端复制时禁用 reflink 克隆。
+	Disable preallocation of disk space for transferred files.	禁用为传输的文件预分配磁盘空间。
+	Disable sparse files for multi-thread downloads.	多线程下载时禁用稀疏文件。
+	Disable setting modtime.	禁用设置修改时间。
+	Restore the setuid, setgid and sticky bits from metadata.	从元数据恢复 setuid、setgid 和 sticky 位。
+	Make out-of-space errors fatal during transfers.	将传输期间的空间不足错误视为致命错误。
+	Set what kind of time is returned.	设置返回哪种时间。
+	Comma separated list of supported checksum types.	支持的校验和类型列表，以逗号分隔。
+	Choose an authentication method.	请选择认证方式。
+	Access grant.	访问授权。
+	Satellite address.	卫星地址。
+	API key.	API 密钥。
+	Encryption passphrase.	加密密码短语。
+	Cloudinary Environment Name	Cloudinary 环境名称
+	Cloudinary API Key	Cloudinary API 密钥
+	Cloudinary API Secret	Cloudinary API 机密
+	Specify the API endpoint for environments out of the US	为美国以外的环境指定 API 端点
+	Upload Preset to select asset manipulation on upload	上传预设，用于选择上传时如何处理文件
+	Wait N seconds for eventual consistency of the databases that support the backend operation	等待 N 秒，以便支撑后端操作的数据库达到最终一致
+	Cloudinary handles media formats as a file attribute and strips it from the name, which is unlike most other file systems	Cloudinary 将媒体格式视为文件属性并从文件名中去掉，这与多数文件系统不同
+	Cloudinary supported media extensions	Cloudinary 支持的媒体扩展名
+	The DOI or the doi.org URL.	DOI 或 doi.org 的 URL。
+	DOI provider.	DOI 提供者。
+	The URL of the DOI resolver API to use.	要使用的 DOI 解析器 API 的 URL。
+	Your API Key, get it from https://dosya.dev/profile under "API keys".	你的 API 密钥，可在 https://dosya.dev/profile 的“API keys”下获取。
+	Your workspace ID.	你的工作区 ID。
+	API base URL.	API 基础 URL。
+	Concurrency for multipart uploads.	分片上传的并发数。
+	Your API Key, get it from https://1fichier.com/console/params.pl.	你的 API 密钥，可在 https://1fichier.com/console/params.pl 获取。
+	If you want to download a shared folder, add this parameter.	如需下载共享文件夹，请添加此参数。
+	If you want to download a shared file that is password protected, add this parameter.	如需下载受密码保护的共享文件，请添加此参数。
+	If you want to list the files in a shared folder that is password protected, add this parameter.	如需列出受密码保护的共享文件夹中的文件，请添加此参数。
+	Set if you wish to use CDN download links.	如需使用 CDN 下载链接，请设置此项。
+	URL of the Enterprise File Fabric to connect to.	要连接的 Enterprise File Fabric 的 URL。
+	ID of the root folder.	根文件夹的 ID。
+	Permanent Authentication Token.	永久认证令牌。
+	Session Token.	会话令牌。
+	Token expiry time.	令牌过期时间。
+	Version read from the file fabric.	从 File Fabric 读取的版本。
+	Your site subdomain (e.g. mysite) or custom domain (e.g. myfiles.customdomain.com).	你的站点子域名（如 mysite）或自定义域名（如 myfiles.customdomain.com）。
+	The username used to authenticate with Files.com.	用于登录 Files.com 的用户名。
+	The password used to authenticate with Files.com.	用于登录 Files.com 的密码。
+	The API key used to authenticate with Files.com.	用于登录 Files.com 的 API 密钥。
+	FTP host to connect to.	要连接的 FTP 主机。
+	FTP username.	FTP 用户名。
+	FTP port number.	FTP 端口号。
+	FTP password.	FTP 密码。
+	Use Implicit FTPS (FTP over TLS).	使用隐式 FTPS（基于 TLS 的 FTP）。
+	Use Explicit FTPS (FTP over TLS).	使用显式 FTPS（基于 TLS 的 FTP）。
+	Maximum number of FTP simultaneous connections, 0 for unlimited.	FTP 最大同时连接数，0 表示不限。
+	Do not verify the TLS certificate of the server.	不验证服务器的 TLS 证书。
+	Disable using EPSV even if server advertises support.	即使服务器支持也不使用 EPSV。
+	Disable using MLSD even if server advertises support.	即使服务器支持也不使用 MLSD。
+	Disable using UTF-8 even if server advertises support.	即使服务器支持也不使用 UTF-8。
+	Use MDTM to set modification time (VsFtpd quirk)	使用 MDTM 设置修改时间（VsFtpd 的特殊处理）
+	Use LIST -a to force listing of hidden files and folders. This will disable the use of MLSD.	使用 LIST -a 列出隐藏的文件和文件夹。这将不再使用 MLSD。
+	Max time before closing idle connections.	关闭空闲连接前的最长时间。
+	Maximum time to wait for a response to close.	关闭时等待响应的最长时间。
+	Size of TLS session cache for all control and data connections.	所有控制连接和数据连接的 TLS 会话缓存大小。
+	Disable TLS 1.3 (workaround for FTP servers with buggy TLS)	禁用 TLS 1.3（针对 TLS 有缺陷的 FTP 服务器的解决办法）
+	Allow insecure TLS ciphers	允许不安全的 TLS 加密套件
+	Maximum time to wait for data connection closing status.	等待数据连接关闭状态的最长时间。
+	Allow asking for FTP password when needed.	需要时询问 FTP 密码。
+	Socks 5 proxy host.	SOCKS5 代理主机。
+	URL for HTTP CONNECT proxy	HTTP CONNECT 代理的 URL
+	Don't check the upload is OK	不检查上传是否成功
+	URL of HTTP host to connect to.	要连接的 HTTP 主机的 URL。
+	Set HTTP headers for all transactions.	为所有请求设置 HTTP 标头。
+	Set this if the site doesn't end directories with /.	如果站点的目录不以 / 结尾，请设置此项。
+	Don't use HEAD requests.	不使用 HEAD 请求。
+	Set the reported file size for --http-no-head.	设置 --http-no-head 时报告的文件大小。
+	Set a default modification time for --http-no-head.	设置 --http-no-head 时的默认修改时间。
+	Do not escape URL metacharacters in path names.	不转义路径名中的 URL 元字符。
+	You can find your ImageKit.io URL endpoint in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	可在你的[控制台](https://imagekit.io/dashboard/developer/api-keys)中找到 ImageKit.io 的 URL 端点
+	You can find your ImageKit.io public key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	可在你的[控制台](https://imagekit.io/dashboard/developer/api-keys)中找到 ImageKit.io 的公钥
+	You can find your ImageKit.io private key in your [dashboard](https://imagekit.io/dashboard/developer/api-keys)	可在你的[控制台](https://imagekit.io/dashboard/developer/api-keys)中找到 ImageKit.io 的私钥
+	If you have configured `Restrict unsigned image URLs` in your dashboard settings, set this to true.	如果你在控制台设置中启用了 `Restrict unsigned image URLs`，请设为 true。
+	Include old versions in directory listings.	在目录列表中包含旧版本。
+	Tags to add to the uploaded files, e.g. "tag1,tag2".	为上传的文件添加的标签，如“tag1,tag2”。
+	IAS3 Access Key.	IAS3 访问密钥。
+	IAS3 Secret Key (password).	IAS3 机密密钥（密码）。
+	IAS3 Endpoint.	IAS3 端点。
+	Host of InternetArchive Frontend.	InternetArchive 前端的主机。
+	Metadata to be set on the IA item, this is different from file-level metadata that can be set using --metadata-set.	要设置在 IA 项目上的元数据，不同于用 --metadata-set 设置的文件级元数据。
+	Whether to trigger derive on the IA item or not. If set to false, the item will not be derived by IA upon upload.	是否在 IA 项目上触发派生处理。设为 false 时，上传后 IA 不会派生该项目。
+	Don't ask the server to test against MD5 checksum calculated by rclone.	不让服务器按 rclone 计算的 MD5 校验和进行核对。
+	Timeout for waiting the server's processing tasks (specifically archive and book_op) to finish.	等待服务器处理任务（特别是 archive 和 book_op）完成的超时时间。
+	Choose your storage provider.	请选择存储提供商。
+	The Koofr API endpoint to use.	要使用的 Koofr API 端点。
+	Mount ID of the mount to use.	要使用的挂载点 ID。
+	Does the backend support setting modification time.	后端是否支持设置修改时间。
+	Your user name.	你的用户名。
+	Your password for rclone generate one at https://app.koofr.net/app/admin/preferences/password.	你的 rclone 专用密码，可在 https://app.koofr.net/app/admin/preferences/password 生成。
+	Your password for rclone generate one at https://storage.rcs-rds.ro/app/admin/preferences/password.	你的 rclone 专用密码，可在 https://storage.rcs-rds.ro/app/admin/preferences/password 生成。
+	Your password for rclone (generate one at your service's settings page).	你的 rclone 专用密码（在服务的设置页面生成）。
+	User name.	用户名。
+	Password.	密码。
+	The 2FA code of your MEGA account if the account is set up with one	MEGA 账户的双重验证码（如果账户启用了）
+	Session (internal use only)	会话（仅限内部使用）
+	Master key (internal use only)	主密钥（仅限内部使用）
+	Output more debug from Mega.	输出更多来自 Mega 的调试信息。
+	Delete files permanently rather than putting them into the trash.	永久删除文件，而不是移到回收站。
+	Use HTTPS for transfers.	传输时使用 HTTPS。
+	API key for your pixeldrain account.	你的 pixeldrain 账户的 API 密钥。
+	Root of the filesystem to use.	要使用的文件系统根目录。
+	The API endpoint to connect to. In the vast majority of cases it's fine to leave	要连接的 API 端点。绝大多数情况下可以留空
+	The username of your proton account	你的 Proton 账户用户名
+	The password of your proton account.	你的 Proton 账户密码。
+	The mailbox password of your two-password proton account.	双密码 Proton 账户的邮箱密码。
+	The 2FA code	双重验证码
+	The OTP secret key	OTP 密钥
+	Client uid key (internal use only)	客户端 UID 密钥（仅限内部使用）
+	Client access token key (internal use only)	客户端访问令牌密钥（仅限内部使用）
+	Client refresh token key (internal use only)	客户端刷新令牌密钥（仅限内部使用）
+	Client salted key pass key (internal use only)	客户端加盐密钥密码（仅限内部使用）
+	Return the file size before encryption	返回加密前的文件大小
+	The app version string 	应用版本字符串
+	Create a new revision when filename conflict is detected	检测到文件名冲突时创建新的修订版本
+	Caches the files and folders metadata to reduce API calls	缓存文件和文件夹元数据以减少 API 调用
+	URL of seafile host to connect to.	要连接的 Seafile 主机的 URL。
+	User name (usually email address).	用户名（通常是电子邮件地址）。
+	Two-factor authentication ('true' if the account has 2FA enabled).	双重验证（账户启用双重验证时为“true”）。
+	Name of the library.	资料库名称。
+	Library password (for encrypted libraries only).	资料库密码（仅限加密资料库）。
+	Should rclone create a library if it doesn't exist.	资料库不存在时 rclone 是否创建它。
+	Authentication token.	认证令牌。
+	SSH host to connect to.	要连接的 SSH 主机。
+	SSH username.	SSH 用户名。
+	SSH port number.	SSH 端口号。
+	SSH password, leave blank to use ssh-agent.	SSH 密码，留空则使用 ssh-agent。
+	Raw PEM-encoded private key.	PEM 编码的原始私钥。
+	Path to PEM-encoded private key file.	PEM 编码私钥文件的路径。
+	The passphrase to decrypt the PEM-encoded private key file.	用于解密 PEM 私钥文件的密码短语。
+	SSH public certificate for public certificate based authentication.	用于基于证书认证的 SSH 公开证书。
+	Optional path to public key file.	公钥文件的可选路径。
+	Optional path to known_hosts file.	known_hosts 文件的可选路径。
+	Pin the server host key on first connection (Trust On First Use).	首次连接时固定服务器的主机密钥（Trust On First Use）。
+	Pinned host keys for this remote, used to verify the server.	此远程已固定的主机密钥，用于验证服务器。
+	When set forces the usage of the ssh-agent.	设置后强制使用 ssh-agent。
+	Enable the use of insecure ciphers and key exchange methods.	允许使用不安全的加密算法和密钥交换方法。
+	Disable the execution of SSH commands to determine if remote file hashing is available.	不执行 SSH 命令来判断能否在远程计算文件哈希。
+	Allow asking for SFTP password when needed.	需要时询问 SFTP 密码。
+	Override path used by SSH shell commands.	覆盖 SSH shell 命令使用的路径。
+	Set the modified time on the remote if set.	设置后在远程上设置修改时间。
+	The type of SSH shell on remote server, if any.	远程服务器上的 SSH shell 类型（如有）。
+	The command used to read MD5 hashes.	用于读取 MD5 哈希的命令。
+	The command used to read SHA-1 hashes.	用于读取 SHA-1 哈希的命令。
+	The command used to read CRC-32 hashes.	用于读取 CRC-32 哈希的命令。
+	The command used to read SHA-256 hashes.	用于读取 SHA-256 哈希的命令。
+	The command used to read BLAKE3 hashes.	用于读取 BLAKE3 哈希的命令。
+	The command used to read XXH3 hashes.	用于读取 XXH3 哈希的命令。
+	The command used to read XXH128 hashes.	用于读取 XXH128 哈希的命令。
+	Set to skip any symlinks and any other non regular files.	设置后跳过符号链接及其他非常规文件。
+	Specifies the SSH2 subsystem on the remote host.	指定远程主机上的 SSH2 子系统。
+	Specifies the path or command to run a sftp server on the remote host.	指定在远程主机上启动 SFTP 服务器的路径或命令。
+	If set use fstat instead of stat.	设置后使用 fstat 代替 stat。
+	If set don't use concurrent reads.	设置后不使用并发读取。
+	If set don't use concurrent writes.	设置后不使用并发写入。
+	Set this to use multi-thread (multi-connection) uploads.	设置后使用多线程（多连接）上传。
+	Upload and download chunk size.	上传和下载的分块大小。
+	The maximum number of outstanding requests for one file	单个文件的最大未完成请求数
+	Maximum number of SFTP simultaneous connections, 0 for unlimited.	SFTP 最大同时连接数，0 表示不限。
+	Environment variables to pass to sftp and commands	传给 sftp 和命令的环境变量
+	Space separated list of ciphers to be used for session encryption, ordered by preference.	会话加密使用的加密算法列表，以空格分隔，按优先顺序排列。
+	Space separated list of key exchange algorithms, ordered by preference.	密钥交换算法列表，以空格分隔，按优先顺序排列。
+	Space separated list of MACs (message authentication code) algorithms, ordered by preference.	MAC（消息认证码）算法列表，以空格分隔，按优先顺序排列。
+	Space separated list of host key algorithms, ordered by preference.	主机密钥算法列表，以空格分隔，按优先顺序排列。
+	Path and arguments to external ssh binary.	外部 ssh 程序的路径和参数。
+	Set to enable server side copies using hardlinks.	设置后使用硬链接进行服务器端复制。
+	Sia daemon API URL, like http://sia.daemon.host:9980.	Sia 守护进程 API URL，如 http://sia.daemon.host:9980。
+	Sia Daemon API Password.	Sia 守护进程 API 密码。
+	Siad User Agent	Siad User-Agent
+	SMB server hostname to connect to.	要连接的 SMB 服务器主机名。
+	SMB username.	SMB 用户名。
+	SMB port number.	SMB 端口号。
+	SMB password.	SMB 密码。
+	Domain name for NTLM authentication.	NTLM 认证使用的域名。
+	Service principal name.	服务主体名称。
+	Workstation name sent in NTLM authentication.	NTLM 认证时发送的工作站名称。
+	Use Kerberos authentication.	使用 Kerberos 认证。
+	Hide special shares (e.g. print$) which users aren't supposed to access.	隐藏用户不应访问的特殊共享（如 print$）。
+	Whether the server is configured to be case-insensitive.	服务器是否配置为不区分大小写。
+	Path to the Kerberos credential cache (krb5cc).	Kerberos 凭据缓存（krb5cc）的路径。
+	The application token identifying the app. An app API key can be either found in the API	用于标识应用的应用令牌。应用的 API 密钥可在 API 中找到
+	The username of the principal to operate as.	用于执行操作的主体的用户名。
+	The password for the user.	用户的密码。
+	If set, rclone will use this folder as the root folder for all operations. For example,	设置后，rclone 会将此文件夹作为所有操作的根目录。例如，
+	The size of a single page for list commands. 1-500	列表命令单页的大小。1-500
+	Azure Storage Account Name.	Azure 存储账户名称。
+	Read credentials from runtime (environment variables, CLI or MSI).	在运行时读取凭据（环境变量、CLI 或 MSI）。
+	Storage Account Shared Key.	存储账户共享密钥。
+	SAS URL for container level access only.	仅用于容器级访问的 SAS URL。
+	Storage Connection String.	存储连接字符串。
+	ID of the service principal's tenant. Also called its directory ID.	服务主体的租户 ID，也称目录 ID。
+	The ID of the client in use.	所用客户端的 ID。
+	One of the service principal's client secrets	服务主体的客户端密钥之一
+	Path to a PEM or PKCS12 certificate file including the private key.	包含私钥的 PEM 或 PKCS12 证书文件的路径。
+	Password for the certificate file (optional).	证书文件的密码（可选）。
+	Send the certificate chain when using certificate auth.	使用证书认证时发送证书链。
+	User name (usually an email address)	用户名（通常是电子邮件地址）
+	The user's password	用户的密码
+	Path to file containing credentials for use with a service principal.	包含服务主体凭据的文件的路径。
+	Skip requesting Microsoft Entra instance metadata	跳过请求 Microsoft Entra 实例元数据
+	Use a managed service identity to authenticate (only works in Azure).	使用托管服务标识进行认证（仅在 Azure 中有效）。
+	Object ID of the user-assigned MSI to use, if any.	用户分配的 MSI 的对象 ID（如有）。
+	Azure resource ID of the user-assigned MSI to use, if any.	用户分配的 MSI 的 Azure 资源 ID（如有）。
+	Uses local storage emulator if provided as 'true'.	设为“true”时使用本地存储模拟器。
+	Use Azure CLI tool az for authentication	使用 Azure CLI 工具 az 进行认证
+	Endpoint for the service.	服务的端点。
+	Azure Files Share Name.	Azure Files 共享名称。
+	Upload chunk size.	上传分块大小。
+	Max size for streamed files.	流式文件的最大大小。
+	Remote to encrypt/decrypt.	要加密/解密的远程。
+	How to encrypt the filenames.	如何加密文件名。
+	Option to either encrypt directory names or leave them intact.	加密目录名还是保持原样。
+	Password or pass phrase for encryption.	用于加密的密码或密码短语。
+	Password or pass phrase for salt.	用于盐值的密码或密码短语。
+	Deprecated: use --server-side-across-configs instead.	已弃用：请改用 --server-side-across-configs。
+	For all files listed show how the names encrypt.	对列出的所有文件，显示其名称如何加密。
+	Option to either encrypt file data or leave it unencrypted.	加密文件数据还是保持不加密。
+	If set this will pass bad blocks through as all 0.	设置后将坏块以全零形式放行。
+	If set, this will raise an error when crypt comes across a filename that can't be decrypted.	设置后，crypt 遇到无法解密的文件名时会报错。
+	How to encode the encrypted filename to text string.	如何将加密后的文件名编码为文本字符串。
+	If this is set it will override the default suffix of ".bin".	设置后将替换默认后缀“.bin”。
+	Email of your Filen account	你的 Filen 账户电子邮件
+	Password of your Filen account	你的 Filen 账户密码
+	API Key for your Filen account	你的 Filen 账户 API 密钥
+	Concurrency for chunked uploads.	分块上传的并发数。
+	Master Keys (internal use only)	主密钥（仅限内部使用）
+	Private RSA Key (internal use only)	RSA 私钥（仅限内部使用）
+	Public RSA Key (internal use only)	RSA 公钥（仅限内部使用）
+	Authentication Version (internal use only)	认证版本（仅限内部使用）
+	UUID of Account Root Directory (internal use only)	账户根目录的 UUID（仅限内部使用）
+	API Access token	API 访问令牌
+	ID of the root folder	根文件夹的 ID
+	Account ID	账户 ID
+	Number of items to list in each call	每次调用列出的项目数
+	iCloud service to use.	要使用的 iCloud 服务。
+	Apple ID.	Apple ID。
+	Trust token for session authentication.	用于会话认证的信任令牌。
+	Session cookies.	会话 Cookie。
+	Client ID for iCloud API access.	用于访问 iCloud API 的客户端 ID。
+	If set all writes will be discarded and reads will return an error	设置后所有写入都会被丢弃，读取会返回错误
+	Select between HTTP or HTTPS protocol.	在 HTTP 和 HTTPS 之间选择。
+	Domain+path of NetStorage host to connect to.	要连接的 NetStorage 主机的域名和路径。
+	Set the NetStorage account name	设置 NetStorage 账户名
+	Set the NetStorage account secret/G2O key for authentication.	设置用于认证的 NetStorage 账户密钥/G2O 密钥。
+	Get QingStor credentials from runtime.	在运行时获取 QingStor 凭据。
+	QingStor Access Key ID.	QingStor 访问密钥 ID。
+	QingStor Secret Access Key (password).	QingStor 秘密访问密钥（密码）。
+	Enter an endpoint URL to connection QingStor API.	输入连接 QingStor API 的端点 URL。
+	Zone to connect to.	要连接的区域。
+	Number of connection retries.	连接重试次数。
+	Cutoff for switching to chunked upload.	切换到分块上传的阈值。
+	Chunk size to use for uploading.	上传使用的分块大小。
+	URL of http host to connect to.	要连接的 HTTP 主机的 URL。
+	Name of the WebDAV site/service/software you are using.	你使用的 WebDAV 站点/服务/软件的名称。
+	Bearer token instead of user/pass (e.g. a Macaroon).	代替用户名/密码的 Bearer 令牌（如 Macaroon）。
+	Command to run to get a bearer token.	用于获取 Bearer 令牌的命令。
+	Minimum time to sleep between API calls.	API 调用之间的最短休眠时间。
+	Nextcloud upload chunk size.	Nextcloud 上传分块大小。
+	Exclude ownCloud shares	排除 ownCloud 共享
+	Exclude ownCloud mounted storages	排除 ownCloud 挂载的存储
+	Path to a unix domain socket to dial to, instead of opening a TCP connection directly	要连接的 Unix 域套接字路径，代替直接建立 TCP 连接
+	Preserve authentication on redirect.	重定向时保留认证。
+	Cutoff for switching to chunked upload (<= 256 MiB) (deprecated).	切换到分块上传的阈值（<= 256 MiB）（已弃用）。
+	Cutoff for switching to multipart copy.	切换到分片复制的阈值。
+	Concurrency for multipart copy.	分片复制的并发数。
+	Global concurrency limit for multipart copy chunks.	分片复制分块的全局并发上限。
+	Whether to use the Copy Blob API when copying to the same storage account.	复制到同一存储账户时是否使用 Copy Blob API。
+	Size of blob list.	Blob 列表的大小。
+	Use the Apache Arrow listing format.	使用 Apache Arrow 列表格式。
+	Number of parallel shards to list a directory with.	列出目录时使用的并行分片数。
+	Access tier of blob: hot, cool, cold or archive.	Blob 的访问层：hot、cool、cold 或 archive。
+	Delete archive tier blobs before overwriting.	覆盖前删除归档层 Blob。
+	Don't store MD5 checksum with object metadata.	不在对象元数据中存储 MD5 校验和。
+	How often internal memory buffer pools will be flushed. (no longer used)	内部内存缓冲池的刷新频率。（已不再使用）
+	Whether to use mmap buffers in internal memory pool. (no longer used)	内部内存池是否使用 mmap 缓冲区。（已不再使用）
+	Public access level of a container: blob or container.	容器的公共访问级别：blob 或 container。
+	Upload an empty object with a trailing slash when a new directory is created	新建目录时上传一个以斜杠结尾的空对象
+	Set if the storage account has a hierarchical namespace.	如果存储账户具有分层命名空间，请设置此项。
+	If set, don't attempt to check the container exists or create it.	设置后不检查容器是否存在，也不创建。
+	If set, do not do HEAD before GET when getting objects.	设置后获取对象时不在 GET 之前执行 HEAD。
+	Set to specify how to deal with snapshots on blob deletion.	设置删除 Blob 时如何处理快照。
+	If set this will decompress gzip encoded objects.	设置后将解压 gzip 编码的对象。
+	Concurrency for multipart uploads and copies.	分片上传和复制的并发数。
+	Your FileLu Rclone key from My Account	“My Account”中的 FileLu Rclone 密钥
+	Cutoff for switching to chunked upload. Any files larger than this will be uploaded in chunks of chunk_size.	切换到分块上传的阈值。超过此大小的文件按 chunk_size 分块上传。
+	Chunk size to use for uploading. Used for multipart uploads.	上传使用的分块大小，用于分片上传。
+	Token from https://www.linkbox.to/admin/account	来自 https://www.linkbox.to/admin/account 的令牌
+	Email for login	登录电子邮件
+	Password for login	登录密码
+	Web API login token - set automatically.	Web API 登录令牌，自动设置。
+	Username.	用户名。
+	Files will be uploaded in chunks this size.	文件将按此大小分块上传。
+	Files and folders will be uploaded with this access permission (default private)	文件和文件夹以此访问权限上传（默认私有）
+	API key for accessing Quatrix account	用于访问 Quatrix 账户的 API 密钥
+	Host name of Quatrix account	Quatrix 账户的主机名
+	Wanted upload time for one chunk	单个分块的期望上传时间
+	The minimal size for one chunk	单个分块的最小大小
+	The maximal summary for all chunks. It should not be less than 'transfers'*'minimal_chunk_size'	所有分块的最大总大小，不应小于 'transfers'*'minimal_chunk_size'
+	Delete files permanently rather than putting them into the trash	永久删除文件，而不是移到回收站
+	Skip project folders in operations	操作时跳过项目文件夹
+	The ID of your drive, see this in the drive settings. Individual rclone configs must be made per drive.	你的驱动器 ID，可在驱动器设置中查看。每个驱动器需要单独的 rclone 配置。
+	An API key for your account.	你账户的 API 密钥。
+	Concurrency for multipart uploads and copies. This is the number of chunks of the same file that are uploaded concurrently for multipart uploads and copies.	分片上传和复制的并发数，即同一文件同时传输的分块数。
+	Maximum amount of parts in a multipart upload.	分片上传的最大分片数。
+	JWT Token for performing Shade FS operations. Don't set this value - rclone will set it automatically	执行 Shade FS 操作的 JWT 令牌。请勿设置，rclone 会自动设置
+	JWT Token Expiration time. Don't set this value - rclone will set it automatically	JWT 令牌过期时间。请勿设置，rclone 会自动设置
+	Account ID or Application Key ID.	账户 ID 或应用密钥 ID。
+	Application Key.	应用密钥。
+	A flag string for X-Bz-Test-Mode header for debugging.	用于调试的 X-Bz-Test-Mode 标头的标志字符串。
+	Show file versions as they were at the specified time.	显示文件在指定时间的版本。
+	Permanently delete files on remote removal, otherwise hide files.	从远程移除文件时永久删除，否则隐藏。
+	Disable checksums for large (> upload cutoff) files.	对大文件（> 上传阈值）禁用校验和。
+	Custom endpoint for downloads.	自定义下载端点。
+	Time before the public link authorization token will expire in s or suffix ms|s|m|h|d.	公开链接授权令牌过期前的时长，以秒为单位或带后缀 ms|s|m|h|d。
+	Set the number of days deleted files should be kept when creating a bucket.	设置创建存储桶时已删除文件的保留天数。
+	If using SSE-C, the server-side encryption algorithm used when storing this object in B2.	使用 SSE-C 时，将此对象存储到 B2 所用的服务器端加密算法。
+	To use SSE-C, you may provide the secret encryption key encoded in a UTF-8 compatible string to encrypt/decrypt your data	使用 SSE-C 时，可以提供以 UTF-8 兼容字符串编码的密钥来加密/解密数据
+	To use SSE-C, you may provide the secret encryption key encoded in Base64 format to encrypt/decrypt your data	使用 SSE-C 时，可以提供以 Base64 格式编码的密钥来加密/解密数据
+	If using SSE-C you may provide the secret encryption key MD5 checksum (optional).	使用 SSE-C 时，可以提供密钥的 MD5 校验和（可选）。
+	Remote to cache.	要缓存的远程。
+	The URL of the Plex server.	Plex 服务器的 URL。
+	The username of the Plex user.	Plex 用户的用户名。
+	The password of the Plex user.	Plex 用户的密码。
+	The plex token for authentication - auto set normally.	用于认证的 Plex 令牌，通常自动设置。
+	Skip all certificate verification when connecting to the Plex server.	连接 Plex 服务器时跳过所有证书验证。
+	The size of a chunk (partial file data).	分块（文件数据的一部分）的大小。
+	How long to cache file structure information (directory listings, file size, times, etc.). 	缓存文件结构信息（目录列表、文件大小、时间等）的时长。
+	The total size that the chunks can take up on the local disk.	分块在本地磁盘上可占用的总大小。
+	Directory to store file structure metadata DB.	存储文件结构元数据库的目录。
+	Directory to cache chunk files.	缓存分块文件的目录。
+	Clear all the cached data for this remote on start.	启动时清除此远程的所有缓存数据。
+	How often should the cache perform cleanups of the chunk storage.	缓存清理分块存储的频率。
+	How many times to retry a read from a cache storage.	从缓存存储读取的重试次数。
+	How many workers should run in parallel to download chunks.	并行下载分块的工作线程数。
+	Disable the in-memory cache for storing chunks during streaming.	流式传输时禁用分块的内存缓存。
+	Limits the number of requests per second to the source FS (-1 to disable).	限制每秒对源文件系统的请求数（-1 表示禁用）。
+	Cache file data on writes through the FS.	通过文件系统写入时缓存文件数据。
+	Directory to keep temporary files until they are uploaded.	存放上传前临时文件的目录。
+	How long should files be stored in local cache before being uploaded.	文件在上传前保留在本地缓存中的时长。
+	How long to wait for the DB to be available - 0 is unlimited.	等待数据库可用的时长，0 表示不限。
+	Remote to chunk/unchunk.	要分块/合并的远程。
+	Files larger than chunk size will be split in chunks.	大于分块大小的文件会被拆分成分块。
+	String format of chunk file names.	分块文件名的格式字符串。
+	Minimum valid chunk number. Usually 0 or 1.	最小有效分块编号，通常为 0 或 1。
+	Format of the metadata object or "none".	元数据对象的格式或“none”。
+	Choose how chunker handles hash sums.	选择 chunker 如何处理哈希值。
+	Choose how chunker should handle files with missing or invalid chunks.	选择 chunker 如何处理分块缺失或无效的文件。
+	Choose how chunker should handle temporary files during transactions.	选择 chunker 在事务期间如何处理临时文件。
+	Upstreams for combining	要合并的上游
+	Remote to cache checksums for (e.g. myRemote:path).	要缓存其校验和的远程（如 myRemote:path）。
+	Maximum time to keep checksums in cache (0 = no cache, off = cache forever).	校验和在缓存中保留的最长时间（0 = 不缓存，off = 永久缓存）。
+	Auto-update checksum for files smaller than this size (disabled by default).	自动更新小于此大小的文件的校验和（默认禁用）。
+	Choose your Auth Provider	请选择认证提供方
+	Object storage namespace	对象存储命名空间
+	Specify compartment OCID, if you need to list buckets.	如需列出存储桶，请指定区间 OCID。
+	Object storage Region	对象存储区域
+	Endpoint for Object storage API.	对象存储 API 的端点。
+	Path to OCI config file	OCI 配置文件的路径
+	Profile name inside the oci config file	OCI 配置文件中的配置档案名称
+	The storage class to use when storing new objects in storage. https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm	存储新对象时使用的存储类别。https://docs.oracle.com/en-us/iaas/Content/Object/Concepts/understandingstoragetiers.htm
+	Maximum number of parts in a multipart upload.	分片上传的最大分片数。
+	Timeout for copy.	复制超时。
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts for manual recovery.	为 true 时，失败时不中止上传，保留已成功上传的分片以便手动恢复。
+	If true attempt to resume previously started multipart upload for the object.	为 true 时，尝试恢复对象先前已开始的分片上传。
+	If set, don't attempt to check the bucket exists or create it.	设置后不检查存储桶是否存在，也不创建。
+	To use SSE-C, a file containing the base64-encoded string of the AES-256 encryption key associated	使用 SSE-C 时，包含关联 AES-256 加密密钥的 Base64 编码字符串的文件
+	To use SSE-C, the optional header that specifies the base64-encoded 256-bit encryption key to use to	使用 SSE-C 时，可选标头，指定用于加解密的 Base64 编码 256 位加密密钥
+	If using SSE-C, The optional header that specifies the base64-encoded SHA256 hash of the encryption	使用 SSE-C 时，可选标头，指定加密密钥的 Base64 编码 SHA256 哈希
+	if using your own master key in vault, this header specifies the	如果在密钥库中使用你自己的主密钥，此标头指定
+	If using SSE-C, the optional header that specifies "AES256" as the encryption algorithm.	使用 SSE-C 时，可选标头，指定“AES256”为加密算法。
+	Choose your S3 provider.	请选择 S3 提供商。
+	Get AWS credentials from runtime (environment variables or EC2/ECS meta data if no env vars).	在运行时获取 AWS 凭据（环境变量，若无则使用 EC2/ECS 元数据）。
+	AWS Access Key ID.	AWS 访问密钥 ID。
+	AWS Secret Access Key (password).	AWS 秘密访问密钥（密码）。
+	Region to connect to.	要连接的区域。
+	Endpoint for S3 API.	S3 API 的端点。
+	Location constraint - must be set to match the Region.	位置约束，必须与区域匹配。
+	Canned ACL used when creating buckets and storing or copying objects.	创建存储桶以及存储或复制对象时使用的预设 ACL。
+	Canned ACL used when creating buckets.	创建存储桶时使用的预设 ACL。
+	Enables requester pays option when interacting with S3 bucket.	与 S3 存储桶交互时启用请求者付费。
+	The server-side encryption algorithm used when storing this object in S3.	将此对象存储到 S3 所用的服务器端加密算法。
+	If using SSE-C, the server-side encryption algorithm used when storing this object in S3.	使用 SSE-C 时，将此对象存储到 S3 所用的服务器端加密算法。
+	If using KMS ID you must provide the ARN of Key.	使用 KMS ID 时必须提供密钥的 ARN。
+	To use SSE-C you may provide the secret encryption key used to encrypt/decrypt your data.	使用 SSE-C 时，可以提供用于加密/解密数据的密钥。
+	If using SSE-C you must provide the secret encryption key encoded in base64 format to encrypt/decrypt your data.	使用 SSE-C 时，必须提供 Base64 格式的密钥来加密/解密数据。
+	The storage class to use when storing new objects in S3.	在 S3 中存储新对象时使用的存储类别。
+	Path to the shared credentials file.	共享凭据文件的路径。
+	Profile to use in the shared credentials file.	共享凭据文件中使用的配置档案。
+	An AWS session token.	AWS 会话令牌。
+	ARN of the IAM role to assume.	要担任的 IAM 角色的 ARN。
+	Session name for assumed role.	所担任角色的会话名称。
+	Session duration for assumed role.	所担任角色的会话时长。
+	External ID for assumed role.	所担任角色的外部 ID。
+	If true use path style access if false use virtual hosted style.	为 true 时使用路径样式访问，为 false 时使用虚拟主机样式。
+	If true use v2 authentication.	为 true 时使用 V2 认证。
+	If true use AWS S3 dual-stack endpoint (IPv6 support).	为 true 时使用 AWS S3 双栈端点（支持 IPv6）。
+	If true use the AWS S3 accelerated endpoint.	为 true 时使用 AWS S3 加速端点。
+	If true, enables arn region support for the service.	为 true 时为服务启用 ARN 区域支持。
+	If true avoid calling abort upload on a failure, leaving all successfully uploaded parts on S3 for manual recovery.	为 true 时，失败时不中止上传，在 S3 上保留已成功上传的分片以便手动恢复。
+	Size of listing chunk (response list for each ListObject S3 request).	列表分块大小（每个 ListObject S3 请求的响应列表）。
+	Version of ListObjects to use: 1,2 or 0 for auto.	要使用的 ListObjects 版本：1、2 或 0（自动）。
+	Whether to url encode listings: true/false/unset	是否对列表进行 URL 编码：true/false/unset
+	If set, don't HEAD uploaded objects to check integrity.	设置后不对上传的对象执行 HEAD 来检查完整性。
+	Disable usage of http2 for S3 backends.	S3 后端不使用 http2。
+	Whether to use ETag in multipart uploads for verification	分片上传时是否使用 ETag 进行验证
+	Whether to use an unsigned payload in PutObject	PutObject 是否使用未签名负载
+	Whether to use a presigned request or PutObject for single part uploads	单片上传使用预签名请求还是 PutObject
+	If true use AWS S3 data integrity protections.	为 true 时使用 AWS S3 数据完整性保护。
+	Show deleted file markers when using versions.	使用版本时显示已删除文件的标记。
+	Set this if the backend might gzip objects.	如果后端可能用 gzip 压缩对象，请设置此项。
+	Whether to send `Accept-Encoding: gzip` header.	是否发送 `Accept-Encoding: gzip` 标头。
+	Suppress setting and reading of system metadata	不设置也不读取系统元数据
+	Endpoint for STS (deprecated).	STS 端点（已弃用）。
+	Set if rclone should report BucketAlreadyExists errors on bucket creation.	设置后 rclone 会在创建存储桶时报告 BucketAlreadyExists 错误。
+	Set if rclone should use multipart uploads.	设置后 rclone 将使用分片上传。
+	Set if the backend returns object versions oldest first.	如果后端按从旧到新返回对象版本，请设置此项。
+	Set if rclone should add x-id URL parameters.	设置后 rclone 将添加 x-id URL 参数。
+	Set if rclone should include Accept-Encoding as part of the signature.	设置后 rclone 将把 Accept-Encoding 纳入签名。
+	Set to use AWS Directory Buckets	设置后使用 AWS Directory Buckets
+	Set to debug the SDK	设置后调试 SDK
+	IBM API Key to be used to obtain IAM token	用于获取 IAM 令牌的 IBM API 密钥
+	IBM service instance id	IBM 服务实例 ID
+	IBM IAM Endpoint to use for authentication.	用于认证的 IBM IAM 端点。
+	Object Lock mode to apply when uploading or copying objects.	上传或复制对象时应用的对象锁定模式。
+	Object Lock retention until date to apply when uploading or copying objects.	上传或复制对象时应用的对象锁定保留截止日期。
+	Object Lock legal hold status to apply when uploading or copying objects.	上传或复制对象时应用的对象锁定合法保留状态。
+	Allow deleting or modifying objects locked with GOVERNANCE mode.	允许删除或修改以 GOVERNANCE 模式锁定的对象。
+	Enable Object Lock when creating new buckets.	创建新存储桶时启用对象锁定。
+	Set Object Lock via separate API calls after upload.	上传后通过单独的 API 调用设置对象锁定。
+	Whether the provider supports S3 Object Lock.	提供商是否支持 S3 对象锁定。
+	Sugarsync App ID.	SugarSync 应用 ID。
+	Sugarsync Access Key ID.	SugarSync 访问密钥 ID。
+	Sugarsync Private Access Key.	SugarSync 私有访问密钥。
+	Permanently delete files if true	为 true 时永久删除文件
+	Sugarsync refresh token.	SugarSync 刷新令牌。
+	Sugarsync authorization.	SugarSync 授权。
+	Sugarsync authorization expiry.	SugarSync 授权过期时间。
+	Sugarsync user.	SugarSync 用户。
+	Sugarsync root id.	SugarSync 根 ID。
+	Sugarsync deleted folder id.	SugarSync 已删除文件夹 ID。
+	Get swift credentials from environment variables in standard OpenStack form.	从标准 OpenStack 格式的环境变量获取 Swift 凭据。
+	User name to log in (OS_USERNAME).	登录用户名（OS_USERNAME）。
+	API key or password (OS_PASSWORD).	API 密钥或密码（OS_PASSWORD）。
+	Authentication URL for server (OS_AUTH_URL).	服务器的认证 URL（OS_AUTH_URL）。
+	User ID to log in - optional - most swift systems use user and leave this blank (v3 auth) (OS_USER_ID).	登录用户 ID，可选；多数 Swift 系统使用用户名并将此项留空（v3 认证）（OS_USER_ID）。
+	User domain - optional (v3 auth) (OS_USER_DOMAIN_NAME)	用户域，可选（v3 认证）（OS_USER_DOMAIN_NAME）
+	Tenant name - optional for v1 auth, this or tenant_id required otherwise (OS_TENANT_NAME or OS_PROJECT_NAME).	租户名称，v1 认证可选，其他情况需要此项或 tenant_id（OS_TENANT_NAME 或 OS_PROJECT_NAME）。
+	Tenant ID - optional for v1 auth, this or tenant required otherwise (OS_TENANT_ID).	租户 ID，v1 认证可选，其他情况需要此项或 tenant（OS_TENANT_ID）。
+	Tenant domain - optional (v3 auth) (OS_PROJECT_DOMAIN_NAME).	租户域，可选（v3 认证）（OS_PROJECT_DOMAIN_NAME）。
+	Region name - optional (OS_REGION_NAME).	区域名称，可选（OS_REGION_NAME）。
+	Storage URL - optional (OS_STORAGE_URL).	存储 URL，可选（OS_STORAGE_URL）。
+	Auth Token from alternate authentication - optional (OS_AUTH_TOKEN).	来自其他认证的认证令牌，可选（OS_AUTH_TOKEN）。
+	Application Credential ID (OS_APPLICATION_CREDENTIAL_ID).	应用凭据 ID（OS_APPLICATION_CREDENTIAL_ID）。
+	Application Credential Name (OS_APPLICATION_CREDENTIAL_NAME).	应用凭据名称（OS_APPLICATION_CREDENTIAL_NAME）。
+	Application Credential Secret (OS_APPLICATION_CREDENTIAL_SECRET).	应用凭据密钥（OS_APPLICATION_CREDENTIAL_SECRET）。
+	AuthVersion - optional - set to (1,2,3) if your auth URL has no version (ST_AUTH_VERSION).	AuthVersion，可选；如果认证 URL 不含版本，请设为 1、2 或 3（ST_AUTH_VERSION）。
+	Endpoint type to choose from the service catalogue (OS_ENDPOINT_TYPE).	从服务目录中选择的端点类型（OS_ENDPOINT_TYPE）。
+	If true avoid calling abort upload on a failure.	为 true 时，失败时不中止上传。
+	The storage policy to use when creating a new container.	创建新容器时使用的存储策略。
+	When paginating, always fetch unless we received an empty page.	分页时，除非收到空页，否则始终继续获取。
+	When paginating, fetch if the current page is within this percentage of the limit.	分页时，如果当前页在上限的此百分比以内则继续获取。
+	Above this size files will be chunked.	超过此大小的文件将被分块。
+	Don't chunk files during streaming upload.	流式上传时不对文件分块。
+	Disable support for static and dynamic large objects	禁用对静态和动态大对象的支持
+	Choose destination for large object segments	选择大对象分段的存放位置
+	List of space separated upstreams.	以空格分隔的上游列表。
+	Policy to choose upstream on ACTION category.	ACTION 类别选择上游的策略。
+	Policy to choose upstream on CREATE category.	CREATE 类别选择上游的策略。
+	Policy to choose upstream on SEARCH category.	SEARCH 类别选择上游的策略。
+	Cache time of usage and free space (in seconds).	已用和可用空间的缓存时间（秒）。
+	Minimum viable free space for lfs/eplfs policies.	lfs/eplfs 策略的最小可用空间。
+	Remote to compress.	要压缩的远程。
+	Compression mode.	压缩模式。
+	GZIP (levels -2 to 9):	GZIP（级别 -2 到 9）：
+	Some remotes don't allow the upload of files with unknown size.	某些远程不允许上传大小未知的文件。
+	OAuth Client Id.	OAuth 客户端 ID。
+	OAuth Client Secret.	OAuth 客户端密钥。
+	OAuth Access Token as a JSON blob.	JSON 格式的 OAuth 访问令牌。
+	Auth server URL.	认证服务器 URL。
+	Token server url.	令牌服务器 URL。
+	Use client credentials OAuth flow.	使用客户端凭据 OAuth 流程。
+	Upload chunk size (< 150Mi).	上传分块大小（< 150Mi）。
+	Impersonate this user when using a business account.	使用企业账户时模拟此用户。
+	Team admin ID to use when performing actions as a team administrator.	以团队管理员身份操作时使用的团队管理员 ID。
+	Instructs rclone to work on individual shared files.	让 rclone 处理单个共享文件。
+	Instructs rclone to work on shared folders.	让 rclone 处理共享文件夹。
+	Instructs rclone to skip all shared folders.	让 rclone 跳过所有共享文件夹。
+	Instructs rclone to skip shared folders not owned by the current user.	让 rclone 跳过不属于当前用户的共享文件夹。
+	Specify a different Dropbox namespace ID to use as the root for all paths.	指定另一个 Dropbox 命名空间 ID 作为所有路径的根。
+	Comma separated list of preferred formats for exporting files	导出文件时的首选格式列表，以逗号分隔
+	Skip exportable files in all listings.	在所有列表中跳过可导出的文件。
+	Show all exportable files in listings.	在列表中显示所有可导出的文件。
+	Upload file batching sync|async|off.	文件上传批处理：sync|async|off。
+	Max number of files in upload batch.	一个上传批次中的最大文件数。
+	Max time to allow an idle upload batch before uploading.	空闲上传批次在上传前等待的最长时间。
+	Max time to wait for a batch to finish committing. (no longer used)	等待批次提交完成的最长时间。（已不再使用）
+	Set to make the Google Photos backend read only.	设置后 Google 相册后端为只读。
+	Set to read the size of media items.	设置后读取媒体项目的大小。
+	Year limits the photos to be downloaded to those which are uploaded after the given year.	只下载在指定年份之后上传的照片。
+	Also view and download archived media.	同时查看和下载已归档的媒体。
+	Use the gphotosdl proxy for downloading the full resolution images	使用 gphotosdl 代理下载全分辨率图片
+	Access permissions that rclone should use when requesting access from HiDrive.	rclone 向 HiDrive 请求访问时使用的访问权限。
+	User-level that rclone should use when requesting access from HiDrive.	rclone 向 HiDrive 请求访问时使用的用户级别。
+	The root/parent folder for all paths.	所有路径的根/父文件夹。
+	Do not fetch number of objects in directories unless it is absolutely necessary.	除非绝对必要，否则不获取目录中的对象数量。
+	Chunksize for chunked uploads.	分块上传的分块大小。
+	Cutoff/Threshold for chunked uploads.	分块上传的阈值。
+	Size of listing chunk 1-1000.	列表分块大小，1-1000。
+	Cutoff for switching to resumable upload.	切换到可续传上传的阈值。
+	Email of your Internxt account.	你的 Internxt 账户电子邮件。
+	Mnemonic (internal use only)	助记词（仅限内部使用）
+	Skip hash validation when downloading files.	下载文件时跳过哈希验证。
+	Cutoff for switching to multipart upload.	切换到分片上传的阈值。
+	Chunk size for multipart uploads.	分片上传的分块大小。
+	Files bigger than this will be cached on disk to calculate the MD5 if required.	大于此大小的文件将缓存到磁盘，以便需要时计算 MD5。
+	Only show files that are in the trash.	只显示回收站中的文件。
+	Files bigger than this can be resumed if the upload fail's.	大于此大小的文件在上传失败后可以续传。
+	Avoid server side versioning by deleting files and recreating files instead of overwriting them.	通过删除并重新创建文件而非覆盖，避免服务器端版本控制。
+	The folder to use as root.	用作根目录的文件夹。
+	ID of the kDrive to use.	要使用的 kDrive 的 ID。
+	Files above this size are uploaded in chunks of this size.	超过此大小的文件按此大小分块上传。
+	The API endpoint to use.	要使用的 API 端点。
+	User name (usually email).	用户名（通常是电子邮件）。
+	Skip full upload if there is another file with same data hash.	如果已有数据哈希相同的文件，则跳过完整上传。
+	Comma separated list of file name patterns eligible for speedup (put by hash).	适用于加速（按哈希存放）的文件名模式列表，以逗号分隔。
+	This option allows you to disable speedup (put by hash) for large files.	此选项可为大文件禁用加速（按哈希存放）。
+	Files larger than the size given below will always be hashed on disk.	大于下面所给大小的文件将始终在磁盘上计算哈希。
+	What should copy do if file checksum is mismatched or invalid.	文件校验和不匹配或无效时复制应如何处理。
+	HTTP user agent used internally by client.	客户端内部使用的 HTTP User-Agent。
+	Comma separated list of internal maintenance flags.	内部维护标志列表，以逗号分隔。
+	Choose national cloud region for OneDrive.	选择 OneDrive 的国家/地区云区域。
+	The tenant URL for non-admin OneDrive access.	非管理员访问 OneDrive 的租户 URL。
+	The SharePoint API version to use with tenant_url.	与 tenant_url 配合使用的 SharePoint API 版本。
+	Chunk size to upload files with - must be multiple of 320k (327,680 bytes).	上传文件的分块大小，必须是 320k（327,680 字节）的倍数。
+	The ID of the drive to use.	要使用的驱动器 ID。
+	The type of the drive (personal | business | documentLibrary).	驱动器类型（personal | business | documentLibrary）。
+	Set scopes to be requested by rclone.	设置 rclone 请求的范围。
+	Disable the request for Sites.Read.All permission.	禁用 Sites.Read.All 权限请求。
+	Set to make OneNote files show up in directory listings.	设置后 OneNote 文件会显示在目录列表中。
+	Size of listing chunk.	列表分块大小。
+	Remove all versions on modifying operations.	进行修改操作时删除所有版本。
+	Permanently delete files on removal.	移除时永久删除文件。
+	Set the scope of the links created by the link command.	设置 link 命令所创建链接的范围。
+	Set the type of the links created by the link command.	设置 link 命令所创建链接的类型。
+	Set the password for links created by the link command.	设置 link 命令所创建链接的密码。
+	Specify the hash in use for the backend.	指定后端使用的哈希。
+	Allows download of files the server thinks has a virus.	允许下载服务器认为含有病毒的文件。
+	If set rclone will use delta listing to implement recursive listings.	设置后 rclone 将使用增量列表实现递归列表。
+	Control whether permissions should be read or written in metadata.	控制是否在元数据中读取或写入权限。
+	Fill in for rclone to use a non root folder as its starting point.	填写后 rclone 将以非根文件夹为起点。
+	Hostname to connect to.	要连接的主机名。
+	Your pcloud username.	你的 pCloud 用户名。
+	Your pcloud password.	你的 pCloud 密码。
+	Pikpak username.	PikPak 用户名。
+	Pikpak password.	PikPak 密码。
+	Device ID used for authorization.	用于授权的设备 ID。
+	HTTP user agent for pikpak.	PikPak 的 HTTP User-Agent。
+	Send files to the trash instead of deleting permanently.	将文件移到回收站，而不是永久删除。
+	Use original file links instead of media links.	使用原始文件链接而非媒体链接。
+	Files bigger than this will be cached on disk to calculate hash if required.	大于此大小的文件将缓存到磁盘，以便需要时计算哈希。
+	API Key.	API 密钥。
+	Endpoint for API calls.	API 调用的端点。
+	Set the user agent to match an official version of the yandex disk client. May help with upload performance.	将 User-Agent 设为 Yandex Disk 官方客户端的版本，可能有助于提升上传性能。
+	Wait this long after an upload before setting the modification time.	上传后等待这么久再设置修改时间。
+	Use the application folder as the root.	使用应用文件夹作为根目录。
+	Zoho region to connect to.	要连接的 Zoho 区域。
+	Cutoff for switching to large file upload api (>= 10 MiB).	切换到大文件上传 API 的阈值（>= 10 MiB）。
+	Max number of API transactions per second.	每秒最大 API 事务数。
+	Number of API calls to allow back-to-back without sleeping, for --zoho-tpslimit.	--zoho-tpslimit 允许不休眠连续进行的 API 调用数。
+	Max listings of the SAME folder allowed per --zoho-list-folder-window.	每个 --zoho-list-folder-window 内对同一文件夹列表的最大次数。
+	The window for --zoho-list-folder-limit.	--zoho-list-folder-limit 的时间窗。
+	Same-folder listings allowed back-to-back before --zoho-list-folder-limit paces them.	在 --zoho-list-folder-limit 开始限速前允许连续列出同一文件夹的次数。
+	Box App config.json location	Box 应用 config.json 的位置
+	Box App config.json contents.	Box 应用 config.json 的内容。
+	Box App Primary Access Token	Box 应用的主访问令牌
+	Cutoff for switching to multipart upload (>= 50 MiB).	切换到分片上传的阈值（>= 50 MiB）。
+	Max number of times to try committing a multipart file.	尝试提交分片文件的最大次数。
+	Only show items owned by the login (email address) passed in.	只显示所给登录（电子邮件地址）拥有的项目。
+	Impersonate this user ID when using a service account.	使用服务账号时模拟此用户 ID。
+	Remote to wrap to read archives from.	用于读取归档的被包装远程。
+	Google Application Client Id	Google 应用客户端 ID
+	Google Application Client Secret	Google 应用客户端密钥
+	Comma separated list of scopes that rclone should use when requesting access from drive.	rclone 向云端硬盘请求访问时使用的范围列表，以逗号分隔。
+	Service Account Credentials JSON file path.	服务账号凭据 JSON 文件路径。
+	Service Account Credentials JSON blob.	JSON 格式的服务账号凭据。
+	ID of the Shared Drive (Team Drive).	共享云端硬盘（团队盘）的 ID。
+	Only consider files owned by the authenticated user.	只考虑已认证用户拥有的文件。
+	Server side copy contents of shortcuts instead of the shortcut.	在服务器端复制快捷方式的内容而非快捷方式本身。
+	Skip google documents in all listings.	在所有列表中跳过 Google 文档。
+	Show all Google Docs including non-exportable ones in listings.	在列表中显示所有 Google 文档，包括无法导出的。
+	Skip checksums on Google photos and videos only.	仅对 Google 照片和视频跳过校验和。
+	Only show files that are shared with me.	只显示与我共享的文件。
+	Only show files that are starred.	只显示已加星标的文件。
+	Deprecated: See export_formats.	已弃用：参见 export_formats。
+	Comma separated list of preferred formats for downloading Google docs.	下载 Google 文档时的首选格式列表，以逗号分隔。
+	Comma separated list of preferred formats for uploading Google docs.	上传 Google 文档时的首选格式列表，以逗号分隔。
+	Allow the filetype to change when uploading Google docs.	允许上传 Google 文档时更改文件类型。
+	Use file created date instead of modified date.	使用文件创建日期代替修改日期。
+	Use date file was shared instead of modified date.	使用文件共享日期代替修改日期。
+	Size of listing chunk 100-1000, 0 to disable.	列表分块大小，100-1000，0 表示禁用。
+	Impersonate this user when using a service account.	使用服务账号时模拟此用户。
+	Deprecated: No longer needed.	已弃用：已不再需要。
+	Set to allow files which return cannotDownloadAbusiveFile to be downloaded.	设置后允许下载返回 cannotDownloadAbusiveFile 的文件。
+	Keep new head revision of each file forever.	永久保留每个文件的新主修订版本。
+	Show sizes as storage quota usage, not actual size.	以存储配额用量而非实际大小显示大小。
+	If Object's are greater, use drive v2 API to download.	对象大于此值时使用云端硬盘 v2 API 下载。
+	Number of API calls to allow without sleeping.	允许不休眠进行的 API 调用数。
+	Disable drive using http2.	云端硬盘不使用 http2。
+	Make upload limit errors be fatal.	将上传上限错误视为致命错误。
+	Make download limit errors be fatal.	将下载上限错误视为致命错误。
+	If set skip shortcut files.	设置后跳过快捷方式文件。
+	If set skip dangling shortcut files.	设置后跳过失效的快捷方式文件。
+	Resource key for accessing a link-shared file.	访问通过链接共享的文件所需的资源密钥。
+	Work around a bug in Google Drive listing.	规避 Google 云端硬盘列表中的一个错误。
+	Control whether owner should be read or written in metadata.	控制是否在元数据中读取或写入所有者。
+	Control whether labels should be read or written in metadata.	控制是否在元数据中读取或写入标签。
+	Whether the request should enforce expansive access rules.	请求是否应强制执行扩展访问规则。
+	Get IAM credentials from runtime (environment variables or instance meta data if no env vars).	在运行时获取 IAM 凭据（环境变量，若无则使用实例元数据）。
+	Project number.	项目编号。
+	User project.	用户项目。
+	Short-lived access token.	短期访问令牌。
+	Access public buckets and objects without credentials.	无需凭据访问公共存储桶和对象。
+	Access Control List for new objects.	新对象的访问控制列表。
+	Access Control List for new buckets.	新存储桶的访问控制列表。
+	Access checks should use bucket-level IAM policies.	访问检查应使用存储桶级 IAM 策略。
+	Location for the newly created buckets.	新建存储桶的位置。
+	The storage class to use when storing objects in Google Cloud Storage.	在 Google Cloud Storage 中存储对象时使用的存储类别。
+	Custom endpoint for the storage API. Leave blank to use the provider default.	存储 API 的自定义端点。留空则使用提供商的默认值。
+	Get GCP IAM credentials from runtime (environment variables or instance meta data if no env vars).	在运行时获取 GCP IAM 凭据（环境变量，若无则使用实例元数据）。

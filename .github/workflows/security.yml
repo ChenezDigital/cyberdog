@@ -1,0 +1,29 @@
+# cargo-deny, OSV-Scanner, gitleaks, zizmor, ClamAV and dependency review: the shared security workflow in
+# github.com/ChenezDigital/build-tools, set up by build-tools.toml and deny.toml.
+#
+# Disabled until the repository variable CYBERDOG_WORKFLOWS is set to "enabled"
+# (Settings › Secrets and variables › Actions › Variables).
+name: Security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 4 * * 1" # weekly, catches newly published advisories
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  security:
+    if: vars.CYBERDOG_WORKFLOWS == 'enabled'
+    uses: ChenezDigital/build-tools/.github/workflows/security.yml@v1
+    permissions:
+      actions: read
+      contents: read
+      security-events: write

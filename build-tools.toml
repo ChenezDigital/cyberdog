@@ -1,0 +1,64 @@
+# What the shared workflows and scripts in github.com/ChenezDigital/build-tools need to know about Cyberdog: the
+# release workflow builds and packages from it, the CI workflow tests the install scripts with it, and the scripts
+# write install.sh, install.ps1, cargo-sources.json and the package files from it. See build-tools' README.
+
+[app]
+name = "Cyberdog"
+# The program's file name, and the start of every release file's name (cyberdog-<target>.tar.gz, ...). The updater
+# in apps/cyberdog/src/update.rs looks for exactly these.
+bin = "cyberdog"
+repo = "ChenezDigital/cyberdog"
+description = "Dual-pane file transfer for the local disk and cloud storage"
+# The install scripts' settings are CYBERDOG_VERSION, CYBERDOG_INSTALL_DIR, ...
+env-prefix = "CYBERDOG"
+# Beside the program in every archive, the Windows installer and the packages.
+docs = ["LICENSE-MIT", "LICENSE-APACHE", "THIRD_PARTY_LICENSES.md", "README.md"]
+changelog = "CHANGELOG.md"
+
+[rust]
+msrv = "1.95"
+
+[icons]
+# {size} is each of sizes. Linux archives carry them (install.sh adds them to the icon theme); the .ico is the
+# Windows installer's.
+png = "assets/icon/png/cyberdog-{size}.png"
+sizes = [16, 24, 32, 48, 64, 128, 256, 512]
+svg = "assets/icon/cyberdog.svg"
+ico = "assets/icon/cyberdog.ico"
+
+[linux]
+generic-name = "File Transfer"
+categories = "Network;FileTransfer;"
+# The menu entry's icon when an archive has none.
+fallback-icon = "system-file-manager"
+
+[install]
+# The install scripts' last line.
+note = "Cyberdog uses rclone for connections; it offers to install it on first use (or see https://rclone.org/install/)"
+note-windows = "Cyberdog uses rclone for connections; it offers to install it on first use"
+
+[windows]
+# The installer's AppId, fixed for good: Windows knows the installed app by it, so a newer installer updates it in
+# place. The winget manifest's ProductCode is "{<this>}_is1".
+installer-id = "3A9C6F52-8E1B-4C7D-9F20-6B4E8D1C2A57"
+publisher = "Cyberdog contributors"
+
+[flatpak]
+# The release builds a .flatpak bundle per Linux architecture from it; the file name is the app ID.
+manifest = "packaging/flatpak/io.github.ChenezDigital.Cyberdog.yml"
+# Must have a <release> entry for each version tagged.
+metainfo = "packaging/flatpak/io.github.ChenezDigital.Cyberdog.metainfo.xml"
+# Run inside the installed bundle after `cyberdog --version`, as a check.
+check = "rclone version"
+
+[packages]
+# The package templates (*.in) render-packages.py fills in from a published release.
+templates = "packaging"
+
+[security]
+# Licenses the dependency review lets a pull request bring in.
+allow-licenses = "MIT, Apache-2.0, Apache-2.0 WITH LLVM-exception, Unicode-3.0, Zlib, MPL-2.0, BSD-2-Clause, BSD-3-Clause, ISC, OFL-1.1, Ubuntu-font-1.0, CDLA-Permissive-2.0, BSL-1.0, Unlicense, bzip2-1.0.6, MIT-0, CC0-1.0"
+
+[fuzz]
+# The cargo-fuzz targets in fuzz/fuzz_targets: the path bar, rclone's check output and the order of names.
+targets = ["location", "sync_plan", "natural_order"]

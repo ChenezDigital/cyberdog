@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+PackageIdentifier: ChenezDigital.Cyberdog
+PackageVersion: @VERSION@
+PackageLocale: en-US
+Publisher: Cyberdog contributors
+PublisherUrl: https://github.com/ChenezDigital
+PublisherSupportUrl: https://github.com/ChenezDigital/cyberdog/issues
+PackageName: Cyberdog
+PackageUrl: https://github.com/ChenezDigital/cyberdog
+License: MIT OR Apache-2.0
+LicenseUrl: https://github.com/ChenezDigital/cyberdog#license
+ShortDescription: Dual-pane file transfer for the local disk and cloud storage, driven by rclone
+Description: |-
+  Cyberdog copies files between your computer and remote storage in two side-by-side panes. It reaches every service
+  rclone supports: SFTP, FTP, WebDAV, SMB, S3, Backblaze B2, Google Drive, OneDrive, Dropbox, Azure and about 60 more.
+Moniker: cyberdog
+Tags:
+  - file-manager
+  - file-transfer
+  - sftp
+  - ftp
+  - webdav
+  - s3
+  - cloud-storage
+  - rclone
+ReleaseNotesUrl: https://github.com/ChenezDigital/cyberdog/releases/tag/v@VERSION@
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0
