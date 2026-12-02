@@ -51,6 +51,11 @@ metainfo = "packaging/flatpak/io.github.ChenezDigital.Cyberdog.metainfo.xml"
 # Run inside the installed bundle after `cyberdog --version`, as a check.
 check = "rclone version"
 
+[release]
+# The tag's release has Linux, Windows and the Flatpak; .github/workflows/macos.yml adds macOS the same night (the
+# macOS runners are the slowest, and arm64 ones are often unavailable).
+macos = "nightly"
+
 [packages]
 # The package templates (*.in) render-packages.py fills in from a published release.
 templates = "packaging"
