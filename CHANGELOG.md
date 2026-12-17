@@ -4,6 +4,12 @@ Every release has a section here; the release workflow refuses a tag without one
 
 ## [Unreleased]
 
+### Changed
+
+- A copy that another tool updates (the Flatpak, `cargo install`, Homebrew) shows the command that updates it in the
+  update prompt, with Copy Command to put it on the clipboard; for the Flatpak it downloads the release's bundle and
+  installs it over the old one. The README's Updating section says how each kind of install updates.
+
 ## [0.1.1]
 
 ### Fixed

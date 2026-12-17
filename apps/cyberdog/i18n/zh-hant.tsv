@@ -264,6 +264,9 @@
 @msg	Restart Now	立即重新啟動
 @msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} 已推出。您目前的版本是 {current}。
 @msg	This copy is updated by another tool. Update it with “{how}”.	此副本由其他工具更新。請使用「{how}」更新。
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	此副本由其他工具更新。要更新它，請在終端機中執行此命令：
+@msg	Copy Command	複製命令
+@msg	Copied	已複製
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog 會從 GitHub 下載並驗證，在您準備好時重新啟動。
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} 已安裝。重新啟動 Cyberdog 即可開始使用。
 @msg	The update could not be installed: {error}	無法安裝更新：{error}

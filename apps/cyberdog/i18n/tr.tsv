@@ -264,6 +264,9 @@
 @msg	Restart Now	Şimdi yeniden başlat
 @msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} çıktı. Sizdeki sürüm {current}.
 @msg	This copy is updated by another tool. Update it with “{how}”.	Bu kopyayı başka bir araç güncelliyor. “{how}” ile güncelleyin.
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	Bu kopyayı başka bir araç güncelliyor. Güncellemek için bu komutu bir terminalde çalıştırın:
+@msg	Copy Command	Komutu Kopyala
+@msg	Copied	Kopyalandı
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog bunu GitHub'dan indirir, denetler ve siz hazır olduğunuzda yeniden başlar.
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} yüklendi. Kullanmaya başlamak için Cyberdog'u yeniden başlatın.
 @msg	The update could not be installed: {error}	Güncelleme yüklenemedi: {error}

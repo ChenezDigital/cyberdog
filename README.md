@@ -54,7 +54,7 @@ flatpak install --user cyberdog-x86_64.flatpak
 ```
 
 It comes with its own rclone and uses the same `~/.config/rclone/rclone.conf` as the rclone on your system, so your
-connections are there either way. To update, install the newer `.flatpak` the same way.
+connections are there either way. To update it, see [Updating](#updating).
 
 **Windows** (x64 and ARM64; Windows PowerShell 5.1 or PowerShell 7+):
 
@@ -97,8 +97,29 @@ cargo build --release -p cyberdog    # the program is target/release/cyberdog
 Every dependency outside crates.io comes with the [App Skeleton](https://github.com/ChenezDigital/skeleton) submodule (`skeleton/`), the GUI
 toolkit Cyberdog is built on. In a clone made without `--recursive`, run `git submodule update --init` first.
 
-**Updating:** Cyberdog checks for a new release when it starts and offers to download it (turn this off in
-Preferences › General › Updates). Running the install script again also updates it.
+### Updating
+
+Cyberdog checks GitHub for a new release when it starts and tells you when there is one (turn this off in
+Preferences › General › Updates). How it updates depends on how you installed it:
+
+- **Install script, Windows installer or manual download:** click **Download and Install** in the update prompt.
+  Cyberdog downloads the release, checks its SHA-256 checksum, puts it in place of the running copy and restarts when
+  you are ready. Running the install script again does the same.
+- **Flatpak:** a Flatpak can't replace its own files, so the update prompt shows the command to run instead; **Copy
+  Command** puts it on the clipboard to paste into a terminal. It downloads the newer bundle and installs it over the
+  old one, keeping your settings:
+
+  ```bash
+  curl -fLo /tmp/cyberdog-x86_64.flatpak https://github.com/ChenezDigital/cyberdog/releases/latest/download/cyberdog-x86_64.flatpak
+  flatpak install --user --reinstall -y /tmp/cyberdog-x86_64.flatpak
+  ```
+
+  (`aarch64` in place of `x86_64` on ARM; `--system` in place of `--user` if you installed it for all users.)
+- **Cargo (`cargo install`) or Homebrew:** the prompt shows the command to copy, the same one you installed with:
+  `cargo install --locked --force --git https://github.com/ChenezDigital/cyberdog cyberdog` or
+  `brew upgrade cyberdog`.
+- **A distribution's package:** update it with your package manager.
+- **Built from source:** `git pull --recurse-submodules` and build again.
 
 ### rclone
 

@@ -264,6 +264,9 @@
 @msg	Restart Now	เริ่มใหม่ตอนนี้
 @msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} พร้อมให้ใช้แล้ว คุณใช้รุ่น {current} อยู่
 @msg	This copy is updated by another tool. Update it with “{how}”.	สำเนานี้อัปเดตด้วยเครื่องมืออื่น อัปเดตด้วย “{how}”
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	สำเนานี้อัปเดตด้วยเครื่องมืออื่น หากต้องการอัปเดต ให้เรียกใช้คำสั่งนี้ในเทอร์มินัล:
+@msg	Copy Command	คัดลอกคำสั่ง
+@msg	Copied	คัดลอกแล้ว
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog จะดาวน์โหลดจาก GitHub ตรวจสอบ และเริ่มใหม่เมื่อคุณพร้อม
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	ติดตั้ง Cyberdog {version} แล้ว เริ่ม Cyberdog ใหม่เพื่อเริ่มใช้งาน
 @msg	The update could not be installed: {error}	ติดตั้งอัปเดตไม่ได้: {error}

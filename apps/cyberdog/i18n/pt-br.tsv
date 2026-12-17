@@ -264,6 +264,9 @@
 @msg	Restart Now	Reiniciar agora
 @msg	Cyberdog {version} is available. You have {current}.	O Cyberdog {version} está disponível. Você tem a {current}.
 @msg	This copy is updated by another tool. Update it with “{how}”.	Esta cópia é atualizada por outra ferramenta. Atualize-a com “{how}”.
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	Esta cópia é atualizada por outra ferramenta. Para atualizá-la, execute este comando em um terminal:
+@msg	Copy Command	Copiar comando
+@msg	Copied	Copiado
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	O Cyberdog a baixa do GitHub, verifica e reinicia quando você estiver pronto.
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	O Cyberdog {version} foi instalado. Reinicie o Cyberdog para começar a usá-lo.
 @msg	The update could not be installed: {error}	Não foi possível instalar a atualização: {error}

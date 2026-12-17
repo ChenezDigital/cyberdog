@@ -264,6 +264,9 @@
 @msg	Restart Now	今すぐ再起動
 @msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} が利用できます。現在のバージョンは {current} です。
 @msg	This copy is updated by another tool. Update it with “{how}”.	このコピーは別のツールで更新されます。「{how}」で更新してください。
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	このコピーは別のツールで更新されます。更新するには、ターミナルでこのコマンドを実行してください:
+@msg	Copy Command	コマンドをコピー
+@msg	Copied	コピーしました
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog が GitHub からダウンロードして検証し、準備ができたら再起動します。
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} をインストールしました。使い始めるには Cyberdog を再起動してください。
 @msg	The update could not be installed: {error}	アップデートをインストールできませんでした: {error}

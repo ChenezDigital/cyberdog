@@ -264,6 +264,9 @@
 @msg	Restart Now	Khởi động lại ngay
 @msg	Cyberdog {version} is available. You have {current}.	Đã có Cyberdog {version}. Bạn đang dùng {current}.
 @msg	This copy is updated by another tool. Update it with “{how}”.	Bản này được một công cụ khác cập nhật. Hãy cập nhật bằng “{how}”.
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	Bản này được một công cụ khác cập nhật. Để cập nhật, hãy chạy lệnh này trong terminal:
+@msg	Copy Command	Sao chép lệnh
+@msg	Copied	Đã sao chép
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog tải bản mới từ GitHub, kiểm tra và khởi động lại khi bạn sẵn sàng.
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Đã cài Cyberdog {version}. Hãy khởi động lại Cyberdog để bắt đầu dùng.
 @msg	The update could not be installed: {error}	Không thể cài bản cập nhật: {error}

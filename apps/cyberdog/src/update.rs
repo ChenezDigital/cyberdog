@@ -100,26 +100,82 @@ pub fn archive_name(target: &str) -> String {
     format!("cyberdog-{target}.{ext}")
 }
 
-/// For copies that another tool owns, how to update them instead (Cyberdog does not replace them).
-pub fn managed_by(exe: &Path) -> Option<String> {
+/// The tool that owns a copy of Cyberdog, which updates it in Cyberdog's place.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum Owner {
+    Cargo,
+    Homebrew,
+    Nix,
+    Flatpak,
+    /// A distribution's package (the AUR's cyberdog-bin, a .deb or .rpm): its files are the package manager's.
+    System,
+    /// A `cargo build` in a checkout.
+    Build,
+}
+
+fn owner(exe: &Path) -> Option<Owner> {
     let s = exe.to_string_lossy().replace('\\', "/");
     if s.contains("/.cargo/bin/") {
-        Some(format!("cargo install --locked --force --git https://github.com/{REPO} cyberdog"))
+        Some(Owner::Cargo)
     } else if s.contains("/Cellar/") || s.contains("/linuxbrew/") || s.contains("/homebrew/") {
-        Some("brew upgrade cyberdog".into())
+        Some(Owner::Homebrew)
     } else if s.contains("/nix/store/") {
-        Some("your Nix configuration".into())
+        Some(Owner::Nix)
     } else if s.starts_with("/app/") || std::env::var_os("FLATPAK_ID").is_some() {
-        // A bundle from the releases page has no repository for `flatpak update` to read.
-        Some("flatpak install --user cyberdog-<arch>.flatpak from the releases page (or flatpak update, for one from a repository)".into())
+        Some(Owner::Flatpak)
     } else if s.starts_with("/usr/bin/") || s.starts_with("/usr/lib/") {
-        // A distribution's package (the AUR's cyberdog-bin, a .deb or .rpm): its files are the package manager's.
-        Some("your system's package manager (for example: pacman -Syu, apt upgrade, dnf upgrade)".into())
+        Some(Owner::System)
     } else if is_cargo_build_dir(exe) {
-        Some("git pull && cargo build (development build)".into())
+        Some(Owner::Build)
     } else {
         None
     }
+}
+
+fn cargo_install() -> String {
+    format!("cargo install --locked --force --git https://github.com/{REPO} cyberdog")
+}
+
+/// For copies that another tool owns, how to update them instead (Cyberdog does not replace them).
+pub fn managed_by(exe: &Path) -> Option<String> {
+    Some(match owner(exe)? {
+        Owner::Cargo => cargo_install(),
+        Owner::Homebrew => "brew upgrade cyberdog".into(),
+        Owner::Nix => "your Nix configuration".into(),
+        // A bundle from the releases page has no repository for `flatpak update` to read.
+        Owner::Flatpak => "flatpak install --user cyberdog-<arch>.flatpak from the releases page (or flatpak update, for one from a repository)".into(),
+        Owner::System => "your system's package manager (for example: pacman -Syu, apt upgrade, dnf upgrade)".into(),
+        Owner::Build => "git pull && cargo build (development build)".into(),
+    })
+}
+
+/// The command that updates a copy another tool owns to `release`, for the user to copy into a terminal; `None` when
+/// there is no one command (a distribution's package, Nix, a development build) or Cyberdog updates the copy itself.
+pub fn update_command(exe: &Path, release: &Release) -> Option<String> {
+    match owner(exe)? {
+        Owner::Cargo => Some(cargo_install()),
+        Owner::Homebrew => Some("brew upgrade cyberdog".into()),
+        Owner::Flatpak => {
+            let user = fs::read_to_string("/.flatpak-info").map_or(true, |info| flatpak_user_install(&info));
+            Some(flatpak_command(release, std::env::consts::ARCH, user))
+        }
+        Owner::Nix | Owner::System | Owner::Build => None,
+    }
+}
+
+/// Downloads `release`'s Flatpak bundle for `arch` and installs it over the installed one, in the user's installation
+/// when `user`, else the system's. `--reinstall` replaces the copy a bundle installed, which has no repository to
+/// update from; the app's data in ~/.var/app stays.
+fn flatpak_command(release: &Release, arch: &str, user: bool) -> String {
+    let file = format!("cyberdog-{arch}.flatpak");
+    let scope = if user { "--user" } else { "--system" };
+    format!("curl -fLo /tmp/{file} https://github.com/{REPO}/releases/download/{}/{file} && flatpak install {scope} --reinstall -y /tmp/{file}", release.tag)
+}
+
+/// Whether the Flatpak described by `info` (the sandbox's /.flatpak-info) is in a user's installation: its files are
+/// under ~/.local/share/flatpak, where a system installation's are under /var/lib/flatpak.
+fn flatpak_user_install(info: &str) -> bool {
+    info.lines().find_map(|l| l.strip_prefix("app-path=")).is_none_or(|path| path.contains("/.local/share/flatpak/"))
 }
 
 /// `…/target/{debug,release}/cyberdog` or `…/target/<triple>/{debug,release}/cyberdog`.
@@ -345,6 +401,23 @@ mod tests {
         assert!(release_from_json(r#"{"message":"Not Found"}"#).is_err());
         assert!(release_from_json(r#"{"tag_name": 1}"#).is_err());
         assert!(release_from_json(r#"{"tag_name": "nightly"}"#).is_err());
+    }
+
+    #[test]
+    fn copied_update_commands() {
+        let release = Release { tag: "v0.1.1".into(), version: Version(0, 1, 1), page: String::new() };
+        assert_eq!(
+            flatpak_command(&release, "x86_64", true),
+            "curl -fLo /tmp/cyberdog-x86_64.flatpak https://github.com/ChenezDigital/cyberdog/releases/download/v0.1.1/cyberdog-x86_64.flatpak \
+             && flatpak install --user --reinstall -y /tmp/cyberdog-x86_64.flatpak"
+        );
+        assert!(flatpak_command(&release, "aarch64", false).ends_with("flatpak install --system --reinstall -y /tmp/cyberdog-aarch64.flatpak"));
+        let info = |path: &str| format!("[Application]\nname=io.github.ChenezDigital.Cyberdog\n\n[Instance]\napp-path={path}/app/io.github.ChenezDigital.Cyberdog/x86_64/master/0c8b/files\n");
+        assert!(flatpak_user_install(&info("/home/a/.local/share/flatpak")));
+        assert!(!flatpak_user_install(&info("/var/lib/flatpak")));
+        assert!(update_command(Path::new("/home/a/.cargo/bin/cyberdog"), &release).unwrap().starts_with("cargo install"));
+        assert_eq!(update_command(Path::new("/usr/bin/cyberdog"), &release), None);
+        assert_eq!(update_command(Path::new("/home/a/.local/bin/cyberdog"), &release), None);
     }
 
     #[test]

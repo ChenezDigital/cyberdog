@@ -264,6 +264,9 @@
 @msg	Restart Now	Mulai Ulang Sekarang
 @msg	Cyberdog {version} is available. You have {current}.	Cyberdog {version} tersedia. Versi Anda {current}.
 @msg	This copy is updated by another tool. Update it with “{how}”.	Salinan ini diperbarui oleh alat lain. Perbarui dengan “{how}”.
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	Salinan ini diperbarui oleh alat lain. Untuk memperbaruinya, jalankan perintah ini di terminal:
+@msg	Copy Command	Salin Perintah
+@msg	Copied	Disalin
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog mengunduhnya dari GitHub, memeriksanya, dan memulai ulang saat Anda siap.
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} sudah terpasang. Mulai ulang Cyberdog untuk mulai menggunakannya.
 @msg	The update could not be installed: {error}	Pembaruan tidak dapat dipasang: {error}

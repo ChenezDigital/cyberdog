@@ -264,6 +264,9 @@
 @msg	Restart Now	Перезапустити
 @msg	Cyberdog {version} is available. You have {current}.	Доступний Cyberdog {version}. У вас версія {current}.
 @msg	This copy is updated by another tool. Update it with “{how}”.	Цю копію оновлює інший інструмент. Оновіть її командою «{how}».
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	Цю копію оновлює інший інструмент. Щоб оновити її, виконайте цю команду в терміналі:
+@msg	Copy Command	Копіювати команду
+@msg	Copied	Скопійовано
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog завантажить її з GitHub, перевірить і перезапуститься, коли ви будете готові.
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} встановлено. Перезапустіть Cyberdog, щоб почати ним користуватися.
 @msg	The update could not be installed: {error}	Не вдалося встановити оновлення: {error}

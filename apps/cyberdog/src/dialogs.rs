@@ -487,6 +487,10 @@ pub struct UpdatePrompt {
     /// How this copy is updated when another tool owns it (a development build, cargo, Homebrew): Cyberdog only
     /// tells, it does not replace the copy.
     pub managed: Option<String>,
+    /// The command that updates such a copy, shown for the user to copy into a terminal.
+    pub command: Option<String>,
+    /// Whether the command was copied.
+    pub copied: bool,
 }
 
 /// What the update prompt asks the app to do.
@@ -500,6 +504,8 @@ pub enum UpdateAnswer {
     /// Open the release's page.
     Notes,
     Restart,
+    /// Copy the update command; the prompt does it and stays open.
+    Copy,
 }
 
 impl UpdatePrompt {
@@ -508,6 +514,16 @@ impl UpdatePrompt {
         let mut open = true;
         let notes = || FooterButton::new(tr("Release Notes"), DialogRole::Other).stays_open(true);
         let (title, buttons, answers): (&str, Vec<FooterButton>, Vec<UpdateAnswer>) = match &self.stage {
+            UpdateStage::Offer if self.command.is_some() => (
+                "Update Available",
+                vec![
+                    notes(),
+                    FooterButton::new(tr("Skip This Version"), DialogRole::Alternate),
+                    FooterButton::new(tr("Later"), DialogRole::Cancel),
+                    FooterButton::new(tr(if self.copied { "Copied" } else { "Copy Command" }), DialogRole::Accept).stays_open(true),
+                ],
+                vec![UpdateAnswer::Notes, UpdateAnswer::Skip, UpdateAnswer::Later, UpdateAnswer::Copy],
+            ),
             UpdateStage::Offer if self.managed.is_some() => (
                 "Update Available",
                 vec![notes(), FooterButton::new(tr("Skip This Version"), DialogRole::Alternate), FooterButton::new(tr("Later"), DialogRole::Accept)],
@@ -541,7 +557,10 @@ impl UpdatePrompt {
             Stack::new().show(ui, |ui, _| match &self.stage {
                 UpdateStage::Offer => {
                     Text::new(tr(&format!("Cyberdog {version} is available. You have {CURRENT}."))).show(ui);
-                    if let Some(how) = &self.managed {
+                    if let Some(command) = &self.command {
+                        Text::new(tr("This copy is updated by another tool. To update it, run this command in a terminal:")).shade(Shade::Muted).show(ui);
+                        Text::new(command.clone()).role(gui::theme::TypeRole::Mono).show(ui);
+                    } else if let Some(how) = &self.managed {
                         Text::new(tr(&format!("This copy is updated by another tool. Update it with “{how}”."))).shade(Shade::Muted).show(ui);
                     } else {
                         Text::new(tr("Cyberdog downloads it from GitHub, checks it and restarts when you are ready.")).shade(Shade::Muted).show(ui);
@@ -560,6 +579,13 @@ impl UpdatePrompt {
             });
         });
         match shown.output.picked {
+            Some(i) if answers.get(i) == Some(&UpdateAnswer::Copy) => {
+                if let Some(command) = &self.command {
+                    ui.ctx().copy_text(command.clone());
+                    self.copied = true;
+                }
+                None
+            }
             Some(i) => answers.get(i).copied(),
             None => shown.output.closed.map(|_| UpdateAnswer::Later),
         }

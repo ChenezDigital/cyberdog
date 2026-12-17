@@ -264,6 +264,9 @@
 @msg	Restart Now	Restartovat nyní
 @msg	Cyberdog {version} is available. You have {current}.	Je k dispozici Cyberdog {version}. Máte verzi {current}.
 @msg	This copy is updated by another tool. Update it with “{how}”.	Tuto kopii aktualizuje jiný nástroj. Aktualizujte ji příkazem „{how}“.
+@msg	This copy is updated by another tool. To update it, run this command in a terminal:	Tuto kopii aktualizuje jiný nástroj. Aktualizujete ji spuštěním tohoto příkazu v terminálu:
+@msg	Copy Command	Kopírovat příkaz
+@msg	Copied	Zkopírováno
 @msg	Cyberdog downloads it from GitHub, checks it and restarts when you are ready.	Cyberdog ji stáhne z GitHubu, ověří a restartuje se, až budete připraveni.
 @msg	Cyberdog {version} is installed. Restart Cyberdog to start using it.	Cyberdog {version} je nainstalován. Restartujte Cyberdog, abyste ho mohli používat.
 @msg	The update could not be installed: {error}	Aktualizaci se nepodařilo nainstalovat: {error}

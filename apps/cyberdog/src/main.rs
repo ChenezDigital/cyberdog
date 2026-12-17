@@ -1553,8 +1553,10 @@ impl App {
                 let skipped = self.state.value.skipped_version.as_deref() == Some(release.version.to_string().as_str());
                 let busy = self.update.as_ref().is_some_and(|u| !matches!(u.stage, dialogs::UpdateStage::Offer));
                 if (manual || !skipped) && !busy {
-                    let managed = update::current_exe().ok().and_then(|exe| update::managed_by(&exe));
-                    self.update = Some(Box::new(dialogs::UpdatePrompt { release, stage: dialogs::UpdateStage::Offer, managed }));
+                    let exe = update::current_exe().ok();
+                    let managed = exe.as_deref().and_then(update::managed_by);
+                    let command = exe.as_deref().and_then(|exe| update::update_command(exe, &release));
+                    self.update = Some(Box::new(dialogs::UpdatePrompt { release, stage: dialogs::UpdateStage::Offer, managed, command, copied: false }));
                 }
             }
             Ok(_) if manual => self.say(format!("Cyberdog {} is the latest version.", update::CURRENT), false),
@@ -1599,6 +1601,8 @@ impl App {
                     Err(e) => self.say(format!("Cannot open {}: {e}", exe.display()), true),
                 }
             }
+            // The prompt copies the command itself.
+            UpdateAnswer::Copy => {}
         }
     }
 
