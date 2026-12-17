@@ -48,6 +48,11 @@
     <control>keyboard</control>
   </supports>
   <releases>
+    <release version="0.1.1" date="2026-12-17">
+      <description>
+        <p>Menus, tooltips and the shade behind dialogs are placed correctly on a monitor that does not start at a multiple of its own width, such as an ultrawide beside a laptop panel. Security updates of serde_json.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-01">
       <description>
         <p>First version.</p>

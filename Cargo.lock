@@ -1043,7 +1043,7 @@ checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
 
 [[package]]
 name = "cyberdog"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "bzip2",
  "chrono",
@@ -1075,7 +1075,7 @@ dependencies = [
 
 [[package]]
 name = "cyberdog-rclone"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "argon2",
  "hmac",

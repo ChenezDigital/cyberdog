@@ -4,6 +4,22 @@ Every release has a section here; the release workflow refuses a tag without one
 
 ## [Unreleased]
 
+## [0.1.1]
+
+### Fixed
+
+- Menus, tooltips and the shade behind dialogs are placed on the monitor where it really is: on a monitor that does
+  not start at a multiple of its own width (an ultrawide beside a laptop panel), they were cut off and moved to a
+  line in the middle of the screen, changing as the window moved.
+
+### Security
+
+- serde_json 1.0.157 (RUSTSEC-2026-0649, -0650 and -0659); serde 1.0.230 replaces the yanked 1.0.229.
+
+## [0.1.0]
+
+First version.
+
 ### Added
 
 - The text preview (F3) is a code editor: only the rows on screen are laid out, so large files
@@ -64,7 +80,3 @@ Every release has a section here; the release workflow refuses a tag without one
 - Preferences keeps one size; a long category scrolls inside it.
 - A path that cannot be opened (a typo in the path bar, a folder gone) goes back to the folder before it, with the
   reason in the status bar, instead of leaving an empty pane.
-
-## [0.1.0]
-
-- First version.
